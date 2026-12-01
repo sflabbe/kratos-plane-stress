@@ -58,6 +58,7 @@ E2, NU2, FY2 = 210000.0, 0.3, 400.0
 VIRGIN_ROWS = []
 PATH_ROWS = []
 NEWTON_ROWS = []
+NEWTON_PAIRED_ROWS = []
 COVARIANCE_ROWS = []
 LIT_PATH_ROWS = []
 LIT_REFINEMENT_ROWS = []
@@ -118,9 +119,29 @@ def make_point(E_, nu_, fy_):
         if commit:
             law.FinalizeMaterialResponsePK2(params)
         return out
+    def evaluate_tt(s):
+        """Trial evaluation returning (stress, 3x3 tangent); same options."""
+        for i, v in enumerate(s):
+            strain[i] = float(v)
+        law.CalculateMaterialResponsePK2(params)
+        out = tuple(float(stress[i]) for i in range(3))
+        tt = tuple(tuple(float(tangent[i, j]) for j in range(3)) for i in range(3))
+        return out, tt
+
     p.evaluate = evaluate
+    p.evaluate_tt = evaluate_tt
     p.alpha = lambda: float(law.GetValue(SCL.SHELL_CL_EQUIVALENT_PLASTIC_STRAIN))
     p.ep_vector = lambda: tuple(float(law.GetValue(SCL.SHELL_CL_PLASTIC_STRAIN_VECTOR)[i]) for i in range(3))
+    def ep_tensor():
+        # KM.PLASTIC_STRAIN_TENSOR is not exposed to Python; reconstruct the
+        # symmetric 3x3 tensor from the engineering vector and the law-enforced
+        # plastic incompressibility ep_zz = -(ep_xx + ep_yy) (checked by the law
+        # to 1e-11 in Integrate).
+        v = p.ep_vector()
+        zz = -(v[0] + v[1])
+        return ((v[0], 0.5 * v[2], 0.0), (0.5 * v[2], v[1], 0.0), (0.0, 0.0, zz))
+
+    p.ep_tensor = ep_tensor
     return p
 
 
@@ -151,7 +172,10 @@ def collect_s235():
 
 def collect_virgin():
     """20,000 seeded virgin states: one reused native point, trial-only
-    evaluations from the committed virgin state; reference modal BE per state."""
+    evaluations from the committed virgin state; reference modal BE per state.
+    Task 05 correction (Sec 3.2): the independent constrained 3D reference is
+    now evaluated on every one of the 20,000 archived deterministic states
+    (previously a 1-in-25 subset), reusing the exact archived inputs."""
     if VIRGIN_ROWS:
         return
     rng = random.Random(SEED_VIRGIN)
@@ -168,12 +192,11 @@ def collect_virgin():
         worst = max(worst, err)
         n_plastic += int(ref["plastic"])
         yield_res = abs(q_of(native) - FY) / FY if ref["plastic"] else 0.0
-        con3d_err = None
-        if i % 25 == 0:  # constrained 3D reference on a 800-state subset
-            con3d = next(iter(sr.constrained_3d_history([strain], E, NU, FY)))
-            con3d_err = max(abs(x - y) for x, y in zip(native, con3d["stress"]))
-            con3d_worst = max(con3d_worst, con3d_err)
-            con3d_checked += 1
+        # Full-coverage constrained 3D comparison on the exact same input state.
+        con3d = next(iter(sr.constrained_3d_history([strain], E, NU, FY)))
+        con3d_err = max(abs(x - y) for x, y in zip(native, con3d["stress"]))
+        con3d_worst = max(con3d_worst, con3d_err)
+        con3d_checked += 1
         VIRGIN_ROWS.append({
             "index": i, "strain": strain, "plastic": ref["plastic"],
             "native_stress": native, "reference_stress": ref["stress"],
@@ -185,7 +208,8 @@ def collect_virgin():
     SUMMARY["virgin"] = {
         "states": VIRGIN_STATES, "seed": SEED_VIRGIN, "strain_sd": VIRGIN_SD,
         "plastic": n_plastic, "elastic": VIRGIN_STATES - n_plastic,
-        "worst_err_mpa": worst, "constrained3d_subset": con3d_checked,
+        "worst_err_mpa": worst, "constrained3d_comparisons": con3d_checked,
+        "constrained3d_coverage": "full campaign (all 20000 archived states)",
         "constrained3d_worst_err_mpa": con3d_worst,
     }
 
@@ -203,6 +227,8 @@ def collect_paths():
     worst_yield = 0.0
     worst_alpha = 0.0
     n_plastic = 0
+    con3d_checked = 0
+    con3d_worst = 0.0
     families = (("A", N_PATHS, PATH_SD), ("B", N_PATHS // 2, 5.0 * PATH_SD))
     for family, n_paths, sd in families:
         for p in range(n_paths):
@@ -215,7 +241,11 @@ def collect_paths():
                 acc = tuple(a + b for a, b in zip(acc, de))
                 total.append(acc)
             point = make_point(E, NU, FY)
-            for i, (strain, ref) in enumerate(zip(total, sr.modal_be_history(total, E, NU, FY)), 1):
+            # Task 05 correction (Sec 3.2): constrained 3D reference over the full
+            # incremental history of every path (exact archived inputs reused).
+            con3d_steps = list(sr.constrained_3d_history(total, E, NU, FY))
+            for i, (strain, ref, con3d) in enumerate(
+                    zip(total, sr.modal_be_history(total, E, NU, FY), con3d_steps), 1):
                 native = point.evaluate(strain, commit=True)
                 err = max(abs(x - y) for x, y in zip(native, ref["stress"]))
                 worst = max(worst, err)
@@ -224,10 +254,14 @@ def collect_paths():
                 worst_yield = max(worst_yield, yres)
                 worst_alpha = max(worst_alpha, ares)
                 n_plastic += int(ref["plastic"])
+                con3d_err = max(abs(x - y) for x, y in zip(native, con3d["stress"]))
+                con3d_worst = max(con3d_worst, con3d_err)
+                con3d_checked += 1
                 PATH_ROWS.append({
                     "family": family, "path": p, "increment": i, "strain": strain,
                     "plastic": ref["plastic"],
                     "native_stress": native, "reference_stress": ref["stress"], "err_mpa": err,
+                    "constrained3d_err_mpa": con3d_err,
                     "q_native": q_of(native), "yield_residual": yres,
                     "alpha_native": point.alpha(), "alpha_reference": ref["alpha"],
                     "alpha_error": ares, "kappa_reference": ref["kappa"],
@@ -238,26 +272,35 @@ def collect_paths():
         "plastic_increments": n_plastic,
         "total_increments": len(PATH_ROWS), "worst_err_mpa": worst,
         "worst_yield_residual": worst_yield, "worst_alpha_error": worst_alpha,
+        "constrained3d_comparisons": con3d_checked,
+        "constrained3d_coverage": "full campaign (all 15000 archived increments)",
+        "constrained3d_worst_err_mpa": con3d_worst,
     }
 
 
 def collect_newton():
-    """Zero- vs lower-bound-start Newton campaign (Python reference, identical
-    residual tolerance 1e-12 relative, bracket recorded). The native law uses
-    the lower-bound start (code-inspected) with max 16 iterations; its public
-    interface does not expose iteration counts (recorded separately)."""
+    """Paired zero- vs lower-bound-start Newton campaign (Python reference,
+    identical residual tolerance 1e-12 relative, identical maximum iteration
+    limit, identical residual definition, and -- corrected in Task 05 --
+    exactly the same trial states for both initialization strategies; per-trial
+    paired iteration counts and differences are recorded in NEWTON_PAIRED_ROWS).
+    The native law uses the lower-bound start (code-inspected) with max 16
+    iterations; its public interface does not expose iteration counts, so all
+    counts here are numerical replica measurements, not observed native
+    iteration counts."""
     if NEWTON_ROWS:
         return
-    # Companion-scale campaign at the agreed steel parameters.
-    for start_stats in (sr.newton_campaign(SEED_NEWTON, 50000, E, NU, FY),):
-        for start, st in start_stats.items():
-            NEWTON_ROWS.append({"config": "E=210000,nu=0.3,fy=235,n=50000", "seed": SEED_NEWTON,
-                                "start": start, **st})
+    # Companion-scale campaign at the agreed steel parameters (paired samples).
+    steel = sr.newton_campaign(SEED_NEWTON, 50000, E, NU, FY)
+    for start, st in steel["stats"].items():
+        NEWTON_ROWS.append({"config": "E=210000,nu=0.3,fy=235,n=50000", "seed": SEED_NEWTON,
+                            "start": start, **st})
+    NEWTON_PAIRED_ROWS.extend(steel["paired"])
     # Material-range sweep: admissible perfect-plastic range E>0, -1<nu<0.5, fy>0.
     for nu in (-0.9, -0.5, 0.0, 0.3, 0.49):
         for fy in (100.0, 235.0, 400.0, 1000.0):
-            stats = sr.newton_campaign(SEED_NEWTON + int(round((nu + 1) * 100)) * 7 + int(fy), 5000, E, nu, fy)
-            for start, st in stats.items():
+            camp = sr.newton_campaign(SEED_NEWTON + int(round((nu + 1) * 100)) * 7 + int(fy), 5000, E, nu, fy)
+            for start, st in camp["stats"].items():
                 NEWTON_ROWS.append({"config": f"E=210000,nu={nu},fy={fy},n=5000",
                                     "seed": SEED_NEWTON, "start": start, **st})
     # Special modal states at steel parameters: pure mean, pure deviatoric,
@@ -288,13 +331,34 @@ def collect_newton():
             "max_iterations_overall": max(r["max_iterations"] for r in rows),
             "max_mean_iterations": max(r["mean_iterations"] for r in rows),
         }
+    diffs = [r["iterations_lower_minus_zero"] for r in NEWTON_PAIRED_ROWS]
+    agg["paired"] = {
+        "config": "E=210000,nu=0.3,fy=235,n=50000 (identical trials for both starts)",
+        "plastic_trials": len(NEWTON_PAIRED_ROWS),
+        "mean_lower_minus_zero": sum(diffs) / len(diffs) if diffs else 0.0,
+        "max_lower_minus_zero": max(diffs) if diffs else 0,
+        "min_lower_minus_zero": min(diffs) if diffs else 0,
+        "cases_lower_worse_than_zero": sum(1 for d in diffs if d > 0),
+        "cases_equal": sum(1 for d in diffs if d == 0),
+        "zero_failures": sum(0 if r["zero_converged"] else 1 for r in NEWTON_PAIRED_ROWS),
+        "lower_failures": sum(0 if r["lower_converged"] else 1 for r in NEWTON_PAIRED_ROWS),
+        "note": "numerical replica measurements of the reference Newton with identical inputs; "
+                "not directly observed native iteration counts",
+    }
     SUMMARY["newton"] = agg
 
 
 def collect_covariance():
     """Rotational covariance: response(R*eps) == R*response(eps) with the
     committed history rotated identically, virgin and preloaded, elastic and
-    plastic."""
+    plastic. Task 05 correction (Sec 3.3): diagnostics extended to the committed
+    plastic strain tensor (full 3x3, rotated as R T R^T), the equivalent
+    plastic strain (scalar invariant), and the analytical algorithmic tangent,
+    using the correct engineering-strain and tensorial-stress transformation
+    operators R_e, R_s (R_s^T R_e = I, neither orthogonal); the tangent
+    transforms as C' = R_s C R_s^T, derived from the stress/strain operators.
+    Small-strain material-frame covariance only, not finite-rotation shell
+    objectivity."""
     if COVARIANCE_ROWS:
         return
     histories = {
@@ -304,27 +368,84 @@ def collect_covariance():
         "preloaded_elastic": ([(0.002, 0.0, 0.0), (0.0014, 0.0012, -0.003)], (0.0018, 0.001, -0.002)),
     }
     worst = 0.0
+    worst_ep = 0.0
+    worst_ep_tensor = 0.0
+    worst_alpha = 0.0
+    worst_tangent = 0.0
+    # Verify the operator identity R_s^T R_e = I numerically (work conjugacy).
+    conjugacy_dev = 0.0
+    for theta_deg in (17.0, 45.0, 133.0, 262.5):
+        R_e, R_s = sr.rotation_matrices(math.radians(theta_deg))
+        prod = sr.mat_mul(sr.mat_transpose(R_s), R_e)
+        for i in range(3):
+            for j in range(3):
+                conjugacy_dev = max(conjugacy_dev, abs(prod[i][j] - (1.0 if i == j else 0.0)))
     for name, (hist, strain) in histories.items():
         base = make_point(E, NU, FY)
         for s in hist:
             base.evaluate(s, commit=True)
-        sigma = base.evaluate(strain)
+        sigma, tangent = base.evaluate_tt(strain)
+        ep_vec = base.ep_vector()
+        ep_ten = base.ep_tensor()
+        alpha = base.alpha()
         for theta_deg in (0.0, 17.0, 45.0, 90.0, 133.0, 180.0, 262.5):
             theta = math.radians(theta_deg)
             rot = make_point(E, NU, FY)
             for s in hist:
                 rot.evaluate(sr.rotate_voigt(s, theta), commit=True)
-            sigma_rot = rot.evaluate(sr.rotate_voigt(strain, theta))
+            sigma_rot, tangent_rot = rot.evaluate_tt(sr.rotate_voigt(strain, theta))
             expect = sr.rotate_stress(sigma, theta)
             diff = max(abs(x - y) for x, y in zip(sigma_rot, expect))
             scale = max(1.0, max(abs(x) for x in expect))
             rel = diff / scale
             worst = max(worst, rel)
+            # Committed plastic strain vector (engineering Voigt) and tensor.
+            ep_rot = rot.ep_vector()
+            ep_expect = sr.rotate_voigt(ep_vec, theta)
+            ep_diff = max(abs(x - y) for x, y in zip(ep_rot, ep_expect))
+            ep_scale = max(1.0, max(abs(x) for x in ep_expect))
+            ep_rel = ep_diff / ep_scale
+            worst_ep = max(worst_ep, ep_rel)
+            ep_ten_rot = rot.ep_tensor()
+            ep_ten_expect = sr.rotate_tensor3(ep_ten, theta)
+            ep_ten_diff = max(abs(ep_ten_rot[i][j] - ep_ten_expect[i][j])
+                              for i in range(3) for j in range(3))
+            ep_ten_scale = max(1.0, max(abs(ep_ten[i][j]) for i in range(3) for j in range(3)))
+            ep_ten_rel = ep_ten_diff / ep_ten_scale
+            worst_ep_tensor = max(worst_ep_tensor, ep_ten_rel)
+            # Equivalent plastic strain: scalar invariant.
+            alpha_rot = rot.alpha()
+            alpha_rel = abs(alpha_rot - alpha) / max(1.0, abs(alpha))
+            worst_alpha = max(worst_alpha, alpha_rel)
+            # Algorithmic tangent: C' = R_s C R_s^T (derived, not assumed orthogonal).
+            tangent_expect = sr.rotate_tangent(tangent, theta)
+            tan_diff = max(abs(tangent_rot[i][j] - tangent_expect[i][j])
+                           for i in range(3) for j in range(3))
+            tan_scale = max(1.0, max(abs(tangent[i][j]) for i in range(3) for j in range(3)))
+            tan_rel = tan_diff / tan_scale
+            worst_tangent = max(worst_tangent, tan_rel)
             COVARIANCE_ROWS.append({"case": name, "theta_deg": theta_deg,
                                     "sigma_base": sigma, "sigma_rotated_native": sigma_rot,
                                     "sigma_rotated_expected": expect,
-                                    "abs_diff_mpa": diff, "rel_diff": rel})
-    SUMMARY["covariance"] = {"cases": len(histories), "angles": 7, "worst_rel_diff": worst}
+                                    "abs_diff_mpa": diff, "rel_diff": rel,
+                                    "ep_vector_base": ep_vec, "ep_vector_rotated_native": ep_rot,
+                                    "ep_vector_rotated_expected": ep_expect, "ep_rel_diff": ep_rel,
+                                    "ep_tensor_base": ep_ten, "ep_tensor_rotated_native": ep_ten_rot,
+                                    "ep_tensor_rotated_expected": ep_ten_expect,
+                                    "ep_tensor_rel_diff": ep_ten_rel,
+                                    "alpha_base": alpha, "alpha_rotated_native": alpha_rot,
+                                    "alpha_rel_diff": alpha_rel,
+                                    "tangent_base": tangent, "tangent_rotated_native": tangent_rot,
+                                    "tangent_rotated_expected": tangent_expect,
+                                    "tangent_rel_diff": tan_rel})
+    SUMMARY["covariance"] = {"cases": len(histories), "angles": 7, "worst_rel_diff": worst,
+                             "worst_ep_vector_rel_diff": worst_ep,
+                             "worst_ep_tensor_rel_diff": worst_ep_tensor,
+                             "worst_alpha_rel_diff": worst_alpha,
+                             "worst_tangent_rel_diff": worst_tangent,
+                             "conjugacy_max_deviation_RsTRe_I": conjugacy_dev,
+                             "tangent_transform": "C' = R_s C R_s^T with R_e = R_s^{-T} (engineering-Voigt, non-orthogonal)",
+                             "scope": "small-strain material-frame covariance, not finite-rotation shell objectivity"}
 
 
 def collect_literature_path():
@@ -339,10 +460,14 @@ def collect_literature_path():
         "first_yield_ex": ex_y, "first_yield_stress": sig_y,
     }
     # Analytic first-yield row (all methods start on the elastic ray there).
+    # Task 05 correction (Sec 3.4): no zero placeholders -- yield_residual is the
+    # actually computed signed (q-fy)/fy (zero here only because q=fy by
+    # construction), and flow_residual is NA because no plastic increment exists.
     for method in ("native_projected", "modal_be_reference", "constrained_3d_reference", "route39_reconstructed"):
         LIT_PATH_ROWS.append({"refinement": 0, "method": method, "eval_point": "first_yield",
                               "ex": ex_y, "sigma_x": sig_y[0], "sigma_y": sig_y[1], "tau_xy": 0.0,
-                              "q": q_of(sig_y), "yield_residual": 0.0, "flow_residual": 0.0,
+                              "q": q_of(sig_y), "yield_residual": (q_of(sig_y) - FY2) / FY2,
+                              "flow_residual": "NA", "flow_residual_basis": "NA_analytic_elastic_direction",
                               "delta_vs_modal_be_mpa": 0.0, "provenance": "analytic elastic direction (1-nu/2, nu-1/2, 0) normalized to q=fy"})
     fine = REFINEMENTS[-1]
     for level in REFINEMENTS:
@@ -356,6 +481,18 @@ def collect_literature_path():
         be_steps = list(sr.modal_be_history(path, E2, NU2, FY2))
         con_steps = list(sr.constrained_3d_history(path, E2, NU2, FY2))
         r39_steps = list(sr.route39_history(path, E2, NU2, FY2))
+        # Route (39) is a stress-only reconstruction: recompute its elastic trial
+        # per step so its plastic increment can be INFERRED through the elastic
+        # compliance (clearly distinguished from an internal plastic variable).
+        r39_trials = []
+        prev_stress = (0.0, 0.0, 0.0)
+        prev_strain = (0.0, 0.0, 0.0)
+        for st in r39_steps:
+            de = tuple(a - b for a, b in zip(st["strain"], prev_strain))
+            trial = tuple(s + e for s, e in zip(prev_stress, sr.ps_elastic(de, E2, NU2)))
+            r39_trials.append(trial)
+            prev_stress = st["stress"]
+            prev_strain = st["strain"]
         # Full curve at the finest level for plotting.
         if level == fine:
             for i in range(len(path)):
@@ -378,24 +515,51 @@ def collect_literature_path():
             rows["constrained_3d_reference"] = con_steps[i]["stress"]
             rows["route39_reconstructed"] = r39_steps[i]["stress"]
             be_stress = be_steps[i]["stress"]
+            # Task 05 correction (Sec 3.4): actual flow residuals wherever an
+            # update and flow increment are defined; explicit NA otherwise; no
+            # zero placeholders. Plastic increments: native and both references
+            # carry internal plastic variables; route (39) is stress-only, so its
+            # increment is inferred through the elastic compliance and labelled.
+            plastic = be_steps[i]["plastic"]
+            deps = {}
+            if plastic:
+                prev_ep = native_steps[i - 1]["ep"] if i > 0 else (0.0, 0.0, 0.0)
+                deps["native_projected"] = (
+                    tuple(a - b for a, b in zip(native_steps[i]["ep"], prev_ep)),
+                    "internal_plastic_variable")
+                dep_be = be_steps[i]["dep"]  # (xx, yy, zz, xy) tensorial
+                deps["modal_be_reference"] = ((dep_be[0], dep_be[1], 2.0 * dep_be[3]),
+                                              "internal_plastic_variable")
+                prev_ep6 = con_steps[i - 1]["ep"] if i > 0 else (0.0,) * 6
+                dep_con = tuple(a - b for a, b in zip(con_steps[i]["ep"], prev_ep6))
+                deps["constrained_3d_reference"] = ((dep_con[0], dep_con[1], 2.0 * dep_con[3]),
+                                                     "internal_plastic_variable")
+                deps["route39_reconstructed"] = (
+                    sr.infer_dep_elastic_compliance(r39_trials[i], r39_steps[i]["stress"], E2, NU2),
+                    "inferred_elastic_compliance_no_internal_variable")
             for method, stress in rows.items():
                 q = q_of(stress)
-                yres = abs(q - FY2) / FY2 if be_steps[i]["plastic"] else 0.0
-                fres = 0.0
-                if method == "native_projected" and be_steps[i]["plastic"]:
-                    prev_ep = native_steps[i - 1]["ep"] if i > 0 else (0.0, 0.0, 0.0)
-                    dep_nat = tuple(a - b for a, b in zip(native_steps[i]["ep"], prev_ep))
-                    if any(abs(x) > 0.0 for x in dep_nat):
-                        fres = flow_diagnostics(dep_nat, stress)["r_flow_euclidean_relative"]
+                # Signed, actually computed yield residual for every row (elastic
+                # rows are negative; no zero placeholder for uncomputed values).
+                yres = (q - FY2) / FY2
+                if plastic and method in deps:
+                    dep, basis = deps[method]
+                    fres = flow_diagnostics(dep, stress)["r_flow_euclidean_relative"] if any(
+                        abs(x) > 0.0 for x in dep) else 0.0
+                    fbasis = basis
+                else:
+                    fres = "NA"
+                    fbasis = "NA_elastic_step" if not plastic else "NA"
                 LIT_PATH_ROWS.append({
                     "refinement": level, "method": method, "eval_point": point_name,
                     "ex": path[i][0], "sigma_x": stress[0], "sigma_y": stress[1], "tau_xy": stress[2],
-                    "q": q, "yield_residual": yres, "flow_residual": fres,
+                    "q": q, "yield_residual": yres, "flow_residual": fres, "flow_residual_basis": fbasis,
                     "delta_vs_modal_be_mpa": max(abs(x - y) for x, y in zip(stress, be_stress)),
                     "provenance": {"native_projected": "native PlaneStressJ2ProjectedLaw",
                                    "modal_be_reference": "Python modal BE bisection",
                                    "constrained_3d_reference": "Python constrained 3D radial return",
-                                   "route39_reconstructed": "direct algebraic Eq. (39), radial scaling"}[method],
+                                   "route39_reconstructed": "direct algebraic Eq. (39), radial scaling; "
+                                                         "flow increment inferred via elastic compliance"}[method],
                 })
         # Refinement summary: endpoint ex=0.020 and differences.
         i = len(path) - 1
@@ -463,10 +627,13 @@ class TestScientificQualification(unittest.TestCase):
             self.assertLessEqual(row["err_mpa"], STRESS_TOL_PROJECTED)
             if row["plastic"]:
                 self.assertLessEqual(row["yield_residual"], YIELD_TOL)
-            if row["constrained3d_err_mpa"] is not None:
-                self.assertLessEqual(row["constrained3d_err_mpa"], STRESS_TOL_CONSTRAINED)
+            # Full-coverage constrained 3D comparison on every archived state.
+            self.assertIsNotNone(row["constrained3d_err_mpa"])
+            self.assertLessEqual(row["constrained3d_err_mpa"], STRESS_TOL_CONSTRAINED)
+        self.assertEqual(s["constrained3d_comparisons"], VIRGIN_STATES)
         print(f"\nvirgin: {s['states']} states ({s['plastic']} plastic), worst err "
-              f"{s['worst_err_mpa']:.3g} MPa, constrained3d subset worst {s['constrained3d_worst_err_mpa']:.3g} MPa")
+              f"{s['worst_err_mpa']:.3g} MPa, constrained3d full coverage "
+              f"({s['constrained3d_comparisons']} comparisons) worst {s['constrained3d_worst_err_mpa']:.3g} MPa")
 
     def test_incremental_campaign(self):
         s = SUMMARY["incremental"]
@@ -476,9 +643,15 @@ class TestScientificQualification(unittest.TestCase):
         self.assertLessEqual(s["worst_err_mpa"], STRESS_TOL_PROJECTED)
         self.assertLessEqual(s["worst_yield_residual"], YIELD_TOL)
         self.assertLessEqual(s["worst_alpha_error"], ALPHA_TOL)
+        # Full-coverage constrained 3D comparison on every archived increment.
+        self.assertEqual(s["constrained3d_comparisons"], s["total_increments"])
+        self.assertLessEqual(s["constrained3d_worst_err_mpa"], STRESS_TOL_CONSTRAINED)
+        for row in PATH_ROWS:
+            self.assertLessEqual(row["constrained3d_err_mpa"], STRESS_TOL_CONSTRAINED)
         print(f"\nincremental: {s['total_increments']} increments ({s['plastic_increments']} plastic), "
               f"worst err {s['worst_err_mpa']:.3g} MPa, worst yield res {s['worst_yield_residual']:.3g}, "
-              f"worst alpha err {s['worst_alpha_error']:.3g}")
+              f"worst alpha err {s['worst_alpha_error']:.3g}, constrained3d full coverage "
+              f"({s['constrained3d_comparisons']}) worst {s['constrained3d_worst_err_mpa']:.3g} MPa")
 
     def test_newton_campaign(self):
         agg = SUMMARY["newton"]
@@ -491,16 +664,38 @@ class TestScientificQualification(unittest.TestCase):
                 self.assertEqual(r["lower_iterations"], 0)
         lower_max = agg["lower"]["max_iterations_overall"]
         zero_max = agg["zero"]["max_iterations_overall"]
+        paired = agg["paired"]
         print(f"\nNewton: zero-start max {zero_max}, lower-bound max {lower_max}; "
               f"failures/violations zero for both starts")
+        print(f"Newton paired ({paired['plastic_trials']} identical trials): mean "
+              f"lower-minus-zero {paired['mean_lower_minus_zero']:.4f}, max {paired['max_lower_minus_zero']}, "
+              f"min {paired['min_lower_minus_zero']}, lower worse in {paired['cases_lower_worse_than_zero']} cases, "
+              f"failures zero/lower {paired['zero_failures']}/{paired['lower_failures']}")
         self.assertLessEqual(lower_max, zero_max + 2)  # lower bound never materially worse
+        self.assertEqual(paired["zero_failures"], 0)
+        self.assertEqual(paired["lower_failures"], 0)
+        # Paired per-trial check: no trial state requires more corrections from
+        # the lower-bound start than from zero (negative differences mean the
+        # lower bound needed fewer corrections, which is the expected direction).
+        self.assertEqual(paired["cases_lower_worse_than_zero"], 0)
 
     def test_rotational_covariance(self):
-        worst = SUMMARY["covariance"]["worst_rel_diff"]
-        self.assertLessEqual(worst, COVARIANCE_TOL)
+        cov = SUMMARY["covariance"]
+        self.assertLessEqual(cov["worst_rel_diff"], COVARIANCE_TOL)
+        self.assertLessEqual(cov["worst_ep_vector_rel_diff"], COVARIANCE_TOL)
+        self.assertLessEqual(cov["worst_ep_tensor_rel_diff"], COVARIANCE_TOL)
+        self.assertLessEqual(cov["worst_alpha_rel_diff"], COVARIANCE_TOL)
+        self.assertLessEqual(cov["worst_tangent_rel_diff"], COVARIANCE_TOL)
+        self.assertLessEqual(cov["conjugacy_max_deviation_RsTRe_I"], 1e-12)
         for row in COVARIANCE_ROWS:
             self.assertLessEqual(row["rel_diff"], COVARIANCE_TOL, msg=f"{row['case']} {row['theta_deg']}")
-        print(f"\ncovariance: {len(COVARIANCE_ROWS)} evaluations, worst rel diff {worst:.3g}")
+            self.assertLessEqual(row["ep_rel_diff"], COVARIANCE_TOL, msg=f"ep {row['case']} {row['theta_deg']}")
+            self.assertLessEqual(row["ep_tensor_rel_diff"], COVARIANCE_TOL, msg=f"epT {row['case']} {row['theta_deg']}")
+            self.assertLessEqual(row["alpha_rel_diff"], COVARIANCE_TOL, msg=f"alpha {row['case']} {row['theta_deg']}")
+            self.assertLessEqual(row["tangent_rel_diff"], COVARIANCE_TOL, msg=f"C {row['case']} {row['theta_deg']}")
+        print(f"\ncovariance: {len(COVARIANCE_ROWS)} evaluations; worst rel diffs: stress {cov['worst_rel_diff']:.3g}, "
+              f"ep vector {cov['worst_ep_vector_rel_diff']:.3g}, ep tensor {cov['worst_ep_tensor_rel_diff']:.3g}, "
+              f"alpha {cov['worst_alpha_rel_diff']:.3g}, tangent {cov['worst_tangent_rel_diff']:.3g}")
 
     def test_second_counterexample_values(self):
         sc = SUMMARY["second_counterexample"]
@@ -563,19 +758,26 @@ def export_results():
                "q_native", "yield_residual", "constrained3d_err_mpa"])
     write_csv("incremental_campaign.csv", PATH_ROWS,
               ["family", "path", "increment", "strain", "plastic", "native_stress", "reference_stress",
-               "err_mpa", "q_native", "yield_residual", "alpha_native", "alpha_reference",
-               "alpha_error", "kappa_reference"])
+               "err_mpa", "constrained3d_err_mpa", "q_native", "yield_residual", "alpha_native",
+               "alpha_reference", "alpha_error", "kappa_reference"])
     write_csv("newton_convergence.csv", NEWTON_ROWS,
               ["config", "seed", "start", "plastic_trials", "failures", "bracket_violations",
                "max_iterations", "mean_iterations", "p50", "p99",
                "zero_iterations", "zero_converged", "zero_in_bracket", "zero_kappa",
                "lower_iterations", "lower_converged", "lower_in_bracket", "lower_kappa"])
+    write_csv("newton_paired.csv", NEWTON_PAIRED_ROWS,
+              ["strain", "q_trial", "zero_iterations", "lower_iterations", "iterations_lower_minus_zero",
+               "zero_converged", "lower_converged", "kappa_zero", "kappa_lower"])
     write_csv("rotational_covariance.csv", COVARIANCE_ROWS,
               ["case", "theta_deg", "sigma_base", "sigma_rotated_native", "sigma_rotated_expected",
-               "abs_diff_mpa", "rel_diff"])
+               "abs_diff_mpa", "rel_diff",
+               "ep_vector_base", "ep_vector_rotated_native", "ep_vector_rotated_expected", "ep_rel_diff",
+               "ep_tensor_base", "ep_tensor_rotated_native", "ep_tensor_rotated_expected", "ep_tensor_rel_diff",
+               "alpha_base", "alpha_rotated_native", "alpha_rel_diff",
+               "tangent_base", "tangent_rotated_native", "tangent_rotated_expected", "tangent_rel_diff"])
     write_csv("literature_path_comparison.csv", LIT_PATH_ROWS,
               ["refinement", "method", "eval_point", "ex", "sigma_x", "sigma_y", "tau_xy", "q",
-               "yield_residual", "flow_residual", "delta_vs_modal_be_mpa", "provenance"])
+               "yield_residual", "flow_residual", "flow_residual_basis", "delta_vs_modal_be_mpa", "provenance"])
     write_csv("literature_path_refinement.csv", LIT_REFINEMENT_ROWS,
               ["refinement", "method", "endpoint_ex", "sigma_x", "sigma_y", "tau_xy", "q",
                "delta_vs_modal_be_same_level_mpa", "delta_vs_fine_modal_be_mpa"])
@@ -624,6 +826,21 @@ def export_results():
                       "radial return (ez bisection), reconstructed route (39), Newton zero/lower campaign",
         "reproduction": "wsl bash scripts/run_scientific_qualification.sh (Debian WSL2, pinned install); "
                         "plots: python3 scripts/plot_scientific_qualification.py",
+        "task05_corrections": {
+            "3.1_paired_newton": "newton_campaign now draws one shared trial sequence and solves both "
+                                 "initializations on identical trials; per-trial paired counts in newton_paired.csv; "
+                                 "counts remain numerical replica measurements, not observed native iterations",
+            "3.2_constrained3d_coverage": "constrained 3D reference now covers all 20000 virgin states and all "
+                                          "15000 incremental increments (previously 800-state subset); exact counts "
+                                          "recorded in summary.json",
+            "3.3_covariance": "covariance diagnostics extended to committed plastic strain vector and 3x3 tensor, "
+                              "equivalent plastic strain, and the algorithmic tangent via C' = R_s C R_s^T with "
+                              "R_e = R_s^{-T} (verified numerically); engineering-Voigt transform not assumed orthogonal",
+            "3.4_literature_residuals": "flow_residual is computed where an update and flow increment are defined "
+                                        "(internal variable for native/modal/constrained-3D; inferred through elastic "
+                                        "compliance and labelled for route 39), 'NA' otherwise; yield_residual is the "
+                                        "signed computed (q-fy)/fy on every row; no zero placeholders",
+        },
         "sha256": {p.name: sha(p) for p in sorted(RESULTS.glob("*.csv")) + [RESULTS / "summary.json"]},
         "source_sha256": {p: sha(ROOT / p) for p in (
             "verification/scientific_reference.py", "tests/test_scientific_qualification.py",

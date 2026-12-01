@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="sans-serif" font-size="11">
+<rect width="860" height="520" fill="white"/>
+<line x1="70.00" y1="450.00" x2="830.00" y2="450.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="34.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="70.00" y="465.00" text-anchor="middle" font-size="9" fill="black">-0.5</text>
+<line x1="222.00" y1="450.00" x2="222.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="222.00" y="465.00" text-anchor="middle" font-size="9" fill="black">-0.1</text>
+<line x1="374.00" y1="450.00" x2="374.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="374.00" y="465.00" text-anchor="middle" font-size="9" fill="black">0.3</text>
+<line x1="526.00" y1="450.00" x2="526.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="526.00" y="465.00" text-anchor="middle" font-size="9" fill="black">0.7</text>
+<line x1="678.00" y1="450.00" x2="678.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="678.00" y="465.00" text-anchor="middle" font-size="9" fill="black">1.1</text>
+<line x1="830.00" y1="450.00" x2="830.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="830.00" y="465.00" text-anchor="middle" font-size="9" fill="black">1.5</text>
+<line x1="66.00" y1="406.34" x2="70.00" y2="406.34" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="409.34" text-anchor="end" font-size="9" fill="black">1e1</text>
+<line x1="66.00" y1="261.32" x2="70.00" y2="261.32" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="264.32" text-anchor="end" font-size="9" fill="black">1e2</text>
+<line x1="66.00" y1="116.29" x2="70.00" y2="116.29" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="119.29" text-anchor="end" font-size="9" fill="black">1e3</text>
+<text x="450.00" y="510.00" text-anchor="middle" font-size="11" fill="black">regime</text>
+<text x="16.00" y="242.00" text-anchor="middle" font-size="11" fill="black" transform="rotate(-90 16.00 242.00)">stress-only median ns/call (log)</text>
+<text x="450.00" y="18.00" text-anchor="middle" font-size="12" fill="black">Stress-only evaluation: elastic vs plastic regimes</text>
+<rect x="118.89" y="231.65" width="12.00" height="218.35" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="152.67" y="243.04" width="12.00" height="206.96" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="186.44" y="357.32" width="12.00" height="92.68" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="220.22" y="218.24" width="12.00" height="231.76" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="254.00" y="243.49" width="12.00" height="206.51" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="287.78" y="357.89" width="12.00" height="92.11" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="321.56" y="230.35" width="12.00" height="219.65" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="355.33" y="242.71" width="12.00" height="207.29" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="389.11" y="356.41" width="12.00" height="93.59" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="260.00" y="468.00" text-anchor="middle" font-size="10" fill="black">elastic (A,B,F1)</text>
+<rect x="498.89" y="166.23" width="12.00" height="283.77" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="532.67" y="106.70" width="12.00" height="343.30" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="566.44" y="247.94" width="12.00" height="202.06" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="600.22" y="165.64" width="12.00" height="284.36" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="634.00" y="103.20" width="12.00" height="346.80" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="667.78" y="248.08" width="12.00" height="201.92" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="701.56" y="168.23" width="12.00" height="281.77" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="735.33" y="110.30" width="12.00" height="339.70" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="769.11" y="251.51" width="12.00" height="198.49" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="802.89" y="189.85" width="12.00" height="260.15" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="836.67" y="127.92" width="12.00" height="322.08" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="870.44" y="259.20" width="12.00" height="190.80" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<rect x="904.22" y="152.64" width="12.00" height="297.36" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<rect x="938.00" y="106.14" width="12.00" height="343.86" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<rect x="971.78" y="248.44" width="12.00" height="201.56" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="640.00" y="468.00" text-anchor="middle" font-size="10" fill="black">plastic (C,D,E,F2,G)</text>
+<line x1="610.00" y1="40.00" x2="632.00" y2="40.00" stroke="#d62728" stroke-width="3"/>
+<text x="638.00" y="44.00" text-anchor="start" font-size="10" fill="black">stock (numerical tangent)</text>
+<line x1="610.00" y1="56.00" x2="632.00" y2="56.00" stroke="#9467bd" stroke-width="3"/>
+<text x="638.00" y="60.00" text-anchor="start" font-size="10" fill="black">constrained 3D H=0</text>
+<line x1="610.00" y1="72.00" x2="632.00" y2="72.00" stroke="#1f77b4" stroke-width="3"/>
+<text x="638.00" y="76.00" text-anchor="start" font-size="10" fill="black">projected (analytical)</text>
+</svg>

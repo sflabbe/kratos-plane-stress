@@ -222,36 +222,52 @@ def newton_solve(trial, E, nu, fy, start="lower", rel_tol=1e-12, max_iter=64):
 
 
 def newton_campaign(seed, n_trials, E, nu, fy, strain_sd=0.004):
-    """Zero- vs lower-bound-start Newton over seeded virgin trial states.
-    Returns per-trial rows and aggregate statistics for both starts."""
+    """Paired zero- vs lower-bound-start Newton campaign over seeded virgin
+    trial states. Both initialization strategies receive exactly the same
+    trial states (one shared sample sequence); per-trial paired iteration
+    counts and their differences are returned alongside the per-start
+    aggregates. Returns {"stats": {start: {...}}, "paired": [rows]} where each
+    paired row carries the trial, both iteration counts and the difference
+    (lower minus zero). These are numerical replica measurements of the
+    reference Newton, not directly observed native iteration counts."""
     rng = random.Random(seed)
-    a, b, _ = modal_stiffnesses(E, nu)
-    rows = []
+    trials = []
+    for _ in range(n_trials):
+        strain = (rng.gauss(0.0, strain_sd), rng.gauss(0.0, strain_sd), rng.gauss(0.0, strain_sd))
+        trial = ps_elastic(strain, E, nu)
+        if q_of(trial) <= fy:
+            continue
+        trials.append((strain, trial))
     stats = {}
-    for start in ("zero", "lower"):
-        iters = []
-        failures = 0
-        bracket_violations = 0
-        for _ in range(n_trials):
-            strain = (rng.gauss(0.0, strain_sd), rng.gauss(0.0, strain_sd), rng.gauss(0.0, strain_sd))
-            trial = ps_elastic(strain, E, nu)
-            if q_of(trial) <= fy:
-                continue
-            res = newton_solve(trial, E, nu, fy, start=start)
-            iters.append(res["iterations"])
-            failures += 0 if res["converged"] else 1
-            bracket_violations += 0 if res["in_bracket"] else 1
-        iters.sort()
+    paired = []
+    per_start = {start: {"iters": [], "failures": 0, "bracket_violations": 0} for start in ("zero", "lower")}
+    for strain, trial in trials:
+        results = {start: newton_solve(trial, E, nu, fy, start=start) for start in ("zero", "lower")}
+        for start, res in results.items():
+            per_start[start]["iters"].append(res["iterations"])
+            per_start[start]["failures"] += 0 if res["converged"] else 1
+            per_start[start]["bracket_violations"] += 0 if res["in_bracket"] else 1
+        paired.append({
+            "strain": strain, "q_trial": q_of(trial),
+            "zero_iterations": results["zero"]["iterations"],
+            "lower_iterations": results["lower"]["iterations"],
+            "iterations_lower_minus_zero": results["lower"]["iterations"] - results["zero"]["iterations"],
+            "zero_converged": results["zero"]["converged"],
+            "lower_converged": results["lower"]["converged"],
+            "kappa_zero": results["zero"]["kappa"], "kappa_lower": results["lower"]["kappa"],
+        })
+    for start, data in per_start.items():
+        iters = sorted(data["iters"])
         stats[start] = {
             "plastic_trials": len(iters),
-            "failures": failures,
-            "bracket_violations": bracket_violations,
+            "failures": data["failures"],
+            "bracket_violations": data["bracket_violations"],
             "max_iterations": iters[-1] if iters else 0,
             "mean_iterations": sum(iters) / len(iters) if iters else 0.0,
             "p50": iters[len(iters) // 2] if iters else 0,
             "p99": iters[int(0.99 * (len(iters) - 1))] if iters else 0,
         }
-    return stats
+    return {"stats": stats, "paired": paired}
 
 
 # ---------------------------------------------------------------------------
@@ -278,6 +294,58 @@ def rotate_stress(v, theta):
     return (c * c * x + s * s * y - 2.0 * c * s * t,
             s * s * x + c * c * y + 2.0 * c * s * t,
             c * s * (x - y) + (c * c - s * s) * t)
+
+
+def rotation_matrices(theta):
+    """Engineering-Voigt in-plane rotation operators about z.
+
+    Returns (R_e, R_s) with eps' = R_e eps (engineering shear strain) and
+    sig' = R_s sig (tensorial shear stress). Work conjugacy requires
+    R_s^T R_e = I, i.e. R_e = R_s^{-T}; neither operator is orthogonal in the
+    engineering-Voigt basis. The algorithmic tangent therefore transforms as
+    C' = R_s C R_e^{-1} = R_s C R_s^T (derived from the stress and strain
+    operators, not from an assumed orthogonality)."""
+    c, s = math.cos(theta), math.sin(theta)
+    R_e = ((c * c, s * s, -c * s), (s * s, c * c, c * s), (2.0 * c * s, -2.0 * c * s, c * c - s * s))
+    R_s = ((c * c, s * s, -2.0 * c * s), (s * s, c * c, 2.0 * c * s), (c * s, -c * s, c * c - s * s))
+    return R_e, R_s
+
+
+def mat_mul(A, B):
+    return tuple(tuple(sum(A[i][k] * B[k][j] for k in range(len(B))) for j in range(len(B[0])))
+                 for i in range(len(A)))
+
+
+def mat_transpose(A):
+    return tuple(tuple(A[j][i] for j in range(len(A))) for i in range(len(A[0])))
+
+
+def rotate_tangent(C, theta):
+    """Rotate a 3x3 engineering-Voigt tangent C' = R_s C R_s^T."""
+    _, R_s = rotation_matrices(theta)
+    return mat_mul(mat_mul(R_s, C), mat_transpose(R_s))
+
+
+def rotate_tensor3(T, theta):
+    """Rotate a symmetric 3x3 tensor T' = R T R^T with the Cartesian R."""
+    c, s = math.cos(theta), math.sin(theta)
+    R = ((c, -s, 0.0), (s, c, 0.0), (0.0, 0.0, 1.0))
+    return mat_mul(mat_mul(R, T), mat_transpose(R))
+
+
+def infer_dep_elastic_compliance(trial, stress, E, nu):
+    """Plastic increment inferred through the plane-stress elastic compliance,
+    dep = C_ps^{-1} (trial - stress), for reconstructed stress-only algorithms
+    that do not produce an internal plastic variable. Returns engineering
+    Voigt (dep_xx, dep_yy, gamma_p_xy). Marked as inferred, not internal."""
+    c = E / (1.0 - nu * nu)
+    G = E / (2.0 * (1.0 + nu))
+    ds = (trial[0] - stress[0], trial[1] - stress[1], trial[2] - stress[2])
+    det = c * c - (c * nu) ** 2
+    x = (c * ds[0] - c * nu * ds[1]) / det
+    y = (c * ds[1] - c * nu * ds[0]) / det
+    g = ds[2] / G
+    return (x, y, g)
 
 
 def second_counterexample_path(ex_end, increments_per_percent):

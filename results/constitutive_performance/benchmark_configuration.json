@@ -1,0 +1,74 @@
+{
+  "material_S235_H0": {
+    "YOUNG_MODULUS_MPa": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS_MPa": 235.0,
+    "isotropic_hardening_MPa": 0.0,
+    "units": "N, mm, MPa"
+  },
+  "conventions": "strain=(exx,eyy,gamma_xy) engineering shear; stress=(sxx,syy,tau_xy); entry point CalculateMaterialResponsePK2 / FinalizeMaterialResponsePK2 for all laws",
+  "laws": {
+    "stock": {
+      "registration": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises",
+      "class": "GenericSmallStrainIsotropicPlasticityPlaneStress<GenericConstitutiveLawIntegratorPlasticity<PlaneStressVonMisesYieldSurface<PlaneStressVonMisesPlasticPotential<3>>>>",
+      "properties": {
+        "FRACTURE_ENERGY": 1000.0,
+        "HARDENING_CURVE": 3,
+        "note": "HardeningCurveType::PerfectPlasticity; qualified stock config of Tasks 01/02 (tests/test_upstream_s235.py)"
+      },
+      "geometry": "Triangle2D3, DOMAIN_SIZE=2",
+      "tangent_strategy": "TANGENT_OPERATOR_ESTIMATION unset -> default SecondOrderPerturbation (numerical, TangentOperatorCalculatorUtility) inside the generic integrator; stress integration: generic backward-Euler loop, NOT identical to exact discrete BE (documented Tasks 01/02)"
+    },
+    "j2": {
+      "registration": "PlaneStressJ2ElastoPlasticLaw",
+      "class": "Kratos::PlaneStressJ2ElastoPlasticLaw (ShellConstitutiveLawsApplication)",
+      "properties": {
+        "SHELL_CL_ISOTROPIC_HARDENING_MODULUS": 0.0
+      },
+      "geometry": "Triangle3D3, DOMAIN_SIZE=3",
+      "tangent_strategy": "analytical condensed plane-stress tangent inside one Integrate call; CompleteMappingFiniteDifferenceTangent fallback and local substepping tracked via SHELL_CL_* public diagnostics (law_diagnostics.json)"
+    },
+    "projected": {
+      "registration": "PlaneStressJ2ProjectedLaw",
+      "class": "Kratos::PlaneStressJ2ProjectedLaw (ShellConstitutiveLawsApplication)",
+      "properties": {
+        "YIELD_STRESS": 235.0
+      },
+      "geometry": "Triangle3D3, DOMAIN_SIZE=3",
+      "tangent_strategy": "analytical algorithmic tangent; CalculatePK2Stress and CalculateElasticMatrix each run Integrate, so combined stress+tangent costs two return mappings; tangent-only does NOT write the stress vector (documented behavior preserved); Finalize re-runs Integrate"
+    }
+  },
+  "process_info": {
+    "DOMAIN_SIZE": "2 (stock) / 3 (custom)",
+    "STEP": 2,
+    "NL_ITERATION_NUMBER": 1,
+    "note": "STEP=2 avoids the stock law's STEP==1&&NL_ITERATION_NUMBER==1 elastic-only first-computation branch; identical for all three laws"
+  },
+  "operations": {
+    "stress": "COMPUTE_STRESS only",
+    "tangent": "COMPUTE_CONSTITUTIVE_TENSOR only",
+    "combined": "COMPUTE_STRESS + COMPUTE_CONSTITUTIVE_TENSOR",
+    "finalize": "FinalizeMaterialResponsePK2 only, one fresh preloaded point per rep, pool targets",
+    "finalize_repeat": "FinalizeMaterialResponsePK2 only, single repeated target",
+    "increment": "accepted history H: timed combined eval and timed finalize per step, 3 rows (increment_eval/increment_finalize/increment_total) per rep",
+    "empty": "harness overhead loop, no law call (reported, not subtracted)"
+  },
+  "timing": {
+    "clock": "std::chrono::steady_clock",
+    "reps": 7,
+    "batches": 30,
+    "batch": "512 pool inputs",
+    "process_runs": 3,
+    "warmup": "1 untimed batch per (law,workload,op,rep)",
+    "order": "op list rotated by rep; laws measured in one process, 3 separate process runs",
+    "affinity": "taskset -c 4",
+    "threads": "OMP_NUM_THREADS=1",
+    "checksum": "stress/tangent sums accumulated and written per batch row (anti-DCE)"
+  },
+  "workloads": "results/constitutive_performance/workloads/ (scripts/generate_constitutive_workloads.py, seed 20261205)",
+  "accuracy_targets": {
+    "projected_vs_modal_BE_MPa": 0.0001,
+    "constrained3d_MPa": 0.005,
+    "stock": "actual error vs exact BE reported; no BE equality required (integration schemes differ by design)"
+  }
+}

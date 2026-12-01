@@ -6,8 +6,9 @@
     "plastic": 19811,
     "elastic": 189,
     "worst_err_mpa": 1.3153567124390975e-10,
-    "constrained3d_subset": 800,
-    "constrained3d_worst_err_mpa": 1.2352074918453582e-10
+    "constrained3d_comparisons": 20000,
+    "constrained3d_coverage": "full campaign (all 20000 archived states)",
+    "constrained3d_worst_err_mpa": 1.3142198440618813e-10
   },
   "incremental": {
     "families": {
@@ -25,7 +26,10 @@
     "total_increments": 15000,
     "worst_err_mpa": 1.297735252592247e-10,
     "worst_yield_residual": 4.976822736430319e-13,
-    "worst_alpha_error": 4.343747583845925e-15
+    "worst_alpha_error": 4.343747583845925e-15,
+    "constrained3d_comparisons": 15000,
+    "constrained3d_coverage": "full campaign (all 15000 archived increments)",
+    "constrained3d_worst_err_mpa": 1.297735252592247e-10
   },
   "newton": {
     "zero": {
@@ -40,13 +44,32 @@
       "total_failures": 0,
       "total_bracket_violations": 0,
       "max_iterations_overall": 10,
-      "max_mean_iterations": 5.203321993195917
+      "max_mean_iterations": 5.160832166433287
+    },
+    "paired": {
+      "config": "E=210000,nu=0.3,fy=235,n=50000 (identical trials for both starts)",
+      "plastic_trials": 49564,
+      "mean_lower_minus_zero": -4.392664030344605,
+      "max_lower_minus_zero": 0,
+      "min_lower_minus_zero": -10,
+      "cases_lower_worse_than_zero": 0,
+      "cases_equal": 33,
+      "zero_failures": 0,
+      "lower_failures": 0,
+      "note": "numerical replica measurements of the reference Newton with identical inputs; not directly observed native iteration counts"
     }
   },
   "covariance": {
     "cases": 4,
     "angles": 7,
-    "worst_rel_diff": 4.2676554117421078e-16
+    "worst_rel_diff": 4.2676554117421078e-16,
+    "worst_ep_vector_rel_diff": 6.505213034913027e-19,
+    "worst_ep_tensor_rel_diff": 6.505213034913027e-19,
+    "worst_alpha_rel_diff": 8.673617379884035e-19,
+    "worst_tangent_rel_diff": 3.594806344509412e-16,
+    "conjugacy_max_deviation_RsTRe_I": 1.1102230246251565e-16,
+    "tangent_transform": "C' = R_s C R_s^T with R_e = R_s^{-T} (engineering-Voigt, non-orthogonal)",
+    "scope": "small-strain material-frame covariance, not finite-rotation shell objectivity"
   },
   "second_counterexample": {
     "E": 210000.0,

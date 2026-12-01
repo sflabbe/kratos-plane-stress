@@ -1,0 +1,205 @@
+{
+  "workloads": {
+    "A_elastic_virgin": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 0,
+      "trial_inputs": 512,
+      "elastic_trials": 512,
+      "plastic_trials": 0,
+      "min_q_trial_over_fy": 0.08379835825560177,
+      "max_q_trial_over_fy": 0.8998129756198847
+    },
+    "B_elastic_after_plastic": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 2,
+      "trial_inputs": 512,
+      "elastic_trials": 512,
+      "plastic_trials": 0,
+      "min_q_trial_over_fy": 0.39669473427094587,
+      "max_q_trial_over_fy": 0.9999786070055268
+    },
+    "C_plastic_virgin": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 0,
+      "trial_inputs": 512,
+      "elastic_trials": 0,
+      "plastic_trials": 512,
+      "min_q_trial_over_fy": 1.050666405332287,
+      "max_q_trial_over_fy": 4.243456994166294
+    },
+    "D_plastic_nonvirgin": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 2,
+      "trial_inputs": 512,
+      "elastic_trials": 0,
+      "plastic_trials": 512,
+      "min_q_trial_over_fy": 1.0215613527382734,
+      "max_q_trial_over_fy": 3.749937638660175
+    },
+    "E_nonproportional_plastic": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 1,
+      "trial_inputs": 512,
+      "elastic_trials": 33,
+      "plastic_trials": 479,
+      "min_q_trial_over_fy": 0.49999199695170476,
+      "max_q_trial_over_fy": 3.0823301841960693
+    },
+    "F1_near_yield_elastic": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 0,
+      "trial_inputs": 512,
+      "elastic_trials": 512,
+      "plastic_trials": 0,
+      "min_q_trial_over_fy": 0.995011669268365,
+      "max_q_trial_over_fy": 0.9999933690926252
+    },
+    "F2_near_yield_plastic": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 0,
+      "trial_inputs": 512,
+      "elastic_trials": 0,
+      "plastic_trials": 512,
+      "min_q_trial_over_fy": 1.0001096599898327,
+      "max_q_trial_over_fy": 1.0049994847391335
+    },
+    "G_large_overstress": {
+      "kind": "fixed_history_trial",
+      "preload_steps": 0,
+      "trial_inputs": 512,
+      "elastic_trials": 0,
+      "plastic_trials": 512,
+      "min_q_trial_over_fy": 3.019304839446659,
+      "max_q_trial_over_fy": 7.997477211984448
+    },
+    "H_mixed_history": {
+      "kind": "accepted_increment_history",
+      "preload_steps": 0,
+      "accepted_increments": 96,
+      "history_steps": 96,
+      "elastic_trials": 23,
+      "plastic_trials": 73,
+      "elastic_plastic_transitions": 3,
+      "max_q_trial_over_fy": 1.334839299311507
+    }
+  },
+  "seed": 20261205,
+  "material": {
+    "E_MPa": 210000.0,
+    "nu": 0.3,
+    "fy_MPa": 235.0,
+    "H_MPa": 0.0
+  },
+  "measured_evaluations_per_law_workload": {
+    "j2|A_elastic_virgin": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "j2|B_elastic_after_plastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "j2|C_plastic_virgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "j2|D_plastic_nonvirgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "j2|E_nonproportional_plastic": {
+      "elastic": 33,
+      "plastic": 479
+    },
+    "j2|F1_near_yield_elastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "j2|F2_near_yield_plastic": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "j2|G_large_overstress": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "j2|H_mixed_history": {
+      "elastic": 23,
+      "plastic": 73
+    },
+    "projected|A_elastic_virgin": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "projected|B_elastic_after_plastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "projected|C_plastic_virgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "projected|D_plastic_nonvirgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "projected|E_nonproportional_plastic": {
+      "elastic": 33,
+      "plastic": 479
+    },
+    "projected|F1_near_yield_elastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "projected|F2_near_yield_plastic": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "projected|G_large_overstress": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "projected|H_mixed_history": {
+      "elastic": 23,
+      "plastic": 73
+    },
+    "stock|A_elastic_virgin": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "stock|B_elastic_after_plastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "stock|C_plastic_virgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "stock|D_plastic_nonvirgin": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "stock|E_nonproportional_plastic": {
+      "elastic": 33,
+      "plastic": 479
+    },
+    "stock|F1_near_yield_elastic": {
+      "elastic": 512,
+      "plastic": 0
+    },
+    "stock|F2_near_yield_plastic": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "stock|G_large_overstress": {
+      "elastic": 0,
+      "plastic": 512
+    },
+    "stock|H_mixed_history": {
+      "elastic": 23,
+      "plastic": 73
+    }
+  },
+  "trial_history_unchanged_violations": 0,
+  "note": "trial-only fixed-history loops verified not to modify committed material history (history_unchanged flag on every timed batch row)"
+}

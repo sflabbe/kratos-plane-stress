@@ -1,0 +1,2 @@
+built /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/constitutive_benchmark
+scripts/build_constitutive_benchmark.sh: line 28: 20163 Aborted                 "$OUT" --workload-dir /nonexistent 2> /dev/null

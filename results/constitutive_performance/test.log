@@ -1,0 +1,55 @@
+=== Task 05 constitutive benchmark test.log ===
+date: 2026-12-01T22:38:19Z
+
+--- build.log (tail) ---
+built /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/constitutive_benchmark
+scripts/build_constitutive_benchmark.sh: line 28: 20163 Aborted                 "$OUT" --workload-dir /nonexistent 2> /dev/null
+--- run1.log (tail) ---
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+--- run2.log (tail) ---
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+--- run3.log (tail) ---
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+--- verify.log (tail) ---
+projected,H_mixed_history,stress,0,0,96,9.6980002126656473e-06,101.02083554860049,56400.268411131023,na
+projected,H_mixed_history,stress,0,1,96,0,0,56400.268411131023,1
+--- refinement.log (tail) ---
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+--- analyzer (key output) ---
+summary written; key medians (ns/call):
+  A_elastic_virgin|stress {'stock': 160.2, 'j2': 133.7, 'projected': 21.8}
+  A_elastic_virgin|tangent {'stock': 161.1, 'j2': 133.0, 'projected': 22.1}
+  A_elastic_virgin|combined {'stock': 160.6, 'j2': 132.7, 'projected': 42.5}
+  A_elastic_virgin|increment_total {'stock': None, 'j2': None, 'projected': None}
+  A_elastic_virgin|finalize {'stock': 155.0, 'j2': 135.6, 'projected': 26.7}
+  C_plastic_virgin|stress {'stock': 452.5, 'j2': 1164.5, 'projected': 123.7}
+  C_plastic_virgin|tangent {'stock': 3402.8, 'j2': 1156.7, 'projected': 123.3}
+  C_plastic_virgin|combined {'stock': 3420.7, 'j2': 1152.5, 'projected': 236.7}
+  C_plastic_virgin|increment_total {'stock': None, 'j2': None, 'projected': None}
+  C_plastic_virgin|finalize {'stock': 448.3, 'j2': 1117.6, 'projected': 124.1}
+  H_mixed_history|stress {'stock': 425.3, 'j2': 996.1, 'projected': 99.9}
+  H_mixed_history|tangent {'stock': 2980.2, 'j2': 997.2, 'projected': 100.9}
+  H_mixed_history|combined {'stock': 2966.0, 'j2': 996.0, 'projected': 199.2}
+  H_mixed_history|increment_total {'stock': 2918.4, 'j2': 1010.0, 'projected': 343.6}
+  H_mixed_history|finalize {'stock': 351.2, 'j2': 980.5, 'projected': 101.3}
+tangent spotcheck worst: 1.4283480397530058e-06
+refinement worst err vs BE same n: {'stock': 19.061769442778555, 'j2': 5.040362793806707e-07, 'projected': 3.399236447876319e-11}
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+--- python interface run ---
+wrote /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/constitutive_performance/python_interface_timing.csv (420 rows)
+--- constitutive regressions: results/scientific_qualification/test.log ---
+Ran 8 tests in 0.334s
+OK
+task03b_regression_exit=0
+Ran 7 tests in 0.173s
+OK
+coverage_closure_exit=0
+Ran 7 tests in 34.357s
+OK
+scientific_qualification_exit=0

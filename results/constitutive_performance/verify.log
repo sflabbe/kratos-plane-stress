@@ -1,0 +1,63 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Undefined with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Initializing KratosConstitutiveLawsApplication...
+Deregistering ConstitutiveLawsApplication
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+fter_plastic,stress,0,1,512,0,0,23535220.05505956,1
+projected,B_elastic_after_plastic,stress,0,0,512,1.0939998901449144e-05,21.367185354392859,23535220.055071749,na
+projected,B_elastic_after_plastic,stress,0,1,512,0,0,23535220.055071749,1
+stock,C_plastic_virgin,stress,0,0,512,0.00022433500271290541,438.15430217364337,159508118.49480385,na
+stock,C_plastic_virgin,stress,0,1,512,0,0,159508118.49480385,1
+j2,C_plastic_virgin,stress,0,0,512,0.00055439000061596744,1082.7929699530614,438.78229082858104,na
+j2,C_plastic_virgin,stress,0,1,512,0,0,438.78229082858104,1
+projected,C_plastic_virgin,stress,0,0,512,5.9923997469013557e-05,117.0390575566671,438.78233537811855,na
+projected,C_plastic_virgin,stress,0,1,512,0,0,438.78233537811855,1
+stock,D_plastic_nonvirgin,stress,0,0,512,0.00021910600116825663,427.94140853175122,159232806.33139884,na
+stock,D_plastic_nonvirgin,stress,0,1,512,0,0,159232806.33139884,1
+j2,D_plastic_nonvirgin,stress,0,0,512,0.0006593690013687592,1287.8300807983578,23530245.049700432,na
+j2,D_plastic_nonvirgin,stress,0,1,512,0,0,23530245.049700432,1
+projected,D_plastic_nonvirgin,stress,0,0,512,6.0364000091794878e-05,117.89843767928687,23530245.04977186,na
+projected,D_plastic_nonvirgin,stress,0,1,512,0,0,23530245.04977186,1
+stock,E_nonproportional_plastic,stress,0,0,512,0.00021111999740242027,412.34374492660208,159419753.09871739,na
+stock,E_nonproportional_plastic,stress,0,1,512,0,0,159419753.09871739,1
+j2,E_nonproportional_plastic,stress,0,0,512,0.00054284799989545718,1060.2499997958148,22050808.207869504,na
+j2,E_nonproportional_plastic,stress,0,1,512,0,0,22050808.207869504,1
+projected,E_nonproportional_plastic,stress,0,0,512,5.8220000937581062e-05,113.71093933121301,22050808.207907014,na
+projected,E_nonproportional_plastic,stress,0,1,512,0,0,22050808.207907014,1
+stock,F1_near_yield_elastic,stress,0,0,512,8.17340005596634e-05,159.63671984309258,159490670.44982606,na
+stock,F1_near_yield_elastic,stress,0,1,512,0,0,159490670.44982606,1
+j2,F1_near_yield_elastic,stress,0,0,512,6.6866999986814335e-05,130.59960934924675,-17021.857866293391,na
+j2,F1_near_yield_elastic,stress,0,1,512,0,0,-17021.857866293391,1
+projected,F1_near_yield_elastic,stress,0,0,512,1.0899999324465171e-05,21.289061180596036,-17021.857866293387,na
+projected,F1_near_yield_elastic,stress,0,1,512,0,0,-17021.857866293387,1
+stock,F2_near_yield_plastic,stress,0,0,512,0.00015608600006089546,304.85546886893644,159493237.84904486,na
+stock,F2_near_yield_plastic,stress,0,1,512,0,0,159493237.84904486,1
+j2,F2_near_yield_plastic,stress,0,0,512,0.0004185130019322969,817.40820689901739,-14454.433288631075,na
+j2,F2_near_yield_plastic,stress,0,1,512,0,0,-14454.433288631075,1
+projected,F2_near_yield_plastic,stress,0,0,512,5.085700104245916e-05,99.330080161053047,-14454.433259216854,na
+projected,F2_near_yield_plastic,stress,0,1,512,0,0,-14454.433259216854,1
+stock,G_large_overstress,stress,0,0,512,0.00028058199677616358,548.01171245344449,159516934.01300326,na
+stock,G_large_overstress,stress,0,1,512,0,0,159516934.01300326,1
+j2,G_large_overstress,stress,0,0,512,0.00059348499780753627,1159.1503863428443,3422.1888376487204,na
+j2,G_large_overstress,stress,0,1,512,0,0,3422.1888376487204,1
+projected,G_large_overstress,stress,0,0,512,7.3309001891175285e-05,143.18164431870173,3422.1888429973951,na
+projected,G_large_overstress,stress,0,1,512,0,0,3422.1888429973951,1
+stock,H_mixed_history,stress,0,0,96,3.9965998439583927e-05,416.31248374566593,29965603.103238847,na
+stock,H_mixed_history,stress,0,1,96,0,0,29965603.103238847,1
+j2,H_mixed_history,stress,0,0,96,9.2926002253079787e-05,967.97919013624778,56400.26841494361,na
+j2,H_mixed_history,stress,0,1,96,0,0,56400.26841494361,1
+projected,H_mixed_history,stress,0,0,96,9.6980002126656473e-06,101.02083554860049,56400.268411131023,na
+projected,H_mixed_history,stress,0,1,96,0,0,56400.268411131023,1

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="sans-serif" font-size="11">
+<rect width="860" height="520" fill="white"/>
+<line x1="70.00" y1="450.00" x2="830.00" y2="450.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="34.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="70.00" y="465.00" text-anchor="middle" font-size="9" fill="black">-0.5</text>
+<line x1="222.00" y1="450.00" x2="222.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="222.00" y="465.00" text-anchor="middle" font-size="9" fill="black">1.3</text>
+<line x1="374.00" y1="450.00" x2="374.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="374.00" y="465.00" text-anchor="middle" font-size="9" fill="black">3.1</text>
+<line x1="526.00" y1="450.00" x2="526.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="526.00" y="465.00" text-anchor="middle" font-size="9" fill="black">4.9</text>
+<line x1="678.00" y1="450.00" x2="678.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="678.00" y="465.00" text-anchor="middle" font-size="9" fill="black">6.7</text>
+<line x1="830.00" y1="450.00" x2="830.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="830.00" y="465.00" text-anchor="middle" font-size="9" fill="black">8.5</text>
+<line x1="66.00" y1="413.02" x2="70.00" y2="413.02" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="416.02" text-anchor="end" font-size="9" fill="black">1e1</text>
+<line x1="66.00" y1="290.17" x2="70.00" y2="290.17" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="293.17" text-anchor="end" font-size="9" fill="black">1e2</text>
+<line x1="66.00" y1="167.33" x2="70.00" y2="167.33" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="170.33" text-anchor="end" font-size="9" fill="black">1e3</text>
+<line x1="66.00" y1="44.48" x2="70.00" y2="44.48" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="47.48" text-anchor="end" font-size="9" fill="black">1e4</text>
+<text x="450.00" y="510.00" text-anchor="middle" font-size="11" fill="black">workload</text>
+<text x="16.00" y="242.00" text-anchor="middle" font-size="11" fill="black" transform="rotate(-90 16.00 242.00)">median ns/call (log)</text>
+<text x="450.00" y="18.00" text-anchor="middle" font-size="12" fill="black">Combined stress+tangent evaluation, median of all batches and runs</text>
+<rect x="81.70" y="264.89" width="16.00" height="185.11" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="89.70" y="260.89" text-anchor="middle" font-size="8" fill="black">161</text>
+<rect x="104.22" y="275.09" width="16.00" height="174.91" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="112.22" y="271.09" text-anchor="middle" font-size="8" fill="black">133</text>
+<rect x="126.74" y="335.86" width="16.00" height="114.14" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="134.74" y="331.86" text-anchor="middle" font-size="8" fill="black">42</text>
+<text x="112.22" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 112.22 480.00)">A elastic virgin</text>
+<rect x="166.15" y="178.28" width="16.00" height="271.72" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="174.15" y="174.28" text-anchor="middle" font-size="8" fill="black">814</text>
+<rect x="188.67" y="275.15" width="16.00" height="174.85" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="196.67" y="271.15" text-anchor="middle" font-size="8" fill="black">133</text>
+<rect x="211.19" y="336.51" width="16.00" height="113.49" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="219.19" y="332.51" text-anchor="middle" font-size="8" fill="black">42</text>
+<text x="196.67" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 196.67 480.00)">B elastic after plastic</text>
+<rect x="250.59" y="101.71" width="16.00" height="348.29" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="258.59" y="97.71" text-anchor="middle" font-size="8" fill="black">3421</text>
+<rect x="273.11" y="159.75" width="16.00" height="290.25" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="281.11" y="155.75" text-anchor="middle" font-size="8" fill="black">1153</text>
+<rect x="295.63" y="244.21" width="16.00" height="205.79" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="303.63" y="240.21" text-anchor="middle" font-size="8" fill="black">237</text>
+<text x="281.11" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 281.11 480.00)">C plastic virgin</text>
+<rect x="335.04" y="101.27" width="16.00" height="348.73" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="343.04" y="97.27" text-anchor="middle" font-size="8" fill="black">3449</text>
+<rect x="357.56" y="155.79" width="16.00" height="294.21" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="365.56" y="151.79" text-anchor="middle" font-size="8" fill="black">1241</text>
+<rect x="380.07" y="242.79" width="16.00" height="207.21" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="388.07" y="238.79" text-anchor="middle" font-size="8" fill="black">243</text>
+<text x="365.56" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 365.56 480.00)">D plastic nonvirgin</text>
+<rect x="419.48" y="104.84" width="16.00" height="345.16" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="427.48" y="100.84" text-anchor="middle" font-size="8" fill="black">3226</text>
+<rect x="442.00" y="162.32" width="16.00" height="287.68" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="450.00" y="158.32" text-anchor="middle" font-size="8" fill="black">1098</text>
+<rect x="464.52" y="247.29" width="16.00" height="202.71" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="472.52" y="243.29" text-anchor="middle" font-size="8" fill="black">223</text>
+<text x="450.00" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 450.00 480.00)">E nonproportional plastic</text>
+<rect x="503.93" y="264.50" width="16.00" height="185.50" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="511.93" y="260.50" text-anchor="middle" font-size="8" fill="black">162</text>
+<rect x="526.44" y="274.20" width="16.00" height="175.80" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="534.44" y="270.20" text-anchor="middle" font-size="8" fill="black">135</text>
+<rect x="548.96" y="335.53" width="16.00" height="114.47" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="556.96" y="331.53" text-anchor="middle" font-size="8" fill="black">43</text>
+<text x="534.44" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 534.44 480.00)">F1 near yield elastic</text>
+<rect x="588.37" y="121.65" width="16.00" height="328.35" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="596.37" y="117.65" text-anchor="middle" font-size="8" fill="black">2354</text>
+<rect x="610.89" y="177.30" width="16.00" height="272.70" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="618.89" y="173.30" text-anchor="middle" font-size="8" fill="black">830</text>
+<rect x="633.41" y="252.91" width="16.00" height="197.09" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="641.41" y="248.91" text-anchor="middle" font-size="8" fill="black">201</text>
+<text x="618.89" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 618.89 480.00)">F2 near yield plastic</text>
+<rect x="672.81" y="92.61" width="16.00" height="357.39" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="680.81" y="88.61" text-anchor="middle" font-size="8" fill="black">4057</text>
+<rect x="695.33" y="158.63" width="16.00" height="291.37" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="703.33" y="154.63" text-anchor="middle" font-size="8" fill="black">1177</text>
+<rect x="717.85" y="243.94" width="16.00" height="206.06" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="725.85" y="239.94" text-anchor="middle" font-size="8" fill="black">238</text>
+<text x="703.33" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 703.33 480.00)">G large overstress</text>
+<rect x="757.26" y="109.32" width="16.00" height="340.68" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="765.26" y="105.32" text-anchor="middle" font-size="8" fill="black">2966</text>
+<rect x="779.78" y="167.54" width="16.00" height="282.46" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="787.78" y="163.54" text-anchor="middle" font-size="8" fill="black">996</text>
+<rect x="802.30" y="253.41" width="16.00" height="196.59" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="810.30" y="249.41" text-anchor="middle" font-size="8" fill="black">199</text>
+<text x="787.78" y="480.00" text-anchor="middle" font-size="8" fill="black" transform="rotate(-18 787.78 480.00)">H mixed history</text>
+<line x1="610.00" y1="40.00" x2="632.00" y2="40.00" stroke="#d62728" stroke-width="3"/>
+<text x="638.00" y="44.00" text-anchor="start" font-size="10" fill="black">stock (numerical tangent)</text>
+<line x1="610.00" y1="56.00" x2="632.00" y2="56.00" stroke="#9467bd" stroke-width="3"/>
+<text x="638.00" y="60.00" text-anchor="start" font-size="10" fill="black">constrained 3D H=0</text>
+<line x1="610.00" y1="72.00" x2="632.00" y2="72.00" stroke="#1f77b4" stroke-width="3"/>
+<text x="638.00" y="76.00" text-anchor="start" font-size="10" fill="black">projected (analytical)</text>
+</svg>

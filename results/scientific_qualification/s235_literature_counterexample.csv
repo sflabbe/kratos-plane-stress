@@ -1,0 +1,6 @@
+method,sigma_x,sigma_y,tau_xy,q,delta_vs_modal_be_mpa,provenance
+route39_reconstructed,264.3956567176156,79.3186970152847,0.0,235.0,26.07316371965831,reconstructed direct algebraic Eq. (39): sigma=(fy/q_trial) sigma_trial
+route41_archived,313.21197,128.135011,0.0,272.7396193697743,43.96485222382415,"archived published Eq. (41) values (docs/s235_reference_output.txt), not reconstructed"
+modal_be_reference,269.24711777617586,105.39186073494301,0.0,235.0,0.0,independent Python modal BE bisection
+constrained_3d_reference,269.24711777617586,105.39186073494302,0.0,235.00000000000003,1.4210854715202004e-14,independent constrained 3D radial return
+native_projected,269.2471177761836,105.39186073494513,0.0,235.00000000000688,7.73070496506989e-12,native PlaneStressJ2ProjectedLaw

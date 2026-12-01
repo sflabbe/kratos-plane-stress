@@ -1,0 +1,83 @@
+{
+  "j2|A_elastic_virgin": {
+    "total_calls": 512,
+    "elastic_calls": 512,
+    "plastic_calls": 0,
+    "substepped_calls": 0,
+    "total_substeps": 512,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|B_elastic_after_plastic": {
+    "total_calls": 514,
+    "elastic_calls": 512,
+    "plastic_calls": 2,
+    "substepped_calls": 0,
+    "total_substeps": 514,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|C_plastic_virgin": {
+    "total_calls": 512,
+    "elastic_calls": 0,
+    "plastic_calls": 512,
+    "substepped_calls": 0,
+    "total_substeps": 512,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|D_plastic_nonvirgin": {
+    "total_calls": 514,
+    "elastic_calls": 0,
+    "plastic_calls": 514,
+    "substepped_calls": 0,
+    "total_substeps": 514,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|E_nonproportional_plastic": {
+    "total_calls": 513,
+    "elastic_calls": 33,
+    "plastic_calls": 480,
+    "substepped_calls": 0,
+    "total_substeps": 513,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|F1_near_yield_elastic": {
+    "total_calls": 512,
+    "elastic_calls": 512,
+    "plastic_calls": 0,
+    "substepped_calls": 0,
+    "total_substeps": 512,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|F2_near_yield_plastic": {
+    "total_calls": 512,
+    "elastic_calls": 0,
+    "plastic_calls": 512,
+    "substepped_calls": 0,
+    "total_substeps": 512,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|G_large_overstress": {
+    "total_calls": 512,
+    "elastic_calls": 0,
+    "plastic_calls": 512,
+    "substepped_calls": 0,
+    "total_substeps": 512,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  },
+  "j2|H_mixed_history": {
+    "total_calls": 96,
+    "elastic_calls": 23,
+    "plastic_calls": 73,
+    "substepped_calls": 0,
+    "total_substeps": 96,
+    "max_substep_depth": 0,
+    "tangent_fallbacks": 0
+  }
+}

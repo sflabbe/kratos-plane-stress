@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="sans-serif" font-size="11">
+<rect width="860" height="520" fill="white"/>
+<line x1="70.00" y1="450.00" x2="830.00" y2="450.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="34.00" stroke="black" stroke-width="1.0"/>
+<line x1="70.00" y1="450.00" x2="70.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="70.00" y="465.00" text-anchor="middle" font-size="9" fill="black">-0.5</text>
+<line x1="222.00" y1="450.00" x2="222.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="222.00" y="465.00" text-anchor="middle" font-size="9" fill="black">0.1</text>
+<line x1="374.00" y1="450.00" x2="374.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="374.00" y="465.00" text-anchor="middle" font-size="9" fill="black">0.7</text>
+<line x1="526.00" y1="450.00" x2="526.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="526.00" y="465.00" text-anchor="middle" font-size="9" fill="black">1.3</text>
+<line x1="678.00" y1="450.00" x2="678.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="678.00" y="465.00" text-anchor="middle" font-size="9" fill="black">1.9</text>
+<line x1="830.00" y1="450.00" x2="830.00" y2="454.00" stroke="black" stroke-width="1.0"/>
+<text x="830.00" y="465.00" text-anchor="middle" font-size="9" fill="black">2.5</text>
+<line x1="66.00" y1="411.39" x2="70.00" y2="411.39" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="414.39" text-anchor="end" font-size="9" fill="black">1e1</text>
+<line x1="66.00" y1="283.12" x2="70.00" y2="283.12" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="286.12" text-anchor="end" font-size="9" fill="black">1e2</text>
+<line x1="66.00" y1="154.86" x2="70.00" y2="154.86" stroke="black" stroke-width="1.0"/>
+<text x="64.00" y="157.86" text-anchor="end" font-size="9" fill="black">1e3</text>
+<text x="450.00" y="510.00" text-anchor="middle" font-size="11" fill="black">law</text>
+<text x="16.00" y="242.00" text-anchor="middle" font-size="11" fill="black" transform="rotate(-90 16.00 242.00)">ns per accepted increment (log)</text>
+<text x="450.00" y="18.00" text-anchor="middle" font-size="12" fill="black">Workload H (96 accepted increments): cost per accepted increment</text>
+<rect x="119.11" y="103.65" width="20.00" height="346.35" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="129.11" y="99.65" text-anchor="middle" font-size="8" fill="black">2507</text>
+<rect x="186.67" y="209.88" width="20.00" height="240.12" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="196.67" y="205.88" text-anchor="middle" font-size="8" fill="black">372</text>
+<rect x="254.22" y="95.20" width="20.00" height="354.80" fill="#d62728" stroke="black" stroke-width="0.7"/>
+<text x="264.22" y="91.20" text-anchor="middle" font-size="8" fill="black">2918</text>
+<text x="196.67" y="468.00" text-anchor="middle" font-size="9" fill="black">stock (numerical tangent)</text>
+<rect x="372.44" y="157.20" width="20.00" height="292.80" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="382.44" y="153.20" text-anchor="middle" font-size="8" fill="black">959</text>
+<rect x="440.00" y="362.84" width="20.00" height="87.16" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="450.00" y="358.84" text-anchor="middle" font-size="8" fill="black">24</text>
+<rect x="507.56" y="154.30" width="20.00" height="295.70" fill="#9467bd" stroke="black" stroke-width="0.7"/>
+<text x="517.56" y="150.30" text-anchor="middle" font-size="8" fill="black">1010</text>
+<text x="450.00" y="468.00" text-anchor="middle" font-size="9" fill="black">constrained 3D H=0</text>
+<rect x="625.78" y="244.08" width="20.00" height="205.92" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="635.78" y="240.08" text-anchor="middle" font-size="8" fill="black">202</text>
+<rect x="693.33" y="275.59" width="20.00" height="174.41" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="703.33" y="271.59" text-anchor="middle" font-size="8" fill="black">114</text>
+<rect x="760.89" y="214.37" width="20.00" height="235.63" fill="#1f77b4" stroke="black" stroke-width="0.7"/>
+<text x="770.89" y="210.37" text-anchor="middle" font-size="8" fill="black">344</text>
+<text x="703.33" y="468.00" text-anchor="middle" font-size="9" fill="black">projected (analytical)</text>
+<text x="129.11" y="482.00" text-anchor="middle" font-size="8" fill="black">evaluate</text>
+<text x="196.67" y="482.00" text-anchor="middle" font-size="8" fill="black">finalize</text>
+<text x="264.22" y="482.00" text-anchor="middle" font-size="8" fill="black">total</text>
+</svg>

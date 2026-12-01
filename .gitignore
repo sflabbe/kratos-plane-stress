@@ -12,6 +12,10 @@ __pycache__/
 !results/mortar_segmentation_review/*.csv
 !results/projected_qualification/*.csv
 !results/projected_qualification/coverage_closure/*.csv
+# Task 04 scientific evidence (required for repository exports; Task 05 Sec 3.5)
+!results/scientific_qualification/*.csv
+# Task 05 constitutive performance evidence
+!results/constitutive_performance/*.csv
 WORK_PLAN.md
 .venv/
 

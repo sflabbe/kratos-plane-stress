@@ -1,0 +1,63 @@
+{
+  "kratos_version_string": "10.4.\"3\"--96bad120-Release-x86_64",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_source_pinned": true,
+  "kratos_source_working_tree": "M kratos/tests/test_exact_integration.py\n M kratos/utilities/exact_mortar_segmentation_utility.cpp\n M kratos/utilities/exact_mortar_segmentation_utility.h",
+  "kratos_source_note": "Working tree carries the G01d mortar-segmentation modifications; the pinned install under .build/install was compiled from the stock Core for constitutive purposes (mortar work used library interposition at test time only). The constitutive benchmark links the installed libraries directly with no interposition (LD_PRELOAD unset), so all three laws run on the same stock Core.",
+  "install_prefix": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "loaded_application_libraries": [
+    "Kratos.cpython-313-x86_64-linux-gnu.so",
+    "KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "libKratosConstitutiveLawsCore.so",
+    "libKratosContactStructuralMechanicsCore.so",
+    "libKratosCore.so",
+    "libKratosLinearSolversCore.so",
+    "libKratosShellConstitutiveLawsCore.so",
+    "libKratosShellContactCore.so",
+    "libKratosStructuralMechanicsCore.so"
+  ],
+  "python_modules": {
+    "ConstitutiveLawsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ConstitutiveLawsApplication/__init__.py",
+    "StructuralMechanicsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/__init__.py",
+    "ShellConstitutiveLawsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ShellConstitutiveLawsApplication/__init__.py"
+  },
+  "cmake_cache": {
+    "CMAKE_BUILD_TYPE": "STRING=Release",
+    "CMAKE_CXX_FLAGS": "STRING=",
+    "CMAKE_CXX_FLAGS_DEBUG": "STRING=-g",
+    "CMAKE_CXX_FLAGS_MINSIZEREL": "STRING=-Os -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELEASE": "STRING=-O3 -DNDEBUG",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "STRING=-O2 -g -DNDEBUG",
+    "KRATOS_SHARED_MEMORY_PARALLELIZATION": "UNINITIALIZED=OpenMP",
+    "USE_MPI": "UNINITIALIZED=OFF",
+    "CMAKE_CXX_FLAGS-ADVANCED": "INTERNAL=1",
+    "CMAKE_CXX_FLAGS_DEBUG-ADVANCED": "INTERNAL=1",
+    "CMAKE_CXX_FLAGS_MINSIZEREL-ADVANCED": "INTERNAL=1",
+    "CMAKE_CXX_FLAGS_RELEASE-ADVANCED": "INTERNAL=1",
+    "CMAKE_CXX_FLAGS_RELWITHDEBINFO-ADVANCED": "INTERNAL=1"
+  },
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "build_compiler": "unknown",
+  "build_type": "STRING=Release",
+  "release_flags": "STRING=-O3 -DNDEBUG",
+  "benchmark_compile_flags": "g++-13 -std=c++20 -O3 -DNDEBUG -fPIC -fopenmp -funroll-loops (same as pinned Release build flags; scripts/build_constitutive_benchmark.sh)",
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "wsl": "6.6.87.2-microsoft-standard-WSL2",
+  "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "cpu_mhz_current": "4291.834",
+  "cpu_count": 32,
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "affinity": "taskset -c 4 (single core) for benchmark runs"
+  },
+  "memory_total_kb": "48095332",
+  "governor": "",
+  "preload": "unset"
+}
