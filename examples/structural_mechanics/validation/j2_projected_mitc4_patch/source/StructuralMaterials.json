@@ -1,0 +1,35 @@
+{
+    "properties": [
+        {
+            "model_part_name": "Structure.Shell",
+            "properties_id": 1,
+            "Material": {
+                "constitutive_law": {
+                    "name": "ThicknessIntegratedIsotropicConstitutiveLaw"
+                },
+                "Variables": {
+                    "THICKNESS": 2.0,
+                    "DENSITY": 0.0
+                },
+                "Tables": {}
+            },
+            "sub_properties": [
+                {
+                    "properties_id": 2,
+                    "Material": {
+                        "constitutive_law": {
+                            "name": "PlaneStressJ2ProjectedLaw"
+                        },
+                        "Variables": {
+                            "YOUNG_MODULUS": 210000.0,
+                            "POISSON_RATIO": 0.3,
+                            "DENSITY": 0.0,
+                            "YIELD_STRESS": 235.0
+                        },
+                        "Tables": {}
+                    }
+                }
+            ]
+        }
+    ]
+}

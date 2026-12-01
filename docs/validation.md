@@ -1,0 +1,20 @@
+# Validation status of this extraction
+
+| Check | Result |
+|---|---|
+| Reference Python unit tests | PASS (3 tests; independent special-case formulas only) |
+| Python syntax compilation | PASS |
+| Bash syntax | PASS |
+| Extraction and naming audit | PASS (all six original law implementation/header files retained; naming and one project-specific comment changed) |
+| C++ compilation / linking | NOT RUN — Kratos source/build not available in this environment |
+| Native material-point and shell suite | BLOCKED at import — `ModuleNotFoundError: No module named 'KratosMultiphysics'` |
+| Upstream branch CI / maintainer review | NOT RUN |
+| Redistribution clearance | NOT ESTABLISHED |
+
+The original project contains reports and tests for the original implementations, including a projected J2 native MITC4 integration pass. Those results are not transferable as evidence of this renamed and re-registered application. The original source includes multiple material-state conventions (trial alpha for the constrained 3D-return law vs committed alpha for the projected law); these are deliberately retained for now and must be harmonized or documented before upstream integration. No mechanics changes were intended in the C++ extraction. The new shell patch drivers and tests require live verification, including the MITC4 enhanced-strain formulation and thin-shell integration. No full structural solve, bending or finite-strain validation is claimed.
+
+## Canonical inputs revision
+
+The gallery now contains four standalone `StructuralMechanicsAnalysis` cases. JSON, file links, mesh connectivity and application registration names were statically checked; no Kratos runtime was available. All VTK output and reaction targets remain unverified. The TRI3 element is legacy in v10.4.3, and MITC4 is not supplied with exact NENT because of the singular EAS risk. The low-level tests are retained separately.
+
+Static gallery test: PASS (four cases, one identical launcher). Reference tests: 3/3 PASS. `tests.test_canonical_native` adds full standard-analysis reaction checks, not executed here.

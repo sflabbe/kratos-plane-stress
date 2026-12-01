@@ -1,0 +1,22 @@
+{
+    "properties": [
+        {
+            "model_part_name": "Structure.Shell",
+            "properties_id": 1,
+            "Material": {
+                "constitutive_law": {
+                    "name": "PlaneStressJ2ElastoPlasticLaw"
+                },
+                "Variables": {
+                    "YOUNG_MODULUS": 210000.0,
+                    "POISSON_RATIO": 0.3,
+                    "DENSITY": 0.0,
+                    "YIELD_STRESS": 235.0,
+                    "SHELL_CL_ISOTROPIC_HARDENING_MODULUS": 1000.0,
+                    "THICKNESS": 2.0
+                },
+                "Tables": {}
+            }
+        }
+    ]
+}

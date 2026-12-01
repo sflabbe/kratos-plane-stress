@@ -1,0 +1,9 @@
+.build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.csv
+
+.venv/
+
+vtk_output/
