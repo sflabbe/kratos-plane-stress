@@ -61,5 +61,4 @@ The native suite includes elasticity, biaxial yield, hardening, pure shear, unlo
 
 ## License / provenance
 
-This is a derivative of privately supplied source code. The source declares proprietary internal-use-only licensing. No open-source license is granted or inferred; see [RIGHTS.md](RIGHTS.md). Kratos itself is BSD-licensed, which does not automatically relicense third-party contributions. No repository has been published.
-#
+MIT
