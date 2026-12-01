@@ -1,7 +1,5 @@
 # Shell constitutive laws for Kratos Multiphysics
 
-**Private upstream candidate — native validation pending — do not redistribute until rights are cleared.**
-
 A small, additive C++ application implementing three isotropic, small-strain plane-stress laws. It does not contain custom shell elements, contact, commercial geometry, external meshing or UI dependencies. Material parameters are supplied through Kratos `Properties`. The implementation is intended for review and eventual integration into Kratos, not as a new solver.
 
 | Registered law | Formulation | Parameters |
