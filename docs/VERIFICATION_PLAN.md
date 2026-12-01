@@ -1,7 +1,7 @@
-# kratos-plane-stress — upstream technical verification annex (revision 4)
+# kratos-plane-stress — upstream technical verification annex (revision 6)
 
 **Date:** 2026-12-01  
-**Status:** proposed work plan; companion to the short revision 4 work plan; incorporates external verification cases and stock-only diagnostic. No native validation, external-solver execution, publication clearance or upstream acceptance is implied.
+**Status:** revision 6, aligned with the upstream structural-element migration. Tasks 01, 02, 03a, C01a and G01a–c have archived results; G01d and modern-shell qualification remain planned. No publication clearance, upstream acceptance or new numerical execution is implied by this revision.
 
 ## Objective and scope
 
@@ -12,25 +12,40 @@ Two independent deliverables:
 1. **Scientific:** reproduce and refine the September 2026 Comment on van 't Hof et al. (2023), emphasizing the non-radial correction, interpretation of their multiplier as an analytic lower bound, and efficient initialization of the classical scalar return.
 2. **Software:** test existing Kratos laws first; propose a regression, bugfix, optimization or missing capability only when justified. A new public constitutive law is not a required outcome.
 
-In scope: small-strain associated J2 with perfect plasticity and linear isotropic hardening, reversible normal-elastic no-tension (NENT), constitutive state and tangent, shell/membrane integration. Out of scope: custom shell elements, finite-strain plasticity, contact, fracture, commercial geometry, product instrumentation and new global solver strategies.
+In scope: small-strain associated J2 with perfect plasticity and linear isotropic hardening, reversible normal-elastic no-tension (NENT), constitutive state and tangent, shell/membrane integration. Out of scope: custom shell elements, finite-strain plasticity, fracture, commercial geometry, product instrumentation and new global solver strategies. Shell-face contact and Core geometry are separate tracks sharing the build, not the constitutive acceptance gates. See [contact verification](shell_contact_verification.md) and [work plan](../WORK_PLAN.md).
 
 ## Baseline and evidence ledger
 
 | Item | Status |
 |---|---|
-| Supplied staging snapshot | `cebd6c2ac4ce6250bf917f2fa71105197276fd2e` (ZIP) |
+| Supplied staging snapshot | Latest supplied `kratos-plane-stress-main (3).zip` (G01c evidence; staging commit not inferred) |
 | Kratos baseline | v10.4.3, `96bad120e292818e24589cb5edc5a1237c89c550` |
 | Staging implementation | Three C++ laws, external application, four canonical cases, tests and three technical documents |
 | Static/reference tests | 4/4 passed in the preceding audits; preserve these tests |
-| Native build, native tests, VTK/reactions | Task 03a compiled both staging applications in one pinned Linux Release tree. Native constitutive suite 9/9 after a driver lifecycle correction and four canonical launchers with reaction checks passed. [Measured baseline](native_baseline_findings.md) |
+| Native build, native tests, VTK/reactions | Task 03a compiled both staging applications in one pinned Linux Release tree. Native constitutive suite 9/9 after a driver lifecycle correction and four canonical launchers with reaction checks passed (stock Core). [Measured baseline](native_baseline_findings.md) |
 | Rights | README says MIT; no LICENSE; `docs/validation.md` says redistribution clearance not established |
-| Upstream overlap | Existing plane-stress isotropic J2 law confirmed in v10.4.3; behavioral comparison not yet executed |
+| Upstream overlap | Tasks 01/02 completed for perfect plasticity: stock finite-step flow differs from exact BE; refinement supports consistency. No stock defect established. See [S235](stock_s235_findings.md) and [replay](stock_replay_findings.md). |
 | Manuscript | Comment v2 (2026-09-03) and superseded technical note (2026-09-02), PDF and TeX recovered |
 | Independent numerical oracle | Manuscript reports Python/NumPy/SciPy verification; independent audit reproduced the key counterexample and Newton behavior; original harness not supplied in the staging ZIP |
 | External verification | code_aster validation documentation and CalculiX 2.18 manual reviewed; case execution and version-specific equivalence pending; no exact NENT external solver established |
+| Core/contact | C01a stock capability and segmentation diagnostics archived; G01b/c A+B passes 1,258 cumulative geometry configurations / 7,548 rows and 24 exact-integration tests; all five original contact cases pass on A+B. Eight mapper tests pass with a separate qualified two-value reference proposal. G01d candidate B2 not yet tested. [G01c](mortar_segmentation_review_findings.md) |
 | Projected C++ implementation | Audit identifies v2-style lower-bound Newton; numerical correspondence to the manuscript still needs native qualification |
 
 Distinguish source inspection, manuscript-reported results, independent audit results and tests actually run against compiled Kratos. Never transfer Python reference accuracy to native C++ without measurement.
+
+## Upstream structural-element alignment (revision 6)
+
+**Evidence, not an accepted implementation contract.** [Issue #14964](https://github.com/KratosMultiphysics/Kratos/issues/14964) explicitly proposes deprecating old shells, beams and trusses in favor of fewer maintained elements with current constitutive-law support; [#14457](https://github.com/KratosMultiphysics/Kratos/issues/14457) documents migration difficulties and temporary legacy names. [#13921](https://github.com/KratosMultiphysics/Kratos/pull/13921) and [#14284](https://github.com/KratosMultiphysics/Kratos/pull/14284) are relevant implementation history; [#15031](https://github.com/KratosMultiphysics/Kratos/issues/15031) shows migration work in GeoMechanics. These are structural plans, not proof of framework-wide consolidation or a scheduled removal date. The pinned [registration source](https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp) confirms the exact modern element names below. Registration is not proof of compatibility with any particular law.
+
+| Target element | Role |
+|---|---|
+| `CSDSG3ThickShellLinearElement3D3N` | Primary new triangular small-motion validation |
+| `MITCThickShellElement3D4N` | Primary new quadrilateral validation; retain existing projected patch |
+| `CSDSG3ThickShellCorotationalElement3D3N` | Later rigid-rotation/objectivity and small-strain response verification |
+| `MITCThickShellCorotationalElement3D4N` | Same later scope for QUAD4 |
+| `ShellThinElement3D3N` and existing legacy decks | Frozen historical regressions, not primary upstream examples |
+
+Use the existing element + `ThicknessIntegratedIsotropicConstitutiveLaw` + plane-stress sub-law architecture where verified. The current MITC4 example supplies the wrapper on the parent property and `PlaneStressJ2ProjectedLaw` in `sub_properties`. Do not assume that CSDSG3 accepts identical material input, that the wrapper handles each candidate/state/section output identically, or that a thick shell is equivalent to the old thin shell under bending. Qualify those interfaces directly. Do not write a replacement shell element, migrate unrelated beams/trusses, or broaden into finite-strain plasticity. Compare modern elements to independent references, not to legacy output as ground truth.
 
 ## P0 — Rights, license and provenance (parallel release gate)
 
@@ -45,7 +60,7 @@ Distinguish source inspection, manuscript-reported results, independent audit re
 
 ## P1 — Stufe 0: upstream overlap and decisive test
 
-**Do this before a full native staging build, CI expansion, gallery expansion or refactoring.**
+**Historical first gate, now completed for perfect plasticity (Tasks 01/02).** Preserve the archived discriminator and replay; remaining overlap questions are open.
 
 ### P1.1 — Inspect the actual target
 
@@ -66,7 +81,7 @@ Inputs (N–mm–MPa): E = 210000 MPa, nu = 0.30, fy = 235 MPa, total target str
 | Correct projected backward-Euler update | 269.24711778 | 105.39186073 | 235.000000 |
 | Independent 3D return with final sigma_zz = 0 | 269.24711778 | 105.39186073 | 235.000000 |
 
-Correct scalar multiplier: `kappa = 6.015418427215e-6 MPa^-1`. Run `tests/test_upstream_s235.py` (provided candidate diagnostic; reference-only execution verified, native execution pending). Compare stress components and q, but do not assert identical one-step stresses for different discrete integrators. The stock integrator accumulates plastic increments using repeatedly updated flow directions; it stops at `F <= abs(1e-4 * threshold)` (0.0235 MPa at FY=235), not the staging exact-return tolerance. Its default tangent is SecondOrderPerturbation. Inspect both stress-only and stress+tangent costs later. Record failures and warnings.
+Correct scalar multiplier: `kappa = 6.015418427215e-6 MPa^-1`. Retain the executed `tests/test_upstream_s235.py` diagnostic and archived stock results; repeat only when the target or configuration changes. Compare stress components and q, but do not assert identical one-step stresses for different discrete integrators. The stock integrator accumulates plastic increments using repeatedly updated flow directions; it stops at `F <= abs(1e-4 * threshold)` (0.0235 MPa at FY=235), not the staging exact-return tolerance. Its default tangent is SecondOrderPerturbation. Inspect both stress-only and stress+tangent costs later. Record failures and warnings.
 
 For N=1,2,4,8,16,32,64,128,256, restart from virgin state and commit the same linear strain ramp in stock and an independent backward-Euler reference. Compare like N with like N and both against a refined reference (N=4096 is an approximation, not an exact continuum solution). The reference itself changes: (269.24711778,105.39186073) MPa at N=1, (269.97815235,111.34911129) at N=256, and (269.98576833,111.41824370) at N=4096. Do not treat the one-step 2023 radial result as a continuum target. Assess tolerance effects before interpreting refinement; at very small increments the stock yield tolerance may dominate. Preserve the 1e-4 MPa regression for the exact modal return, not as an unconditional stock pass/fail criterion. Follow with pure shear, equibiaxial strain, mixed normal/shear and committed nonproportional paths. A single stress state does not establish a general bug or shell compatibility.
 
@@ -120,8 +135,8 @@ If only new seeds are available, counts/maxima need not match exactly. Require a
 
 ### P2.3 — Build only the staging scope justified by P1
 
-- [ ] On Linux/WSL2, build clean pinned v10.4.3 with `scripts/build.sh`; record compiler, Python, CMake, Boost, flags and commands. Fix build/registration/import problems before altering constitutive algorithms. Run relevant stock tests before and after registration.
-- [ ] Run `tests.test_native`, `tests.test_canonical_native` and actual canonical `MainKratos.py` entrypoints in clean temporary working directories. Preserve existing tests; native failures or missing Kratos are failures in native jobs, not silent skips. Enable Kratos C++ tests in a dedicated config (current `KRATOS_BUILD_TESTING=OFF`).
+- [x] On Linux/WSL2, build clean pinned v10.4.3 with `scripts/build.sh` (Task 03a archived); record compiler, Python, CMake, Boost, flags and commands. Fix build/registration/import problems before altering constitutive algorithms. Run relevant stock tests before and after registration.
+- [x] Task 03a ran `tests.test_native`, `tests.test_canonical_native` and the four canonical `MainKratos.py` entrypoints. Preserve existing tests; native failures or missing Kratos are failures in native jobs, not silent skips. Enable additional Kratos C++ testing only in a dedicated config when needed; avoid a new full build by default.
 - [ ] Lightweight static/reference tests on each change. Cached native smoke job for relevant changes when practical; full native build/test nightly, on demand and before PR/release. Record toolchain and exact commit; measure actual CI cost rather than mandate full Kratos rebuilds on every documentation edit.
 
 ### P2.4 — External material-point references (optional executable comparators)
@@ -166,7 +181,19 @@ Preserve every existing assertion. New targets below are provisional until measu
 
 ## P4 — Minimal canonical finite-element verification
 
-- [ ] Retain the four existing canonical cases (three patches with two legacy TRI3 elements each and one projected MITC4). Keep stock `StructuralMechanicsAnalysis`, `MainKratos.py`, `ProjectParameters.json`, `StructuralMaterials.json` and `Mesh.mdpa`. Test observers and independent oracles may live in tests; no custom Python solver loops or mesh construction in examples. For MITC4 use the stock thickness wrapper and `sub_properties` where supported.
+### P4.0 — Modern-shell migration gate (Task 06a; after Task 03b)
+
+- [ ] Audit pinned and proposed target registrations, element kinematics, strain/stress-vector ordering, wrapper material requirements, `sub_properties`, initialization, per-thickness-point cloning/finalization, thickness quadrature, integration-point output, rotational DOFs and EAS/locking behavior. Use the existing upstream tests and conversion guide as inputs, not as evidence that the staging laws already work. Record exact target SHA and configuration. Verify the registration and material schema at runtime.
+- [ ] Add a new canonical CSDSG3 linear affine membrane patch with stock linear elasticity as a control, then perfect-plastic stock J2, projected J2 and constrained J2 at H=0. Use the identical mesh/BCs, material constants, accepted strain histories, thickness rule and solver settings for law comparisons. Match the existing MITC4 membrane patch with the same three laws. Check every accepted increment, independently predicted membrane resultants/reactions, integration-point state, unloading and equilibrium. Run stock-only material variants without staging registration when possible. Keep the 1 N / 0.1 N patch targets and material-point tolerances; do not infer global convergence from fully prescribed patches.
+- [ ] Extend the constrained law to a modern-shell H>0 example only after independently qualifying linear hardening. The H=0 projected law is not a hardening comparator. Test NENT separately, with displacement control and explicit semidefinite/condensation limits; no forced migration or artificial regularization. If an element/law combination is unsupported, report the exact reason; do not modify an element to make the benchmark pass.
+- [ ] Add small corotational controls using the two registered modern corotational elements: rigid rotation without strain; superposed rigid motion of a small-strain elastic/plastic state, compared in consistent local frames; reaction/moment and history consistency. Separate finite rotation from finite material strain. No large-strain crash qualification is implied. Add these after the linear baseline, not before.
+- [ ] Keep old decks unchanged. Publish modern variants only after qualification and P0; put sweeps in tests. A wrapper/interface defect is a separate minimal upstream issue, not a reason to rewrite all elements.
+
+**Exit:** verified CSDSG3 and MITC4 linear constitutive coupling for the selected laws, with reproducible modern canonical inputs and explicit failed/unsupported combinations. Corotational evidence is a separate gate for subsequent dynamic/contact extensions. If the migration is blocked, retain the pinned historical examples and isolate the smallest interface discrepancy; do not reopen Core geometry investigations automatically.
+
+### P4 — Structural verification after the migration gate
+
+- [ ] Retain the four existing canonical cases (three patches with two legacy TRI3 elements each and one projected MITC4). Keep stock `StructuralMechanicsAnalysis`, `MainKratos.py`, `ProjectParameters.json`, `StructuralMaterials.json` and `Mesh.mdpa`. Test observers and independent oracles may live in tests; no custom Python solver loops or mesh construction in examples. Use the modern-shell variants from P4.0 as the primary free-DOF and bending targets; keep the stock thickness wrapper and `sub_properties` where supported.
 - [ ] Recognize that existing affine patches prescribe all displacement/rotation DOFs: they verify constitutive coupling and reactions, not nonlinear equilibrium convergence. Add one tiny free-DOF membrane strip with independent force/displacement and reaction references; use stable displacement control for perfect plasticity, and demonstrate actual global Newton iterations. Compare stock and selected candidate with identical mesh, constraints, solver and tolerances.
 - [ ] Add one small shell bending strip with through-thickness integration, first yield, progressive yielding and unload. Select **one explicit stress/kinematic idealization before running the test**, and record width, thickness, restraints, shell formulation, moment definition, integration rule and independent reference. Test through-thickness state/resultants, not only displacement or thickness-averaged stress.
 
@@ -211,7 +238,7 @@ The second limit assumes fully developed associated plastic flow with vanishing 
 
 ## P5 — Targeted upstream refactoring
 
-- [ ] Revisit P1 findings after P3/P4; agree with maintainers on extending an existing law/integrator, sharing a plane-stress utility, adding missing functionality or contributing tests only. No fixed requirement to upstream three laws. No separate application by default.
+- [ ] Revisit P1 findings after P3/P4; agree with maintainers on extending an existing law/integrator, sharing a plane-stress utility, adding missing functionality or contributing tests only. No fixed requirement to upstream three laws. No separate application by default. Align with #14964/#14457: propose modern-shell verification cases even if a separate J2 law is rejected; ask maintainers whether an existing integrator specialization or tests-only contribution is preferred. Keep Core mortar, constitutive, wrapper/element compatibility and contact PRs independent.
 - [ ] Prefer a minimal diff implementing the measured improvement. Reuse variables and utilities only when type, units and trial/committed semantics agree. Audit 21 `SHELL_CL_*` declarations; keep essential physical outputs, move wall-time/iteration counters to benchmark diagnostics, retain meaningful failure information without product-specific dependencies. Remove unrelated instrumentation in separate changes.
 - [ ] Match target branch C++ style, naming, Doxygen, error handling, registration, serializer, Python exposure, CMake and test registration. Add C++ unit/regression tests using existing Kratos conventions; avoid speculative abstractions. Rerun qualified cases on the actual target commit, preserving evidence and reproducibility.
 
@@ -237,7 +264,7 @@ The second limit assumes fully developed associated plastic flow with vanishing 
 | M5 | Maintainer-aligned minimal diff or tests-only result | M1–M4 as applicable |
 | M6 | PR/release and independent manuscript submission | M0 and applicable evidence gates |
 
-Next actions, in order: (1) stock-only S235 material-point test, (2) recover/reconstruct independent verification harness, (3) compare the pinned stock behavior and decide scope, (4) update formulations/upstream/validation docs and active manuscript, (5) qualify selected C++ code. P0 proceeds in parallel. Do not start by creating a new CI pipeline, expanding shell examples or rewriting algorithms.
+Next actions: close G01d once, retaining A+B if B2 fails its gate; return to Task 03b native J2 stress, state and fixed-history tangent qualification, reconstructing the independent oracle where needed; then complete remaining Task 04 scientific reference and Task 05 accuracy/cost work; run Task 06a (P4.0) modern-shell migration and Task 06b (P4/P4.1) free-DOF/bending verification. C01b/C02 contact work follows its separate gates; G02 Heron and G03 inverse semantics are independent deferred issues. P0 proceeds in parallel. No speculative new elements, unrelated solver work or new full builds by default.
 
 Suggested verification layout (proposed, not existing):
 

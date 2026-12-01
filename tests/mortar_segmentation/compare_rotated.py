@@ -14,15 +14,16 @@ from tests.mortar_segmentation.compare_fixed import (
 MODES = ("stock", "A", "AB")
 
 
-def compare(directory):
+def compare(directory, modes=MODES, output=None):
+    output = directory if output is None else output
     runs = []
-    for mode in MODES:
+    for mode in modes:
         with (directory / f"{mode}-rotated.csv").open(newline="") as stream:
             runs.append(list(csv.DictReader(stream)))
     configurations = defaultdict(set)
     summaries = defaultdict(Counter)
     refs = {}
-    with (directory / "rotation_translation_comparison.csv").open("w", newline="") as stream:
+    with (output / "rotation_translation_comparison.csv").open("w", newline="") as stream:
         writer = None
         for rows in zip(*runs, strict=True):
             first = rows[0]
@@ -39,7 +40,7 @@ def compare(directory):
             record = {field: first[field] for field in IDENTITY + MEASUREMENT}
             record.update(ideal=ideal, represented=represented, input_area_change=represented-ideal,
                           area_bound=tolerance, represented_vertices=len(set(polygon)))
-            for row, mode in zip(rows, MODES):
+            for row, mode in zip(rows, modes):
                 assert all(row[field] == first[field] for field in IDENTITY + MEASUREMENT + INPUT)
                 data = measure(row, expected, "rotated-translated")
                 areas = [area_3d([relative(v[0]) for v in cell]) for cell, _ in json.loads(row["cells"])]
@@ -72,15 +73,20 @@ def compare(directory):
                 writer.writeheader()
             writer.writerow(record)
     assert len(configurations) == 102 and all(len(repeats) == 6 for repeats in configurations.values())
-    output = {"geometry_configurations": len(configurations),
-              "measurement_rows_per_implementation": len(runs[0]), "offsets": {}}
-    for (offset, mode), summary in summaries.items():
-        output["offsets"].setdefault(offset, {})[mode] = dict(summary)
-    (directory / "rotation_translation_summary.json").write_text(json.dumps(output, indent=2) + "\n")
-    print(json.dumps(output, indent=2))
+    summary = {"geometry_configurations": len(configurations),
+               "measurement_rows_per_implementation": len(runs[0]), "offsets": {}}
+    for (offset, mode), counts in summaries.items():
+        summary["offsets"].setdefault(offset, {})[mode] = dict(counts)
+    (output / "rotation_translation_summary.json").write_text(
+        json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(summary, indent=2))
+    return summary
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    compare(parser.parse_args().directory)
+    parser.add_argument("--modes", nargs="+", default=MODES)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    compare(args.directory, args.modes, args.output)

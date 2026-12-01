@@ -182,9 +182,9 @@ def assembled(records, mapped, order=None, true_surface=False):
             "pairs": {f"{i}/{j}": row for (i, j), row in rows.items()}}
 
 
-def main(directory):
+def main(directory, modes=("stock", "A", "AB")):
     results = {}
-    for mode in ("stock", "A", "AB"):
+    for mode in modes:
         records, mapped = load(directory / f"{mode}-mapper.log")
         built = assembled(records, mapped)
         recomputed = assembled(records, mapped, 2)
@@ -195,7 +195,7 @@ def main(directory):
         np.testing.assert_allclose(mapped["constant"], [1, -2, 3], rtol=0, atol=2e-5)
         entry = {"measured": mapped, "captured_operators": built, "independent_order_2": recomputed,
                  "refined_same_cells": refined}
-        if mode == "AB":
+        if mode in ("AB", "AB2"):
             entry["independent_curved_domain"] = assembled(records, mapped, 12, True)
             entry["curved_domain_convergence"] = assembled(records, mapped, 8, True)["node_744"]
         results[mode] = entry
@@ -208,4 +208,6 @@ def main(directory):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("directory", type=Path)
-    main(parser.parse_args().directory)
+    parser.add_argument("--modes", nargs="+", default=("stock", "A", "AB"))
+    args = parser.parse_args()
+    main(args.directory, args.modes)

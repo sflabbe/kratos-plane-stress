@@ -1,0 +1,54 @@
+$ python3 -m unittest -v test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad test_dynamic_search.TestDynamicSearch.test_dynamic_search_quad test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri
+test_double_curvature_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad) ... ok
+test_dynamic_search_quad (test_dynamic_search.TestDynamicSearch.test_dynamic_search_quad) ... ok
+test_mortar_mapping_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad) ... ok
+test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri) ... FAIL
+
+======================================================================
+FAIL: test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_mortar_mapper.py", line 167, in test_mortar_mapping_quad_tri
+    self._mapper_tests(input_filename, 4, 3, False, False, False, False, True, False)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_mortar_mapper.py", line 111, in _mapper_tests
+    check.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable DISPLACEMENT, results:
+Node 744 45.82407!=45.82069; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT, results:
+Node 744 40.02159!=40.01985; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.113s
+
+FAILED (failures=1)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Exit status: 1

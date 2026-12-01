@@ -1,0 +1,312 @@
+$ python3 /home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py -v
+test_line_exact_integration_1 (__main__.TestExactIntegration.test_line_exact_integration_1) ... ok
+test_line_exact_integration_2 (__main__.TestExactIntegration.test_line_exact_integration_2) ... ok
+test_line_exact_integration_3 (__main__.TestExactIntegration.test_line_exact_integration_3) ... ok
+test_mixed_surface_overlap (__main__.TestExactIntegration.test_mixed_surface_overlap) ... ok
+test_nearly_parallel_surface_overlap (__main__.TestExactIntegration.test_nearly_parallel_surface_overlap) ... FAIL
+test_projected_quadrilateral_membership (__main__.TestExactIntegration.test_projected_quadrilateral_membership) ... ok
+test_quadrilateral_exact_integration_1 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1) ... ok
+test_quadrilateral_exact_integration_1_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1_delaunator) ... ok
+test_quadrilateral_exact_integration_2 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2) ... ok
+test_quadrilateral_exact_integration_2_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2_delaunator) ... ok
+test_shifted_quadrilateral_cyclic_quadrature (__main__.TestExactIntegration.test_shifted_quadrilateral_cyclic_quadrature) ... FAIL
+test_shifted_quadrilateral_overlap (__main__.TestExactIntegration.test_shifted_quadrilateral_overlap) ... FAIL
+test_thin_surface_overlap (__main__.TestExactIntegration.test_thin_surface_overlap) ... 
+  test_thin_surface_overlap (__main__.TestExactIntegration.test_thin_surface_overlap) (offset=10000.0) ... FAIL
+test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) ... 
+  test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=1.0, scale=1.0, offset=0.0) ... FAIL
+  test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=1.0, scale=1.0, offset=10000.0) ... FAIL
+  test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=4.0, scale=1.0, offset=0.0) ... FAIL
+  test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=4.0, scale=1.0, offset=10000.0) ... FAIL
+test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) ... 
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=0) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=1) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=2) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=3) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=1, master_shift=2) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=0) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=1) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=2) ... FAIL
+  test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=3, master_shift=1) ... FAIL
+test_triangle_corner_overlap (__main__.TestExactIntegration.test_triangle_corner_overlap) ... FAIL
+test_triangle_edge_overlap (__main__.TestExactIntegration.test_triangle_edge_overlap) ... FAIL
+test_triangle_exact_integration_1 (__main__.TestExactIntegration.test_triangle_exact_integration_1) ... ok
+test_triangle_exact_integration_1_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_1_delanautor) ... ok
+test_triangle_exact_integration_2 (__main__.TestExactIntegration.test_triangle_exact_integration_2) ... ok
+test_triangle_exact_integration_2_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_2_delanautor) ... ok
+test_triangle_exact_integration_3 (__main__.TestExactIntegration.test_triangle_exact_integration_3) ... ok
+test_triangle_exact_integration_3_delaunator (__main__.TestExactIntegration.test_triangle_exact_integration_3_delaunator) ... ok
+test_zero_area_surface_intersections (__main__.TestExactIntegration.test_zero_area_surface_intersections) ... ok
+
+======================================================================
+FAIL: test_nearly_parallel_surface_overlap (__main__.TestExactIntegration.test_nearly_parallel_surface_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 545, in test_nearly_parallel_surface_overlap
+    self._assert_surface_overlap(slave, master, (0.75-slope/8)*scale**2, 2e-14*scale**2)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 7.499999998835849e-07 != 7.499999999417923e-07 within 2e-20 delta (5.820746886060508e-17 difference)
+
+======================================================================
+FAIL: test_shifted_quadrilateral_cyclic_quadrature (__main__.TestExactIntegration.test_shifted_quadrilateral_cyclic_quadrature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 489, in test_shifted_quadrilateral_cyclic_quadrature
+    self._assert_surface_overlap(slave, master, 98.5)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [16.416666666666664, 16.416666666666664, 16.416666666666664, 16.416666666666664, 16.416666666666664, 16.416666666666664, nan, nan, nan]
+
+======================================================================
+FAIL: test_shifted_quadrilateral_overlap (__main__.TestExactIntegration.test_shifted_quadrilateral_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 484, in test_shifted_quadrilateral_overlap
+    self._assert_surface_overlap(slave, master, 98.5)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [0.0, 0.0, 0.0, 5.3055555555555625, 5.3055555555555625, 5.3055555555555625, 0.0, 0.0, 0.0, 16.416666666666668, 16.416666666666668, 16.416666666666668]
+
+======================================================================
+FAIL: test_thin_surface_overlap (__main__.TestExactIntegration.test_thin_surface_overlap) (offset=10000.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 536, in test_thin_surface_overlap
+    self._assert_surface_overlap(slave, master, area, tolerance, offset=offset)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 459, in _assert_surface_overlap
+    self.assertEqual(intersects, area > 0.0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True
+
+======================================================================
+FAIL: test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=1.0, scale=1.0, offset=0.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 506, in test_translated_and_scaled_quadrilateral_overlap
+    self._assert_surface_overlap(slave, master, area, tolerance, factor, offset)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [0.0, 0.0, 0.0, 5.3055555555555625, 5.3055555555555625, 5.3055555555555625, 0.0, 0.0, 0.0, 16.416666666666668, 16.416666666666668, 16.416666666666668]
+
+======================================================================
+FAIL: test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=1.0, scale=1.0, offset=10000.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 506, in test_translated_and_scaled_quadrilateral_overlap
+    self._assert_surface_overlap(slave, master, area, tolerance, factor, offset)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 98.50828729282516 != 98.50000000000364 within 1.7921308881341252e-10 delta (0.008287292821520964 difference)
+
+======================================================================
+FAIL: test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=4.0, scale=1.0, offset=0.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 506, in test_translated_and_scaled_quadrilateral_overlap
+    self._assert_surface_overlap(slave, master, area, tolerance, factor, offset)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [0.0, 0.0, 0.0, 5.3055555555555625, 5.3055555555555625, 5.3055555555555625, 0.0, 0.0, 0.0, 16.416666666666668, 16.416666666666668, 16.416666666666668]
+
+======================================================================
+FAIL: test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) (factor=4.0, scale=1.0, offset=10000.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 506, in test_translated_and_scaled_quadrilateral_overlap
+    self._assert_surface_overlap(slave, master, area, tolerance, factor, offset)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 98.50828729282516 != 98.50000000000364 within 1.7921308881341252e-10 delta (0.008287292821520964 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 98.50828729282516 != 98.5 within 1e-08 delta (0.008287292825158943 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [16.41666666666727, 16.41666666666727, 16.41666666666727, 0.0013812154702547963, 0.0013812154702547963, 0.0013812154702547963, 16.41666666666727, 16.41666666666727, 16.41666666666727, 0.0, 0.0, 0.0]
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [16.41666666666727, 16.41666666666727, 16.41666666666727, 0.0013812154702547963, 0.0013812154702547963, 0.0013812154702547963, 16.41804788213753, 16.41804788213753, 16.41804788213753, 0.0, 0.0, 0.0]
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=0, master_shift=3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 98.50828729282516 != 98.5 within 1e-08 delta (0.008287292825158943 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=1, master_shift=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 459, in _assert_surface_overlap
+    self.assertEqual(intersects, area > 0.0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False != True
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 49.250000000001805 != 98.5 within 1e-08 delta (49.249999999998195 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 49.250000000001805 != 98.5 within 1e-08 delta (49.249999999998195 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=2, master_shift=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 49.250000000001805 != 98.5 within 1e-08 delta (49.249999999998195 difference)
+
+======================================================================
+FAIL: test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) (slave_shift=3, master_shift=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 514, in test_translated_quadrilateral_cyclic_overlap
+    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 98.5, offset=1e4)
+                                 ^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 468, in _assert_surface_overlap
+    self.assertAlmostEqual(cell_area, area, delta=tolerance)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 49.250000000001805 != 98.5 within 1e-08 delta (49.249999999998195 difference)
+
+======================================================================
+FAIL: test_triangle_corner_overlap (__main__.TestExactIntegration.test_triangle_corner_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 473, in test_triangle_corner_overlap
+    self._assert_surface_overlap(((12.5, 0), (2.5, 10), (12.5, 10)),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 ((0, 0), (10, 0), (10, 10)), 14.0625)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+
+======================================================================
+FAIL: test_triangle_edge_overlap (__main__.TestExactIntegration.test_triangle_edge_overlap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 478, in test_triangle_edge_overlap
+    self._assert_surface_overlap(((15, 0), (5, 10), (15, 10)),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 ((0, 0), (10, 10), (0, 10)), 6.25)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py", line 467, in _assert_surface_overlap
+    self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [1.041666666666666, 1.041666666666666, 1.041666666666666, 0.0, 0.0, 0.0]
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.022s
+
+FAILED (failures=19)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+Deregistering KratosMultiphysics
+Exit status: 1

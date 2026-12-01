@@ -39,11 +39,20 @@ failure reproduced in the raw segmentation of the staged faces.
 [Native measurements](native_baseline_findings.md#staged-shell-contact) ·
 [Independent native segmentation measurements](mortar_segmentation_findings.md)
 
+## C1.1 — Corrected Core and upstream element migration
+
+Keep the C1 table above as the historical stock-Core baseline. C01a established the stock shared-node midsurface limitation in the examined penalty mortar conditions; it did not establish that all Kratos contact formulations lack shell-face support. See [stock findings](stock_shell_contact_findings.md).
+
+G01b/c A+B corrected the raw partial-overlap geometry without changing the original deck: pair areas 31.25, 6.25, 6.25 and 6.25 mm², total 50 mm² and final force 10 N. All five original examples pass on the corrected pinned Core. The fully prescribed case retains the known NaN displacement norm; it is not evidence of nonlinear free-DOF convergence. See [G01b](mortar_segmentation_fix_findings.md) and [G01c](mortar_segmentation_review_findings.md). G01d is pending; preserve A+B as a fallback and repeat the existing tests on the selected Core. Do not normalize bad quadrature or modify the contact law to compensate for Core defects.
+
+After modern-shell constitutive coupling is qualified in P4.0 of [the technical annex](VERIFICATION_PLAN.md), add minimal contact variants on `CSDSG3ThickShellLinearElement3D3N` and `MITCThickShellElement3D4N`, keeping the old decks untouched. Inspect node/DOF ordering, normals, physical-face offsets, parent thickness ownership, reaction moments and any director convention rather than assuming equivalent behavior from registration. Retain independent prescribed pressure/gap/force/moment references, include mixed/nonmatching meshes, and repeat the free-DOF equilibrium and local fixed-history FD checks. Compare stock and candidate separately; use the selected Core explicitly and record its SHA. No finite-rotation contact is qualified by this exercise.
+
 ## C2 — Qualification before any upstream proposal
 
 - Reproduce the pinned segmentation geometry independently for 100/75/50/25/0 percent overlap, including rotated in-plane meshes and mixed TRI3/QUAD4 pairs. Assert area and constant-pressure resultants; preserve raw quadrature evidence. Any discrepancy belongs in a standalone stock reproduction, not a corrective weight hack.
 - Native local system finite-difference test over all translation and rotation columns with fixed committed history; test rotations and offsets explicitly. Verify residual sign, nonsymmetric slip tangent, trial/commit behavior, and equilibrium/reaction moments. Require native global Newton convergence with free DOFs, not only prescribed patches.
 - Validate that a common small rigid motion of initially coincident physical faces produces no spurious relative motion. Quantify the small-motion approximation when gap and rotation are nonzero. Add a precise rotational scope or extend the formulation only if evidence requires it.
+- Corotational elements are a later kinematics gate, after P4.0 and fixed-pair qualification. Verify rigid-motion objectivity, finite-rotation directors, eccentric moment linearization, dynamic search, moving overlap and history transport before any large-motion/dynamic contact claim. V1 remains small-motion fixed-pair even if instantiated on a corotational element.
 - Decide whether to support contact restart and cloning; implement and qualify both before claiming production readiness. Study search, finite rotations, moving overlap and history transport separately, not as silent extensions to V1.
 - Keep names, interfaces and data structures aligned with upstream. Replace the portable helper's staging style with the existing Kratos algebra and C++ test conventions where appropriate. Reuse an existing tangential penalty variable if semantically identical; confirm registration before changing. Prefer a small targeted `ContactStructuralMechanicsApplication` patch over a permanent new application.
 

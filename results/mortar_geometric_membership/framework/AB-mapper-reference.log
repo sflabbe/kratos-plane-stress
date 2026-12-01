@@ -1,0 +1,23 @@
+$ python3 -m unittest -v test_mortar_mapper
+test_less_basic_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle) ... ok
+test_less_basic_mortar_mapping_triangle_pure_implicit (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle_pure_implicit) ... ok
+test_mortar_mapping_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad) ... ok
+test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri) ... ok
+test_mortar_mapping_tri_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_tri_quad) ... ok
+test_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle) ... ok
+test_mortar_mapping_triangle_discontinous_interface (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle_discontinous_interface) ... ok
+test_simple_curvature_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_simple_curvature_mortar_mapping_triangle) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.774s
+
+OK
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Exit status: 0
