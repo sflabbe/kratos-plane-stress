@@ -1,0 +1,58 @@
+{
+  "task": "G01d - direct geometric membership (B2) qualification for projected mortar quadrilaterals",
+  "date": "2026-12-01",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550 (v10.4.3 Release)",
+  "upstream_master_checked": "b4e99e6f17599fe48ce0da10ae29be21477cab11 (git apply --check only; not built or numerically tested)",
+  "build": {
+    "os": "Debian GNU/Linux 13 (trixie), WSL2 kernel 6.6.87.2-microsoft-standard-WSL2",
+    "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+    "cmake": "3.31.6", "ninja": "1.12.1", "python": "3.13.5",
+    "build_type": "Release", "kratos_build_testing": "OFF",
+    "probe_flags": "-std=c++20 -O3 -DNDEBUG -fopenmp -DBOOST_UBLAS_MOVE_SEMANTICS -DKRATOS_SMP_OPENMP"
+  },
+  "implementations": {
+    "stock": "pinned stock libraries ($root/g01b/stock)",
+    "A": "stock + G01c commit A interposed (g01c/A.so)",
+    "B2": "stock + B2-only patch interposed (g01d/B2.so)",
+    "AB": "installed G01c A+B libraries",
+    "AB2": "A + B2 interposed (g01d/AB2.so)"
+  },
+  "sweeps": {
+    "archived": {"configurations": 408, "rows_per_implementation": 2448, "ab2_failed_configurations": 0, "stock_failed_configurations": 206},
+    "extended": {"configurations": 748, "rows_per_implementation": 4488, "ab2_failed_configurations": 0, "stock_failed_configurations": 333},
+    "rotation_translation": {"configurations": 102, "rows_per_implementation": 612, "ab2_failed_rows": 0, "stock_failed_rows": [90, 6, 108]}
+  },
+  "framework_ab2": {
+    "core_exact_integration_tests": "24/24 OK (incl. new test_projected_quadrilateral_membership)",
+    "native_mortar_tests": "56/56 exit 0 (incl. 49 derivative tests)",
+    "contact_nightly": "85/85 OK",
+    "contact_validation_grouped": "207 run; 5 failures + 2 errors, identical to documented stock baseline",
+    "mapper_tests_with_proposed_reference": "8/8 OK",
+    "native_constitutive_tests": "9/9 OK (framework/AB2-canonical.json)",
+    "canonical_shell_contact_examples": "5/5 OK; normal_partial_overlap pairs 31.25/6.25/6.25/6.25 mm2, total 50 mm2, contact force 10 N",
+    "staging_modes": "stock mode exit 1 (4 unexpected successes), patched mode exit 0"
+  },
+  "captured_quad_pair_1520_565": {
+    "stock_area_mm2": 1.9661930199193489,
+    "A_only_area_mm2": 0.0,
+    "B2_only_area_mm2": 1.9661930199193489,
+    "AB_area_mm2": 1.966193019919339,
+    "AB2_area_mm2": 1.9661930199193391,
+    "b2_inverse_calls_for_membership": 0
+  },
+  "mapper_node_744_qualified_reference": {
+    "DISPLACEMENT_X": 45.8240702894335,
+    "DISPLACEMENT_Y": 40.0215856216279,
+    "ab2_measured": [45.82407028943353, 40.02158562162791],
+    "status": "unchanged by B2 relative to A+B"
+  },
+  "authorship": "No authorized git identity configured in the pinned Kratos repository; patches prepared without commits. Repository owner handles final commit authorship.",
+  "files": {
+    "patches": "patches/0001-exact-mortar-geometric-membership.patch (combined A+B2 + regression test), patches/0002-mapper-reference-node-744.diff, patches/diagnostic-B2-only-membership.patch, patches/diagnostic-A-only-clipping.patch, patches/master-applicability.log",
+    "geometry": "geometric_comparison.csv, geometric_summary.json, rotation_translation_comparison.csv, rotation_translation_summary.json",
+    "framework": "framework/ (per-mode logs + process_status.csv)",
+    "membership": "{stock,B2,AB,AB2}-focused-membership.log, stock-focused-membership-isolated.log, quad-inverse-reproducer.log",
+    "performance": "performance.md, {stock,B2,AB,AB2}-benchmark.log, benchmark-rep{1,2,3}/",
+    "docs": "reproduction.md, proposed_pr.md, draft-quad4-geometry-issue.md, build-environment.txt, mapper-qualification.log"
+  }
+}

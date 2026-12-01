@@ -1,0 +1,192 @@
+diff --git a/kratos/utilities/exact_mortar_segmentation_utility.cpp b/kratos/utilities/exact_mortar_segmentation_utility.cpp
+index e9994e59..158f96e9 100644
+--- a/kratos/utilities/exact_mortar_segmentation_utility.cpp
++++ b/kratos/utilities/exact_mortar_segmentation_utility.cpp
+@@ -268,6 +268,11 @@ bool ExactMortarIntegrationUtility<3, 4, false>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(slave_geometry).Winding == 0 ||
++        ClassifyProjectedQuad(master_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -350,6 +355,10 @@ bool ExactMortarIntegrationUtility<3, 3, false, 4>::GetExactIntegration(
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(master_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -452,6 +461,10 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(slave_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+@@ -749,6 +762,11 @@ bool ExactMortarIntegrationUtility<3, 4, true>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(slave_geometry).Winding == 0 ||
++        ClassifyProjectedQuad(master_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -831,6 +849,10 @@ bool ExactMortarIntegrationUtility<3, 3, true, 4>::GetExactIntegration(
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(master_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -933,6 +955,10 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    if (ClassifyProjectedQuad(slave_geometry).Winding == 0) {
++        rConditionsPointsSlave.clear();
++        return false;
++    }
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+diff --git a/kratos/utilities/exact_mortar_segmentation_utility.h b/kratos/utilities/exact_mortar_segmentation_utility.h
+index 874d8581..318c1e0a 100644
+--- a/kratos/utilities/exact_mortar_segmentation_utility.h
++++ b/kratos/utilities/exact_mortar_segmentation_utility.h
+@@ -628,6 +628,100 @@ protected:
+         }
+     }
+ 
++    double RoundoffTolerance() const
++    {
++        // Eight epsilons provide a roundoff allowance for the projection, rotation,
++        // edge subtraction and intersection arithmetic. The factor scales this allowance.
++        return 8.0 * mZeroToleranceFactor * ZeroTolerance;
++    }
++
++    static bool IsZeroDeterminant(
++        const double Determinant,
++        const double Ux, const double Uy,
++        const double Vx, const double Vy,
++        const double Tolerance)
++    {
++        return std::abs(Determinant) <= Tolerance * std::hypot(Ux, Uy) * std::hypot(Vx, Vy);
++    }
++
++    static int ProjectedOrientation(
++        const Point& rStart, const Point& rEnd, const Point& rQuery,
++        const double Tolerance)
++    {
++        // Use the same origin when the edge is reversed. Only its sign changes.
++        const bool reversed = rEnd.X() < rStart.X() ||
++            (rEnd.X() == rStart.X() && rEnd.Y() < rStart.Y());
++        const Point& r_start = reversed ? rEnd : rStart;
++        const Point& r_end = reversed ? rStart : rEnd;
++        const double ux = r_end.X() - r_start.X();
++        const double uy = r_end.Y() - r_start.Y();
++        const double vx = rQuery.X() - r_start.X();
++        const double vy = rQuery.Y() - r_start.Y();
++        const double determinant = ux * vy - uy * vx;
++        // The 1-norm bounds the Euclidean norm from above. Only compute the
++        // Euclidean norms when the comparison could classify this as collinear.
++        if (Tolerance > 0.0 &&
++            std::abs(determinant) <= Tolerance * (std::abs(ux) + std::abs(uy)) * (std::abs(vx) + std::abs(vy)) &&
++            IsZeroDeterminant(determinant, ux, uy, vx, vy, Tolerance)) {
++            return 0;
++        }
++        const int orientation = (determinant > 0.0) - (determinant < 0.0);
++        return reversed ? -orientation : orientation;
++    }
++
++    struct ProjectedQuad {
++        int Winding = 0;
++        IndexType Diagonal = 0;
++        bool IsConvex = false;
++    };
++
++    static ProjectedQuad ClassifyProjectedQuad(const GeometryPointType& rGeometry)
++    {
++        // A simple quad has an interior diagonal forming two triangles of the
++        // same nonzero orientation. A strictly convex quad has two such diagonals.
++        // Use the signs of the represented turns here so that a small angle alone
++        // cannot make a quad degenerate. The query tolerance applies to its edges.
++        const int a = ProjectedOrientation(rGeometry[0], rGeometry[1], rGeometry[2], 0.0);
++        const int b = ProjectedOrientation(rGeometry[2], rGeometry[3], rGeometry[0], 0.0);
++        const int c = ProjectedOrientation(rGeometry[1], rGeometry[2], rGeometry[3], 0.0);
++        const int d = ProjectedOrientation(rGeometry[3], rGeometry[0], rGeometry[1], 0.0);
++        const bool diagonal_02 = a != 0 && a == b;
++        const bool diagonal_13 = c != 0 && c == d;
++        if (diagonal_02) {
++            return {a, 0, diagonal_13};
++        }
++        if (diagonal_13) {
++            return {c, 1, false};
++        }
++        return {};
++    }
++
++    static bool IsInsideProjectedQuad(
++        const GeometryPointType& rGeometry, const Point& rQuery,
++        const ProjectedQuad& rQuad, const double Tolerance)
++    {
++        if (rQuad.Winding == 0) {
++            return false;
++        }
++        const auto is_exterior = [&](const IndexType Start, const IndexType End) {
++            return ProjectedOrientation(rGeometry[Start], rGeometry[End], rQuery, Tolerance) == -rQuad.Winding;
++        };
++        if (rQuad.IsConvex) {
++            return !is_exterior(0, 1) && !is_exterior(1, 2) &&
++                   !is_exterior(2, 3) && !is_exterior(3, 0);
++        }
++
++        // The interior diagonal divides a simple concave quad into two triangles.
++        // This classifies a point only; the mortar fan still assumes convex overlap.
++        const IndexType i = rQuad.Diagonal;
++        const IndexType j = i + 1;
++        const IndexType k = i + 2;
++        const IndexType l = (i + 3) % 4;
++        const int side = ProjectedOrientation(rGeometry[i], rGeometry[k], rQuery, Tolerance);
++        return (side != rQuad.Winding && !is_exterior(i, j) && !is_exterior(j, k)) ||
++               (side != -rQuad.Winding && !is_exterior(k, l) && !is_exterior(l, i));
++    }
++
+     /**
+      * @brief This function checks if the points of Geometry2 are inside Geometry1
+      * @param rAllInside The nodes that are inside or not the geometry
+@@ -642,6 +736,14 @@ protected:
+         const double Tolerance
+         )
+     {
++        if (rGeometry1.PointsNumber() == 4) {
++            const auto quad = ClassifyProjectedQuad(rGeometry1);
++            for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
++                rAllInside[i_node] = IsInsideProjectedQuad(rGeometry1, rGeometry2[i_node], quad, RoundoffTolerance());
++            }
++            return;
++        }
++
+         for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
+             GeometryType::CoordinatesArrayType projected_gp_local;
+             rAllInside[i_node] = rGeometry1.IsInside( rGeometry2[i_node].Coordinates( ), projected_gp_local, Tolerance) ;

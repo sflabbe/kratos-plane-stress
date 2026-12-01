@@ -3,6 +3,7 @@
 #include <iomanip>
 #include <iostream>
 #include <limits>
+#include <string>
 #include <string_view>
 
 #include "projected_quad_fixture.h"
@@ -62,10 +63,17 @@ bool Check(std::string_view Name, const std::array<Vec, 4>& rPolygon,
                 vertices[i] = rPolygon[(shift + (reverse ? 4-i : i)) % 4];
             }
             CountingQuad polygon(Points(vertices));
-            const auto mask = utility.Classify(polygon, query);
+            unsigned mask = 0;
+            bool threw = false;
+            try {
+                mask = utility.Classify(polygon, query);
+            } catch (const std::exception&) {
+                threw = true;
+            }
             std::cout << Name << ',' << reverse << ',' << shift << ',' << Factor << ','
-                      << Expected << ',' << mask << ',' << polygon.Calls << '\n';
-            passed &= mask == (Expected ? 15u : 0u) && polygon.Calls == 0;
+                      << Expected << ',' << (threw ? "exception" : std::to_string(mask))
+                      << ',' << polygon.Calls << '\n';
+            passed &= !threw && mask == (Expected ? 15u : 0u) && polygon.Calls == 0;
         }
     }
     return passed;
@@ -95,7 +103,7 @@ bool ObserveSegmentation(std::string_view Name, const std::array<Vec, 4>& rPolyg
         const auto& slave = swap ? *other : *face;
         const auto& master = swap ? *face : *other;
         typename Segmentation::ConditionArrayListType cells;
-        const bool overlap = utility.GetExactIntegration(slave, normal, master, normal, cells);
+        const bool overlap = utility.GetExactIntegration(slave, normalVec, master, normalVec, cells);
         double area = 0.0;
         for (const auto& r_cell : cells) {
             Vec a, b, c, cross;
@@ -126,21 +134,21 @@ int Focused(bool RequireDirect)
 
     const std::array<Vec, 4> diamond{{Vec{0,0,0}, Vec{1,1,0}, Vec{0,2,0}, Vec{-1,1,0}}};
     const Vec one_ulp_outsideVec{0.5, std::nextafter(0.5, 0.0), 0.0};
-    passed &= Check("near-edge-factor-one", diamond, one_ulp_outside, true);
-    passed &= Check("near-edge-factor-zero", diamond, one_ulp_outside, false, 0.0);
+    passed &= Check("near-edge-factor-one", diamond, one_ulp_outsideVec, true);
+    passed &= Check("near-edge-factor-zero", diamond, one_ulp_outsideVec, false, 0.0);
     passed &= Check("edge-factor-zero", diamond, Vec{0.5,0.5,0}, true, 0.0);
 
     for (const double scale : Vec{0x1p-10, 0x1p10}) {
         const Vec offsetVec{0x1p20, -0x1p20, 0.0};
         auto polygon = square;
         for (auto& r_vertex : polygon) {
-            r_vertex = r_vertex * scale + offset;
+            r_vertex = r_vertex * scale + offsetVec;
         }
         const bool small = scale < 1;
         passed &= Check(small ? "scaled-down-offset-edge" : "scaled-up-offset-edge",
-                        polygon, Vec{0,1,0}*scale + offset, true);
+                        polygon, Vec{0,1,0}*scale + offsetVec, true);
         passed &= Check(small ? "scaled-down-offset-outside" : "scaled-up-offset-outside",
-                        polygon, Vec{3,1,0}*scale + offset, false);
+                        polygon, Vec{3,1,0}*scale + offsetVec, false);
     }
     const std::array<Vec, 4> nearly_collinear{{Vec{0,0,0}, Vec{1,-0x1p-50,0}, Vec{2,0,0}, Vec{0,2,0}}};
     passed &= Check("nearly-collinear-inside", nearly_collinear, Vec{0.25,0.25,0}, true);
@@ -247,9 +255,9 @@ void Benchmark()
         });
     };
     const Vec normalVec{0, 0, 1};
-    segmentation_case("segmentation-contained", 40000, square, inside, normal, normal);
-    segmentation_case("segmentation-clipped", 40000, square, clipped, normal, normal);
-    segmentation_case("segmentation-curved", 20000, Slave, Master, SlaveNormal, MasterNormal);
+    segmentation_case("segmentation-contained", 40000, square, inside, normalVec, normalVec);
+    segmentation_case("segmentation-clipped", 40000, square, clipped, normalVec, normalVec);
+    segmentation_case("segmentation-curved", 20000, Slave, Master, SlaveNormalVec, MasterNormalVec);
 }
 }
 

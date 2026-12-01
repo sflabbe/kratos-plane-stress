@@ -1,0 +1,6 @@
+upstream master revision: b4e99e6f17599fe48ce0da10ae29be21477cab11
+b4e99e6f17599fe48ce0da10ae29be21477cab11
+combined A+B2 patch: applies cleanly (apply --check OK)
+diagnostic B2-only patch: applies cleanly (apply --check OK)
+mapper reference diff: applies cleanly (apply --check OK)
+diff --check: clean

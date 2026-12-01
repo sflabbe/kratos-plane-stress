@@ -49,11 +49,11 @@ inline std::pair<Quad, Point> CapturedProjection()
     Vec xi = relative[2] - relative[0];
     xi /= norm_2(xi);
     Vec eta;
-    MathUtils<double>::CrossProduct(eta, SlaveNormal, xi);
+    MathUtils<double>::CrossProduct(eta, SlaveNormalVec, xi);
     const auto project = [&](const Vec& rPoint) {
         double distance;
         auto point = GeometricalProjectionUtilities::FastProject(
-            center, Point(rPoint), SlaveNormal, distance);
+            center, Point(rPoint), SlaveNormalVec, distance);
         MortarUtilities::RotatePoint(point, center, xi, eta, false);
         return point;
     };

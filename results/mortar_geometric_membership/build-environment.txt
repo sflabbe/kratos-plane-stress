@@ -1,0 +1,13 @@
+os: Debian GNU/Linux 13 (trixie)
+kernel: 6.6.87.2-microsoft-standard-WSL2
+gcc: g++-13 (Debian 13.3.0-16) 13.3.0
+cmake: cmake version 3.31.6
+ninja: 1.12.1
+python: Python 3.13.5
+kratos pin: 96bad120e292818e24589cb5edc5a1237c89c550
+kratos branch at pin: bugfix/exact-mortar-segmentation
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/g++-13
+//KRATOS_BUILD_TESTING defines if the C++ tests are compiled. These
+KRATOS_BUILD_TESTING:BOOL=OFF
+upstream master checked: b4e99e6f17599fe48ce0da10ae29be21477cab11
