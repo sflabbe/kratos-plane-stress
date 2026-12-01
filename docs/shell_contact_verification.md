@@ -22,15 +22,22 @@ Terminology: pointwise penalty traction integrated over segment-to-segment morta
 
 | Case | Elements | Reference | Status |
 |---|---|---|---|
-| normal_full_overlap | 2 MITC4 | 100 mm²; initial gap 0.05 mm; 10 N per plate at t=1 | input check only |
-| normal_partial_overlap | 4 TRI3, differing diagonals | 50 mm²; 10 N per plate | input check only |
-| normal_no_overlap | 4 TRI3 | zero area and reactions | input check only |
-| friction_cycle | 2 MITC4 | 20 N compression; 1 N stick, 6 N slip; eccentric moments using 1 mm and 2 mm lever arms; opening and recontact | input check only |
-| normal_free_dofs | 2 MITC4, 4 stock point loads | 4 free vertical DOFs; u_z=0.05-0.1*t mm; master reaction 20*t N | input check only |
+| normal_full_overlap | 2 MITC4 | 100 mm²; initial gap 0.05 mm; 10 N per plate at t=1 | PASS. Measured 100 mm² and signed master/slave reaction +10/−10 N. |
+| normal_partial_overlap | 4 TRI3, differing diagonals | 50 mm²; 10 N per plate | FAIL at initialization. Raw area 46.875 mm², including a half-area pair with six zero weights. |
+| normal_no_overlap | 4 TRI3 | zero area and reactions | PASS. Measured zero area and contact force, with reactions at roundoff. |
+| friction_cycle | 2 MITC4 | 20 N compression; 1 N stick, 6 N slip; eccentric moments using 1 mm and 2 mm lever arms; opening and recontact | PASS. Signed Y moments −1/−2 N mm in stick and −6/−12 N mm in slip on master/slave. |
+| normal_free_dofs | 2 MITC4, 4 stock point loads | 4 free vertical DOFs; u_z=0.05-0.1*t mm; master reaction 20*t N | PASS. One Newton iteration at each of four steps, final free displacements −0.05 mm. |
 
 For friction-cycle moments the master lever arm is 1 mm and slave lever arm is 2 mm. The independent targets are prescribed geometry and closed-form uniform pressure, not the output of the tested integrator. Patch tolerances: area 1e-8 mm², force/moment 1e-5 N or N mm, free displacement 1e-8 mm. These are proposed regression thresholds, not measured error estimates. Run all native examples; do not weaken thresholds to hide segmentation discrepancies. If numerical roundoff or actual shell stiffness justifies a tolerance change, report and document it separately.
 
-Observed in the packaging environment: standalone C++17 kernel test compiled with GCC 14.2.0, CTest 1/1 PASS; contact gallery static test PASS; original reference/gallery static tests PASS (4/4). Native application, actual segmentation, registration, Python factory, and shell equilibrium were not compiled or executed here. The runtime has no Kratos installation. The existing portable kernel covers OPEN/STICK/SLIP, reversal, recontact, consistent tangent by finite differences, nodal force/moment assembly, coordinate covariance, area scaling and no commit on trial. No native performance claims.
+Task 03a ran the five original launchers in the shared pinned Release
+installation. Each completed step in the four passing cases converged in
+one Newton iteration. The independent C++17 kernel passed 1/1 with GCC
+13.3.0 and covers open, stick, slip, reversal, recontact, a finite-difference
+tangent check, and local force and moment assembly. The partial-overlap
+failure reproduced in the raw segmentation of the staged faces.
+[Native measurements](native_baseline_findings.md#staged-shell-contact) ·
+[Independent native segmentation measurements](mortar_segmentation_findings.md)
 
 ## C2 — Qualification before any upstream proposal
 

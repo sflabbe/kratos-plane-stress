@@ -1,0 +1,5532 @@
+{
+  "task": "03a",
+  "date": "2026-12-01",
+  "initial_staging_commit": "da06435c9fcc49901617965b8107fdb9e8eec244",
+  "initial_staging_worktree": "clean, main...origin/main",
+  "kratos_release": "v10.4.3",
+  "kratos_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_source": "fresh detached source checkout on the Debian WSL2 filesystem",
+  "build": {
+    "os": "Debian WSL2 x86_64, Linux 6.6.87.2-microsoft-standard-WSL2",
+    "build_type": "Release",
+    "compiler_cc": "/usr/bin/gcc-13, Debian 13.3.0-16",
+    "compiler_cxx": "/usr/bin/g++-13, Debian 13.3.0-16",
+    "cxx_standard": 20,
+    "release_optimization": "-O3 -DNDEBUG",
+    "cmake": "3.31.6",
+    "generator": "Ninja 1.12.1",
+    "boost": "1.83.0",
+    "python": "/usr/bin/python3, CPython 3.13.5",
+    "shared_memory": "OpenMP 4.5",
+    "mpi": false,
+    "eigen_mkl": false,
+    "build_testing": false,
+    "build_jobs": 12,
+    "omp_num_threads_during_measurement": 1
+  },
+  "environment_inspection": {
+    "windows": {
+      "cmake": "3.29.2",
+      "mingw_gcc": "13.2.0",
+      "msvc": "19.44 (Visual Studio Build Tools v143)",
+      "stock_python": "3.12.13",
+      "visible_memory_kib": 98162016,
+      "free_memory_kib_at_inspection": 65907048,
+      "free_c_bytes_at_inspection": 208634855424
+    },
+    "debian_wsl2": {
+      "memory_gib": 45,
+      "available_memory_gib_before_build": 44,
+      "swap_gib": 12,
+      "available_ext4_gib": 932,
+      "logical_processors": 32
+    },
+    "ubuntu_24_04_wsl2": {
+      "gcc": "13.3.0",
+      "python": "3.12.3",
+      "cmake": "absent",
+      "libboost-dev": "absent",
+      "ninja-build": "absent"
+    }
+  },
+  "attempts": [
+    {
+      "compiler": "GCC 14.2.0-19",
+      "result": "internal compiler error",
+      "error": "in add_to_same_comdat_group, at symtab.cc:492",
+      "last_completed_report": "27/635"
+    },
+    {
+      "compiler": "GCC 13.3.0-16",
+      "result": "installed and import-verified"
+    }
+  ],
+  "applications": [
+    "LinearSolversApplication",
+    "StructuralMechanicsApplication",
+    "ConstitutiveLawsApplication",
+    "ContactStructuralMechanicsApplication",
+    "ShellConstitutiveLawsApplication",
+    "ShellContactApplication"
+  ],
+  "install_library_sha256": {
+    ".build/install/libs/libKratosCore.so": "d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb",
+    ".build/install/libs/KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "64186b6fc0c994a1eabadf1cba758d062b6f1f069f2e3c10718b1697b1bd3641",
+    ".build/install/libs/KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so": "fcfd2a000da0334f2e586e7988a20a069d119ca471d89128564fdeb0c981bf7b",
+    ".build/install/libs/Kratos.cpython-313-x86_64-linux-gnu.so": "f1cbfb41933fb4873e1952da550d6bea4b9028edc067541a316b5f8340afffc8",
+    ".build/install/libs/KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so": "8e6d7b6748066c9e10b2626759a04d1c47eae69bd863a2537dbc5e8f5f23331e",
+    ".build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020",
+    ".build/install/libs/KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so": "b9ae1cb82474a2ad6757efcf5f3feac17bda07cd498bec5e55a00300b7dccc5f",
+    ".build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so": "a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746"
+  },
+  "stock_regressions": {
+    "tests": 22,
+    "passed": 18,
+    "existing_expected_failures": 4,
+    "exit_code": 0,
+    "python": "Windows CPython 3.12.13",
+    "distributions": {
+      "KratosMultiphysics": "10.4.3",
+      "KratosLinearSolversApplication": "10.4.3",
+      "KratosStructuralMechanicsApplication": "10.4.3",
+      "KratosConstitutiveLawsApplication": "10.4.3",
+      "KratosContactStructuralMechanicsApplication": "10.4.3"
+    }
+  },
+  "standalone_cpp_contact_kernel": {
+    "passed": 1,
+    "compiler": "Debian GCC 13.3.0",
+    "exit_code": 0
+  },
+  "native_regressions": {
+    "suites": {
+      "tests.test_native": {
+        "exit_code": -11
+      },
+      "tests.test_canonical_native": {
+        "exit_code": 0
+      },
+      "tests.test_contact_canonical_native": {
+        "exit_code": 1
+      }
+    },
+    "isolated_test_native": {
+      "test_elastic_j2": {
+        "exit_code": 0
+      },
+      "test_biaxial_yield_and_hardening": {
+        "exit_code": 0
+      },
+      "test_pure_shear": {
+        "exit_code": 0
+      },
+      "test_unload_and_trial_idempotence": {
+        "exit_code": 0
+      },
+      "test_projected_against_3d_return": {
+        "exit_code": 0
+      },
+      "test_nent": {
+        "exit_code": 0
+      },
+      "test_tangent_finite_difference": {
+        "exit_code": 0
+      },
+      "test_shell_patch": {
+        "exit_code": 0
+      },
+      "test_mitc4_shell_patch": {
+        "exit_code": -11
+      }
+    },
+    "cases": {
+      "j2_hardening_shell_patch": {
+        "exit_code": 0
+      },
+      "j2_projected_mitc4_patch": {
+        "exit_code": 0
+      },
+      "j2_projected_shell_patch": {
+        "exit_code": 0
+      },
+      "no_tension_shell_patch": {
+        "exit_code": 0
+      },
+      "friction_cycle": {
+        "exit_code": 0,
+        "contact_observer": {
+          "exit_code": 0,
+          "observations": [
+            {
+              "phase": "raw_pair",
+              "id": 1,
+              "slave_element": 2,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 48,
+              "intersects": true,
+              "reference_mm2": 100.0,
+              "cell_area_mm2": 100.0,
+              "weight_sum_mm2": 99.9999999999999,
+              "samples_xy_weight": [
+                [
+                  0.9157621350977113,
+                  1.8315242701954213,
+                  5.497587182766097
+                ],
+                [
+                  0.9157621350977112,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  8.168475729804587,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  4.459484909159651,
+                  8.918969818319301,
+                  11.169079483900545
+                ],
+                [
+                  4.459484909159652,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.081030181680701,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.8315242701954213,
+                  0.9157621350977113,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  8.168475729804587,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  0.9157621350977103,
+                  5.497587182766102
+                ],
+                [
+                  8.918969818319301,
+                  4.459484909159651,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  1.0810301816807004,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  4.459484909159652,
+                  11.169079483900555
+                ]
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 1,
+              "time": 0.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  4.999999999999995
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -4.999999999999996
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -5.499617184107019e-29,
+                  -8.981556458459801e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.025000000000000005,
+                    -0.025
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    4.999999999999996
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -4.999999999999995
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 2,
+              "time": 0.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  9.99999999999999
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -9.999999999999991
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -1.0999234368214037e-28,
+                  -1.7963112916919603e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.05000000000000001,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    9.999999999999991
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -9.99999999999999
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 3,
+              "time": 0.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  14.999999999999988
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -14.999999999999986
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  5.499617184107016e-29,
+                  8.981556458459799e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000001,
+                    -0.07500000000000001
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    14.999999999999986
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -14.999999999999988
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 4,
+              "time": 1.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 5,
+              "time": 1.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -0.24999999999999972,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.24999999999999972,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -0.24999999999999972,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -0.500000000003592,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -0.24999999999999972,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.24999999999999972,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 6,
+              "time": 1.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -0.49999999999999944,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.49999999999999944,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -0.49999999999999944,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -1.0000000000035916,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -0.49999999999999944,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.49999999999999944,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 7,
+              "time": 1.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -0.7499999999999991,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.7499999999999992,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -0.7499999999999991,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -1.5000000000035911,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -0.7499999999999992,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.7499999999999991,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 8,
+              "time": 2.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -0.9999999999999989,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.9999999999999989,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -0.9999999999999989,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -2.0000000000035905,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -0.9999999999999989,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.9999999999999989,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 9,
+              "time": 2.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -5.749999999999995,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  5.749999999999995,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -5.749999999999995,
+                  0.0
+                ],
+                "slave": [
+                  -2.199846873642807e-28,
+                  -11.500000000003581,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -5.749999999999995,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    5.749999999999995,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 10,
+              "time": 2.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -5.999999999999993,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  5.999999999999995,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -5.999999999999993,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -12.000000000003581,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -5.999999999999995,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    5.999999999999993,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 11,
+              "time": 2.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -5.999999999999993,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  5.999999999999994,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -5.999999999999993,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -12.000000000003581,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -5.999999999999994,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    5.999999999999993,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 12,
+              "time": 3.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -5.999999999999993,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  5.999999999999994,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -5.999999999999993,
+                  0.0
+                ],
+                "slave": [
+                  -2.199846873642807e-28,
+                  -12.00000000000358,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -5.999999999999994,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    5.999999999999993,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 13,
+              "time": 3.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  -2.9999999999999964,
+                  0.0,
+                  9.99999999999999
+                ],
+                "slave": [
+                  2.9999999999999973,
+                  0.0,
+                  -9.999999999999991
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  -2.9999999999999964,
+                  0.0
+                ],
+                "slave": [
+                  -1.0999234368214035e-28,
+                  -6.000000000001791,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.05000000000000001,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    -2.9999999999999973,
+                    0.0,
+                    9.999999999999991
+                  ],
+                  "master_contact_force_N": [
+                    2.9999999999999964,
+                    0.0,
+                    -9.99999999999999
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 14,
+              "time": 3.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.0,
+                    0.0
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 15,
+              "time": 3.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  3.1554436208840472e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  5.499617184107017e-29,
+                  8.981556458459801e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.05000000000000001,
+                    0.050000000000000024
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 16,
+              "time": 4.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.262177448353619e-29
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.199846873642807e-28,
+                  3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.1,
+                    0.10000000000000002
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 17,
+              "time": 4.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.262177448353619e-29
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.1998468736428074e-28,
+                  3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.1,
+                    0.10000000000000002
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 18,
+              "time": 4.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.262177448353619e-29
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.199846873642807e-28,
+                  3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.1,
+                    0.10000000000000002
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 19,
+              "time": 4.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.262177448353619e-29
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.199846873642807e-28,
+                  3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.1,
+                    0.10000000000000002
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 20,
+              "time": 5.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.262177448353619e-29
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.1998468736428074e-28,
+                  3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.1,
+                    0.10000000000000002
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 21,
+              "time": 5.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -6.310887241768095e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  1.0999234368214035e-28,
+                  1.7963112916919603e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.05,
+                    0.05000000000000001
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 22,
+              "time": 5.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.0,
+                    0.0
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 23,
+              "time": 5.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  9.999999999999991
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -9.999999999999993
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -5.499617184107016e-29,
+                  -8.981556458459801e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.050000000000000024,
+                    -0.05000000000000001
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    9.999999999999993
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -9.999999999999991
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 24,
+              "time": 6.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  19.99999999999998
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -19.999999999999982
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000002,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    19.999999999999982
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -19.99999999999998
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "normal_free_dofs": {
+        "exit_code": 0,
+        "contact_observer": {
+          "exit_code": 0,
+          "observations": [
+            {
+              "phase": "raw_pair",
+              "id": 100,
+              "slave_element": 2,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  0.0,
+                  0.0,
+                  0.9500000000000002
+                ],
+                [
+                  0.0,
+                  10.0,
+                  0.9500000000000002
+                ],
+                [
+                  10.0,
+                  10.0,
+                  0.9500000000000002
+                ],
+                [
+                  10.0,
+                  0.0,
+                  0.9500000000000002
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": -0.04999999999999982,
+              "condition_dof_count": 48,
+              "intersects": true,
+              "reference_mm2": 100.0,
+              "cell_area_mm2": 100.0,
+              "weight_sum_mm2": 99.9999999999999,
+              "samples_xy_weight": [
+                [
+                  0.9157621350977113,
+                  1.8315242701954213,
+                  5.497587182766097
+                ],
+                [
+                  0.9157621350977112,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  8.168475729804587,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  4.459484909159651,
+                  8.918969818319301,
+                  11.169079483900545
+                ],
+                [
+                  4.459484909159652,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.081030181680701,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.8315242701954213,
+                  0.9157621350977113,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  8.168475729804587,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  0.9157621350977103,
+                  5.497587182766102
+                ],
+                [
+                  8.918969818319301,
+                  4.459484909159651,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  1.0810301816807004,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  4.459484909159652,
+                  11.169079483900555
+                ]
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 1,
+              "time": 0.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 4,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  4.999999999998833
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  1.1666223542761145e-12
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -3.59262258338392e-12,
+                  5.3889338750758804e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {
+                "5": 0.025000000000005625,
+                "6": 0.02500000000000563,
+                "7": 0.02500000000000563,
+                "8": 0.025000000000005632
+              },
+              "pairs": [
+                {
+                  "id": 100,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.024999999999994197,
+                    -0.02499999999999419
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    4.999999999998833
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -4.999999999998833
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 2,
+              "time": 0.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 4,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  10.000000000001165
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.1652900866465643e-12
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  5.748196133414559e-12,
+                  -5.748196133414252e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {
+                "5": -6.054184931159057e-15,
+                "6": -6.05765437811101e-15,
+                "7": -6.061123825062964e-15,
+                "8": -6.05765437811101e-15
+              },
+              "pairs": [
+                {
+                  "id": 100,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.05000000000000588,
+                    -0.05000000000000588
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    10.000000000001165
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -10.000000000001165
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 3,
+              "time": 0.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 4,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  15.000000000001165
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.1661782650662644e-12
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  7.185245166767841e-12,
+                  4.4907782292299017e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {
+                "5": -0.025000000000006083,
+                "6": -0.025000000000006087,
+                "7": -0.025000000000006087,
+                "8": -0.02500000000000609
+              },
+              "pairs": [
+                {
+                  "id": 100,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000591,
+                    -0.07500000000000591
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    15.000000000001165
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -15.000000000001165
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 4,
+              "time": 1.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 4,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  20.000000000001165
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -1.1652900866465643e-12
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -5.499617184107019e-29,
+                  -8.981556458459803e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {
+                "5": -0.05000000000000611,
+                "6": -0.05000000000000611,
+                "7": -0.05000000000000611,
+                "8": -0.05000000000000611
+              },
+              "pairs": [
+                {
+                  "id": 100,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.10000000000000595,
+                    -0.10000000000000592
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    20.000000000001165
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -20.000000000001165
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "normal_full_overlap": {
+        "exit_code": 0,
+        "contact_observer": {
+          "exit_code": 0,
+          "observations": [
+            {
+              "phase": "raw_pair",
+              "id": 1,
+              "slave_element": 2,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0499999999999998
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0499999999999998
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0499999999999998
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0499999999999998
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.04999999999999982,
+              "condition_dof_count": 48,
+              "intersects": true,
+              "reference_mm2": 100.0,
+              "cell_area_mm2": 100.0,
+              "weight_sum_mm2": 99.9999999999999,
+              "samples_xy_weight": [
+                [
+                  0.9157621350977113,
+                  1.8315242701954213,
+                  5.497587182766097
+                ],
+                [
+                  0.9157621350977112,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  8.168475729804587,
+                  9.084237864902299,
+                  5.497587182766097
+                ],
+                [
+                  4.459484909159651,
+                  8.918969818319301,
+                  11.169079483900545
+                ],
+                [
+                  4.459484909159652,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.081030181680701,
+                  5.540515090840351,
+                  11.169079483900545
+                ],
+                [
+                  1.8315242701954213,
+                  0.9157621350977113,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  8.168475729804587,
+                  5.497587182766102
+                ],
+                [
+                  9.084237864902299,
+                  0.9157621350977103,
+                  5.497587182766102
+                ],
+                [
+                  8.918969818319301,
+                  4.459484909159651,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  1.0810301816807004,
+                  11.169079483900555
+                ],
+                [
+                  5.540515090840351,
+                  4.459484909159652,
+                  11.169079483900555
+                ]
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 1,
+              "time": 0.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  3.1554436208840472e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -5.499617184107019e-29,
+                  -8.981556458459801e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    0.024999999999999818,
+                    0.02499999999999982
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 2,
+              "time": 0.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  3.638983911215851e-14
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -3.6389839112158515e-14
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -1.0999234368214037e-28,
+                  -1.7963112916919603e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -1.8735013540549517e-16,
+                    -1.8041124150158794e-16
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    3.6389839112158515e-14
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -3.638983911215851e-14
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 3,
+              "time": 0.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  5.000000000000033
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -5.000000000000033
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  5.499617184107016e-29,
+                  8.981556458459799e-13,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.02500000000000019,
+                    -0.02500000000000019
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    5.000000000000033
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -5.000000000000033
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 4,
+              "time": 1.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  10.000000000000027
+                ],
+                "slave": [
+                  0.0,
+                  0.0,
+                  -10.000000000000027
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -2.1998468736428074e-28,
+                  -3.5926225833839206e-12,
+                  0.0
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 99.99999999999991,
+                  "physical_gap_range_mm": [
+                    -0.0500000000000002,
+                    -0.05000000000000018
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    10.000000000000027
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    -10.000000000000027
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "normal_no_overlap": {
+        "exit_code": 0,
+        "contact_observer": {
+          "exit_code": 0,
+          "observations": [
+            {
+              "phase": "raw_pair",
+              "id": 1,
+              "slave_element": 3,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  11.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  21.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": false,
+              "reference_mm2": 0.0,
+              "cell_area_mm2": 0.0,
+              "weight_sum_mm2": 0.0,
+              "samples_xy_weight": []
+            },
+            {
+              "phase": "raw_pair",
+              "id": 2,
+              "slave_element": 3,
+              "master_element": 2,
+              "slave_face": [
+                [
+                  11.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  21.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": false,
+              "reference_mm2": 0.0,
+              "cell_area_mm2": 0.0,
+              "weight_sum_mm2": 0.0,
+              "samples_xy_weight": []
+            },
+            {
+              "phase": "raw_pair",
+              "id": 3,
+              "slave_element": 4,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  21.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  21.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": false,
+              "reference_mm2": 0.0,
+              "cell_area_mm2": 0.0,
+              "weight_sum_mm2": 0.0,
+              "samples_xy_weight": []
+            },
+            {
+              "phase": "raw_pair",
+              "id": 4,
+              "slave_element": 4,
+              "master_element": 2,
+              "slave_face": [
+                [
+                  21.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  11.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  21.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": false,
+              "reference_mm2": 0.0,
+              "cell_area_mm2": 0.0,
+              "weight_sum_mm2": 0.0,
+              "samples_xy_weight": []
+            },
+            {
+              "phase": "step",
+              "step": 1,
+              "time": 0.25,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  2.627434620609032e-46,
+                  -8.758115402030107e-47,
+                  -2.3665827156630354e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  8.340016711426924e-15,
+                  2.585405180542356e-13,
+                  1.972152263052529e-29
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.025,
+                    -0.025
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 2,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.025,
+                    -0.025
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 3,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.025,
+                    -0.025
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 4,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.025,
+                    -0.025
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 2,
+              "time": 0.5,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  5.254869241218064e-46,
+                  -1.7516230804060213e-46,
+                  -4.733165431326071e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  1.6680033422853848e-14,
+                  5.170810361084712e-13,
+                  3.944304526105058e-29
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.05,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 2,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.05,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 3,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.05,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 4,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.05,
+                    -0.05
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 3,
+              "time": 0.75,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -1.9446922743316068e-62,
+                  3.8893845486632136e-62,
+                  1.5777218104420236e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  -1.1676023395997736e-13,
+                  1.1676023395997736e-13,
+                  1.336128624027469e-60
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000001,
+                    -0.07500000000000001
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 2,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000001,
+                    -0.07500000000000001
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 3,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000001,
+                    -0.07500000000000001
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 4,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.07500000000000001,
+                    -0.07500000000000001
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            },
+            {
+              "phase": "step",
+              "step": 4,
+              "time": 1.0,
+              "converged": true,
+              "iterations": 1,
+              "global_equation_count": 48,
+              "free_dof_count": 0,
+              "reaction_N": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  1.0509738482436128e-45,
+                  -3.503246160812043e-46,
+                  -9.466330862652142e-30
+                ]
+              },
+              "reaction_moment_Nmm": {
+                "master": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "slave": [
+                  3.3360066845707696e-14,
+                  1.0341620722169424e-12,
+                  7.888609052210116e-29
+                ]
+              },
+              "free_z_displacements_mm": {},
+              "pairs": [
+                {
+                  "id": 1,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.1,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 2,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.1,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    27,
+                    28,
+                    29,
+                    24,
+                    25,
+                    26,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 3,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.1,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    9,
+                    10,
+                    11,
+                    6,
+                    7,
+                    8,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                {
+                  "id": 4,
+                  "reference_overlap_mm2": 0.0,
+                  "physical_gap_range_mm": [
+                    -0.1,
+                    -0.1
+                  ],
+                  "condition_equation_ids": [
+                    33,
+                    34,
+                    35,
+                    30,
+                    31,
+                    32,
+                    45,
+                    46,
+                    47,
+                    42,
+                    43,
+                    44,
+                    39,
+                    40,
+                    41,
+                    36,
+                    37,
+                    38,
+                    3,
+                    4,
+                    5,
+                    0,
+                    1,
+                    2,
+                    15,
+                    16,
+                    17,
+                    12,
+                    13,
+                    14,
+                    21,
+                    22,
+                    23,
+                    18,
+                    19,
+                    20
+                  ],
+                  "slave_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "master_contact_force_N": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "normal_partial_overlap": {
+        "exit_code": 1,
+        "contact_observer": {
+          "exit_code": 1,
+          "observations": [
+            {
+              "phase": "raw_pair",
+              "id": 1,
+              "slave_element": 3,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  5.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  15.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": true,
+              "reference_mm2": 31.25,
+              "cell_area_mm2": 31.24999999999999,
+              "weight_sum_mm2": 31.249999999999957,
+              "samples_xy_weight": [
+                [
+                  9.084237864902292,
+                  0.45788106754885494,
+                  1.3743967956915244
+                ],
+                [
+                  5.457881067548849,
+                  0.45788106754885494,
+                  1.3743967956915244
+                ],
+                [
+                  5.4578810675488505,
+                  4.0842378649022955,
+                  1.3743967956915244
+                ],
+                [
+                  5.540515090840351,
+                  2.2297424545798252,
+                  2.792269870975136
+                ],
+                [
+                  7.229742454579824,
+                  2.2297424545798252,
+                  2.792269870975136
+                ],
+                [
+                  7.229742454579826,
+                  0.5405150908403504,
+                  2.792269870975136
+                ],
+                [
+                  9.313178398676719,
+                  1.1447026688721378,
+                  1.3743967956915248
+                ],
+                [
+                  5.6868216013232775,
+                  4.771059466225577,
+                  1.3743967956915248
+                ],
+                [
+                  7.499999999999998,
+                  6.584237864902298,
+                  1.3743967956915248
+                ],
+                [
+                  6.655386318130262,
+                  5.574356136449563,
+                  2.792269870975137
+                ],
+                [
+                  8.344613681869738,
+                  3.885128772710087,
+                  2.792269870975137
+                ],
+                [
+                  7.500000000000001,
+                  3.0405150908403504,
+                  2.792269870975137
+                ],
+                [
+                  9.771059466225573,
+                  1.1447026688721378,
+                  0.6871983978457622
+                ],
+                [
+                  7.957881067548852,
+                  6.584237864902298,
+                  0.6871983978457622
+                ],
+                [
+                  9.771059466225573,
+                  4.771059466225577,
+                  0.6871983978457622
+                ],
+                [
+                  8.885128772710088,
+                  5.574356136449563,
+                  1.396134935487568
+                ],
+                [
+                  9.729742454579828,
+                  3.0405150908403504,
+                  1.396134935487568
+                ],
+                [
+                  8.885128772710088,
+                  3.885128772710087,
+                  1.396134935487568
+                ]
+              ]
+            },
+            {
+              "phase": "raw_pair",
+              "id": 2,
+              "slave_element": 3,
+              "master_element": 2,
+              "slave_face": [
+                [
+                  5.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  15.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": true,
+              "reference_mm2": 6.25,
+              "cell_area_mm2": 6.2500000000000036,
+              "weight_sum_mm2": 6.249999999999997,
+              "samples_xy_weight": [
+                [
+                  5.228940533774427,
+                  9.313178398676719,
+                  0.6871983978457629
+                ],
+                [
+                  7.042118932451148,
+                  7.4999999999999964,
+                  0.6871983978457629
+                ],
+                [
+                  5.228940533774427,
+                  5.686821601323278,
+                  0.6871983978457629
+                ],
+                [
+                  6.114871227289912,
+                  6.6553863181302635,
+                  1.3961349354875696
+                ],
+                [
+                  5.270257545420176,
+                  7.500000000000001,
+                  1.3961349354875696
+                ],
+                [
+                  6.114871227289912,
+                  8.344613681869738,
+                  1.3961349354875696
+                ]
+              ]
+            },
+            {
+              "phase": "raw_pair",
+              "id": 3,
+              "slave_element": 4,
+              "master_element": 1,
+              "slave_face": [
+                [
+                  15.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  15.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": true,
+              "reference_mm2": 6.25,
+              "cell_area_mm2": 6.250000000000001,
+              "weight_sum_mm2": 6.249999999999995,
+              "samples_xy_weight": [
+                [
+                  9.77105946622557,
+                  9.313178398676715,
+                  0.6871983978457625
+                ],
+                [
+                  9.771059466225573,
+                  5.686821601323275,
+                  0.6871983978457625
+                ],
+                [
+                  7.957881067548853,
+                  7.499999999999996,
+                  0.6871983978457625
+                ],
+                [
+                  8.88512877271009,
+                  6.655386318130259,
+                  1.396134935487569
+                ],
+                [
+                  8.885128772710086,
+                  8.344613681869735,
+                  1.396134935487569
+                ],
+                [
+                  9.729742454579826,
+                  7.499999999999998,
+                  1.396134935487569
+                ]
+              ]
+            },
+            {
+              "phase": "raw_pair",
+              "id": 4,
+              "slave_element": 4,
+              "master_element": 2,
+              "slave_face": [
+                [
+                  15.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  5.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  15.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "master_face": [
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  10.0,
+                  10.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  10.0,
+                  1.0
+                ]
+              ],
+              "reference_gap_mm": 0.0,
+              "condition_dof_count": 36,
+              "intersects": true,
+              "reference_mm2": 6.25,
+              "cell_area_mm2": 3.1249999999999987,
+              "weight_sum_mm2": 3.1249999999999956,
+              "samples_xy_weight": [
+                [
+                  9.542118932451146,
+                  9.77105946622557,
+                  0.3435991989228811
+                ],
+                [
+                  7.728940533774425,
+                  7.957881067548849,
+                  0.3435991989228811
+                ],
+                [
+                  7.728940533774425,
+                  9.771059466225568,
+                  0.3435991989228811
+                ],
+                [
+                  7.770257545420174,
+                  8.885128772710084,
+                  0.698067467743784
+                ],
+                [
+                  8.61487122728991,
+                  9.729742454579823,
+                  0.698067467743784
+                ],
+                [
+                  8.614871227289914,
+                  8.885128772710084,
+                  0.698067467743784
+                ],
+                [
+                  9.313178398676712,
+                  9.999999999999998,
+                  0.0
+                ],
+                [
+                  7.499999999999995,
+                  9.999999999999998,
+                  0.0
+                ],
+                [
+                  5.6868216013232775,
+                  9.999999999999998,
+                  0.0
+                ],
+                [
+                  6.655386318130259,
+                  9.999999999999998,
+                  0.0
+                ],
+                [
+                  7.5,
+                  10.0,
+                  0.0
+                ],
+                [
+                  8.344613681869735,
+                  9.999999999999993,
+                  0.0
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "test_native_after_lifecycle_correction": {
+      "exit_code": 0
+    }
+  }
+}

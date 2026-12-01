@@ -1,5 +1,21 @@
 # Validation status of this extraction
 
+## Task 03a · Clean native baseline
+
+Kratos v10.4.3 at `96bad120e292818e24589cb5edc5a1237c89c550` compiled
+with GCC 13.3.0 in Release on Debian WSL2. Python loaded both staging
+applications from the shared installation. The direct native suite passed
+9/9 after its driver adopted the standard Initialize-before-Check lifecycle.
+All four original constitutive launchers ran and passed the canonical
+reaction checks. Four of five staged contact cases passed. The partial
+TRI3 case stopped at initialization with a half-area pair and zero
+quadrature weights. [Native baseline](native_baseline_findings.md)
+
+The native C++ segmentation diagnostic reproduced G01, G02 and G03 with
+both template specializations. [Mortar baseline](mortar_segmentation_findings.md)
+
+## Extraction snapshot
+
 | Check | Result |
 |---|---|
 | Reference Python unit tests | PASS (3 tests; independent special-case formulas only) |

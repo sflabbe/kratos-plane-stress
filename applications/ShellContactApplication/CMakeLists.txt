@@ -21,3 +21,5 @@ kratos_python_install_directory(${INSTALL_PYTHON_USING_LINKS} ${CMAKE_CURRENT_SO
 install(TARGETS KratosShellContactCore KratosShellContactApplication DESTINATION libs)
 set(KRATOS_KERNEL "${KRATOS_KERNEL};KratosShellContactCore" PARENT_SCOPE)
 set(KRATOS_PYTHON_INTERFACE "${KRATOS_PYTHON_INTERFACE};KratosShellContactApplication" PARENT_SCOPE)
+
+include("${CMAKE_CURRENT_SOURCE_DIR}/../../tests/mortar_segmentation/CMakeLists.txt")

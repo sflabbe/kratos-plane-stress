@@ -1,0 +1,213 @@
+{
+  "task": "03a",
+  "kratos_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "build": {
+    "os": "Debian WSL2 x86_64, Linux 6.6.87.2-microsoft-standard-WSL2",
+    "build_type": "Release",
+    "compiler_cc": "/usr/bin/gcc-13, Debian 13.3.0-16",
+    "compiler_cxx": "/usr/bin/g++-13, Debian 13.3.0-16",
+    "cxx_standard": 20,
+    "release_optimization": "-O3 -DNDEBUG",
+    "cmake": "3.31.6",
+    "generator": "Ninja 1.12.1",
+    "boost": "1.83.0",
+    "python": "/usr/bin/python3, CPython 3.13.5",
+    "shared_memory": "OpenMP 4.5",
+    "mpi": false,
+    "eigen_mkl": false,
+    "build_testing": false,
+    "build_jobs": 12,
+    "omp_num_threads_during_measurement": 1
+  },
+  "kratos_core_sha256": "d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb",
+  "absolute_area_tolerance_mm2": 1e-08,
+  "distance_threshold_mm": 1e+24,
+  "triangulation": "default",
+  "orders": [
+    1,
+    2,
+    4
+  ],
+  "separations_mm": [
+    0.0,
+    0.05
+  ],
+  "frames": {
+    "0": "identity",
+    "1": "translate by (3,-7,11) mm",
+    "2": "rotate with orthonormal columns (0.6,0.8,0), (-0.48,0.36,0.8), (0.64,-0.48,0.6)"
+  },
+  "reference": "tests.test_stock_shell_contact.overlap_area in the common orthonormal projection plane",
+  "rows": 2448,
+  "failed": 390,
+  "diagnostic_exit_code": 1,
+  "specialization_differences": {
+    "cell_intersects": 0,
+    "quadrature_intersects": 0,
+    "cell_count": 0,
+    "cell_area_mm2": 0,
+    "weight_sum_mm2": 0,
+    "quadrature": 0,
+    "status": 0
+  },
+  "summary": [
+    {
+      "fixture": "G01",
+      "t_belong": false,
+      "rows": 324,
+      "failed": 42,
+      "passed": 282,
+      "failures_by_frame": {
+        "0": 36,
+        "2": 6
+      },
+      "failures_by_order": {
+        "1": 14,
+        "2": 14,
+        "4": 14
+      },
+      "nonfinite_total_weight_rows": 0,
+      "nonpositive_weight_rows": 72,
+      "original_order_2": {
+        "analytical_mm2": 14.0625,
+        "cell_area_mm2": 9.992007221626409e-15,
+        "weight_sum_mm2": 0.0,
+        "cell_count": 2,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    },
+    {
+      "fixture": "G01",
+      "t_belong": true,
+      "rows": 324,
+      "failed": 42,
+      "passed": 282,
+      "failures_by_frame": {
+        "0": 36,
+        "2": 6
+      },
+      "failures_by_order": {
+        "1": 14,
+        "2": 14,
+        "4": 14
+      },
+      "nonfinite_total_weight_rows": 0,
+      "nonpositive_weight_rows": 72,
+      "original_order_2": {
+        "analytical_mm2": 14.0625,
+        "cell_area_mm2": 9.992007221626409e-15,
+        "weight_sum_mm2": 0.0,
+        "cell_count": 2,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    },
+    {
+      "fixture": "G02",
+      "t_belong": false,
+      "rows": 324,
+      "failed": 27,
+      "passed": 297,
+      "failures_by_frame": {
+        "0": 18,
+        "2": 9
+      },
+      "failures_by_order": {
+        "1": 9,
+        "2": 9,
+        "4": 9
+      },
+      "nonfinite_total_weight_rows": 0,
+      "nonpositive_weight_rows": 54,
+      "original_order_2": {
+        "analytical_mm2": 6.25,
+        "cell_area_mm2": 3.125000000000002,
+        "weight_sum_mm2": 3.1249999999999982,
+        "cell_count": 2,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    },
+    {
+      "fixture": "G02",
+      "t_belong": true,
+      "rows": 324,
+      "failed": 27,
+      "passed": 297,
+      "failures_by_frame": {
+        "0": 18,
+        "2": 9
+      },
+      "failures_by_order": {
+        "1": 9,
+        "2": 9,
+        "4": 9
+      },
+      "nonfinite_total_weight_rows": 0,
+      "nonpositive_weight_rows": 54,
+      "original_order_2": {
+        "analytical_mm2": 6.25,
+        "cell_area_mm2": 3.125000000000002,
+        "weight_sum_mm2": 3.1249999999999982,
+        "cell_count": 2,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    },
+    {
+      "fixture": "G03",
+      "t_belong": false,
+      "rows": 576,
+      "failed": 126,
+      "passed": 450,
+      "failures_by_frame": {
+        "0": 66,
+        "1": 42,
+        "2": 18
+      },
+      "failures_by_order": {
+        "1": 42,
+        "2": 42,
+        "4": 42
+      },
+      "nonfinite_total_weight_rows": 54,
+      "nonpositive_weight_rows": 324,
+      "original_order_2": {
+        "analytical_mm2": 98.5,
+        "cell_area_mm2": 65.16666666666667,
+        "weight_sum_mm2": 65.1666666666667,
+        "cell_count": 4,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    },
+    {
+      "fixture": "G03",
+      "t_belong": true,
+      "rows": 576,
+      "failed": 126,
+      "passed": 450,
+      "failures_by_frame": {
+        "0": 66,
+        "1": 42,
+        "2": 18
+      },
+      "failures_by_order": {
+        "1": 42,
+        "2": 42,
+        "4": 42
+      },
+      "nonfinite_total_weight_rows": 54,
+      "nonpositive_weight_rows": 324,
+      "original_order_2": {
+        "analytical_mm2": 98.5,
+        "cell_area_mm2": 65.16666666666667,
+        "weight_sum_mm2": 65.1666666666667,
+        "cell_count": 4,
+        "cell_intersects": true,
+        "quadrature_intersects": true
+      }
+    }
+  ]
+}

@@ -48,8 +48,9 @@ def run(name, element_type='tri3', strain=None):
     strategy = KM.ResidualBasedNewtonRaphsonStrategy(
         mp, scheme, criterion, builder, 10, False, True, False)
     strategy.SetEchoLevel(0)
-    strategy.Check()
+    # MITC4 checks the integration-point laws created during initialization.
     strategy.Initialize()
+    strategy.Check()
     mp.CloneTimeStep(1.)
     mp.ProcessInfo.SetValue(KM.STEP, 1)
     ex, ey, g = strain

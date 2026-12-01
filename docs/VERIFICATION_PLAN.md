@@ -22,7 +22,7 @@ In scope: small-strain associated J2 with perfect plasticity and linear isotropi
 | Kratos baseline | v10.4.3, `96bad120e292818e24589cb5edc5a1237c89c550` |
 | Staging implementation | Three C++ laws, external application, four canonical cases, tests and three technical documents |
 | Static/reference tests | 4/4 passed in the preceding audits; preserve these tests |
-| Native build, native tests, VTK/reactions | Not established in this environment |
+| Native build, native tests, VTK/reactions | Task 03a compiled both staging applications in one pinned Linux Release tree. Native constitutive suite 9/9 after a driver lifecycle correction and four canonical launchers with reaction checks passed. [Measured baseline](native_baseline_findings.md) |
 | Rights | README says MIT; no LICENSE; `docs/validation.md` says redistribution clearance not established |
 | Upstream overlap | Existing plane-stress isotropic J2 law confirmed in v10.4.3; behavioral comparison not yet executed |
 | Manuscript | Comment v2 (2026-09-03) and superseded technical note (2026-09-02), PDF and TeX recovered |
