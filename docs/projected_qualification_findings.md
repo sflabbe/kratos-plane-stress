@@ -132,11 +132,55 @@ only; no CSDSG3 constitutive compatibility is claimed (Task 06a scope).
 - Tangent-only requests do not populate the stress vector (contract behavior,
   now documented and tested).
 
+## Task 03b.1 — coverage closure (supplemental, original 03b evidence above unchanged)
+
+A review of commit `56d583b` identified test-methodology gaps; the supplemental
+suite `tests/test_projected_coverage_closure.py` (7/7, exit 0, with the original
+03b suite re-run 8/8 in the same log) closes them. Evidence:
+[results/projected_qualification/coverage_closure/](../results/projected_qualification/coverage_closure/).
+
+- **Random coverage corrected.** The original seeded random path (seed 20261201)
+  is retained as an *elastic* control (60/60 elastic increments, max q =
+  108.29 MPa). New `random_elastoplastic` path (seed 20261208, documented
+  procedure: 80 increments, each component iid uniform [-0.004, 0.004],
+  coverage asserted before native evaluation): 75 plastic / 5 elastic
+  increments, 6 elastic-plastic transitions, max strain 0.004, max trial
+  q = 2012 MPa, max plastic flow-direction change 180 deg (nonproportional).
+  Worst projected stress error on all 158 supplemental increments: 3.36e-11 MPa.
+- **Native flow and state variables verified directly.** Committed
+  `SHELL_CL_PLASTIC_STRAIN_VECTOR` differences give the native plastic
+  increments (directly observed); over 84 plastic increments the worst
+  component error vs the reference is 3.08e-16, the worst flow-direction
+  residual at the native final stress 1.23e-15, the worst reconstructed
+  multiplier error (kappa from the best-fit relation dep_eng = (2q/3) kappa
+  grad q) 6.36e-18, and the worst alpha error 5.11e-15. Provenance
+  (observed / reconstructed / reference-only) is recorded in
+  `coverage_summary.json`.
+- **Genuinely plastic nonproportional tangent state.** Committed
+  [(0.002,0,0), (0.0026,0.0008,0.0008)], evaluated at (0.0022,0.0020,0.0026):
+  q_trial = 489.17 MPa (outside the yield surface), nonzero plastic increment,
+  q_final = 235, flow direction rotated 52 deg vs the previous plastic step.
+  Full h-curve (all six perturbations branch-preserving): 1.09e-5 (h=1e-5) down
+  to 2.76e-11 (h=1e-8), rising to 6.46e-9 at h=1e-10; continuum negative
+  control 1.21 throughout — clearly distinguished.
+- **Corrected uniaxial-stress history.** `uniaxial_stress_incremental` (14
+  increments: elastic, plastic, unloading, reloading) solves the transverse
+  strain per increment on the reference committed state for sigma_yy = 0 and
+  applies the identical strains to all laws: max |sigma_yy| = 9.24e-13 MPa
+  native, 5.68e-14 MPa reference. The original ramp is retained as
+  `uniaxial_stress_interpolated` (interpolated biaxial strain path).
+- **Near-transition tangent acceptance explicit.** Elastic state at
+  ex = 0.001135 (all six h branch-preserving, best 5.31e-15) and plastic state
+  at ex = 0.001155 (h = 1e-5 crosses the transition and is recorded separately;
+  h <= 1e-6 branch-preserving, best 4.3e-11 at h = 1e-8). Both pass the 1e-6
+  target on their branch-preserving ranges.
+
 ## Reproduction
 
 ```bash
 # Debian WSL2, WSL copy of this repo synced with the working tree:
-bash scripts/run_projected_qualification.sh   # preflight + qualification, tee'd to test.log
+bash scripts/run_projected_qualification.sh    # 03b preflight + qualification
+bash scripts/run_coverage_closure.sh           # 03b.1: 03b regression + coverage closure
 ```
 
 Evidence: [metadata.json](../results/projected_qualification/metadata.json),

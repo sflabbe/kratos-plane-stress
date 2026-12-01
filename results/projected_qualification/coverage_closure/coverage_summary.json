@@ -1,0 +1,82 @@
+{
+  "coverage": {
+    "random_elastic_control": {
+      "total": 60,
+      "plastic": 0,
+      "elastic": 60,
+      "transitions": 0,
+      "max_strain_magnitude": 0.00039822083015680253,
+      "max_q_trial": 108.29206752583835,
+      "max_q": 108.29206752583835,
+      "max_flow_angle_change_deg": 0.0,
+      "first_plastic_increment": null,
+      "nonproportional_plastic": false
+    },
+    "random_elastoplastic": {
+      "total": 80,
+      "plastic": 75,
+      "elastic": 5,
+      "transitions": 6,
+      "max_strain_magnitude": 0.003999481151635466,
+      "max_q_trial": 2012.0294067332848,
+      "max_q": 235.00000000000009,
+      "max_flow_angle_change_deg": 180.0,
+      "first_plastic_increment": 1,
+      "nonproportional_plastic": true
+    },
+    "uniaxial_stress_interpolated": {
+      "total": 4,
+      "plastic": 2,
+      "elastic": 2,
+      "transitions": 1,
+      "max_strain_magnitude": 0.002,
+      "max_q_trial": 342.31494810664066,
+      "max_q": 235.00000000000003,
+      "max_flow_angle_change_deg": 0.0,
+      "first_plastic_increment": 3,
+      "nonproportional_plastic": false
+    },
+    "uniaxial_stress_incremental": {
+      "total": 14,
+      "plastic": 7,
+      "elastic": 7,
+      "transitions": 3,
+      "max_strain_magnitude": 0.0044,
+      "max_q_trial": 367.3221906119699,
+      "max_q": 235.00000000000006,
+      "max_flow_angle_change_deg": 0.0,
+      "first_plastic_increment": 3,
+      "nonproportional_plastic": false
+    }
+  },
+  "regimes": {
+    "stress_increments_total": 158,
+    "plastic_increments": 84,
+    "elastic_increments": 74,
+    "elastic_plastic_transitions": 10,
+    "virgin_plastic_states": 1,
+    "nonvirgin_plastic_states": 83,
+    "tangent_states": [
+      "elastic_after_nonproportional",
+      "near_transition_elastic",
+      "near_transition_plastic",
+      "plastic_nonproportional"
+    ],
+    "tangent_rows_branch_preserved": 23,
+    "tangent_rows_branch_crossing": 1,
+    "diagnostic_provenance": {
+      "directly_observed_native": [
+        "SHELL_CL_PLASTIC_STRAIN_VECTOR (committed)",
+        "SHELL_CL_EQUIVALENT_PLASTIC_STRAIN (committed)",
+        "stress output"
+      ],
+      "reconstructed": [
+        "kappa from best-fit multiplier via dep_eng=(2q/3)kappa*grad(q)"
+      ],
+      "reference_only": [
+        "modal BE bisection increments",
+        "reference flow residual (03b)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "task": "03b.1 coverage closure (supplemental to Task 03b, commit 56d583b)",
+  "kratos_version": "10.4.\"3\"--96bad120-Release-x86_64",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550 v10.4.3 Release",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "linux",
+  "material": {
+    "YOUNG_MODULUS_MPa": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS_MPa": 235.0,
+    "isotropic_hardening_MPa": 0.0
+  },
+  "seeds": {
+    "random_elastic_control": 20261201,
+    "random_elastoplastic": 20261208
+  },
+  "random_elastoplastic_procedure": "80 increments, each component iid uniform[-0.004, 0.004]",
+  "uniaxial_stress_procedure": "per increment: prescribe ex, bisection-solve ey on the modal BE committed state for sigma_yy=0, apply identical strain to all laws",
+  "acceptance": {
+    "projected_stress_abs_MPa": 0.0001,
+    "constrained_stress_abs_MPa": 0.005,
+    "tangent_smooth_rel_frobenius": 1e-06,
+    "native_dep_abs": 1e-12,
+    "native_flow_residual": 1e-08,
+    "alpha": 1e-10,
+    "uniaxial_sigma_yy_abs_MPa": 1e-06
+  },
+  "reproduction": "wsl bash scripts/run_coverage_closure.sh (Debian WSL2, pinned install)",
+  "sha256": {
+    "plastic_flow_comparison.csv": "2eaa61c8f58b065bb900576d6a026abe17953e846b09e01e6511abb79cfedaf1",
+    "stress_comparison.csv": "3290aa776619acd50da2c411b2ea93a08cf8f88db52927006b48e1bf8181422d",
+    "tangent_comparison.csv": "86cc6915d8b6e35f8e406bfd5c4be986792383a0dd72de61c55108323dc2c900",
+    "coverage_summary.json": "abbef28b3fdfd8f2a4a6f6fd224178d811bc035b8540df14a5243acbb2df961c"
+  }
+}
