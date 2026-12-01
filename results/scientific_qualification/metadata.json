@@ -1,0 +1,38 @@
+{
+  "task": "04 scientific qualification (three-component plane-stress J2, H=0)",
+  "kratos_version": "10.4.\"3\"--96bad120-Release-x86_64",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550 v10.4.3 Release",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "material_default": {
+    "YOUNG_MODULUS_MPa": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS_MPa": 235.0,
+    "isotropic_hardening_MPa": 0.0
+  },
+  "second_counterexample_material": {
+    "YOUNG_MODULUS_MPa": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS_MPa": 400.0
+  },
+  "convention": "strain=[exx,eyy,gamma_xy] engineering shear; stress=[sxx,syy,tau_xy]; N, mm, MPa",
+  "native_law": "PlaneStressJ2ProjectedLaw (lower-bound Newton start kappa=(q/fy-1)/b, max 16 iterations, residual rel tol 1e-12; iteration count not exposed by the public interface -- code-inspected, recorded separately from replica counts)",
+  "references": "verification/scientific_reference.py: modal BE bisection (200 it), constrained 3D radial return (ez bisection), reconstructed route (39), Newton zero/lower campaign",
+  "reproduction": "wsl bash scripts/run_scientific_qualification.sh (Debian WSL2, pinned install); plots: python3 scripts/plot_scientific_qualification.py",
+  "sha256": {
+    "incremental_campaign.csv": "0bef43769b3c15511908005e0dbc09bdee903fff2dfa888209545dbca1e31903",
+    "literature_path_comparison.csv": "b7c09b8395c9b51c002e36c317a7bf5d56e9cdb06b1b7626a46943372112a2fa",
+    "literature_path_curves.csv": "b64c457cdcead156ad1899e9e2633d92b1a8035dbc4402c391f0605cde318a59",
+    "literature_path_refinement.csv": "aa743cc1eea2392109f171aac2d8578406dbf813c37807466466ed48dd3544d5",
+    "newton_convergence.csv": "2df6c83647b8e753f1938da0cdcdfbd81aa5269ccc2d3924ef77fe39ac16054e",
+    "rotational_covariance.csv": "025231020bd32bfa89719b9d0b4f7ee077d6bbe8c51099530a4617a59b0bb99f",
+    "s235_literature_counterexample.csv": "b58dadc887be1b65f06469a4ebcc59c067cabdc4fd551d23e7bbd839fb2622a5",
+    "virgin_campaign.csv": "58a9054c5834d548612401fe21e8dd42ddc4559f548b9edabc519f62be936030",
+    "summary.json": "51d155bff148a2a77cd2227708ed9d553be1dcf751fda5616e80cc2fa64fcbee"
+  },
+  "source_sha256": {
+    "verification/scientific_reference.py": "c4ade0c5010a9e53e22752b8fc8aac3c825da0059648accc3a53c0bfe8d8c12b",
+    "tests/test_scientific_qualification.py": "f5a845c495a48a7bdd2720a7a56da7f9b4951891d75688617055447cf716a998",
+    "scripts/plot_scientific_qualification.py": "b5458aded0426a3d7f93b86fbdb0f4298a52a06fddd6c0a1b11525d7da9b7139"
+  }
+}

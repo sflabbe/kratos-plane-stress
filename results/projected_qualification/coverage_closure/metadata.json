@@ -29,7 +29,7 @@
   "sha256": {
     "plastic_flow_comparison.csv": "2eaa61c8f58b065bb900576d6a026abe17953e846b09e01e6511abb79cfedaf1",
     "stress_comparison.csv": "3290aa776619acd50da2c411b2ea93a08cf8f88db52927006b48e1bf8181422d",
-    "tangent_comparison.csv": "86cc6915d8b6e35f8e406bfd5c4be986792383a0dd72de61c55108323dc2c900",
-    "coverage_summary.json": "abbef28b3fdfd8f2a4a6f6fd224178d811bc035b8540df14a5243acbb2df961c"
+    "tangent_comparison.csv": "ef6bee9718b14cee3adcb3250f51907c4cad08b18fd7190190182752dfbc4be6",
+    "coverage_summary.json": "324111c1b5107804964ae112ce255dcefc21214c19048cd242728428a3794710"
   }
 }

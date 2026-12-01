@@ -138,6 +138,10 @@ A review of commit `56d583b` identified test-methodology gaps; the supplemental
 suite `tests/test_projected_coverage_closure.py` (7/7, exit 0, with the original
 03b suite re-run 8/8 in the same log) closes them. Evidence:
 [results/projected_qualification/coverage_closure/](../results/projected_qualification/coverage_closure/).
+Task 04 regenerated the coverage-closure outputs once, solely for the
+flow-angle metric correction described above (all other diagnostics are
+unchanged); the suite was re-run green in
+[results/scientific_qualification/test.log](../results/scientific_qualification/test.log).
 
 - **Random coverage corrected.** The original seeded random path (seed 20261201)
   is retained as an *elastic* control (60/60 elastic increments, max q =
@@ -145,7 +149,12 @@ suite `tests/test_projected_coverage_closure.py` (7/7, exit 0, with the original
   procedure: 80 increments, each component iid uniform [-0.004, 0.004],
   coverage asserted before native evaluation): 75 plastic / 5 elastic
   increments, 6 elastic-plastic transitions, max strain 0.004, max trial
-  q = 2012 MPa, max plastic flow-direction change 180 deg (nonproportional).
+  q = 2012 MPa, max plastic flow-direction change 173.52 deg (nonproportional).
+  Task 04 correction: the flow angle is the normalized dot product in the
+  Euclidean metric of the engineering-coordinate stress vector
+  (sxx, syy, tau_xy) with zero-vector guard and clamping; the earlier 180 deg
+  value used the unnormalized dot product (grad q is not unit norm in this
+  metric).
   Worst projected stress error on all 158 supplemental increments: 3.36e-11 MPa.
 - **Native flow and state variables verified directly.** Committed
   `SHELL_CL_PLASTIC_STRAIN_VECTOR` differences give the native plastic
@@ -159,7 +168,9 @@ suite `tests/test_projected_coverage_closure.py` (7/7, exit 0, with the original
 - **Genuinely plastic nonproportional tangent state.** Committed
   [(0.002,0,0), (0.0026,0.0008,0.0008)], evaluated at (0.0022,0.0020,0.0026):
   q_trial = 489.17 MPa (outside the yield surface), nonzero plastic increment,
-  q_final = 235, flow direction rotated 52 deg vs the previous plastic step.
+  q_final = 235, flow direction rotated 48.55 deg vs the previous plastic step
+  (Task 04 normalized-angle correction; the earlier 52.00 deg value used the
+  unnormalized dot product).
   Full h-curve (all six perturbations branch-preserving): 1.09e-5 (h=1e-5) down
   to 2.76e-11 (h=1e-8), rising to 6.46e-9 at h=1e-10; continuum negative
   control 1.21 throughout — clearly distinguished.

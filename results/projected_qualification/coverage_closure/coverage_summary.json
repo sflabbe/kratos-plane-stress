@@ -20,7 +20,7 @@
       "max_strain_magnitude": 0.003999481151635466,
       "max_q_trial": 2012.0294067332848,
       "max_q": 235.00000000000009,
-      "max_flow_angle_change_deg": 180.0,
+      "max_flow_angle_change_deg": 173.51904396153316,
       "first_plastic_increment": 1,
       "nonproportional_plastic": true
     },
@@ -32,9 +32,9 @@
       "max_strain_magnitude": 0.002,
       "max_q_trial": 342.31494810664066,
       "max_q": 235.00000000000003,
-      "max_flow_angle_change_deg": 0.0,
+      "max_flow_angle_change_deg": 1.6889938781831484,
       "first_plastic_increment": 3,
-      "nonproportional_plastic": false
+      "nonproportional_plastic": true
     },
     "uniaxial_stress_incremental": {
       "total": 14,
@@ -44,7 +44,7 @@
       "max_strain_magnitude": 0.0044,
       "max_q_trial": 367.3221906119699,
       "max_q": 235.00000000000006,
-      "max_flow_angle_change_deg": 0.0,
+      "max_flow_angle_change_deg": 1.2074182697257333e-06,
       "first_plastic_increment": 3,
       "nonproportional_plastic": false
     }

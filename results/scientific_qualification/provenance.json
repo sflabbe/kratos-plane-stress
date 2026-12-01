@@ -1,0 +1,225 @@
+{
+  "task": "04 scientific qualification provenance",
+  "recorded": "2026-12-01",
+  "environment": {
+    "kratos_version": "10.4.\"3\"--96bad120-Release-x86_64",
+    "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550 v10.4.3 Release",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41"
+  },
+  "evidence_sha256_lf": {
+    "results/scientific_qualification/incremental_campaign.csv": "0bef43769b3c15511908005e0dbc09bdee903fff2dfa888209545dbca1e31903",
+    "results/scientific_qualification/literature_path_comparison.csv": "b7c09b8395c9b51c002e36c317a7bf5d56e9cdb06b1b7626a46943372112a2fa",
+    "results/scientific_qualification/literature_path_curves.csv": "b64c457cdcead156ad1899e9e2633d92b1a8035dbc4402c391f0605cde318a59",
+    "results/scientific_qualification/literature_path_refinement.csv": "aa743cc1eea2392109f171aac2d8578406dbf813c37807466466ed48dd3544d5",
+    "results/scientific_qualification/metadata.json": "62c8d285053187ee10ade41193681e1317f998f91e6be25361a55ceb49151023",
+    "results/scientific_qualification/newton_convergence.csv": "2df6c83647b8e753f1938da0cdcdfbd81aa5269ccc2d3924ef77fe39ac16054e",
+    "results/scientific_qualification/plots/newton_iterations.svg": "171e312726ce31c634a8eb06799bc2e1651867d27122d1dd697ffb63a9b21432",
+    "results/scientific_qualification/plots/refinement_endpoints.svg": "10ed3f65ebec7584c60908432a67b48e9d767de7d47a31cef1cf4fce78a81123",
+    "results/scientific_qualification/plots/stress_path_sigmax_sigmay.svg": "d3120e079ade11932c62b4b9e619f75e88eb085885b570c0b605690739bb5e9c",
+    "results/scientific_qualification/plots/stress_vs_axial_strain.svg": "a166ebf9358b9f04e732012d065a2bbe4e75ea46e22b703047074e7e48160227",
+    "results/scientific_qualification/plots/virgin_errors.svg": "ce288bdf0961f093ba8ac7060c97db71cebc8ea294b46fa09480298a5d197d82",
+    "results/scientific_qualification/rotational_covariance.csv": "025231020bd32bfa89719b9d0b4f7ee077d6bbe8c51099530a4617a59b0bb99f",
+    "results/scientific_qualification/s235_literature_counterexample.csv": "b58dadc887be1b65f06469a4ebcc59c067cabdc4fd551d23e7bbd839fb2622a5",
+    "results/scientific_qualification/summary.json": "51d155bff148a2a77cd2227708ed9d553be1dcf751fda5616e80cc2fa64fcbee",
+    "results/scientific_qualification/test.log": "fadb98efa190c6a040e58d19d9cddc2a6b5a0d4da993fb413e684e6afc03395b",
+    "results/scientific_qualification/virgin_campaign.csv": "58a9054c5834d548612401fe21e8dd42ddc4559f548b9edabc519f62be936030"
+  },
+  "source_sha256_lf": {
+    "verification/scientific_reference.py": "c4ade0c5010a9e53e22752b8fc8aac3c825da0059648accc3a53c0bfe8d8c12b",
+    "tests/test_scientific_qualification.py": "f5a845c495a48a7bdd2720a7a56da7f9b4951891d75688617055447cf716a998",
+    "tests/test_projected_coverage_closure.py": "a1f975eebc1005592c712ce3f822508484ccc79db341185545a64a3c29438be9",
+    "scripts/run_scientific_qualification.sh": "97943e5065b7fc7ba5d539e6e054e50e28350760dc89228c0d3986a2fd7bdc8b",
+    "scripts/plot_scientific_qualification.py": "b5458aded0426a3d7f93b86fbdb0f4298a52a06fddd6c0a1b11525d7da9b7139",
+    "scripts/record_scientific_provenance.py": "8b3505d67c341fab066cd3aee43256fad3434850f1b92d53169168a97bf6a64e"
+  },
+  "companion_v1_1": {
+    "archive": "radial_return_J2_v1.1(1).zip (owner-supplied, December 2026)",
+    "availability": "NOT present in this working environment: the archive resides on the owner network share \\\\192.168.50.62\\Backup\\weas\\kratos\\plane-stress\\, which is not accessible from the agent sandbox. The companion scripts were therefore not rerun byte-identically; the SHA-256 values below are the documented originals from docs/VERIFICATION_PLAN.md rev 7 (P2.5) and are recorded as provenance only.",
+    "documented_sha256": {
+      "j2_verify.py": "257a4231596d737e9de276fd318a682cf659215db764ffdfa133b37acecc1517",
+      "finite_strain_verify.py": "583c4094b5cc575ad126aca8ca7671b541eccee5f23fea310f81686b72dfc025"
+    },
+    "archived_results_quoted_from_plan_rev7": {
+      "short_small_strain_campaign": "42/42 checks (independently rerun during roadmap rev 7, NumPy 2.3.5, SciPy 1.17.0, single OpenBLAS thread)",
+      "finite_strain_campaign": "24/24 checks (independently rerun during roadmap rev 7)",
+      "full_small_strain_campaign": "42/42 checks, archived in the ZIP, NOT independently rerun",
+      "base_seed": 20260903,
+      "note": "Python material-point checks, not Kratos tests; a passing Python campaign does not establish native C++ correctness."
+    }
+  },
+  "bibliography_crossref_verified": [
+    {
+      "key": "vantHof2023",
+      "authors": "van 't Hof, C.; Huetink, H. J.; van Erkel, A. G.",
+      "title": "Closed form radial return algorithm for plane stress elastic-plastic analyses",
+      "journal": "International Journal for Numerical Methods in Engineering",
+      "volume": "124",
+      "issue": "9",
+      "pages": "2122-2129",
+      "year": "2023 (online 2022-12-11)",
+      "doi": "10.1002/nme.7183",
+      "verified": "Crossref API, 2026-12-01",
+      "note": "Eqs. (36)-(41) examined via the reconstructed direct algebraic route (39); the original PDF is not available in this environment (paywalled; not in local storage), so equation-level verification is limited to the published abstract (plane stress preserved by plane-stress trial stresses) and the archived single-step values. Assumptions for the reconstruction are stated in verification/scientific_reference.py."
+    },
+    {
+      "key": "simoTaylor1986",
+      "authors": "Simo, J. C.; Taylor, R. L.",
+      "title": "A return mapping algorithm for plane stress elastoplasticity",
+      "journal": "IJNME",
+      "volume": "22",
+      "issue": "3",
+      "pages": "649-670",
+      "year": "1986",
+      "doi": "10.1002/nme.1620220310",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "simoTaylor1985report",
+      "authors": "Simo, J. C.; Taylor, R. L.",
+      "title": "A Consistent Return Mapping Algorithm for Plane Stress Elastoplasticity, UCB/SESM-85/04",
+      "journal": "UC Berkeley technical report",
+      "year": "1985",
+      "url": "https://escholarship.org/uc/item/9919000n",
+      "verified": "eScholarship listing, 2026-12-01",
+      "note": "Equation numbering must be rechecked against the PDF before citation."
+    },
+    {
+      "key": "simoTaylor1985cmame",
+      "authors": "Simo, J. C.; Taylor, R. L.",
+      "title": "Consistent tangent operators for rate-independent elastoplasticity",
+      "journal": "CMAME",
+      "volume": "48",
+      "issue": "1",
+      "pages": "101-118",
+      "year": "1985",
+      "doi": "10.1016/0045-7825(85)90070-2",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "simoGovindjee1988",
+      "authors": "Simo, J. C.; Govindjee, S.",
+      "title": "Exact closed-form solution of the return mapping algorithm in plane stress elasto-viscoplasticity",
+      "journal": "Engineering Computations",
+      "volume": "5",
+      "issue": "3",
+      "pages": "254-258",
+      "year": "1988",
+      "doi": "10.1108/eb023744",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "alfanoRosatiValoroso1998",
+      "authors": "Alfano, G.; Rosati, L.; Valoroso, N.",
+      "title": "A displacement-like finite element model for J2 elastoplasticity: variational formulation and finite-step solution",
+      "journal": "CMAME",
+      "volume": "155",
+      "issue": "3-4",
+      "pages": "325-358",
+      "year": "1998",
+      "doi": "10.1016/S0045-7825(97)00171-0",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "alfanoRosati1998b",
+      "authors": "Alfano, G.; Rosati, L.",
+      "title": "A general approach to the evaluation of consistent tangent operators for rate-independent elastoplasticity",
+      "journal": "CMAME",
+      "volume": "167",
+      "issue": "1-2",
+      "pages": "75-89",
+      "year": "1998",
+      "doi": "10.1016/S0045-7825(98)00110-8",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "alfanoRosatiValoroso1999",
+      "authors": "Alfano, G.; Rosati, L.; Valoroso, N.",
+      "title": "A tangent-secant approach to rate-independent elastoplasticity: formulations and computational issues",
+      "journal": "CMAME",
+      "volume": "179",
+      "issue": "3-4",
+      "pages": "379-405",
+      "year": "1999",
+      "doi": "10.1016/S0045-7825(99)00048-1",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "alfanoDeAngelisRosati2001",
+      "authors": "Alfano, G.; De Angelis, F.; Rosati, L.",
+      "title": "General solution procedures in elasto/viscoplasticity",
+      "journal": "CMAME",
+      "volume": "190",
+      "issue": "39",
+      "pages": "5123-5147",
+      "year": "2001",
+      "doi": "10.1016/S0045-7825(00)00370-4",
+      "verified": "Crossref API, 2026-12-01",
+      "note": "The exact 'Alfano, De Angelis and Rosati (1999)' ECCM item cited indirectly in the study notes could not be located in Crossref; nearest verified records are the 1998/1999/2001 items above. Remains cited indirectly."
+    },
+    {
+      "key": "rittoCorreaCamotim2001",
+      "authors": "Ritto-Corr\u00eaa, M.; Camotim, D.",
+      "title": "Integration algorithm for J2 elastoplasticity under arbitrary mixed stress-strain control",
+      "journal": "IJNME",
+      "volume": "50",
+      "issue": "5",
+      "pages": "1213-1232",
+      "year": "2001",
+      "doi": "10.1002/1097-0207(20010220)50:5<1213::aid-nme74>3.0.co;2-a",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "valorosoRosati2009a",
+      "authors": "Valoroso, N.; Rosati, L.",
+      "title": "Consistent derivation of the constitutive algorithm for plane stress isotropic plasticity. Part I: Theoretical formulation",
+      "journal": "International Journal of Solids and Structures",
+      "volume": "46",
+      "issue": "1",
+      "pages": "74-91",
+      "year": "2009",
+      "doi": "10.1016/j.ijsolstr.2008.08.012",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "valorosoRosati2009b",
+      "authors": "Valoroso, N.; Rosati, L.",
+      "title": "Consistent derivation of the constitutive algorithm for plane stress isotropic plasticity. Part II: Computational issues",
+      "journal": "International Journal of Solids and Structures",
+      "volume": "46",
+      "issue": "1",
+      "pages": "92-124",
+      "year": "2009",
+      "doi": "10.1016/j.ijsolstr.2008.08.021",
+      "verified": "Crossref API, 2026-12-01"
+    },
+    {
+      "key": "deSouzaNeto2008",
+      "authors": "de Souza Neto, E. A.; Peri\u0107, D.; Owen, D. R. J.",
+      "title": "Computational Methods for Plasticity: Theory and Applications",
+      "publisher": "Wiley",
+      "year": "2008",
+      "doi": "10.1002/9780470694626",
+      "verified": "Crossref API, 2026-12-01",
+      "note": "Chapter 9 'Plane Stress Plasticity' (pp. 357-401) documents the established plane-stress treatment."
+    },
+    {
+      "key": "simoMiehe1992",
+      "authors": "Simo, J. C.; Miehe, C.",
+      "title": "Associative coupled thermoplasticity at finite strains: formulation, numerical analysis and implementation",
+      "journal": "CMAME",
+      "volume": "98",
+      "issue": "1",
+      "pages": "41-104",
+      "year": "1992",
+      "doi": "10.1016/0045-7825(92)90170-O",
+      "verified": "Crossref API, 2026-12-01",
+      "note": "Background for the deferred finite-strain track F01-F03."
+    }
+  ],
+  "reproduction": [
+    "wsl bash scripts/run_scientific_qualification.sh   # 03b regression + 03b.1 (corrected flow angles) + Task 04 suite",
+    "python3 scripts/plot_scientific_qualification.py    # SVG plots from results/scientific_qualification/*.csv",
+    "python3 scripts/record_scientific_provenance.py     # this file"
+  ]
+}

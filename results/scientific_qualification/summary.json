@@ -1,0 +1,92 @@
+{
+  "virgin": {
+    "states": 20000,
+    "seed": 20260903,
+    "strain_sd": 0.004,
+    "plastic": 19811,
+    "elastic": 189,
+    "worst_err_mpa": 1.3153567124390975e-10,
+    "constrained3d_subset": 800,
+    "constrained3d_worst_err_mpa": 1.2352074918453582e-10
+  },
+  "incremental": {
+    "families": {
+      "A": {
+        "paths": 200,
+        "increment_sd": 0.0002
+      },
+      "B": {
+        "paths": 100,
+        "increment_sd": 0.001
+      }
+    },
+    "seed": 20260904,
+    "plastic_increments": 6280,
+    "total_increments": 15000,
+    "worst_err_mpa": 1.297735252592247e-10,
+    "worst_yield_residual": 4.976822736430319e-13,
+    "worst_alpha_error": 4.343747583845925e-15
+  },
+  "newton": {
+    "zero": {
+      "configs": 21,
+      "total_failures": 0,
+      "total_bracket_violations": 0,
+      "max_iterations_overall": 20,
+      "max_mean_iterations": 16.511
+    },
+    "lower": {
+      "configs": 21,
+      "total_failures": 0,
+      "total_bracket_violations": 0,
+      "max_iterations_overall": 10,
+      "max_mean_iterations": 5.203321993195917
+    }
+  },
+  "covariance": {
+    "cases": 4,
+    "angles": 7,
+    "worst_rel_diff": 4.2676554117421078e-16
+  },
+  "second_counterexample": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "fy": 400.0,
+    "path": "ey=-0.5 ex, gamma_xy=0",
+    "first_yield_ex": 0.0017949719600054588,
+    "first_yield_stress": [
+      352.09065369337844,
+      -82.84485969255964,
+      0.0
+    ],
+    "route39_vs_be_at_0.020": {
+      "40": 82.77751084345533,
+      "400": 82.79606475476795,
+      "4000": 82.79771743004704
+    },
+    "modal_be_vs_fine_at_0.020": {
+      "40": 0.020206586590660436,
+      "400": 0.0016526752777679121,
+      "4000": 0.0
+    }
+  },
+  "acceptance": {
+    "projected_stress_abs_MPa": 0.0001,
+    "constrained3d_abs_MPa": 0.005,
+    "yield_residual": 1e-08,
+    "flow_residual": 1e-08,
+    "alpha": 1e-10,
+    "covariance_rel": 1e-09
+  },
+  "seeds": {
+    "virgin": 20260903,
+    "paths": 20260904,
+    "newton": 20260905
+  },
+  "companion_provenance": {
+    "note": "radial_return_J2_v1.1(1).zip was not present in this working environment (owner network share inaccessible from the sandbox); the companion scripts were therefore NOT rerun byte-identically. Documented original SHA-256 from docs/VERIFICATION_PLAN.md rev 7 are recorded here as provenance; all Task 04 numbers below are newly reproduced with the independent references in verification/scientific_reference.py or measured natively.",
+    "j2_verify.py_sha256_documented": "257a4231596d737e9de276fd318a682cf659215db764ffdfa133b37acecc1517",
+    "finite_strain_verify.py_sha256_documented": "583c4094b5cc575ad126aca8ca7671b541eccee5f23fea310f81686b72dfc025",
+    "archived_results_quoted_from": "WORK_PLAN.md rev 7 / docs/VERIFICATION_PLAN.md rev 7 (short small-strain 42/42 and finite-strain 24/24 rerun during the roadmap revision; full small-strain campaign archived, not rerun)"
+  }
+}

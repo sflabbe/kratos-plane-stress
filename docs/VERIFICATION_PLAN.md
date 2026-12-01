@@ -1,7 +1,7 @@
-# kratos-plane-stress — upstream technical verification annex (revision 6)
+# kratos-plane-stress — upstream technical verification annex (revision 7)
 
 **Date:** 2026-12-01  
-**Status:** revision 6, aligned with the upstream structural-element migration. Tasks 01, 02, 03a, C01a and G01a–c have archived results; G01d and modern-shell qualification remain planned. No publication clearance, upstream acceptance or new numerical execution is implied by this revision.
+**Status:** revision 7, aligned with the upstream structural-element migration. Tasks 01, 02, 03a, 03b, 03b.1, C01a and G01a–d have archived results. Task 04 instructions issued; modern-shell qualification remains planned. This revision additionally records independent Python companion reruns; no new native Kratos execution, publication clearance or upstream acceptance is implied.
 
 ## Objective and scope
 
@@ -12,28 +12,28 @@ Two independent deliverables:
 1. **Scientific:** reproduce and refine the September 2026 Comment on van 't Hof et al. (2023), emphasizing the non-radial correction, interpretation of their multiplier as an analytic lower bound, and efficient initialization of the classical scalar return.
 2. **Software:** test existing Kratos laws first; propose a regression, bugfix, optimization or missing capability only when justified. A new public constitutive law is not a required outcome.
 
-In scope: small-strain associated J2 with perfect plasticity and linear isotropic hardening, reversible normal-elastic no-tension (NENT), constitutive state and tangent, shell/membrane integration. Out of scope: custom shell elements, finite-strain plasticity, fracture, commercial geometry, product instrumentation and new global solver strategies. Shell-face contact and Core geometry are separate tracks sharing the build, not the constitutive acceptance gates. See [contact verification](shell_contact_verification.md) and [work plan](../WORK_PLAN.md).
+In scope: small-strain associated J2 with perfect plasticity and linear isotropic hardening, reversible normal-elastic no-tension (NENT), constitutive state and tangent, shell/membrane integration. Out of immediate scope: custom shell elements, finite-strain plasticity, fracture, commercial geometry, product instrumentation and new global solver strategies. Five-component plasticity and exact reduced incompressibility are separately gated future extensions; finite strain is deferred research (see P3 extension gates). Shell-face contact and Core geometry are separate tracks sharing the build, not the constitutive acceptance gates. See [contact verification](shell_contact_verification.md) and [work plan](../WORK_PLAN.md).
 
 ## Baseline and evidence ledger
 
 | Item | Status |
 |---|---|
-| Supplied staging snapshot | Latest supplied `kratos-plane-stress-main (3).zip` (G01c evidence; staging commit not inferred) |
+| Supplied staging snapshot | Latest supplied `kratos-plane-stress-main (7).zip` (03b.1 evidence; reported d0c539a); separate owner-supplied WORK_PLAN revision 6 |
 | Kratos baseline | v10.4.3, `96bad120e292818e24589cb5edc5a1237c89c550` |
 | Staging implementation | Three C++ laws, external application, four canonical cases, tests and three technical documents |
 | Static/reference tests | 4/4 passed in the preceding audits; preserve these tests |
 | Native build, native tests, VTK/reactions | Task 03a compiled both staging applications in one pinned Linux Release tree. Native constitutive suite 9/9 after a driver lifecycle correction and four canonical launchers with reaction checks passed (stock Core). [Measured baseline](native_baseline_findings.md) |
 | Rights | README says MIT; no LICENSE; `docs/validation.md` says redistribution clearance not established |
 | Upstream overlap | Tasks 01/02 completed for perfect plasticity: stock finite-step flow differs from exact BE; refinement supports consistency. No stock defect established. See [S235](stock_s235_findings.md) and [replay](stock_replay_findings.md). |
-| Manuscript | Comment v2 (2026-09-03) and superseded technical note (2026-09-02), PDF and TeX recovered |
-| Independent numerical oracle | Manuscript reports Python/NumPy/SciPy verification; independent audit reproduced the key counterexample and Newton behavior; original harness not supplied in the staging ZIP |
+| Manuscript | Comment v2 (2026-09-03) and superseded technical note recovered; study notes v1.1 refer to Comment v3, but v3 itself is not supplied in the companion ZIP |
+| Independent numerical oracle | Earlier v2 harness not recovered; new v1.1 companion supplied separately, with independent constrained 3D oracle and archived full logs; short small-strain and finite-strain campaigns rerun during this revision |
 | External verification | code_aster validation documentation and CalculiX 2.18 manual reviewed; case execution and version-specific equivalence pending; no exact NENT external solver established |
-| Core/contact | C01a stock capability and segmentation diagnostics archived; G01b/c A+B passes 1,258 cumulative geometry configurations / 7,548 rows and 24 exact-integration tests; all five original contact cases pass on A+B. Eight mapper tests pass with a separate qualified two-value reference proposal. G01d candidate B2 not yet tested. [G01c](mortar_segmentation_review_findings.md) |
-| Projected C++ implementation | Audit identifies v2-style lower-bound Newton; numerical correspondence to the manuscript still needs native qualification |
+| Core/contact | C01a stock capability and segmentation diagnostics archived; G01b/c A+B passes 1,258 cumulative geometry configurations / 7,548 rows and 24 exact-integration tests; all five original contact cases pass on A+B. Eight mapper tests pass with a separate qualified two-value reference proposal. G01d selected combined A+B2: 1,258 configurations / 7,548 rows, 224 focused checks, 24 Core, 56 native mortar, 85 nightly, eight mapper with separate reference and five contact cases pass; grouped 5 failures/2 errors unchanged. Pinned Release interposition; master apply-check only. [G01d](mortar_geometric_membership_findings.md) |
+| Projected C++ implementation | 03b/03b.1 qualified 3-component H=0 stress, state, smooth tangent; max 03b stress error 8.64e-11 MPa, supplemental 3.36e-11 MPa; constrained 3D max supplemental 8.24e-7 MPa. Flow-angle diagnostic fix pending 04. [Findings](projected_qualification_findings.md) |
 
 Distinguish source inspection, manuscript-reported results, independent audit results and tests actually run against compiled Kratos. Never transfer Python reference accuracy to native C++ without measurement.
 
-## Upstream structural-element alignment (revision 6)
+## Upstream structural-element alignment (revision 7)
 
 **Evidence, not an accepted implementation contract.** [Issue #14964](https://github.com/KratosMultiphysics/Kratos/issues/14964) explicitly proposes deprecating old shells, beams and trusses in favor of fewer maintained elements with current constitutive-law support; [#14457](https://github.com/KratosMultiphysics/Kratos/issues/14457) documents migration difficulties and temporary legacy names. [#13921](https://github.com/KratosMultiphysics/Kratos/pull/13921) and [#14284](https://github.com/KratosMultiphysics/Kratos/pull/14284) are relevant implementation history; [#15031](https://github.com/KratosMultiphysics/Kratos/issues/15031) shows migration work in GeoMechanics. These are structural plans, not proof of framework-wide consolidation or a scheduled removal date. The pinned [registration source](https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp) confirms the exact modern element names below. Registration is not proof of compatibility with any particular law.
 
@@ -45,7 +45,7 @@ Distinguish source inspection, manuscript-reported results, independent audit re
 | `MITCThickShellCorotationalElement3D4N` | Same later scope for QUAD4 |
 | `ShellThinElement3D3N` and existing legacy decks | Frozen historical regressions, not primary upstream examples |
 
-Use the existing element + `ThicknessIntegratedIsotropicConstitutiveLaw` + plane-stress sub-law architecture where verified. The current MITC4 example supplies the wrapper on the parent property and `PlaneStressJ2ProjectedLaw` in `sub_properties`. Do not assume that CSDSG3 accepts identical material input, that the wrapper handles each candidate/state/section output identically, or that a thick shell is equivalent to the old thin shell under bending. Qualify those interfaces directly. Do not write a replacement shell element, migrate unrelated beams/trusses, or broaden into finite-strain plasticity. Compare modern elements to independent references, not to legacy output as ground truth.
+Use the existing element + `ThicknessIntegratedIsotropicConstitutiveLaw` + plane-stress sub-law architecture where verified. The current MITC4 example supplies the wrapper on the parent property and `PlaneStressJ2ProjectedLaw` in `sub_properties`. Do not assume that CSDSG3 accepts identical material input, that the wrapper handles each candidate/state/section output identically, or that a thick shell is equivalent to the old thin shell under bending. Qualify those interfaces directly. Do not write a replacement shell element, migrate unrelated beams/trusses, or broaden into finite-strain plasticity during 06a. Compare modern elements to independent references, not to legacy output as ground truth.
 
 ## P0 — Rights, license and provenance (parallel release gate)
 
@@ -66,7 +66,7 @@ Use the existing element + `ThicknessIntegratedIsotropicConstitutiveLaw` + plane
 
 - [ ] Record the registration, implementation, material properties, integration rule, tangent selection, history semantics, supported stress measures and shell compatibility of `SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises` in pinned v10.4.3 and the current proposed target commit. Record the latter explicitly; do not rely on an unpinned master snapshot.
 - [ ] Inspect `SmallStrainKinematicPlasticityPlaneStressVonMisesVonMises` (not an automatic equivalent), `ThicknessIntegratedIsotropicConstitutiveLaw` and `DamageDPlusDMinusPlaneStressMasonry2DLaw`. Check for other equivalent laws, including no-tension elasticity, before concluding any functionality is missing.
-- [ ] Start with the stock Kratos application, not the extracted application. Use the confirmed v10.4.3 Windows x64 Python 3.12/3.13 wheels first (core and CLA); no staging build or WSL needed for P1. Verify installed package versions, not an inferred commit. Linux/WSL2 is for the later staging build. See WORK_PLAN.md for uv commands.
+- [ ] Start with the stock Kratos application, not the extracted application. Use the confirmed v10.4.3 Windows x64 Python 3.12/3.13 wheels first (core and CLA); no staging build or WSL needed for P1. Verify installed package versions, not an inferred commit. Linux/WSL2 is for the later staging build. See archived Task 01 reproduction commands.
 
 ### P1.2 — First runnable discriminator: S235
 
@@ -108,7 +108,7 @@ For N=1,2,4,8,16,32,64,128,256, restart from virgin state and commit the same li
 
 ### P2.1 — Reproduce the Comment before broadening it
 
-- [ ] Recover the original NumPy/SciPy scripts and fixed seeds, or reconstruct independent scripts transparently. The original harness and Claude's `audit_j2_ps_v2.py` are not currently in the supplied ZIP. If seeds or settings cannot be recovered, record new ones and distinguish independent reproduction from an exact rerun.
+- [ ] Recover the original NumPy/SciPy scripts and fixed seeds, or reconstruct independent scripts transparently. The original v2 harness and Claude's `audit_j2_ps_v2.py` are not currently in the supplied staging ZIP. The v1.1 companion is a new implementation, not a byte-identical rerun; use it as an additional independent source, without replacing existing 03b oracles. If seeds or settings cannot be recovered, record new ones and distinguish independent reproduction from an exact rerun.
 - [ ] Keep an independent 3D small-strain radial-return oracle plus a scalar bracketed Brent solve for target transverse strain enforcing final `sigma_zz = 0`. Implement full tensor shear contractions and committed history independently of the projected solver; do not share the production return-map kernel. Record root tolerances and convergence checks. At H=0 avoid using the staging constrained law as the only oracle.
 - [ ] Implement the modal reference, direct interpretations of both published 2023 stress-recovery routes, S235 regression, seeded single-step and incremental paths, tangent checks and Newton convergence comparison. Verify against the original published equations and their multiplier convention, retaining an explicit distinction from unpublished implementation behavior.
 - [ ] Export compact machine-readable results with seed, parameters, counts, maxima/quantiles, tolerances, solver version and commands. No generated result files masquerading as executed tests. Store small fixtures, not massive random arrays or build outputs.
@@ -131,7 +131,7 @@ If only new seeds are available, counts/maxima need not match exactly. Require a
 - [ ] In the perfect-plastic range E > 0, -1 < nu < 0.5, fy > 0, define a = E/[3(1-nu)], b = 2G, m/d/t modal components and F(kappa) as in the draft. Cite classical modal factors and separate the new comparison from the old machinery.
 - [ ] Rewrite the abstract and proof framing: F is decreasing and strictly convex; Newton is monotone from below from **any** admissible initial value in [0,kappa*], including zero. The 2023 multiplier is kappa_b = (q_trial/fy - 1)/b, a sharper analytical starting point and exact for zero mean mode; the monotonicity does not depend uniquely on this initialization. The upper bound kappa_a = (q_trial/fy - 1)/a is an invariant, not a required bisection bracket in exact arithmetic. Retain finite-precision safeguards and explicit failure reporting.
 - [ ] Compare zero and lower-bound initialization under identical residual tolerance, iteration counting, trial states and code. Report distributions/maxima and failures; the independent audit observed maxima of 12 vs 6, not a universal factor-of-two speedup. Test pure modal cases, nearly elastic cases, large trial stresses and admissible extreme Poisson ratios. Do not extrapolate the perfect-plastic proof to hardening without a separate derivation.
-- [ ] Use Comment v2 as the active manuscript; archive the September 2 technical note as superseded (its bisection recommendation predates the convexity proof). Add a provenance/versions note. Keep manuscript/source private until authorized; publication is independent of upstream acceptance.
+- [ ] Use the available Comment v2 as the historical baseline; acquire actual Comment v3 before editing it (the study notes v1.1 cite v3 but are not the Comment); archive the September 2 technical note as superseded (its bisection recommendation predates the convexity proof). Add a provenance/versions note. Keep manuscript/source private until authorized; publication is independent of upstream acceptance.
 
 ### P2.3 — Build only the staging scope justified by P1
 
@@ -147,6 +147,40 @@ If only new seeds are available, counts/maxima need not match exactly. Require a
 - [ ] Create optional external-runner fixtures only after P1; pin the code_aster release, model configuration, material constants, source case revision, units, output mapping and solver controls. Record actual failures and unavailable dependencies. Compare to analytical/reference Python results first; cross-code agreement is secondary. Do not copy original decks or import GPL implementation code.
 
 **Exit:** independent references reproducible; manuscript claims properly attributed and bounded; relevant native tests run and results recorded. No production refactor until baseline discrepancies are understood. If scripts remain unavailable, deliver a clearly labelled reconstructed harness, not a claimed exact recovery.
+
+### P2.5 — Study-notes v1.1 companion intake (Task 04; independent evidence)
+
+The owner supplied `radial_return_J2_v1.1(1).zip` (December 2026). It contains `radial_return_J2_ste.tex/.pdf`, README, `j2_verify.py`, `finite_strain_verify.py` and generated tables/logs under `data/`. The notes' v1.1 editorial revision adds literature and mixed-control derivation; it does not change the supplied numerical scripts. Keep the companion distinct from the original manuscript v2 and the native staging tests. Import only with owner-approved provenance/rights; until then run from a separate private directory. Original source hashes:
+
+- `j2_verify.py`: SHA-256 `257a4231596d737e9de276fd318a682cf659215db764ffdfa133b37acecc1517`
+- `finite_strain_verify.py`: SHA-256 `583c4094b5cc575ad126aca8ca7671b541eccee5f23fea310f81686b72dfc025`
+
+Reproduce in an isolated copy (Python with NumPy/SciPy):
+
+```bash
+python j2_verify.py          # short regression
+python j2_verify.py --full   # full archived campaign
+python finite_strain_verify.py
+```
+
+Roadmap revision 7 independently ran the short campaign (42/42) and finite-strain campaign (24/24), with NumPy 2.3.5, SciPy 1.17.0, single OpenBLAS thread; both returned zero. The full small-strain 42/42 result is archived in the supplied ZIP, not rerun here. Do not overwrite the supplied generated data or call the Python output a native Kratos result.
+
+| Full archived Python evidence | 3 components | 5 components |
+|---|---:|---:|
+| Virgin samples (plastic subset compared to 3D) | 20,000 (19,830) | 20,000 (19,995) |
+| Virgin max stress difference [MPa] | 1.68e-12 | 2.05e-12 |
+| Incremental paths / increments | 200 x 50 | 200 x 50 |
+| Incremental max stress difference [MPa] | 1.31e-12 | 1.19e-12 |
+| Tangent vs FD, relative | 9.46e-10 | 8.88e-10 |
+| Tangent vs Schur, relative | 2.20e-15 | 2.20e-15 |
+| Newton trials (plastic) | 50,000 (49,532) | 50,000 (49,985) |
+| Max corrections / overshoots (lower bound) | 6 / 0 | 6 / 0 |
+
+Base seed 20260903; each component count uses seed + ncomp. Normal virgin strain SD 0.004, path increment SD 2e-4; E = 210000 MPa, nu = 0.3, fy = 235 MPa. The virgin comparison skips elastic states; 04 must still test both regimes. The companion Newton sweep is fixed-nu, lower-start only, not a zero-vs-lower parameter-range benchmark. The companion includes only selected tangent states; retain 03b.1 non-virgin and branch-preserving diagnostics. New 04 native data and independent references remain required; do not mark 04 done because Python passes.
+
+- Correct 03b.1 flow angles via normalized dot product, zero-vector guard and clamp; preserve evidence and regenerate only affected diagnostics/hashes. Expected approximately 173.52 and 48.55 degrees in engineering-coordinate Euclidean metric; tensorial metric is distinct.
+- Reproduce the second 2023 counterexample: E=210000 MPa, nu=0.3, fy=400 MPa, ey=-0.5 ex, zero shear, route (39) interpreted algebraically. Radial scaling stays on the elastic ray at approximately (352.1,-82.8) MPa at all later increments; associated exact BE tends toward (400,0) MPa in the proportional infinitesimal-theory limit. Compare matched increments at 40/400/4000 per 1% axial strain; verify actual paper equations and boundary conditions before attribution. The 5% endpoint is a mathematical diagnostic, not validation of physical small-strain steel at that deformation. No claim about authors' unavailable code. Treat Eq. (A2) hardening remark as hypothesis pending separate derivation.
+- Attribute the classical scalar/spectral return and quartic to Simo–Taylor and Simo–Govindjee (1988, DOI 10.1108/eb023744); mixed-control Ritto-Correa and Camotim (2001), Valoroso and Rosati (2009 parts I/II). The notes also cite Alfano et al. (1998); 1999 ECCM paper was not located, cited indirectly. Verify bibliographic equations from actual sources; priority of particular bounds remains open. Do not conflate general mixed-control derivation with implemented tests or claim novelty for the block reduction. No manuscript rewrite in 04.
 
 ## P3 — Constitutive qualification and performance (selected scope)
 
@@ -179,9 +213,27 @@ Preserve every existing assertion. New targets below are provisional until measu
 
 **Exit:** deterministic discriminating tests, independent references and tolerances pass for the selected scope; discrepancies and failure regimes documented; measured value proposition or explicit no-go decision.
 
+### P3 extension gates — after the three-component shell baseline (06a/06b)
+
+These are planned tasks, not authorization to modify production during 04/05/06. Keep each contribution independently reviewable; retain stock and 3-component controls. C01b/C02 can progress on its own gates after 06a, without waiting for these extensions.
+
+**07a — small-strain five-component J2 material point.** The notes' section 11.4 retains sigma_xx, sigma_yy, tau_xy, tau_yz, tau_xz while enforcing only sigma_zz=0. In engineering shear convention, use m=(sx+sy)/2, d=(sx-sy)/2, S=d²+txy²+tyz²+txz², q²=m²+3S, with a=E/[3(1-nu)] and b=2G. All four deviatoric modes have the b correction factor; the same scalar residual, analytic bounds and implicit derivative hold for H=0. Inspect native interface and actual shear order first; do not assume any Kratos size-5 law or wrapper is present. Select minimal specialization/shared kernel or adapter only after owner approval. Compare complete native stress and state to independently constrained 3D oracle, check all five tangent columns/Schur, pure and combined transverse shear, nonproportional loading, unloading, flow, covariance, response flags, cloning and trial/commit. Retain 1e-4 MPa and smooth FD 1e-6 acceptance targets; preserve three-component behavior. No hardening extension by analogy alone.
+
+**07b — shell section coupling.** Audit `ThicknessIntegratedIsotropicConstitutiveLaw` and actual CSDSG3/MITC4 generalized strain ordering, transverse shear treatment, correction factors, quadrature and section-state ownership. Existing 3-component inner laws and wrapper example do not prove support for 5 components. Derive and verify a work-conjugate material-to-section map: each thickness point gets its own strain/history, resultants integrate the full stress including shear, section tangent includes membrane/bending/shear cross derivatives (and drilling treatment remains element-specific). Verify shear correction without double application; define energy-consistent model and check independent section resultants/tangent via fixed-history FD. Use elastic controls, pure shear, mixed membrane/bending/shear plasticity, asymmetric through-thickness yield, unloading and free-DOF equilibrium with thickness refinement. Compare existing elastic shear treatment separately; no blanket assumption that five-component coupling is physically required for every shell problem. Avoid new shell elements unless a separately approved demonstrated interface blocker justifies a proposal.
+
+**08 — exact reduced incompressibility (optional after 07a, not needed for steel baseline).** At nu=0.5 the reduced a=b=2G, bracket collapses and return is radial. Archived Python matrix-form reference: 3,984 plastic states (3/5), stress error 1.71e-13 MPa, tangent FD 1.4e-9, zero Newton corrections. Implement only a separately qualified reduced law/interface; existing C++ rejects nu=0.5, do not relax shared 3D validation. Use the independent reduced matrix oracle and one-sided nu-limit checks; never construct infinite 3D bulk modulus. Exact reduced incompressibility is not a qualified mixed incompressible FE solver. Hardening is outside this proof.
+
+### Deferred finite-strain research gates (F01–F03)
+
+The companion `finite_strain_verify.py` uses multiplicative plasticity, quadratic Hencky energy, Kirchhoff-stress J2 and plastic metric history. The 24/24 archived and independently rerun checks establish selected material-point results only. F01–F03 need separate owner approval; do not start them during current tasks or claim new theoretical priority.
+
+- **F01 — 3D material point:** qualify native multiplicative model only after small-strain baseline. Preserve SPD metric and plastic volume, frame objectivity, repeated/nearly repeated eigenvalues (stable logarithm divided differences), full Piola derivative vs all independent F perturbations, small-strain limit, committed-state lifecycle. Independent finite 3D oracle and separately qualified H>0 if selected. Supplied Python 60 finite increments at H=2000 MPa and 12 full Piola derivative states; measured stress objectivity 3.55e-14 relative, Piola FD 5.07e-10. No claim for general arbitrary stretches or global ellipticity of quadratic Hencky energy.
+- **F02 — restricted finite block reduction:** only for F=diag(A,lambda_z) and committed plastic metric block-diagonal in same reference basis, perfect plasticity, isotropic quadratic Hencky elasticity and Kirchhoff yield. Compute in-plane elastic trial log strain 0.5 log(A M_a A^T); reuse 3-component scalar kernel with zero *additional* plastic strain history (history already in M_a); recover lambda_z from final elastic log strain and flow increment, update metric and alpha. Check stress, thickness, metric, history and direct reduced Piola tangent/thickness derivative vs independent constrained 3D and FD. Archived 40 increments: stress 1.88e-10 MPa, thickness 1.33e-15, metric 2.66e-15, Piola tangent vs Schur 4.61e-14. Exact reduced nu=0.5 has volume J=1 and lambda_z=1/det A under these assumptions; separate verification. No generic finite-strain thickness iteration elimination claimed.
+- **F03 — actual finite shell formulation:** after F01/F02, audit deformation-gradient and thickness kinematics, correct reference/current integration, stress/strain work conjugacy and full element tangent (material/geometric terms without double counting); qualify membrane and bending then nonproportional and shell-level objectivity. Existing corotational elements allow large rotations with small local material strains, not general finite-strain plasticity. General finite transverse shear couples log predictor to thickness; use constrained 3D fallback/reference or separately derive a new reduction. Selected sheared finite 3D reference is checked (FD 1.08e-7 relative), not proof of a direct modal solver. Cauchy-stress yield changes the consistency condition through J. No general finite five-component return or finite-strain shell implementation in companion. Contact/impact escalation requires independent kinematic, dynamic and contact gates.
+
 ## P4 — Minimal canonical finite-element verification
 
-### P4.0 — Modern-shell migration gate (Task 06a; after Task 03b)
+### P4.0 — Modern-shell migration gate (Task 06a; after Tasks 04/05)
 
 - [ ] Audit pinned and proposed target registrations, element kinematics, strain/stress-vector ordering, wrapper material requirements, `sub_properties`, initialization, per-thickness-point cloning/finalization, thickness quadrature, integration-point output, rotational DOFs and EAS/locking behavior. Use the existing upstream tests and conversion guide as inputs, not as evidence that the staging laws already work. Record exact target SHA and configuration. Verify the registration and material schema at runtime.
 - [ ] Add a new canonical CSDSG3 linear affine membrane patch with stock linear elasticity as a control, then perfect-plastic stock J2, projected J2 and constrained J2 at H=0. Use the identical mesh/BCs, material constants, accepted strain histories, thickness rule and solver settings for law comparisons. Match the existing MITC4 membrane patch with the same three laws. Check every accepted increment, independently predicted membrane resultants/reactions, integration-point state, unloading and equilibrium. Run stock-only material variants without staging registration when possible. Keep the 1 N / 0.1 N patch targets and material-point tolerances; do not infer global convergence from fully prescribed patches.
@@ -264,7 +316,7 @@ The second limit assumes fully developed associated plastic flow with vanishing 
 | M5 | Maintainer-aligned minimal diff or tests-only result | M1–M4 as applicable |
 | M6 | PR/release and independent manuscript submission | M0 and applicable evidence gates |
 
-Next actions: close G01d once, retaining A+B if B2 fails its gate; return to Task 03b native J2 stress, state and fixed-history tangent qualification, reconstructing the independent oracle where needed; then complete remaining Task 04 scientific reference and Task 05 accuracy/cost work; run Task 06a (P4.0) modern-shell migration and Task 06b (P4/P4.1) free-DOF/bending verification. C01b/C02 contact work follows its separate gates; G02 Heron and G03 inverse semantics are independent deferred issues. P0 proceeds in parallel. No speculative new elements, unrelated solver work or new full builds by default.
+Next actions: G01d and 03b/03b.1 are technically complete. Finish the issued Task 04 (angle fix, native campaign, independent reference/literature evidence), then 05 accuracy/cost, 06a modern three-component shell integration and 06b free-DOF/bending verification. Only then consider 07a/07b five-component extension; 08 exact reduced incompressibility is optional, F01–F03 deferred research. C01b/C02 follows its separate gates after 06a; G02/G03 remain deferred. P0 proceeds in parallel; mortar upstream PR handled separately. No speculative new elements, unrelated solver work or new full builds by default. Agents must leave changes unstaged/uncommitted; no git add/commit, tags, merges/rebases, history rewrites, Git config changes or pushes. Owner controls all such Git operations and publication.
 
 Suggested verification layout (proposed, not existing):
 

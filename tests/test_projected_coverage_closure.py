@@ -60,6 +60,21 @@ TANGENT_ROWS = []
 SUMMARY = {}
 
 
+def flow_angle_deg(u, v):
+    """Euclidean angle (deg) between two flow directions in the engineering-
+    coordinate stress vector (sxx, syy, tau_xy): normalized dot product with a
+    zero-vector guard and clamping. Task 04 correction of the 03b.1 diagnostic:
+    grad(q) is not unit norm in this metric, so the raw dot product is not a
+    cosine. Corrected reference values: 173.52 deg (random_elastoplastic max)
+    and 48.55 deg (plastic_nonproportional tangent state)."""
+    norm_u = math.sqrt(sum(x * x for x in u))
+    norm_v = math.sqrt(sum(x * x for x in v))
+    if norm_u == 0.0 or norm_v == 0.0:
+        return 0.0
+    cos = sum(a * b for a, b in zip(u, v)) / (norm_u * norm_v)
+    return math.degrees(math.acos(max(-1.0, min(1.0, cos))))
+
+
 class RefState:
     """Committed state of the independent modal BE reference."""
 
@@ -97,8 +112,7 @@ def history_coverage(history):
         flow = flow_gradient(step["stress"]) if step["plastic"] else None
         angle = None
         if step["plastic"] and prev_plastic_flow is not None:
-            cos = max(-1.0, min(1.0, sum(a * b for a, b in zip(flow, prev_plastic_flow))))
-            angle = math.degrees(math.acos(cos))
+            angle = flow_angle_deg(flow, prev_plastic_flow)
         if step["plastic"]:
             prev_plastic_flow = flow
         rows.append({"strain": strain, "plastic": step["plastic"], "q_trial": step["q_trial"],
@@ -268,9 +282,8 @@ def collect_tangents():
                 prev_step = prev.advance(s)
             last = prev.advance(history[-1])
             if last["plastic"]:
-                cos = max(-1.0, min(1.0, sum(a * b for a, b in
-                           zip(flow_gradient(step["stress"]), flow_gradient(last["stress"])))))
-                angle = math.degrees(math.acos(cos))
+                angle = flow_angle_deg(flow_gradient(step["stress"]),
+                                       flow_gradient(last["stress"]))
         for h in PERTURBATIONS:
             # Per-perturbation branch check: every +/- h*e_j trial must stay on
             # the same constitutive branch as the unperturbed state.

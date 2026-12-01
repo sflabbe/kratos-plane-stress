@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" font-family="sans-serif" font-size="11">
+<rect width="720" height="480" fill="white"/>
+<line x1="60.00" y1="420.00" x2="700.00" y2="420.00" stroke="black" stroke-width="1.0"/>
+<line x1="60.00" y1="420.00" x2="60.00" y2="30.00" stroke="black" stroke-width="1.0"/>
+<line x1="60.00" y1="420.00" x2="60.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="60.00" y="436.00" text-anchor="middle" font-size="9">-0.5</text>
+<line x1="56.00" y1="420.00" x2="60.00" y2="420.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="423.00" text-anchor="end" font-size="9">-100</text>
+<line x1="188.00" y1="420.00" x2="188.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="188.00" y="436.00" text-anchor="middle" font-size="9">0.1</text>
+<line x1="56.00" y1="342.00" x2="60.00" y2="342.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="345.00" text-anchor="end" font-size="9">4</text>
+<line x1="316.00" y1="420.00" x2="316.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="316.00" y="436.00" text-anchor="middle" font-size="9">0.7</text>
+<line x1="56.00" y1="264.00" x2="60.00" y2="264.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="267.00" text-anchor="end" font-size="9">108</text>
+<line x1="444.00" y1="420.00" x2="444.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="444.00" y="436.00" text-anchor="middle" font-size="9">1.3</text>
+<line x1="56.00" y1="186.00" x2="60.00" y2="186.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="189.00" text-anchor="end" font-size="9">212</text>
+<line x1="572.00" y1="420.00" x2="572.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="572.00" y="436.00" text-anchor="middle" font-size="9">1.9</text>
+<line x1="56.00" y1="108.00" x2="60.00" y2="108.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="111.00" text-anchor="end" font-size="9">316</text>
+<line x1="700.00" y1="420.00" x2="700.00" y2="424.00" stroke="black" stroke-width="1.0"/>
+<text x="700.00" y="436.00" text-anchor="middle" font-size="9">2.5</text>
+<line x1="56.00" y1="30.00" x2="60.00" y2="30.00" stroke="black" stroke-width="1.0"/>
+<text x="54.00" y="33.00" text-anchor="end" font-size="9">420</text>
+<text x="380.00" y="468.00" text-anchor="middle" font-size="11">refinement (increments per 1% ex)</text>
+<text x="14.00" y="225.00" text-anchor="middle" font-size="11" transform="rotate(-90 14.00 225.00)">endpoint stress at ex=0.02 [MPa]</text>
+<text x="380.00" y="18.00" text-anchor="middle" font-size="12">Endpoint comparison at each refinement level</text>
+<polyline points="593.33,45.03 380.00,45.02 166.67,45.02" fill="none" stroke="#1f77b4" stroke-width="1.5"/>
+<polyline points="593.33,345.05 380.00,345.04 166.67,345.04" fill="none" stroke="#1f77b4" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polyline points="593.33,45.03 380.00,45.02 166.67,45.02" fill="none" stroke="#2ca02c" stroke-width="1.5"/>
+<polyline points="593.33,345.05 380.00,345.04 166.67,345.04" fill="none" stroke="#2ca02c" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polyline points="593.33,45.03 380.00,45.02 166.67,45.02" fill="none" stroke="#9467bd" stroke-width="1.5"/>
+<polyline points="593.33,345.05 380.00,345.04 166.67,345.04" fill="none" stroke="#9467bd" stroke-width="1.5" stroke-dasharray="5,3"/>
+<polyline points="593.33,80.93 380.00,80.93 166.67,80.93" fill="none" stroke="#d62728" stroke-width="1.5"/>
+<polyline points="593.33,407.13 380.00,407.13 166.67,407.13" fill="none" stroke="#d62728" stroke-width="1.5" stroke-dasharray="5,3"/>
+<text x="166.67" y="436.00" text-anchor="middle" font-size="9">4000</text>
+<text x="380.00" y="436.00" text-anchor="middle" font-size="9">400</text>
+<text x="593.33" y="436.00" text-anchor="middle" font-size="9">40</text>
+<line x1="510.00" y1="40.00" x2="530.00" y2="40.00" stroke="#1f77b4" stroke-width="3"/>
+<text x="535.00" y="44.00" text-anchor="start" font-size="10">native projected</text>
+<line x1="510.00" y1="56.00" x2="530.00" y2="56.00" stroke="#2ca02c" stroke-width="3"/>
+<text x="535.00" y="60.00" text-anchor="start" font-size="10">modal BE reference</text>
+<line x1="510.00" y1="72.00" x2="530.00" y2="72.00" stroke="#9467bd" stroke-width="3"/>
+<text x="535.00" y="76.00" text-anchor="start" font-size="10">constrained 3D reference</text>
+<line x1="510.00" y1="88.00" x2="530.00" y2="88.00" stroke="#d62728" stroke-width="3"/>
+<text x="535.00" y="92.00" text-anchor="start" font-size="10">route (39) direct</text>
+<text x="510.00" y="110.00" text-anchor="start" font-size="9">solid: sigma_x, dashed: sigma_y</text>
+</svg>
