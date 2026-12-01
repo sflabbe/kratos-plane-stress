@@ -1,0 +1,32 @@
+{
+  "task": "G01a",
+  "pinned_kratos_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "local_experimental_branch": "experiment/mortar-segmentation-cause",
+  "upstream_master_checked": "b4e99e6f17599fe48ce0da10ae29be21477cab11",
+  "core_sha256_for_structural_counterfactual": "d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb",
+  "archived_baseline": {
+    "analytical_fixtures": 3,
+    "geometry_configurations": 408,
+    "failing_geometry_configurations": 65,
+    "nonfinite_weight_sum_configurations": 18,
+    "measurement_rows": 2448,
+    "geometry_identity_columns": [
+      "fixture",
+      "slave_shift",
+      "master_shift",
+      "exchange",
+      "frame",
+      "separation_mm"
+    ]
+  },
+  "controlled_measurements": 40,
+  "controlled_geometry_configs_per_experiment": 4,
+  "experiments": {
+    "stock": "Instrumented pinned translation unit",
+    "duplicates": "Only CheckPoints length tolerance changed from 1e-15 to 1e-14 mm",
+    "parallel": "Only Clipping2D parallel determinant threshold changed to 8*epsilon*edge_norm_product",
+    "jacobian": "Only 3D quadrature Jacobian changed to cross-product norm",
+    "duplicates_parallel": "Combined duplicate and parallel controls"
+  },
+  "absolute_area_tolerance_mm2": 1e-08
+}
