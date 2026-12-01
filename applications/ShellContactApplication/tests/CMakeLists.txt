@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+project(FixedPairShellContactTests LANGUAGES CXX)
+enable_testing()
+add_executable(test_fixed_face_penalty cpp_tests/test_fixed_face_penalty.cpp)
+target_include_directories(test_fixed_face_penalty PRIVATE ../custom_utilities)
+target_compile_features(test_fixed_face_penalty PRIVATE cxx_std_17)
+# The portable regression uses assert; retain assertions in Release builds.
+if(MSVC)
+    target_compile_options(test_fixed_face_penalty PRIVATE /UNDEBUG)
+else()
+    target_compile_options(test_fixed_face_penalty PRIVATE -UNDEBUG)
+endif()
+add_test(NAME FixedFacePenalty COMMAND test_fixed_face_penalty)

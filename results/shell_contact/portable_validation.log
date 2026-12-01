@@ -1,0 +1,28 @@
+Base: 7cd913568273dd965338011fd077c68c89f2862e
+Portable only; native Kratos unavailable
+c++ (Debian 14.2.0-19) 14.2.0
+Internal ctest changing into directory: /tmp/kps-contact-test
+Test project /tmp/kps-contact-test
+    Start 1: FixedFacePenalty
+1/1 Test #1: FixedFacePenalty .................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec
+test_gallery (tests.test_contact_canonical_inputs.TestContactCanonicalInputs.test_gallery) ... ok
+test_self_contained_cases (tests.test_canonical_inputs.TestCanonicalInputs.test_self_contained_cases) ... ok
+test_biaxial (tests.test_reference.TestReference.test_biaxial) ... ok
+test_elastic (tests.test_reference.TestReference.test_elastic) ... ok
+test_nent (tests.test_reference.TestReference.test_nent) ... ok
+test_backward_euler_satisfies_yield_and_flow_on_all_paths (tests.test_stock_replay.TestStockReplay.test_backward_euler_satisfies_yield_and_flow_on_all_paths) ... ok
+test_every_archived_increment (tests.test_stock_replay.TestStockReplay.test_every_archived_increment) ... ok
+test_fixed_flow_symmetry_controls (tests.test_stock_replay.TestStockReplay.test_fixed_flow_symmetry_controls) ... ok
+test_fresh_stock_wheels_on_control_paths (tests.test_stock_replay.TestStockReplay.test_fresh_stock_wheels_on_control_paths) ... skipped 'requires the pinned Kratos v10.4.3 wheels'
+test_modal_reference_agrees_with_task_01 (tests.test_stock_replay.TestStockReplay.test_modal_reference_agrees_with_task_01) ... ok
+test_one_sided_yield_test_includes_elastic_trial (tests.test_stock_replay.TestStockReplay.test_one_sided_yield_test_includes_elastic_trial) ... ok
+test_s235_tolerance_does_not_remove_flow_defect (tests.test_stock_replay.TestStockReplay.test_s235_tolerance_does_not_remove_flow_defect) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.036s
+
+OK (skipped=1)

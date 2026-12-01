@@ -7,6 +7,9 @@ expected=96bad120e292818e24589cb5edc5a1237c89c550
 [[ "$(git -C "$source_dir" rev-parse HEAD)" == "$expected" ]] || { echo "Expected Kratos v10.4.3 ($expected)" >&2; exit 1; }
 [[ -z "$(git -C "$source_dir" status --porcelain)" ]] || { echo 'Use a clean upstream checkout' >&2; exit 1; }
 export KRATOS_APPLICATIONS="$source_dir/applications/LinearSolversApplication;$source_dir/applications/StructuralMechanicsApplication;$source_dir/applications/ConstitutiveLawsApplication;$root/applications/ShellConstitutiveLawsApplication;"
+if [[ "${BUILD_SHELL_CONTACT:-0}" == "1" ]]; then
+  export KRATOS_APPLICATIONS="${KRATOS_APPLICATIONS}$source_dir/applications/ContactStructuralMechanicsApplication;$root/applications/ShellContactApplication;"
+fi
 export KRATOS_SOURCE="$source_dir"
 export KRATOS_BUILD="$root/.build/build"
 export KRATOS_BUILD_TYPE=Release

@@ -1,0 +1,45 @@
+# Shell face contact: upstream verification plan
+
+Base snapshot: `7cd913568273dd965338011fd077c68c89f2862e` (`kratos-plane-stress-main(4).zip`). This contact track is independent of the J2 tasks; no constitutive code, data, tests or numerical tolerances were changed.
+
+## C0 — Determine stock capability first
+
+Read the pinned implementations of [PairedCondition](https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/ContactStructuralMechanicsApplication/custom_conditions/paired_condition.h), [penalty frictionless mortar condition](https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/ContactStructuralMechanicsApplication/custom_conditions/penalty_frictionless_mortar_contact_condition.h), frictional mortar and the stock contact search/process. Compare actual stock wheel runs for parallel shell faces with physical offsets, mismatched meshes and tangential force transfer into shell rotations. Do not equate missing configuration with a stock defect. If stock already produces the correct face gap and moment, prefer a regression/example over a duplicate condition. The native application in this patch is a candidate for comparison, not evidence that stock lacks the capability.
+
+## Formulation
+
+Define n from master to slave, r_s=-h_s*n and r_m=+h_m*n, with h equal to half the respective shell thickness. For a fixed interpolation point, the relative face motion is
+
+`du = sum_i N_s_i (u_s_i + theta_s_i x r_s) - sum_j N_m_j (u_m_j + theta_m_j x r_m) = B*q`.
+
+`g = g0 + n . du`; `p = k_n max(0,-g)`. The internal traction is `-p*n + tau`, where `tau` is the tangential penalty predictor projected onto the Coulomb disk `||tau|| <= mu*p`. The stored slip vector is committed only on finalization. In the open branch the trial traction is zero; an accepted open step sets the spring reference to the current tangential relative displacement. The tangent in slip contains the pressure derivative of the Coulomb cap as well as the derivative of the trial direction. It is generally nonsymmetric.
+
+`RHS = -integral B^T traction dA`, `LHS = integral B^T C B dA`. The contact moment follows from virtual work, not from an extra nodal force process. No geometric stiffness terms are claimed: the reference B, n, projection and segmentation remain fixed. Rotations are infinitesimal; this is not a finite-rotation objective contact formulation. The quadrature weights come directly from the [pinned segmentation utility](https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/utilities/exact_mortar_segmentation_utility.cpp); the integration-point overload already applies the segmentation triangle Jacobian. Never multiply by the parent Jacobian again or normalize a failed overlap-area test.
+
+Terminology: pointwise penalty traction integrated over segment-to-segment mortar overlap; not a new dual mortar formulation or a claim to have reproduced stock nodal mortar operators. Background: Puso and Laursen, *A mortar segment-to-segment contact method for large deformation solid mechanics*, CMAME 193 (2004), 601–629, DOI 10.1016/j.cma.2003.10.010; Popp and Wall, *Dual mortar methods for computational contact mechanics*, GAMM-Mitteilungen 37 (2014), 66–88, DOI 10.1002/gamm.201410004. The small-motion offset adapter here is deliberately more limited than those general formulations.
+
+## C1 — Native build and canonical regression
+
+| Case | Elements | Reference | Status |
+|---|---|---|---|
+| normal_full_overlap | 2 MITC4 | 100 mm²; initial gap 0.05 mm; 10 N per plate at t=1 | input check only |
+| normal_partial_overlap | 4 TRI3, differing diagonals | 50 mm²; 10 N per plate | input check only |
+| normal_no_overlap | 4 TRI3 | zero area and reactions | input check only |
+| friction_cycle | 2 MITC4 | 20 N compression; 1 N stick, 6 N slip; eccentric moments using 1 mm and 2 mm lever arms; opening and recontact | input check only |
+| normal_free_dofs | 2 MITC4, 4 stock point loads | 4 free vertical DOFs; u_z=0.05-0.1*t mm; master reaction 20*t N | input check only |
+
+For friction-cycle moments the master lever arm is 1 mm and slave lever arm is 2 mm. The independent targets are prescribed geometry and closed-form uniform pressure, not the output of the tested integrator. Patch tolerances: area 1e-8 mm², force/moment 1e-5 N or N mm, free displacement 1e-8 mm. These are proposed regression thresholds, not measured error estimates. Run all native examples; do not weaken thresholds to hide segmentation discrepancies. If numerical roundoff or actual shell stiffness justifies a tolerance change, report and document it separately.
+
+Observed in the packaging environment: standalone C++17 kernel test compiled with GCC 14.2.0, CTest 1/1 PASS; contact gallery static test PASS; original reference/gallery static tests PASS (4/4). Native application, actual segmentation, registration, Python factory, and shell equilibrium were not compiled or executed here. The runtime has no Kratos installation. The existing portable kernel covers OPEN/STICK/SLIP, reversal, recontact, consistent tangent by finite differences, nodal force/moment assembly, coordinate covariance, area scaling and no commit on trial. No native performance claims.
+
+## C2 — Qualification before any upstream proposal
+
+- Reproduce the pinned segmentation geometry independently for 100/75/50/25/0 percent overlap, including rotated in-plane meshes and mixed TRI3/QUAD4 pairs. Assert area and constant-pressure resultants; preserve raw quadrature evidence. Any discrepancy belongs in a standalone stock reproduction, not a corrective weight hack.
+- Native local system finite-difference test over all translation and rotation columns with fixed committed history; test rotations and offsets explicitly. Verify residual sign, nonsymmetric slip tangent, trial/commit behavior, and equilibrium/reaction moments. Require native global Newton convergence with free DOFs, not only prescribed patches.
+- Validate that a common small rigid motion of initially coincident physical faces produces no spurious relative motion. Quantify the small-motion approximation when gap and rotation are nonzero. Add a precise rotational scope or extend the formulation only if evidence requires it.
+- Decide whether to support contact restart and cloning; implement and qualify both before claiming production readiness. Study search, finite rotations, moving overlap and history transport separately, not as silent extensions to V1.
+- Keep names, interfaces and data structures aligned with upstream. Replace the portable helper's staging style with the existing Kratos algebra and C++ test conventions where appropriate. Reuse an existing tangential penalty variable if semantically identical; confirm registration before changing. Prefer a small targeted `ContactStructuralMechanicsApplication` patch over a permanent new application.
+
+## Provenance
+
+The implementation is a newly written, deliberately limited kernel and adapter derived from the stated kinematics and public Kratos interfaces, not a copy of the old proprietary application. This is not a certified clean-room process. Redistribution authorization and final BSD-compatible licensing remain separate gates. The patch does not change the original README license text or add a new license. Do not publish without resolving those rights.

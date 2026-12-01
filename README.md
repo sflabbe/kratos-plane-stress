@@ -1,6 +1,6 @@
 # Shell constitutive laws for Kratos Multiphysics
 
-A small, additive C++ application implementing three isotropic, small-strain plane-stress laws. It does not contain custom shell elements, contact, commercial geometry, external meshing or UI dependencies. Material parameters are supplied through Kratos `Properties`. The implementation is intended for review and eventual integration into Kratos, not as a new solver.
+A small, additive C++ application implementing three isotropic, small-strain plane-stress laws. It does not contain custom shell elements, commercial geometry, external meshing or UI dependencies. An optional, independent [shell face contact staging application](applications/ShellContactApplication/README.md) is available for evaluation. Material parameters are supplied through Kratos `Properties`. The implementation is intended for review and eventual integration into Kratos, not as a new solver.
 
 | Registered law | Formulation | Parameters |
 |---|---|---|
@@ -56,6 +56,10 @@ python -m unittest tests.test_native tests.test_canonical_native -v
 ```
 
 The native suite includes elasticity, biaxial yield, hardening, pure shear, unloading, trial-state idempotence, nonproportional cross-variant comparison, finite-difference tangents, no-tension branches and membrane integration. Native execution is mandatory before claiming validation of this extraction. See [validation status](docs/validation.md).
+
+## Optional shell face contact
+
+See [ShellContactApplication](applications/ShellContactApplication/README.md) and its [verification plan](docs/shell_contact_verification.md). Five canonical contact cases are kept under `examples/contact_structural_mechanics/validation/`, separate from the existing four constitutive examples. The portable contact kernel and input checks pass; the native contact build and stock comparison are pending.
 
 ## License / provenance
 
