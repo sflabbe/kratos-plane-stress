@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 *.csv
 !results/stock_s235/stresses.csv
+!results/stock_replay/comparison.csv
 WORK_PLAN.md
 .venv/
 

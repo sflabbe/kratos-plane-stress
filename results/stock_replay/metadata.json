@@ -1,0 +1,361 @@
+{
+  "task": "Task 02 stock plane-stress J2 integration scheme",
+  "upstream_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "upstream_source_tree": "https://github.com/KratosMultiphysics/Kratos/tree/96bad120e292818e24589cb5edc5a1237c89c550",
+  "stock_law": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "KratosMultiphysics": "10.4.3",
+      "KratosConstitutiveLawsApplication": "10.4.3",
+      "KratosStructuralMechanicsApplication": "10.4.3",
+      "KratosLinearSolversApplication": "10.4.3",
+      "numpy": "2.5.5"
+    },
+    "module_paths_relative_to_python_prefix": {
+      "KratosMultiphysics": "Lib/site-packages/KratosMultiphysics/__init__.py",
+      "KratosMultiphysics.ConstitutiveLawsApplication": "Lib/site-packages/KratosMultiphysics/ConstitutiveLawsApplication/__init__.py"
+    }
+  },
+  "commands": {
+    "generate": ".\\.venv-stock\\Scripts\\python.exe -u -m verification.stock_replay",
+    "test": ".\\.venv-stock\\Scripts\\python.exe -m unittest -v tests.test_stock_replay"
+  },
+  "material": {
+    "young_modulus_mpa": 210000.0,
+    "poisson_ratio": 0.3,
+    "yield_stress_mpa": 235.0,
+    "hardening_curve": 3,
+    "fresh_stock_fracture_energy_n_per_mm": 1000.0,
+    "fresh_stock_triangle_leg_mm": 1.0,
+    "density": 0.0
+  },
+  "stock_response": {
+    "stress_measure": "Cauchy",
+    "first_step": 2,
+    "nl_iteration_number": 1,
+    "use_element_provided_strain": true,
+    "compute_constitutive_tensor": false,
+    "finalize_calls_per_increment": 1
+  },
+  "relative_yield_tolerances": [
+    0.0001,
+    1e-06,
+    1e-08,
+    1e-10,
+    1e-12
+  ],
+  "max_replay_corrections_per_increment": 101,
+  "replay_match_limit_mpa": 1e-08,
+  "strain_paths": {
+    "s235": [
+      [
+        0.002,
+        0.0,
+        0.0
+      ]
+    ],
+    "pure_shear": [
+      [
+        0.0,
+        0.0,
+        0.004
+      ]
+    ],
+    "equal_biaxial": [
+      [
+        0.0015,
+        0.0015,
+        0.0
+      ]
+    ],
+    "mixed": [
+      [
+        0.002,
+        -0.0003,
+        0.0015
+      ]
+    ],
+    "nonproportional": [
+      [
+        0.002,
+        0.0,
+        0.0
+      ],
+      [
+        0.0014,
+        0.0012,
+        -0.003
+      ]
+    ]
+  },
+  "refined_modal_be_increments": 4096,
+  "refined_modal_be_endpoints_mpa": {
+    "s235": [
+      269.9857683332357,
+      111.41824369991474,
+      0.0
+    ],
+    "pure_shear": [
+      0.0,
+      0.0,
+      135.67731325956203
+    ],
+    "equal_biaxial": [
+      235.00000000000003,
+      235.00000000000003,
+      0.0
+    ],
+    "mixed": [
+      240.37043425929218,
+      69.45791822486703,
+      55.73234218514021
+    ],
+    "nonproportional": [
+      80.72970872771862,
+      171.99367296900544,
+      -104.89818827346643
+    ]
+  },
+  "stock_elastic_control": {
+    "strain": [
+      0.0001,
+      -3e-05,
+      7e-05
+    ],
+    "last_stress_mpa": [
+      21.0,
+      0.0,
+      5.653846153846153
+    ],
+    "fresh_runs_passed": 20,
+    "maximum_component_error_mpa": 0.0
+  },
+  "comparisons": [
+    {
+      "case": "s235",
+      "increments": 1,
+      "stock_method": "stock_archive",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 1.4210854715202004e-14
+    },
+    {
+      "case": "s235",
+      "increments": 2,
+      "stock_method": "stock_archive",
+      "worst_increment": 2,
+      "max_abs_component_mpa": 1.4210854715202004e-14
+    },
+    {
+      "case": "s235",
+      "increments": 4,
+      "stock_method": "stock_archive",
+      "worst_increment": 3,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 8,
+      "stock_method": "stock_archive",
+      "worst_increment": 6,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 16,
+      "stock_method": "stock_archive",
+      "worst_increment": 14,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 32,
+      "stock_method": "stock_archive",
+      "worst_increment": 20,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 64,
+      "stock_method": "stock_archive",
+      "worst_increment": 38,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 128,
+      "stock_method": "stock_archive",
+      "worst_increment": 75,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "s235",
+      "increments": 256,
+      "stock_method": "stock_archive",
+      "worst_increment": 148,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "fracture_energy",
+      "increments": 1,
+      "stock_method": "stock_archive",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 1.4210854715202004e-14
+    },
+    {
+      "case": "geometry_size",
+      "increments": 1,
+      "stock_method": "stock_archive",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 1.4210854715202004e-14
+    },
+    {
+      "case": "pure_shear",
+      "increments": 1,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "pure_shear",
+      "increments": 4,
+      "stock_method": "stock_wheel",
+      "worst_increment": 3,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "pure_shear",
+      "increments": 16,
+      "stock_method": "stock_wheel",
+      "worst_increment": 10,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "pure_shear",
+      "increments": 64,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 0.0
+    },
+    {
+      "case": "pure_shear",
+      "increments": 256,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 0.0
+    },
+    {
+      "case": "equal_biaxial",
+      "increments": 1,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "equal_biaxial",
+      "increments": 4,
+      "stock_method": "stock_wheel",
+      "worst_increment": 3,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "equal_biaxial",
+      "increments": 16,
+      "stock_method": "stock_wheel",
+      "worst_increment": 11,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "equal_biaxial",
+      "increments": 64,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 0.0
+    },
+    {
+      "case": "equal_biaxial",
+      "increments": 256,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 0.0
+    },
+    {
+      "case": "mixed",
+      "increments": 1,
+      "stock_method": "stock_wheel",
+      "worst_increment": 1,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "mixed",
+      "increments": 4,
+      "stock_method": "stock_wheel",
+      "worst_increment": 3,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "mixed",
+      "increments": 16,
+      "stock_method": "stock_wheel",
+      "worst_increment": 10,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "mixed",
+      "increments": 64,
+      "stock_method": "stock_wheel",
+      "worst_increment": 40,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "mixed",
+      "increments": 256,
+      "stock_method": "stock_wheel",
+      "worst_increment": 141,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "nonproportional",
+      "increments": 2,
+      "stock_method": "stock_wheel",
+      "worst_increment": 2,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "nonproportional",
+      "increments": 4,
+      "stock_method": "stock_wheel",
+      "worst_increment": 3,
+      "max_abs_component_mpa": 2.842170943040401e-14
+    },
+    {
+      "case": "nonproportional",
+      "increments": 16,
+      "stock_method": "stock_wheel",
+      "worst_increment": 6,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "nonproportional",
+      "increments": 64,
+      "stock_method": "stock_wheel",
+      "worst_increment": 20,
+      "max_abs_component_mpa": 5.684341886080802e-14
+    },
+    {
+      "case": "nonproportional",
+      "increments": 256,
+      "stock_method": "stock_wheel",
+      "worst_increment": 207,
+      "max_abs_component_mpa": 1.7053025658242404e-13
+    }
+  ],
+  "data_rows": 13146,
+  "sha256_lf": {
+    "results/stock_s235/stresses.csv": "1f2b0ac5025aecc01ba59a447def44410f7911c4a48ecaca079a963cddebcb2e",
+    "results/stock_s235/metadata.json": "d9427322b612672034a07ee9915186274f238dbb75014eb171ec9d884e6e8753",
+    "verification/stock_replay.py": "28d863e5815b4588a5d7296e4bb64861cab69b6062f18268c6464a584bd72ddf",
+    "results/stock_replay/comparison.csv": "4a61d2292827d573d6d2082faac2553ece2f110d89d583d55fd793dc6ec969d3"
+  }
+}
