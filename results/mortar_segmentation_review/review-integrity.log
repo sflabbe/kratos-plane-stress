@@ -1,0 +1,10 @@
+59f798811b0a42abb1e872d15ca8fe9ec5ab53a0 Validate projected quadrilateral inverse mappings
+0c666cfadd9b1a878b81242ba3d28e0b735f1458 Condition exact mortar clipping in relative coordinates
+b4e99e6f17599fe48ce0da10ae29be21477cab11
+d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb  /home/sebastian/task03a-kratos-v10.4.3/g01b/stock/libKratosCore.so
+fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so
+KRATOS_BUILD_TESTING:BOOL=OFF
+## bugfix/exact-mortar-segmentation
+ M kratos/tests/test_exact_integration.py
+ M kratos/utilities/exact_mortar_segmentation_utility.cpp
+ M kratos/utilities/exact_mortar_segmentation_utility.h

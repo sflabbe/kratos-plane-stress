@@ -1,0 +1,107 @@
+From 59f798811b0a42abb1e872d15ca8fe9ec5ab53a0 Mon Sep 17 00:00:00 2001
+From: Codex <codex@openai.com>
+Date: Tue, 1 Dec 2026 17:02:06 +0100
+Subject: [PATCH 2/2] Validate projected quadrilateral inverse mappings
+
+---
+ kratos/tests/test_exact_integration.py        | 41 ++++++++++++++++---
+ .../exact_mortar_segmentation_utility.h       | 13 +++++-
+ 2 files changed, 48 insertions(+), 6 deletions(-)
+
+diff --git a/kratos/tests/test_exact_integration.py b/kratos/tests/test_exact_integration.py
+index cc7a116a..5be120b8 100755
+--- a/kratos/tests/test_exact_integration.py
++++ b/kratos/tests/test_exact_integration.py
+@@ -431,21 +431,23 @@ class TestExactIntegration(KratosUnittest.TestCase):
+     def test_quadrilateral_exact_integration_2_delaunator(self):
+         self._test_quadrilateral_exact_integration_2(True)
+ 
+-    def _assert_surface_overlap(self, slave, master, area, tolerance=1e-8, zero_factor=1.0, offset=0.0):
++    def _assert_surface_overlap(self, slave, master, area, tolerance=1e-8, zero_factor=1.0,
++                                offset=0.0, normals=((0, 0, -1), (0, 0, 1))):
+         model = KratosMultiphysics.Model()
+         model_part = model.CreateModelPart("Mortar")
+         properties = model_part.CreateNewProperties(1)
+         conditions = []
+         node_id = 0
+-        for condition_id, (polygon, normal) in enumerate(((slave, -1.0), (master, 1.0)), 1):
++        for condition_id, (polygon, normal) in enumerate(zip((slave, master), normals), 1):
+             ids = []
+-            for x, y in polygon:
++            for x, y, *height in polygon:
++                z = height[0] if height else 0.0
+                 node_id += 1
+-                model_part.CreateNewNode(node_id, x + offset, y + offset, offset)
++                model_part.CreateNewNode(node_id, x + offset, y + offset, z + offset)
+                 ids.append(node_id)
+             condition = model_part.CreateNewCondition(
+                 f"SurfaceCondition3D{len(ids)}N", condition_id, ids, properties)
+-            condition.SetValue(KratosMultiphysics.NORMAL, KratosMultiphysics.Array3([0.0, 0.0, normal]))
++            condition.SetValue(KratosMultiphysics.NORMAL, KratosMultiphysics.Array3(list(normal)))
+             conditions.append(condition)
+ 
+         suffix = f"3D{len(slave)}N"
+@@ -550,5 +552,34 @@ class TestExactIntegration(KratosUnittest.TestCase):
+                 self._assert_surface_overlap(tuple(reversed(slave)), master, 0.46875, 2e-14)
+ 
+ 
++    def test_projected_quadrilateral_inverse_round_trip(self):
++        # The projected master covers the entire slave. A failed inverse can
++        # report an outside master vertex as inside and corrupt the triangle fan.
++        slave = (
++            (42.3782779395, 45.3793037804, 7.1689599137),
++            (43.196976717, 44.6601897937, 6.7336345541),
++            (43.9240029239, 43.8614255276, 7.2948638587),
++            (43.0225798454, 44.7662224809, 8.5335210878),
++        )
++        master = (
++            (42.9516518166, 44.0528079779, 6.2606318268),
++            (44.0403821971, 42.6719736706, 8.0709146812),
++            (42.4702349132, 44.4196266417, 9.1832233266),
++            (41.881538211, 44.9923806461, 7.1478584236),
++        )
++        normals = (
++            (-0.6993537415712305, -0.7143142066097422, -0.025681868814685888),
++            (-0.7251300354250524, -0.6878151785610426, -0.0331166403112302),
++        )
++        # The two mapped triangles on the slave's 0-2 diagonal give the area.
++        area = 0.0
++        for i, j in ((1, 2), (2, 3)):
++            u = tuple(x-y for x, y in zip(slave[i], slave[0]))
++            v = tuple(x-y for x, y in zip(slave[j], slave[0]))
++            cross = tuple(u[k-2]*v[k-1] - u[k-1]*v[k-2] for k in range(3))
++            area += 0.5 * math.sqrt(sum(x*x for x in cross))
++        self._assert_surface_overlap(slave, master, area, normals=normals)
++
++
+ if __name__ == '__main__':
+     KratosUnittest.main()
+diff --git a/kratos/utilities/exact_mortar_segmentation_utility.h b/kratos/utilities/exact_mortar_segmentation_utility.h
+index 41545534..272f4407 100644
+--- a/kratos/utilities/exact_mortar_segmentation_utility.h
++++ b/kratos/utilities/exact_mortar_segmentation_utility.h
+@@ -675,9 +675,20 @@ protected:
+         const double Tolerance
+         )
+     {
++        const bool check_inverse = rGeometry1.PointsNumber() == 4;
++        const double inverse_tolerance = check_inverse ? std::sqrt(ZeroTolerance) * MaxEdgeLength(rGeometry1) : 0.0;
++
+         for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
++            const auto& r_coordinates = rGeometry2[i_node].Coordinates();
+             GeometryType::CoordinatesArrayType projected_gp_local;
+-            rAllInside[i_node] = rGeometry1.IsInside( rGeometry2[i_node].Coordinates( ), projected_gp_local, Tolerance) ;
++            rAllInside[i_node] = rGeometry1.IsInside(r_coordinates, projected_gp_local, Tolerance);
++            if (rAllInside[i_node] && check_inverse) {
++                // A failed quadrilateral inverse iteration can return local coordinates
++                // inside [-1, 1]. Verify that they map back at the inverse solver's accuracy.
++                GeometryType::CoordinatesArrayType reconstructed;
++                rGeometry1.GlobalCoordinates(reconstructed, projected_gp_local);
++                rAllInside[i_node] = norm_2(reconstructed - r_coordinates) <= inverse_tolerance;
++            }
+         }
+     }
+ 
+-- 
+2.47.3
+

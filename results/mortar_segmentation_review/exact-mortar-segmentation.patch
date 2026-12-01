@@ -1,0 +1,924 @@
+diff --git a/kratos/tests/test_exact_integration.py b/kratos/tests/test_exact_integration.py
+index 6e2ca108..5be120b8 100755
+--- a/kratos/tests/test_exact_integration.py
++++ b/kratos/tests/test_exact_integration.py
+@@ -1,3 +1,6 @@
++import math
++import sys
++
+ import KratosMultiphysics
+ import KratosMultiphysics.KratosUnittest as KratosUnittest
+ 
+@@ -428,5 +431,155 @@ class TestExactIntegration(KratosUnittest.TestCase):
+     def test_quadrilateral_exact_integration_2_delaunator(self):
+         self._test_quadrilateral_exact_integration_2(True)
+ 
++    def _assert_surface_overlap(self, slave, master, area, tolerance=1e-8, zero_factor=1.0,
++                                offset=0.0, normals=((0, 0, -1), (0, 0, 1))):
++        model = KratosMultiphysics.Model()
++        model_part = model.CreateModelPart("Mortar")
++        properties = model_part.CreateNewProperties(1)
++        conditions = []
++        node_id = 0
++        for condition_id, (polygon, normal) in enumerate(zip((slave, master), normals), 1):
++            ids = []
++            for x, y, *height in polygon:
++                z = height[0] if height else 0.0
++                node_id += 1
++                model_part.CreateNewNode(node_id, x + offset, y + offset, z + offset)
++                ids.append(node_id)
++            condition = model_part.CreateNewCondition(
++                f"SurfaceCondition3D{len(ids)}N", condition_id, ids, properties)
++            condition.SetValue(KratosMultiphysics.NORMAL, KratosMultiphysics.Array3(list(normal)))
++            conditions.append(condition)
++
++        suffix = f"3D{len(slave)}N"
++        if len(slave) != len(master):
++            suffix += f"{len(master)}N"
++        utility = getattr(KratosMultiphysics, "ExactMortarIntegrationUtility" + suffix)(2, 1e6, 0, zero_factor)
++        integration_points = KratosMultiphysics.Matrix()
++        intersects = utility.TestGetExactIntegration(*conditions, integration_points)
++        self.assertEqual(intersects, area > 0.0)
++        if not intersects:
++            self.assertEqual(integration_points.Size1(), 0)
++            return
++
++        cell_area = utility.TestGetExactAreaIntegration(*conditions)
++        weights = [integration_points[i, 2] for i in range(integration_points.Size1())]
++        self.assertTrue(weights)
++        self.assertTrue(all(math.isfinite(weight) and weight > 0.0 for weight in weights), weights)
++        self.assertAlmostEqual(cell_area, area, delta=tolerance)
++        self.assertAlmostEqual(math.fsum(weights), area, delta=tolerance)
++
++    def test_triangle_corner_overlap(self):
++        # Triangle of base 7.5 and height 3.75.
++        self._assert_surface_overlap(((12.5, 0), (2.5, 10), (12.5, 10)),
++                                     ((0, 0), (10, 0), (10, 10)), 14.0625)
++
++    def test_triangle_edge_overlap(self):
++        # Triangle of base 5 and height 2.5.
++        self._assert_surface_overlap(((15, 0), (5, 10), (15, 10)),
++                                     ((0, 0), (10, 10), (0, 10)), 6.25)
++
++    def test_shifted_quadrilateral_overlap(self):
++        slave = ((0.15, 0), (0.15, 10), (10.15, 10), (10.15, 0))
++        master = ((0, 0), (10, 0), (10, 10), (0, 10))
++        self._assert_surface_overlap(slave, master, 98.5)
++
++    def test_shifted_quadrilateral_cyclic_quadrature(self):
++        slave = ((0.15, 10), (10.15, 10), (10.15, 0), (0.15, 0))
++        master = ((10, 10), (0, 10), (0, 0), (10, 0))
++        self._assert_surface_overlap(slave, master, 98.5)
++
++    def test_translated_and_scaled_quadrilateral_overlap(self):
++        for factor in (1.0, 4.0):
++            for scale in (1e-3, 1.0, 1e3):
++                slave = tuple((scale*x, scale*y) for x, y in
++                              ((0.15, 0), (0.15, 10), (10.15, 10), (10.15, 0)))
++                master = tuple((scale*x, scale*y) for x, y in ((0, 0), (10, 0), (10, 10), (0, 10)))
++                for offset in (0.0, 1e4):
++                    with self.subTest(factor=factor, scale=scale, offset=offset):
++                        height = (offset + 10*scale) - offset
++                        width = (offset + 10*scale) - (offset + 0.15*scale)
++                        # The reference uses the represented input. Allow roundoff in
++                        # mapping back to physical coordinates at the given offset.
++                        area = width * height
++                        epsilon = sys.float_info.epsilon
++                        tolerance = epsilon * (64 * area + 8 * (offset + 10*scale) * height)
++                        self._assert_surface_overlap(slave, master, area, tolerance, factor, offset)
++
++    def test_translated_quadrilateral_cyclic_overlap(self):
++        slave = ((0.15, 0), (0.15, 10), (10.15, 10), (10.15, 0))
++        master = ((0, 0), (10, 0), (10, 10), (0, 10))
++        for i in range(4):
++            for j in range(4):
++                with self.subTest(slave_shift=i, master_shift=j):
++                    self._assert_surface_overlap(slave[i:] + slave[:i], master[j:] + master[:j],
++                                                 98.5, offset=1e4)
++
++    def test_zero_area_surface_intersections(self):
++        slave = ((0, 0), (0, 1), (1, 1), (1, 0))
++        for x, y in ((2, 0), (1, 0), (1, 1)):
++            with self.subTest(x=x, y=y):
++                master = ((x, y), (x+1, y), (x+1, y+1), (x, y+1))
++                self._assert_surface_overlap(slave, master, 0.0)
++
++    def test_thin_surface_overlap(self):
++        slave = ((0, 0), (0, 0.01), (1, 0.01), (1, 0))
++        master = ((1-1e-6, 0), (2, 0), (2, 0.01), (1-1e-6, 0.01))
++        for offset in (0.0, 1e4):
++            with self.subTest(offset=offset):
++                height = (offset + 0.01) - offset
++                width = (offset + 1) - (offset + 1 - 1e-6)
++                area = width * height
++                # The triangle area calculation uses side lengths. Its conditioning
++                # deteriorates with the square of the height-to-width ratio.
++                epsilon = sys.float_info.epsilon
++                tolerance = epsilon * (4 * (height / width)**2 * area + 8 * (offset + 1) * height)
++                self._assert_surface_overlap(slave, master, area, tolerance, offset=offset)
++
++    def test_nearly_parallel_surface_overlap(self):
++        scale = 1e-3
++        slope = 2.0**-31
++        slave = ((0, 0), (0, scale), (scale, scale), (scale, 0))
++        master = tuple((scale*x, scale*y) for x, y in
++                       ((0, 0.25), (1.5, 0.25), (1.5, 1+slope), (0, 1-slope/2)))
++        # The top edges cross at midspan, removing a triangle from the overlap rectangle.
++        self._assert_surface_overlap(slave, master, (0.75-slope/8)*scale**2, 2e-14*scale**2)
++
++    def test_mixed_surface_overlap(self):
++        quad = ((0, 0), (1, 0), (1, 1), (0, 1))
++        triangle = ((0.25, 0), (1.25, 0), (0.25, 1))
++        for slave, master in ((triangle, quad), (quad, triangle)):
++            with self.subTest(slave_nodes=len(slave)):
++                self._assert_surface_overlap(tuple(reversed(slave)), master, 0.46875, 2e-14)
++
++
++    def test_projected_quadrilateral_inverse_round_trip(self):
++        # The projected master covers the entire slave. A failed inverse can
++        # report an outside master vertex as inside and corrupt the triangle fan.
++        slave = (
++            (42.3782779395, 45.3793037804, 7.1689599137),
++            (43.196976717, 44.6601897937, 6.7336345541),
++            (43.9240029239, 43.8614255276, 7.2948638587),
++            (43.0225798454, 44.7662224809, 8.5335210878),
++        )
++        master = (
++            (42.9516518166, 44.0528079779, 6.2606318268),
++            (44.0403821971, 42.6719736706, 8.0709146812),
++            (42.4702349132, 44.4196266417, 9.1832233266),
++            (41.881538211, 44.9923806461, 7.1478584236),
++        )
++        normals = (
++            (-0.6993537415712305, -0.7143142066097422, -0.025681868814685888),
++            (-0.7251300354250524, -0.6878151785610426, -0.0331166403112302),
++        )
++        # The two mapped triangles on the slave's 0-2 diagonal give the area.
++        area = 0.0
++        for i, j in ((1, 2), (2, 3)):
++            u = tuple(x-y for x, y in zip(slave[i], slave[0]))
++            v = tuple(x-y for x, y in zip(slave[j], slave[0]))
++            cross = tuple(u[k-2]*v[k-1] - u[k-1]*v[k-2] for k in range(3))
++            area += 0.5 * math.sqrt(sum(x*x for x in cross))
++        self._assert_surface_overlap(slave, master, area, normals=normals)
++
++
+ if __name__ == '__main__':
+     KratosUnittest.main()
+diff --git a/kratos/utilities/exact_mortar_segmentation_utility.cpp b/kratos/utilities/exact_mortar_segmentation_utility.cpp
+index e9994e59..3bdc0dac 100644
+--- a/kratos/utilities/exact_mortar_segmentation_utility.cpp
++++ b/kratos/utilities/exact_mortar_segmentation_utility.cpp
+@@ -25,6 +25,22 @@
+ #include "input_output/vtk_output.h"
+ 
+ namespace Kratos {
++
++namespace
++{
++PointerVector<Point> MakeRelativePoints(
++    const Geometry<Node>& rGeometry,
++    const array_1d<double, 3>& rOrigin
++    )
++{
++    PointerVector<Point> points(rGeometry.PointsNumber());
++    for (IndexType i = 0; i < points.size(); ++i) {
++        points(i) = Kratos::make_shared<Point>(rGeometry[i].Coordinates() - rOrigin);
++    }
++    return points;
++}
++} // namespace
++
+ template <>
+ bool ExactMortarIntegrationUtility<2, 2, false>::GetExactIntegration(
+     const GeometryType& rOriginalSlaveGeometry,
+@@ -145,11 +161,14 @@ bool ExactMortarIntegrationUtility<3, 3, false>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Triangle3D3<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[1].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[1].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -164,11 +183,11 @@ bool ExactMortarIntegrationUtility<3, 3, false>::GetExactIntegration(
+ 
+     // Iterate over geometries
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point.Coordinates() = rOriginalSlaveGeometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
++        aux_point.Coordinates() = relative_slave_geometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node)= Kratos::make_shared<Point>(aux_point);
+ 
+@@ -180,6 +199,7 @@ bool ExactMortarIntegrationUtility<3, 3, false>::GetExactIntegration(
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside;
+@@ -196,23 +216,23 @@ bool ExactMortarIntegrationUtility<3, 3, false>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = point;
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance);
+ 
+-        return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
++        return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, relative_slave_geometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+ 
+     return false;
+@@ -230,11 +250,14 @@ bool ExactMortarIntegrationUtility<3, 4, false>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Quadrilateral3D4<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[2].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[2].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -250,12 +273,12 @@ bool ExactMortarIntegrationUtility<3, 4, false>::GetExactIntegration(
+ 
+     // Iterate over the geometries
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalSlaveGeometry[i_node], rSlaveNormal, distance_slave);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, relative_slave_geometry[i_node], rSlaveNormal, distance_slave);
+         points_array_slave_not_rotated(i_node) = Kratos::make_shared<Point>(aux_point);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance_master);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance_master);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+@@ -268,6 +291,7 @@ bool ExactMortarIntegrationUtility<3, 4, false>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -281,18 +305,18 @@ bool ExactMortarIntegrationUtility<3, 4, false>::GetExactIntegration(
+     // All the master points are inside the slave geometry, we divide into two triangles
+     if (CheckAllInside(all_inside)) {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center, true);
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -312,11 +336,14 @@ bool ExactMortarIntegrationUtility<3, 3, false, 4>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Triangle3D3<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[1].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[1].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -331,14 +358,14 @@ bool ExactMortarIntegrationUtility<3, 3, false, 4>::GetExactIntegration(
+ 
+     // Iterate over the slave geometry
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point.Coordinates() = rOriginalSlaveGeometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
++        aux_point.Coordinates() = relative_slave_geometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+     }
+ 
+     // Iterate over master geometry
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node)= Kratos::make_shared<Point>(aux_point);
+ 
+@@ -350,6 +377,7 @@ bool ExactMortarIntegrationUtility<3, 3, false, 4>::GetExactIntegration(
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -366,29 +394,29 @@ bool ExactMortarIntegrationUtility<3, 3, false, 4>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = point;
+         }
+         for (IndexType i_node = 1; i_node < 4; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[1][i_node - 1] = point;
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<4>(point_list, all_inside_master, master_geometry);
++        PushBackPoints<4>(point_list, all_inside_master, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 3> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance);
+ 
+-        return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
++        return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, relative_slave_geometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+ 
+     return false;
+@@ -406,11 +434,14 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Quadrilateral3D4<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[2].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[2].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -426,7 +457,7 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+ 
+     // Iterate over slave geometry
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalSlaveGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, relative_slave_geometry[i_node], rSlaveNormal, distance);
+         points_array_slave_not_rotated(i_node) = Kratos::make_shared<Point>(aux_point);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+@@ -439,7 +470,7 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+ 
+     // Iterate over master geometry
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+@@ -452,6 +483,7 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+@@ -468,22 +500,22 @@ bool ExactMortarIntegrationUtility<3, 4, false, 3>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = point;
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<3>(point_list, all_inside_master, master_geometry);
++        PushBackPoints<3>(point_list, all_inside_master, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 4> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -631,11 +663,14 @@ bool ExactMortarIntegrationUtility<3, 3, true>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Triangle3D3<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[1].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[1].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -650,17 +685,18 @@ bool ExactMortarIntegrationUtility<3, 3, true>::GetExactIntegration(
+ 
+     // Iterate over geometries
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point.Coordinates() = rOriginalSlaveGeometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
++        aux_point.Coordinates() = relative_slave_geometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, all the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node) = Kratos::make_shared<Point>(aux_point);
+     }
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside;
+@@ -677,23 +713,23 @@ bool ExactMortarIntegrationUtility<3, 3, true>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = PointBelong<3>(point.Coordinates(), static_cast<PointBelongsTriangle3D3N>(i_node + 3));
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+-        return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
++        return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, relative_slave_geometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+ 
+     return false;
+@@ -711,11 +747,14 @@ bool ExactMortarIntegrationUtility<3, 4, true>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Quadrilateral3D4<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[2].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[2].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -731,12 +770,12 @@ bool ExactMortarIntegrationUtility<3, 4, true>::GetExactIntegration(
+ 
+     // Iterate over geometries
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalSlaveGeometry[i_node], rSlaveNormal, distance_slave);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, relative_slave_geometry[i_node], rSlaveNormal, distance_slave);
+         points_array_slave_not_rotated(i_node) = Kratos::make_shared<Point>(aux_point);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance_master);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance_master);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+@@ -749,6 +788,7 @@ bool ExactMortarIntegrationUtility<3, 4, true>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -762,18 +802,18 @@ bool ExactMortarIntegrationUtility<3, 4, true>::GetExactIntegration(
+     // All the master points are inside the slave geometry
+     if (CheckAllInside(all_inside)) {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry,  master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center,  true);
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -793,11 +833,14 @@ bool ExactMortarIntegrationUtility<3, 3, true, 4>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Triangle3D3<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[1].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[1].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -812,14 +855,14 @@ bool ExactMortarIntegrationUtility<3, 3, true, 4>::GetExactIntegration(
+ 
+     // Iterate over slave geometries
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point.Coordinates() = rOriginalSlaveGeometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, ali_nodel the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
++        aux_point.Coordinates() = relative_slave_geometry[i_node].Coordinates();  // NOTE: We are in a linear triangle, ali_nodel the nodes belong already to the plane, so, the step one can be avoided, we directly project  the master nodes
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+     }
+ 
+     // Iterate over master geometries
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node)= Kratos::make_shared<Point>(aux_point);
+ 
+@@ -831,6 +874,7 @@ bool ExactMortarIntegrationUtility<3, 3, true, 4>::GetExactIntegration(
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -847,29 +891,29 @@ bool ExactMortarIntegrationUtility<3, 3, true, 4>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = PointBelong<3, 4>(point.Coordinates(), static_cast<PointBelongsTriangle3D3NQuadrilateral3D4N>(i_node + 3));
+         }
+         for (IndexType i_node = 1; i_node < 4; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[1][i_node - 1] = PointBelong<3, 4>(point.Coordinates(), static_cast<PointBelongsTriangle3D3NQuadrilateral3D4N>(i_node + 3));
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<4>(point_list, all_inside_master, master_geometry, PointBelongs::Master);
++        PushBackPoints<4>(point_list, all_inside_master, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 3> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+-        return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
++        return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, relative_slave_geometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+ 
+     return false;
+@@ -887,11 +931,14 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+     ConditionArrayListType& rConditionsPointsSlave
+     )
+ {
++    // Keep projection, clipping and local coordinate recovery near the interface.
++    const auto& r_origin = rOriginalSlaveGeometry[0].Coordinates();
++    const Quadrilateral3D4<Point> relative_slave_geometry(MakeRelativePoints(rOriginalSlaveGeometry, r_origin));
+     // Firt we create an auxiliar plane based in the condition center and its normal
+-    const Point slave_center = rOriginalSlaveGeometry.Center();
++    const Point slave_center = relative_slave_geometry.Center();
+ 
+     // We define the condition tangents
+-    array_1d<double, 3> slave_tangent_xi = rOriginalSlaveGeometry[2].Coordinates() - rOriginalSlaveGeometry[0].Coordinates();
++    array_1d<double, 3> slave_tangent_xi = relative_slave_geometry[2].Coordinates() - relative_slave_geometry[0].Coordinates();
+     slave_tangent_xi = slave_tangent_xi/norm_2(slave_tangent_xi);
+     array_1d<double, 3> slave_tangent_eta;
+     MathUtils<double>::CrossProduct( slave_tangent_eta, rSlaveNormal, slave_tangent_xi);
+@@ -907,7 +954,7 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+ 
+     // Iterate over slave geometries
+     for (IndexType i_node = 0; i_node < 4; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, rOriginalSlaveGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject(slave_center, relative_slave_geometry[i_node], rSlaveNormal, distance);
+         points_array_slave_not_rotated(i_node) = Kratos::make_shared<Point>(aux_point);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_slave(i_node) = Kratos::make_shared<Point>(aux_point);
+@@ -920,7 +967,7 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+ 
+     // Iterate over master geometries
+     for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
++        aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
+         MortarUtilities::RotatePoint(aux_point, slave_center, slave_tangent_xi, slave_tangent_eta, false);
+         points_array_master(i_node) = Kratos::make_shared<Point>(aux_point);
+ 
+@@ -933,6 +980,7 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+@@ -949,22 +997,22 @@ bool ExactMortarIntegrationUtility<3, 4, true, 3>::GetExactIntegration(
+ 
+         Point point;
+         for (IndexType i_node = 0; i_node < 3; ++i_node) {
+-            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, rOriginalMasterGeometry[i_node], rSlaveNormal, distance);
+-            rOriginalSlaveGeometry.PointLocalCoordinates( point, aux_point);
++            aux_point = GeometricalProjectionUtilities::FastProject( slave_center, Point(rOriginalMasterGeometry[i_node].Coordinates() - r_origin), rSlaveNormal, distance);
++            relative_slave_geometry.PointLocalCoordinates( point, aux_point);
+             rConditionsPointsSlave[0][i_node] = PointBelong<4, 3>(point.Coordinates(), static_cast<PointBelongsQuadrilateral3D4NTriangle3D3N>(i_node + 4));;
+         }
+ 
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<3>(point_list, all_inside_master, master_geometry, PointBelongs::Master);
++        PushBackPoints<3>(point_list, all_inside_master, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 4> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -1417,6 +1465,8 @@ inline void ExactMortarIntegrationUtility<TDim, TNumNodes, TBelong, TNumNodesMas
+     // We consider the Z coordinate constant
+     const double z_ref = rRefCenter.Coordinates()[2];
+ 
++    const double point_tolerance = PointTolerance(rSlaveGeometry, rMasterGeometry);
++
+     // We find the intersection in each side
+     for (IndexType i_edge = 0; i_edge < TNumNodes; ++i_edge) {
+         const IndexType ip_edge = (i_edge == (TNumNodes - 1)) ? 0 : i_edge + 1;
+@@ -1433,7 +1483,7 @@ inline void ExactMortarIntegrationUtility<TDim, TNumNodes, TBelong, TNumNodesMas
+                 // Ititialize the check
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter) {
+-                    if (CheckPoints(intersected_point, rPointList[iter])) {
++                    if (CheckPoints(intersected_point, rPointList[iter], point_tolerance)) {
+                         add_point = false;
+                         break;
+                     }
+diff --git a/kratos/utilities/exact_mortar_segmentation_utility.h b/kratos/utilities/exact_mortar_segmentation_utility.h
+index 874d8581..272f4407 100644
+--- a/kratos/utilities/exact_mortar_segmentation_utility.h
++++ b/kratos/utilities/exact_mortar_segmentation_utility.h
+@@ -442,7 +442,7 @@ protected:
+      * @param rPointIntersection The intersection point if there is any
+      * @return True if there is a intersection point, false otherwise
+      */
+-    static inline bool Clipping2D(
++    inline bool Clipping2D(
+         Point& rPointIntersection,
+         const Point& rPointOrig1,
+         const Point& rPointOrig2,
+@@ -463,10 +463,12 @@ protected:
+         const double denom = s_orig1_orig2_x * s_dest1_dest2_y -
+                              s_dest1_dest2_x * s_orig1_orig2_y;
+ 
+-        const double tolerance = 1.0e-15;
+-//         const double tolerance = std::numeric_limits<double>::epsilon();
+-
+-        if (std::abs(denom) < tolerance) // NOTE: Collinear
++        // The determinant has units of area. Allow for roundoff in the projected
++        // edge directions and the two products in their cross product.
++        const double determinant_tolerance = RoundoffTolerance()
++            * std::hypot(s_orig1_orig2_x, s_orig1_orig2_y)
++            * std::hypot(s_dest1_dest2_x, s_dest1_dest2_y);
++        if (std::abs(denom) <= determinant_tolerance) // Collinear overlap is handled by the inside endpoints.
+             return false;
+ 
+         const double s_orig1_dest1_x = r_coord_point_orig1[0] - r_coord_point_dest1[0];
+@@ -476,7 +478,10 @@ protected:
+ 
+         const double t = (s_dest1_dest2_x * s_orig1_dest1_y - s_dest1_dest2_y * s_orig1_dest1_x)/denom;
+ 
+-        if (s >= -tolerance && s <= (1.0 + tolerance) && t >= -tolerance && t <= (1.0 + tolerance)) {
++        // Preserve the endpoint slack in the dimensionless segment parameters.
++        constexpr double parameter_tolerance = 1.0e-15;
++        if (s >= -parameter_tolerance && s <= (1.0 + parameter_tolerance) &&
++            t >= -parameter_tolerance && t <= (1.0 + parameter_tolerance)) {
+             rPointIntersection.Coordinates()[0] = r_coord_point_orig1[0] + t * s_orig1_orig2_x;
+             rPointIntersection.Coordinates()[1] = r_coord_point_orig1[1] + t * s_orig1_orig2_y;
+ 
+@@ -534,12 +539,36 @@ protected:
+      */
+     static inline bool CheckPoints(
+         const Point& rPointOrig,
+-        const Point& rPointDest
++        const Point& rPointDest,
++        const double Tolerance
+         )
+     {
+-//         const double tolerance = std::numeric_limits<double>::epsilon(); // NOTE: Giving some problems, too tight
+-        const double tolerance = 1.0e-15;
+-        return rPointDest.Distance(rPointOrig) < tolerance;
++        return rPointDest.Distance(rPointOrig) <= Tolerance;
++    }
++
++    double RoundoffTolerance() const
++    {
++        // Eight epsilons provide a roundoff allowance for the projection, rotation,
++        // edge subtraction and intersection arithmetic. The factor scales this allowance.
++        return 8.0 * mZeroToleranceFactor * ZeroTolerance;
++    }
++
++    static double MaxEdgeLength(const GeometryPointType& rGeometry)
++    {
++        double length = 0.0;
++        const auto num_points = rGeometry.PointsNumber();
++        for (IndexType i = 0; i < num_points; ++i) {
++            length = std::max(length, rGeometry[i].Distance(rGeometry[(i + 1) % num_points]));
++        }
++        return length;
++    }
++
++    double PointTolerance(
++        const GeometryPointType& rSlaveGeometry,
++        const GeometryPointType& rMasterGeometry
++        ) const
++    {
++        return RoundoffTolerance() * std::max(MaxEdgeLength(rSlaveGeometry), MaxEdgeLength(rMasterGeometry));
+     }
+ 
+     /**
+@@ -574,12 +603,14 @@ protected:
+      * @param rPointList The intersection points
+      * @param rAllInside The nodes that are already known as inside the other geometry
+      * @param rThisGeometry The geometry considered
++     * @param PointTolerance The distance tolerance for coincident vertices
+      */
+     template<SizeType TSizeCheck = TNumNodes>
+     inline void PushBackPoints(
+         VectorPoints& rPointList,
+         const array_1d<bool, TSizeCheck>& rAllInside,
+-        GeometryPointType& rThisGeometry
++        GeometryPointType& rThisGeometry,
++        const double PointTolerance
+         )
+     {
+         for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
+@@ -587,7 +618,7 @@ protected:
+                 // We check if the node already exists
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter)
+-                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter])) add_point = false;
++                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter], PointTolerance)) add_point = false;
+ 
+                 if (add_point)
+                     rPointList.push_back(rThisGeometry[i_node]);
+@@ -600,6 +631,7 @@ protected:
+      * @param rPointList The intersection points
+      * @param rAllInside The nodes that are already known as inside the other geometry
+      * @param rThisGeometry The geometry considered
++     * @param PointTolerance The distance tolerance for coincident vertices
+      * @param rThisBelongs This determine where it belongs each intersection
+      */
+     template<SizeType TSizeCheck = TNumNodes>
+@@ -607,6 +639,7 @@ protected:
+         VectorPointsBelong& rPointList,
+         const array_1d<bool, TSizeCheck>& rAllInside,
+         GeometryPointType& rThisGeometry,
++        const double PointTolerance,
+         const PointBelongs& rThisBelongs
+         )
+     {
+@@ -615,7 +648,7 @@ protected:
+                 // We check if the node already exists
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter) {
+-                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter])) {
++                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter], PointTolerance)) {
+                         add_point = false;
+                     }
+                 }
+@@ -642,9 +675,20 @@ protected:
+         const double Tolerance
+         )
+     {
++        const bool check_inverse = rGeometry1.PointsNumber() == 4;
++        const double inverse_tolerance = check_inverse ? std::sqrt(ZeroTolerance) * MaxEdgeLength(rGeometry1) : 0.0;
++
+         for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
++            const auto& r_coordinates = rGeometry2[i_node].Coordinates();
+             GeometryType::CoordinatesArrayType projected_gp_local;
+-            rAllInside[i_node] = rGeometry1.IsInside( rGeometry2[i_node].Coordinates( ), projected_gp_local, Tolerance) ;
++            rAllInside[i_node] = rGeometry1.IsInside(r_coordinates, projected_gp_local, Tolerance);
++            if (rAllInside[i_node] && check_inverse) {
++                // A failed quadrilateral inverse iteration can return local coordinates
++                // inside [-1, 1]. Verify that they map back at the inverse solver's accuracy.
++                GeometryType::CoordinatesArrayType reconstructed;
++                rGeometry1.GlobalCoordinates(reconstructed, projected_gp_local);
++                rAllInside[i_node] = norm_2(reconstructed - r_coordinates) <= inverse_tolerance;
++            }
+         }
+     }
+ 

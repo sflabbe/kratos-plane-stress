@@ -49,6 +49,10 @@ Face::Pointer MakeFace(const std::array<XY, N>& rPolygon, std::size_t Shift, dou
         if (CoordinateFrame == Frame::X || CoordinateFrame == Frame::XYZ) x[0] += rOptions.Offset;
         if (CoordinateFrame == Frame::Y || CoordinateFrame == Frame::XYZ) x[1] += rOptions.Offset;
         if (CoordinateFrame == Frame::Z || CoordinateFrame == Frame::XYZ) x[2] += rOptions.Offset;
+        if (CoordinateFrame == Frame::Rotated && rOptions.Offset != 0.0) {
+            const double component = rOptions.Offset / std::sqrt(3.0);
+            for (auto& coordinate : x) coordinate += component;
+        }
         nodes.push_back(Kratos::make_intrusive<Node>(FirstId + index, x[0], x[1], x[2]));
     }
     if constexpr (N == 3) {
@@ -210,7 +214,8 @@ void MeasureExtended(std::ostream& rOut, std::string_view Fixture, double Target
     const auto slave = MakeFace(rSlave, SlaveShift, 0, CoordinateFrame, 1, Options);
     const auto master = MakeFace(rMaster, MasterShift, 0, CoordinateFrame, N+1, Options);
     const auto area = Target * Options.Scale * Options.Scale;
-    const Vec slave_normal{0, 0, -1}, master_normal{0, 0, 1};
+    const auto slave_normal = Transform(0, 0, -1, CoordinateFrame, false);
+    const auto master_normal = Transform(0, 0, 1, CoordinateFrame, false);
     for (const std::size_t order : {1, 2, 4}) {
         Measure<N, false, M>(rOut, Fixture, area, *slave, slave_normal, *master, master_normal,
             SlaveShift, MasterShift, false, CoordinateFrame, 0, order, Options);
@@ -230,6 +235,19 @@ void SweepTranslations(std::ostream& rOut, std::string_view Fixture, double Targ
                 for (std::size_t m = 0; m < N; ++m) {
                     MeasureExtended(rOut, Fixture, Target, rSlave, rMaster, s, m, frame, {1, offset});
                 }
+            }
+        }
+    }
+}
+
+template<std::size_t N>
+void SweepRotatedTranslations(std::ostream& rOut, std::string_view Fixture, double Target,
+    const std::array<XY, N>& rSlave, const std::array<XY, N>& rMaster)
+{
+    for (double offset : {0.0, 1e4, 1e6}) {
+        for (std::size_t s = 0; s < N; ++s) {
+            for (std::size_t m = 0; m < N; ++m) {
+                MeasureExtended(rOut, Fixture, Target, rSlave, rMaster, s, m, Frame::Rotated, {1, offset});
             }
         }
     }
@@ -271,8 +289,9 @@ void SweepControls(std::ostream& rOut)
 
 int main(int argc, char** argv)
 {
-    if (argc != 2 && !(argc == 3 && std::string_view(argv[2]) == "--extended")) {
-        std::cerr << "Usage: mortar_segmentation <raw.csv> [--extended]\n";
+    const std::string_view mode = argc == 3 ? argv[2] : "";
+    if (argc != 2 && !(argc == 3 && (mode == "--extended" || mode == "--rotated-translated"))) {
+        std::cerr << "Usage: mortar_segmentation <raw.csv> [--extended|--rotated-translated]\n";
         return 2;
     }
     std::ofstream out(argv[1]);
@@ -288,7 +307,12 @@ int main(int argc, char** argv)
            "cell_count,cells,cell_area_mm2,point_count,quadrature,weight_sum_mm2,status";
     const bool extended = argc == 3;
     std::size_t failures = 0;
-    if (extended) {
+    if (mode == "--rotated-translated") {
+        out << ",scale,offset,zero_factor\n";
+        SweepRotatedTranslations(out, "G01", 14.0625, g01_slave, g01_master);
+        SweepRotatedTranslations(out, "G02", 6.25, g02_slave, g02_master);
+        SweepRotatedTranslations(out, "G03", 98.5, g03_slave, g03_master);
+    } else if (extended) {
         out << ",scale,offset,zero_factor\n";
         SweepTranslations(out, "G01", 14.0625, g01_slave, g01_master);
         SweepTranslations(out, "G02", 6.25, g02_slave, g02_master);

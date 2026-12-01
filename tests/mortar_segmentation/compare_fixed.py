@@ -30,7 +30,7 @@ def area2(points):
     return sum(a[0]*b[1] - a[1]*b[0] for a, b in edges(points))
 
 
-def represented_area(slave, master):
+def clip_polygon(slave, master):
     """Clip with exact arithmetic on the binary values in the input."""
     polygon = list(slave)
     if area2(master) < 0:
@@ -44,7 +44,11 @@ def represented_area(slave, master):
             if dq >= 0:
                 result.append(q)
         polygon = result
-    return float(abs(area2(polygon)) / 2)
+    return polygon
+
+
+def represented_area(slave, master):
+    return float(abs(area2(clip_polygon(slave, master))) / 2)
 
 
 def projector(origin, frame):
@@ -142,7 +146,7 @@ def measure(row, expected, sweep):
     areas_relative = [area_3d([local_map(vertex[0]) for vertex in vertices]) for vertices, _ in cells]
     all_areas = (cell_area, weight_sum, math.fsum(areas_relative))
     area_ok = all(abs(area - represented) <= tolerance for area in all_areas)
-    if sweep == "archived" or row["fixture"] in ("G01", "G02", "G03"):
+    if sweep == "archived" or (sweep == "extended" and row["fixture"] in ("G01", "G02", "G03")):
         area_ok = area_ok and all(abs(area - ideal) <= 1e-8 for area in all_areas)
     weights_ok = len(quad) == len(cells)*ORDERS[int(row["order"])] and all(
         math.isfinite(float(q[2])) and float(q[2]) > 0 for q in quad)

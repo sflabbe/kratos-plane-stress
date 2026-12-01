@@ -1,0 +1,137 @@
+test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area) ... expected failure
+test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost) ... expected failure
+test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost) ... expected failure
+test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost) ... expected failure
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK (expected failures=4)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Deregistering KratosMultiphysics
+stock:stock exit 0
+test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area) ... FAIL
+test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost) ... FAIL
+test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost) ... FAIL
+test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost) ... FAIL
+
+======================================================================
+FAIL: test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 378, in test_quadrilateral_delaunator_excess_area
+    self.assert_exact_area("quad_area_loss", mode="stock_delaunator")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 361, in assert_exact_area
+    self.assertAlmostEqual(measurement["weight_sum_mm2"], measurement["reference_mm2"],
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           delta=AREA_TOL, msg=str(measurement))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 99.25000000000003 != 98.5 within 1e-08 delta (0.7500000000000284 difference) : {'case': 'quad_area_loss', 'mode': 'stock_delaunator', 'integration_order': 2, 'reference_mm2': 98.5, 'intersects': True, 'weights_mm2': [5.305555555555557, 5.305555555555557, 5.305555555555557, 0.25000000000000056, 0.25000000000000056, 0.25000000000000056, 16.41666666666667, 16.41666666666667, 16.41666666666667, 11.111111111111114, 11.111111111111114, 11.111111111111114], 'weight_sum_mm2': 99.25000000000003, 'cell_area_mm2': 99.25000000000003}
+
+======================================================================
+FAIL: test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 374, in test_quadrilateral_overlap_lost
+    self.assert_exact_area("quad_area_loss")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 361, in assert_exact_area
+    self.assertAlmostEqual(measurement["weight_sum_mm2"], measurement["reference_mm2"],
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           delta=AREA_TOL, msg=str(measurement))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 65.16666666666669 != 98.5 within 1e-08 delta (33.333333333333314 difference) : {'case': 'quad_area_loss', 'mode': 'stock_default', 'integration_order': 2, 'reference_mm2': 98.5, 'intersects': True, 'weights_mm2': [0.0, 0.0, 0.0, 5.3055555555555625, 5.3055555555555625, 5.3055555555555625, 0.0, 0.0, 0.0, 16.416666666666668, 16.416666666666668, 16.416666666666668], 'weight_sum_mm2': 65.16666666666669, 'cell_area_mm2': 65.1666666666667}
+
+======================================================================
+FAIL: test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 366, in test_triangle_entire_overlap_lost
+    self.assert_exact_area("tri_zero_area")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 361, in assert_exact_area
+    self.assertAlmostEqual(measurement["weight_sum_mm2"], measurement["reference_mm2"],
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           delta=AREA_TOL, msg=str(measurement))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.0 != 14.0625 within 1e-08 delta (14.0625 difference) : {'case': 'tri_zero_area', 'mode': 'stock_default', 'integration_order': 2, 'reference_mm2': 14.0625, 'intersects': True, 'weights_mm2': [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'weight_sum_mm2': 0.0, 'cell_area_mm2': 0.0}
+
+======================================================================
+FAIL: test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 370, in test_triangle_half_overlap_lost
+    self.assert_exact_area("tri_half_area")
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/test_stock_shell_contact.py", line 361, in assert_exact_area
+    self.assertAlmostEqual(measurement["weight_sum_mm2"], measurement["reference_mm2"],
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           delta=AREA_TOL, msg=str(measurement))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 3.1249999999999982 != 6.25 within 1e-08 delta (3.1250000000000018 difference) : {'case': 'tri_half_area', 'mode': 'stock_default', 'integration_order': 2, 'reference_mm2': 6.25, 'intersects': True, 'weights_mm2': [1.041666666666666, 1.041666666666666, 1.041666666666666, 0.0, 0.0, 0.0], 'weight_sum_mm2': 3.1249999999999982, 'cell_area_mm2': 3.1249999999999987}
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+FAILED (failures=4)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Deregistering KratosMultiphysics
+stock:patched exit 1
+test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area) ... unexpected success
+test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost) ... unexpected success
+test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost) ... unexpected success
+test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost) ... unexpected success
+
+======================================================================
+UNEXPECTED SUCCESS: test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area)
+UNEXPECTED SUCCESS: test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost)
+UNEXPECTED SUCCESS: test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost)
+UNEXPECTED SUCCESS: test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost)
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+FAILED (unexpected successes=4)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Deregistering KratosMultiphysics
+AB:stock exit 1
+test_quadrilateral_delaunator_excess_area (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_delaunator_excess_area) ... ok
+test_quadrilateral_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_quadrilateral_overlap_lost) ... ok
+test_triangle_entire_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_entire_overlap_lost) ... ok
+test_triangle_half_overlap_lost (tests.test_stock_shell_contact.TestKnownSegmentationFailures.test_triangle_half_overlap_lost) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Deregistering KratosMultiphysics
+AB:patched exit 0

@@ -1,0 +1,100 @@
+test_line_exact_integration_1 (__main__.TestExactIntegration.test_line_exact_integration_1) ... ok
+test_line_exact_integration_2 (__main__.TestExactIntegration.test_line_exact_integration_2) ... ok
+test_line_exact_integration_3 (__main__.TestExactIntegration.test_line_exact_integration_3) ... ok
+test_mixed_surface_overlap (__main__.TestExactIntegration.test_mixed_surface_overlap) ... ok
+test_nearly_parallel_surface_overlap (__main__.TestExactIntegration.test_nearly_parallel_surface_overlap) ... ok
+test_projected_quadrilateral_inverse_round_trip (__main__.TestExactIntegration.test_projected_quadrilateral_inverse_round_trip) ... ok
+test_quadrilateral_exact_integration_1 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1) ... ok
+test_quadrilateral_exact_integration_1_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1_delaunator) ... ok
+test_quadrilateral_exact_integration_2 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2) ... ok
+test_quadrilateral_exact_integration_2_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2_delaunator) ... ok
+test_shifted_quadrilateral_cyclic_quadrature (__main__.TestExactIntegration.test_shifted_quadrilateral_cyclic_quadrature) ... ok
+test_shifted_quadrilateral_overlap (__main__.TestExactIntegration.test_shifted_quadrilateral_overlap) ... ok
+test_thin_surface_overlap (__main__.TestExactIntegration.test_thin_surface_overlap) ... ok
+test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) ... ok
+test_translated_quadrilateral_cyclic_overlap (__main__.TestExactIntegration.test_translated_quadrilateral_cyclic_overlap) ... ok
+test_triangle_corner_overlap (__main__.TestExactIntegration.test_triangle_corner_overlap) ... ok
+test_triangle_edge_overlap (__main__.TestExactIntegration.test_triangle_edge_overlap) ... ok
+test_triangle_exact_integration_1 (__main__.TestExactIntegration.test_triangle_exact_integration_1) ... ok
+test_triangle_exact_integration_1_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_1_delanautor) ... ok
+test_triangle_exact_integration_2 (__main__.TestExactIntegration.test_triangle_exact_integration_2) ... ok
+test_triangle_exact_integration_2_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_2_delanautor) ... ok
+test_triangle_exact_integration_3 (__main__.TestExactIntegration.test_triangle_exact_integration_3) ... ok
+test_triangle_exact_integration_3_delaunator (__main__.TestExactIntegration.test_triangle_exact_integration_3_delaunator) ... ok
+test_zero_area_surface_intersections (__main__.TestExactIntegration.test_zero_area_surface_intersections) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.012s
+
+OK
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+Deregistering KratosMultiphysics
+Exact area suite exit: 0
+test_double_curvature_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad) ... ok
+test_dynamic_search_quad (test_dynamic_search.TestDynamicSearch.test_dynamic_search_quad) ... ok
+test_mortar_mapping_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad) ... ok
+test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri) ... FAIL
+
+======================================================================
+FAIL: test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01c/review/kratos/tests/test_mortar_mapper.py", line 167, in test_mortar_mapping_quad_tri
+    self._mapper_tests(input_filename, 4, 3, False, False, False, False, True, False)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01c/review/kratos/tests/test_mortar_mapper.py", line 111, in _mapper_tests
+    check.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable DISPLACEMENT, results:
+Node 744 45.82407!=45.82069; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT, results:
+Node 744 40.02159!=40.01985; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.678s
+
+FAILED (failures=1)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Focused stock contact and mapper exit: 1

@@ -336,6 +336,19 @@ class TestExactMortarSegmentation(unittest.TestCase):
                     self.assert_overlap(measurement)
 
 
+# The archived stock expectations remain the default. Select the patched
+# assertions explicitly; never infer the mode from the measured areas.
+MORTAR_VERIFICATION = os.environ.get("KRATOS_MORTAR_VERIFICATION", "stock")
+if MORTAR_VERIFICATION not in ("stock", "patched"):
+    raise ValueError("KRATOS_MORTAR_VERIFICATION must be stock or patched")
+if "KRATOS_MORTAR_VERIFICATION" in os.environ and not HAS_KRATOS:
+    raise RuntimeError("Explicit mortar verification requires Kratos Core")
+
+
+def stock_segmentation_failure(test):
+    return unittest.expectedFailure(test) if MORTAR_VERIFICATION == "stock" else test
+
+
 @unittest.skipUnless(HAS_KRATOS, "Kratos core is required for native quadrature")
 class TestKnownSegmentationFailures(unittest.TestCase):
     @classmethod
@@ -348,19 +361,19 @@ class TestKnownSegmentationFailures(unittest.TestCase):
         self.assertAlmostEqual(measurement["weight_sum_mm2"], measurement["reference_mm2"],
                                delta=AREA_TOL, msg=str(measurement))
 
-    @unittest.expectedFailure
+    @stock_segmentation_failure
     def test_triangle_entire_overlap_lost(self):
         self.assert_exact_area("tri_zero_area")
 
-    @unittest.expectedFailure
+    @stock_segmentation_failure
     def test_triangle_half_overlap_lost(self):
         self.assert_exact_area("tri_half_area")
 
-    @unittest.expectedFailure
+    @stock_segmentation_failure
     def test_quadrilateral_overlap_lost(self):
         self.assert_exact_area("quad_area_loss")
 
-    @unittest.expectedFailure
+    @stock_segmentation_failure
     def test_quadrilateral_delaunator_excess_area(self):
         self.assert_exact_area("quad_area_loss", mode="stock_delaunator")
 

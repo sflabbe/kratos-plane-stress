@@ -1,0 +1,79 @@
+{
+  "task": "G01c",
+  "pinned_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "review_branch": "review/exact-mortar-segmentation",
+  "commits": {
+    "A": "0c666cfadd9b1a878b81242ba3d28e0b735f1458",
+    "B": "59f798811b0a42abb1e872d15ca8fe9ec5ab53a0"
+  },
+  "upstream_master": {
+    "revision": "b4e99e6f17599fe48ce0da10ae29be21477cab11",
+    "applies": true,
+    "numerically_tested": false
+  },
+  "cores": {
+    "stock_core_sha256": "d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb",
+    "patched_core_sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+  },
+  "kratos_rebuilt": false,
+  "submit": "one PR with two production commits",
+  "regressions": {
+    "stock_exact_suite": {
+      "tests": 24,
+      "failed_cases_or_subtests": 19
+    },
+    "A_exact_suite": {
+      "tests": 24,
+      "failed_cases_or_subtests": 1
+    },
+    "AB_exact_suite": {
+      "tests": 24,
+      "failed_cases_or_subtests": 0
+    },
+    "test_proposed_reference": {
+      "passed": 8,
+      "fixture_update_separate": true
+    }
+  },
+  "mapper": {
+    "node": 744,
+    "order": 2,
+    "incident_pairs": 24,
+    "iterations": 6,
+    "last_update_error_per_variant": {
+      "stock": 2.1005419625907962e-13,
+      "A": 4.916067553040193e-13,
+      "AB": 4.916067553040193e-13
+    },
+    "max_order2_operator_error_per_variant": {
+      "stock": 4.3710521313578e-13,
+      "A": 1.1535494781611533e-12,
+      "AB": 1.1535494781611533e-12
+    },
+    "coplanar_affine_max_abs_error": {
+      "stock": 1.7763568394002505e-15,
+      "A": 1.7763568394002505e-15,
+      "AB": 1.7763568394002505e-15
+    },
+    "changed_reference": {
+      "DISPLACEMENT_X": {
+        "previous": 45.820688332486334,
+        "proposed": 45.8240702894335
+      },
+      "DISPLACEMENT_Y": {
+        "previous": 40.01984855627179,
+        "proposed": 40.0215856216279
+      }
+    }
+  },
+  "rotation_translation": {
+    "geometry_configurations": 102,
+    "rows_per_implementation": 612,
+    "AB_failed_rows": 0
+  },
+  "files": {
+    "0001-Condition-exact-mortar-clipping-in-relative-coordina.patch": "269581fa16992eafd977cef2f1d14c85636da973706d52ed5b1003036b660f70",
+    "0002-Validate-projected-quadrilateral-inverse-mappings.patch": "a64fd0377bebff57a6f3a1d973df22780abcfab815763767cf6002e89afbffc8",
+    "exact-mortar-segmentation.patch": "fc838dc3138cd6d5d9906b7e428ebff9f3166032e76197386356ee4aaa494658"
+  }
+}
