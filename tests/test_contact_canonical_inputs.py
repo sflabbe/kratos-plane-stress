@@ -21,7 +21,7 @@ def read_case(case):
 
 class TestContactCanonicalInputs(unittest.TestCase):
     def test_gallery(self):
-        self.assertEqual({p.name for p in GALLERY.iterdir()}, set(EXPECTED))
+        self.assertEqual({p.name for p in GALLERY.iterdir()}, set(EXPECTED) | {"stock_shell_contact"})
         launchers = set()
         for case, area in EXPECTED.items():
             with self.subTest(case=case):

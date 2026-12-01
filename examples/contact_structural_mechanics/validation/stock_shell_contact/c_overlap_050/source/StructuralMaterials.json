@@ -1,0 +1,46 @@
+{
+    "properties": [
+        {
+            "properties_id": 1,
+            "model_part_name": "Structure.Master",
+            "Material": {
+                "constitutive_law": {
+                    "name": "LinearElasticPlaneStress2DLaw"
+                },
+                "Variables": {
+                    "YOUNG_MODULUS": 210000.0,
+                    "POISSON_RATIO": 0.3,
+                    "DENSITY": 0.0,
+                    "THICKNESS": 2.0
+                },
+                "Tables": {}
+            }
+        },
+        {
+            "properties_id": 2,
+            "model_part_name": "Structure.Slave",
+            "Material": {
+                "constitutive_law": {
+                    "name": "LinearElasticPlaneStress2DLaw"
+                },
+                "Variables": {
+                    "YOUNG_MODULUS": 210000.0,
+                    "POISSON_RATIO": 0.3,
+                    "DENSITY": 0.0,
+                    "THICKNESS": 4.0
+                },
+                "Tables": {}
+            }
+        },
+        {
+            "properties_id": 3,
+            "model_part_name": "Structure.ContactSkin",
+            "Material": {
+                "Variables": {
+                    "CONSIDER_TESSELLATION": false
+                },
+                "Tables": {}
+            }
+        }
+    ]
+}

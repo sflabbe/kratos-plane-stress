@@ -1,0 +1,112 @@
+{
+  "task": "C01a",
+  "date": "2026-12-01",
+  "repository": {
+    "initial_commit": "37f109cd7fa94f4653c8ba45ef247f989dc0ec13",
+    "initial_branch": "main",
+    "tracking": "origin/main",
+    "initial_working_tree_status": "clean"
+  },
+  "upstream": {
+    "release": "v10.4.3",
+    "source_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "source": "https://github.com/KratosMultiphysics/Kratos/tree/96bad120e292818e24589cb5edc5a1237c89c550",
+    "wheel_release": "https://pypi.org/project/KratosContactStructuralMechanicsApplication/10.4.3/",
+    "wheel_filename": "kratoscontactstructuralmechanicsapplication-10.4.3-cp312-cp312-win_amd64.whl",
+    "pypi_wheel_sha256": "40ac0d5a84e882ddd7dc534489298a4a645dc1340f224964f8ab28e65da760e9",
+    "wheel_commit_provenance": "Release metadata verified. Source was pinned independently."
+  },
+  "environment": {
+    "venv": ".venv-stock",
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "python_compiler": "MSC v.1944 64 bit (AMD64)",
+    "kratos_kernel": "10.4.\"3\"--0-Release-x86_64",
+    "kratos_build_type": "Release",
+    "omp_threads": 1,
+    "uv": "0.13.6",
+    "installed_distributions": {
+      "KratosMultiphysics": "10.4.3",
+      "KratosStructuralMechanicsApplication": "10.4.3",
+      "KratosLinearSolversApplication": "10.4.3",
+      "KratosConstitutiveLawsApplication": "10.4.3",
+      "KratosContactStructuralMechanicsApplication": "10.4.3",
+      "numpy": "2.5.5"
+    },
+    "added_distribution": "KratosContactStructuralMechanicsApplication",
+    "existing_distribution_upgrades": 0,
+    "uv_pip_check": "pass"
+  },
+  "material_and_solver": {
+    "units": "N, mm, MPa",
+    "master_thickness_mm": 2,
+    "slave_thickness_mm": 4,
+    "young_modulus_MPa": 210000,
+    "poisson_ratio": 0.3,
+    "density": 0,
+    "quad_shell": "MITCThickShellElement3D4N / ThicknessIntegratedIsotropicConstitutiveLaw / LinearElasticPlaneStress2DLaw",
+    "tri_shell": "ShellThinElement3D3N / LinearElasticPlaneStress2DLaw",
+    "search": "in_radius, simple_search, check_mapping, explicit slave side",
+    "manual_initial_penalty": 2,
+    "adapt_penalty": false,
+    "friction_coefficient_B": 0.3,
+    "stock_tangent_factor_B": 100,
+    "time_step": 0.25,
+    "structural_gauss_order": 2,
+    "default_consider_tessellation": false,
+    "all_shell_dofs_prescribed": true
+  },
+  "execution": {
+    "commands": {
+      "install": "uv --no-cache --system-certs --no-progress pip install --no-deps --python .\\.venv-stock\\Scripts\\python.exe KratosContactStructuralMechanicsApplication==10.4.3",
+      "dependency_check": "uv --no-cache pip check --python .\\.venv-stock\\Scripts\\python.exe",
+      "canonical_entrypoint": "python -X faulthandler MainKratos.py from each case source directory",
+      "record": ".\\.venv-stock\\Scripts\\python.exe -X faulthandler -m tests.test_stock_shell_contact --record .build/C01a/final-observations.json",
+      "tests": ".\\.venv-stock\\Scripts\\python.exe -X faulthandler -m unittest tests.test_stock_shell_contact -v",
+      "preservation_tests": ".\\.venv-stock\\Scripts\\python.exe -m unittest tests.test_reference tests.test_canonical_inputs tests.test_contact_canonical_inputs tests.test_stock_replay -v"
+    },
+    "canonical_cases": {
+      "a_physical_gap": 0,
+      "b_physical_friction": 0,
+      "b_midsurface_control": 0,
+      "c_overlap_100": 0,
+      "c_overlap_075": 0,
+      "c_overlap_050": 0,
+      "c_overlap_025": 0,
+      "c_overlap_000": 0
+    },
+    "prescription_steps_measured": 40,
+    "python_quadrature_matrix_measurements": 320,
+    "python_quadrature_matrix_max_weight_error_mm2": 9.947598300641403e-14,
+    "python_quadrature_matrix_max_cell_error_mm2": 8.526512829121202e-14,
+    "focused_geometry_measurements": 18,
+    "stock_unittest": {
+      "total": 10,
+      "passed": 6,
+      "expected_failures": 4
+    },
+    "preservation_unittest": {
+      "total": 12,
+      "passed": 12
+    },
+    "optional_tessellation_structural_controls": {
+      "configuration": "Temporary canonical C deck copies with process consider_tessellation and paired property CONSIDER_TESSELLATION both true",
+      "c_overlap_075": {
+        "windows_exit_code": -1073741819,
+        "where": "InitializeSolutionStep"
+      },
+      "c_overlap_050": {
+        "windows_exit_code": -1073741819,
+        "where": "SolveSolutionStep"
+      }
+    }
+  },
+  "pending_shared_native_verification": [
+    "Direct C++ segmentation of the ordered reproducers for TBelong=false and TBelong=true",
+    "Root cause and platform sensitivity of order-dependent geometry defects",
+    "Independent verification of the signed stock sliding magnitude and optional tessellation crash traceback",
+    "Staged condition, including force/moment, rotations, tangent and free-DOF convergence",
+    "Mixed-pair structural equilibrium"
+  ]
+}

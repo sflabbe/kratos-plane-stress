@@ -1,0 +1,1284 @@
+evidence,case,variant,time,metric,unit,reference,measured,reference_basis
+native,a_physical_gap,default,0.25,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,a_physical_gap,default,0.25,midsurface_gap,mm,,3.025,mesh coordinates
+analytical,a_physical_gap,physical,0.25,face_gap,mm,0.02499999999999991,,prescription and shell half thicknesses
+analytical,a_physical_gap,physical,0.25,pressure,MPa,0,,pointwise penalty
+native,a_physical_gap,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.25,reaction_z,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_z,N,,3.1554436208840472e-30,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_moment_x,N mm,,-5.499617184107019e-29,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_moment_y,N mm,,-8.981556458459801e-13,signed nodal sum
+native,a_physical_gap,slave,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,default,0.5,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,a_physical_gap,default,0.5,midsurface_gap,mm,,3.0,mesh coordinates
+analytical,a_physical_gap,physical,0.5,face_gap,mm,0.0,,prescription and shell half thicknesses
+analytical,a_physical_gap,physical,0.5,pressure,MPa,0,,pointwise penalty
+native,a_physical_gap,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.5,reaction_z,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_z,N,,6.310887241768095e-30,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_moment_x,N mm,,-1.0999234368214037e-28,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_moment_y,N mm,,-1.7963112916919603e-12,signed nodal sum
+native,a_physical_gap,slave,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,default,0.75,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,a_physical_gap,default,0.75,midsurface_gap,mm,,2.9749999999999996,mesh coordinates
+analytical,a_physical_gap,physical,0.75,face_gap,mm,-0.025000000000000355,,prescription and shell half thicknesses
+analytical,a_physical_gap,physical,0.75,pressure,MPa,0.05000000000000071,,pointwise penalty
+native,a_physical_gap,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.75,reaction_z,N,,0.0,signed nodal sum
+native,a_physical_gap,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_z,N,,-2.524354896707238e-29,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_moment_x,N mm,,5.499617184107016e-29,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_moment_y,N mm,,8.981556458459799e-13,signed nodal sum
+native,a_physical_gap,slave,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,default,1.0,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,a_physical_gap,default,1.0,midsurface_gap,mm,,2.9499999999999997,mesh coordinates
+analytical,a_physical_gap,physical,1.0,face_gap,mm,-0.050000000000000266,,prescription and shell half thicknesses
+analytical,a_physical_gap,physical,1.0,pressure,MPa,0.10000000000000053,,pointwise penalty
+native,a_physical_gap,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,master,1.0,reaction_z,N,,0.0,signed nodal sum
+native,a_physical_gap,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,a_physical_gap,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_x,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_y,N,,0.0,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_moment_x,N mm,,-2.1998468736428074e-28,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,a_physical_gap,slave,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+comparison,a_physical_gap,pointwise_fixed_overlap,1.0,normal_force_magnitude,N,10,0.0,fixed 100 mm^2 reference
+comparison,a_physical_gap,pointwise_fixed_overlap,1.0,sliding_force_magnitude,N,0,0.0,fixed 100 mm^2 reference
+comparison,a_physical_gap,pointwise_fixed_overlap,1.0,master_eccentric_moment_magnitude,N mm,0,0.0,fixed 100 mm^2 reference
+comparison,a_physical_gap,pointwise_fixed_overlap,1.0,slave_eccentric_moment_magnitude,N mm,0,3.5926225833839206e-12,fixed 100 mm^2 reference
+native,b_physical_friction,default,0.25,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_physical_friction,default,0.25,midsurface_gap,mm,,2.975,mesh coordinates
+analytical,b_physical_friction,physical,0.25,face_gap,mm,-0.02499999999999991,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,0.25,pressure,MPa,0.04999999999999982,,pointwise penalty
+native,b_physical_friction,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.25,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_z,N,,3.1554436208840472e-30,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_moment_x,N mm,,-5.499617184107019e-29,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_moment_y,N mm,,-8.981556458459801e-13,signed nodal sum
+native,b_physical_friction,slave,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,0.5,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_physical_friction,default,0.5,midsurface_gap,mm,,2.95,mesh coordinates
+analytical,b_physical_friction,physical,0.5,face_gap,mm,-0.04999999999999982,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,0.5,pressure,MPa,0.09999999999999964,,pointwise penalty
+native,b_physical_friction,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.5,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_z,N,,6.310887241768095e-30,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_moment_x,N mm,,-1.0999234368214037e-28,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_moment_y,N mm,,-1.7963112916919603e-12,signed nodal sum
+native,b_physical_friction,slave,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,0.75,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_physical_friction,default,0.75,midsurface_gap,mm,,2.925,mesh coordinates
+analytical,b_physical_friction,physical,0.75,face_gap,mm,-0.07500000000000018,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,0.75,pressure,MPa,0.15000000000000036,,pointwise penalty
+native,b_physical_friction,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.75,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_z,N,,-2.524354896707238e-29,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_moment_x,N mm,,5.499617184107016e-29,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_moment_y,N mm,,8.981556458459799e-13,signed nodal sum
+native,b_physical_friction,slave,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,1.0,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_physical_friction,default,1.0,midsurface_gap,mm,,2.9,mesh coordinates
+analytical,b_physical_friction,physical,1.0,face_gap,mm,-0.10000000000000009,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,1.0,pressure,MPa,0.20000000000000018,,pointwise penalty
+native,b_physical_friction,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.0,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_moment_x,N mm,,-2.1998468736428074e-28,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,b_physical_friction,slave,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+comparison,b_physical_friction,pointwise_fixed_overlap,1.0,normal_force_magnitude,N,20,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,1.0,sliding_force_magnitude,N,0,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,1.0,master_eccentric_moment_magnitude,N mm,0,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,1.0,slave_eccentric_moment_magnitude,N mm,0,3.5926225833839206e-12,fixed 100 mm^2 reference
+native,b_physical_friction,default,1.25,projected_area,mm^2,99.5,99.49999999999994,rectangle intersection
+native,b_physical_friction,default,1.25,midsurface_gap,mm,,2.9,mesh coordinates
+analytical,b_physical_friction,physical,1.25,face_gap,mm,-0.10000000000000009,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,1.25,pressure,MPa,0.20000000000000018,,pointwise penalty
+native,b_physical_friction,master,1.25,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.25,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.25,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_moment_x,N mm,,-2.199846873642807e-28,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,b_physical_friction,slave,1.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,1.5,projected_area,mm^2,99.0,98.99999999999991,rectangle intersection
+native,b_physical_friction,default,1.5,midsurface_gap,mm,,2.9,mesh coordinates
+analytical,b_physical_friction,physical,1.5,face_gap,mm,-0.10000000000000009,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,1.5,pressure,MPa,0.20000000000000018,,pointwise penalty
+native,b_physical_friction,master,1.5,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.5,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.5,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_moment_x,N mm,,-2.199846873642807e-28,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,b_physical_friction,slave,1.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,1.75,projected_area,mm^2,98.5,65.16666666666669,rectangle intersection
+native,b_physical_friction,default,1.75,midsurface_gap,mm,,2.9,mesh coordinates
+analytical,b_physical_friction,physical,1.75,face_gap,mm,-0.10000000000000009,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,1.75,pressure,MPa,0.20000000000000018,,pointwise penalty
+native,b_physical_friction,master,1.75,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.75,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.75,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,1.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,1.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_moment_x,N mm,,-2.199846873642807e-28,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,b_physical_friction,slave,1.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,default,2.0,projected_area,mm^2,98.0,98.0,rectangle intersection
+native,b_physical_friction,default,2.0,midsurface_gap,mm,,2.9,mesh coordinates
+analytical,b_physical_friction,physical,2.0,face_gap,mm,-0.10000000000000009,,prescription and shell half thicknesses
+analytical,b_physical_friction,physical,2.0,pressure,MPa,0.20000000000000018,,pointwise penalty
+native,b_physical_friction,master,2.0,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,master,2.0,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,master,2.0,reaction_z,N,,0.0,signed nodal sum
+native,b_physical_friction,master,2.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,2.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_physical_friction,master,2.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_x,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_y,N,,0.0,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_z,N,,1.262177448353619e-29,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_moment_x,N mm,,-2.1998468736428074e-28,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_moment_y,N mm,,-3.5926225833839206e-12,signed nodal sum
+native,b_physical_friction,slave,2.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+comparison,b_physical_friction,pointwise_fixed_overlap,2.0,normal_force_magnitude,N,20,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,2.0,sliding_force_magnitude,N,6,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,2.0,master_eccentric_moment_magnitude,N mm,6,0.0,fixed 100 mm^2 reference
+comparison,b_physical_friction,pointwise_fixed_overlap,2.0,slave_eccentric_moment_magnitude,N mm,12,3.5926225833839206e-12,fixed 100 mm^2 reference
+native,b_midsurface_control,default,0.25,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_midsurface_control,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,b_midsurface_control,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.25,reaction_z,N,,87.50000000000003,signed nodal sum
+native,b_midsurface_control,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_z,N,,-87.50000000000003,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_moment_x,N mm,,-1.3749042960267544e-28,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_moment_y,N mm,,-2.2453891146149505e-12,signed nodal sum
+native,b_midsurface_control,slave,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,0.5,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_midsurface_control,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,b_midsurface_control,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.5,reaction_z,N,,225.00000000000006,signed nodal sum
+native,b_midsurface_control,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_z,N,,-225.00000000000006,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_moment_x,N mm,,-2.749808592053509e-28,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_moment_y,N mm,,-4.490778229229901e-12,signed nodal sum
+native,b_midsurface_control,slave,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,0.75,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_midsurface_control,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,b_midsurface_control,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.75,reaction_z,N,,362.5000000000001,signed nodal sum
+native,b_midsurface_control,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_z,N,,-362.5000000000001,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_moment_x,N mm,,2.7498085920535084e-28,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_moment_y,N mm,,4.490778229229901e-12,signed nodal sum
+native,b_midsurface_control,slave,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,1.0,projected_area,mm^2,100.0,99.99999999999999,rectangle intersection
+native,b_midsurface_control,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,b_midsurface_control,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.0,reaction_z,N,,500.00000000000017,signed nodal sum
+native,b_midsurface_control,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_x,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_y,N,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_z,N,,-500.00000000000017,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_moment_x,N mm,,-5.499617184107018e-28,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_moment_y,N mm,,-8.981556458459802e-12,signed nodal sum
+native,b_midsurface_control,slave,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+comparison,b_midsurface_control,stock_nodal,1.0,normal_force_magnitude,N,500.0,500.00000000000017,stock pair-wise formula with exact intersections
+native,b_midsurface_control,default,1.25,projected_area,mm^2,99.5,99.49999999999994,rectangle intersection
+native,b_midsurface_control,default,1.25,midsurface_gap,mm,,-0.1,mesh coordinates
+native,b_midsurface_control,master,1.25,reaction_x,N,,-0.3722061796875119,signed nodal sum
+native,b_midsurface_control,master,1.25,reaction_y,N,,3.996702968675919e-17,signed nodal sum
+native,b_midsurface_control,master,1.25,reaction_z,N,,495.02487531249994,signed nodal sum
+native,b_midsurface_control,master,1.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_x,N,,0.3722061796875064,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_y,N,,-3.9967029686039946e-17,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_z,N,,-495.0248753125,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_moment_x,N mm,,-5.499617184107017e-28,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_moment_y,N mm,,-8.981556458459802e-12,signed nodal sum
+native,b_midsurface_control,slave,1.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,1.5,projected_area,mm^2,99.0,98.99999999999991,rectangle intersection
+native,b_midsurface_control,default,1.5,midsurface_gap,mm,,-0.1,mesh coordinates
+native,b_midsurface_control,master,1.5,reaction_x,N,,-0.37040540625003415,signed nodal sum
+native,b_midsurface_control,master,1.5,reaction_y,N,,-1.1989509362493136e-16,signed nodal sum
+native,b_midsurface_control,master,1.5,reaction_z,N,,490.09900499999924,signed nodal sum
+native,b_midsurface_control,master,1.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_x,N,,0.3704054062500273,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_y,N,,1.1989509362610519e-16,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_z,N,,-490.0990049999993,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_moment_x,N mm,,-5.499617184107017e-28,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_moment_y,N mm,,-8.981556458459802e-12,signed nodal sum
+native,b_midsurface_control,slave,1.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,1.75,projected_area,mm^2,98.5,65.16666666666669,rectangle intersection
+native,b_midsurface_control,default,1.75,midsurface_gap,mm,,-0.1,mesh coordinates
+native,b_midsurface_control,master,1.75,reaction_x,N,,-19.895115097254358,signed nodal sum
+native,b_midsurface_control,master,1.75,reaction_y,N,,3.9750299932473315e-14,signed nodal sum
+native,b_midsurface_control,master,1.75,reaction_z,N,,233.71324839206233,signed nodal sum
+native,b_midsurface_control,master,1.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,1.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_x,N,,19.895115097254354,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_y,N,,-3.9750299932473056e-14,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_z,N,,-233.71324839206233,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_moment_x,N mm,,-5.499617184107017e-28,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_moment_y,N mm,,-8.981556458459802e-12,signed nodal sum
+native,b_midsurface_control,slave,1.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,default,2.0,projected_area,mm^2,98.0,98.0,rectangle intersection
+native,b_midsurface_control,default,2.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,b_midsurface_control,master,2.0,reaction_x,N,,41.17414398611077,signed nodal sum
+native,b_midsurface_control,master,2.0,reaction_y,N,,2.890330773814523e-13,signed nodal sum
+native,b_midsurface_control,master,2.0,reaction_z,N,,480.39207999999934,signed nodal sum
+native,b_midsurface_control,master,2.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,2.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,master,2.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_x,N,,-41.17414398611076,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_y,N,,-2.8903307738145126e-13,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_z,N,,-480.3920799999993,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_moment_x,N mm,,-5.499617184107017e-28,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_moment_y,N mm,,-8.981556458459802e-12,signed nodal sum
+native,b_midsurface_control,slave,2.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_100,default,0.25,projected_area,mm^2,100.0,100.0,rectangle intersection
+native,c_overlap_100,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,c_overlap_100,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.25,reaction_z,N,,34.02777777777777,signed nodal sum
+native,c_overlap_100,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_x,N,,1.0232708459746702e-46,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_y,N,,2.7735178820804683e-62,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_z,N,,-34.02777777777777,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_moment_x,N mm,,-1.0008020053712346e-12,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_moment_y,N mm,,-3.336006684570782e-13,signed nodal sum
+native,c_overlap_100,slave,0.25,reaction_moment_z,N mm,,-4.04258458606832e-45,signed nodal sum
+native,c_overlap_100,default,0.5,projected_area,mm^2,100.0,100.0,rectangle intersection
+native,c_overlap_100,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,c_overlap_100,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.5,reaction_z,N,,87.49999999999997,signed nodal sum
+native,c_overlap_100,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_x,N,,2.0465416919493405e-46,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_y,N,,5.5470357641609366e-62,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_z,N,,-87.49999999999996,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_moment_x,N mm,,-2.001604010742469e-12,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_moment_y,N mm,,-6.672013369141564e-13,signed nodal sum
+native,c_overlap_100,slave,0.5,reaction_moment_z,N mm,,-8.08516917213664e-45,signed nodal sum
+native,c_overlap_100,default,0.75,projected_area,mm^2,100.0,100.0,rectangle intersection
+native,c_overlap_100,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,c_overlap_100,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_100,master,0.75,reaction_z,N,,140.97222222222217,signed nodal sum
+native,c_overlap_100,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_x,N,,2.6006017373281875e-46,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_y,N,,-7.873359567400149e-46,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_z,N,,-140.97222222222217,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_moment_x,N mm,,2.6688053476566247e-13,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_moment_y,N mm,,2.4019248128909635e-12,signed nodal sum
+native,c_overlap_100,slave,0.75,reaction_moment_z,N mm,,-2.382207389352189e-44,signed nodal sum
+native,c_overlap_100,default,1.0,projected_area,mm^2,100.0,100.0,rectangle intersection
+native,c_overlap_100,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,c_overlap_100,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_100,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_100,master,1.0,reaction_z,N,,194.4444444444444,signed nodal sum
+native,c_overlap_100,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_100,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_x,N,,4.093083383898681e-46,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_y,N,,1.1094071528321873e-61,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_z,N,,-194.44444444444437,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_moment_x,N mm,,-4.003208021484938e-12,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_moment_y,N mm,,-1.3344026738283128e-12,signed nodal sum
+native,c_overlap_100,slave,1.0,reaction_moment_z,N mm,,-1.617033834427328e-44,signed nodal sum
+comparison,c_overlap_100,pointwise,1.0,normal_force_magnitude,N,20.0,194.4444444444444,constant pointwise pressure
+comparison,c_overlap_100,stock_nodal,1.0,normal_force_magnitude,N,194.44444444444446,194.4444444444444,stock pair-wise formula with exact intersections
+native,c_overlap_075,default,0.25,projected_area,mm^2,75.0,60.93749999999998,rectangle intersection
+native,c_overlap_075,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,c_overlap_075,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.25,reaction_z,N,,19.634628295898416,signed nodal sum
+native,c_overlap_075,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_x,N,,1.7516230804060213e-46,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_y,N,,8.896630413374818e-46,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_z,N,,-19.634628295898416,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_moment_x,N mm,,-1.5140721557673785e-12,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_moment_y,N mm,,-1.64751242315021e-12,signed nodal sum
+native,c_overlap_075,slave,0.25,reaction_moment_z,N mm,,1.7530242338244698e-29,signed nodal sum
+native,c_overlap_075,default,0.5,projected_area,mm^2,75.0,60.93749999999998,rectangle intersection
+native,c_overlap_075,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,c_overlap_075,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.5,reaction_z,N,,50.48904418945307,signed nodal sum
+native,c_overlap_075,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_x,N,,3.503246160812043e-46,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_y,N,,1.7793260826749636e-45,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_z,N,,-50.48904418945306,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_moment_x,N mm,,-3.028144311534757e-12,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_moment_y,N mm,,-3.29502484630042e-12,signed nodal sum
+native,c_overlap_075,slave,0.5,reaction_moment_z,N mm,,3.5060484676489396e-29,signed nodal sum
+native,c_overlap_075,default,0.75,projected_area,mm^2,75.0,60.93749999999998,rectangle intersection
+native,c_overlap_075,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,c_overlap_075,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_075,master,0.75,reaction_z,N,,81.34346008300773,signed nodal sum
+native,c_overlap_075,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_x,N,,3.5032461608120427e-45,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_y,N,,-1.7516230804060213e-45,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_z,N,,-81.34346008300771,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_moment_x,N mm,,-3.22168011320096e-13,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_moment_y,N mm,,-4.556082787029275e-13,signed nodal sum
+native,c_overlap_075,slave,0.75,reaction_moment_z,N mm,,1.5777218104420236e-28,signed nodal sum
+native,c_overlap_075,default,1.0,projected_area,mm^2,75.0,60.93749999999998,rectangle intersection
+native,c_overlap_075,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,c_overlap_075,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_075,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_075,master,1.0,reaction_z,N,,112.19787597656236,signed nodal sum
+native,c_overlap_075,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_075,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_x,N,,7.006492321624085e-46,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_y,N,,3.558652165349927e-45,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_z,N,,-112.19787597656236,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_moment_x,N mm,,-6.056288623069514e-12,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_moment_y,N mm,,-6.59004969260084e-12,signed nodal sum
+native,c_overlap_075,slave,1.0,reaction_moment_z,N mm,,7.012096935297879e-29,signed nodal sum
+comparison,c_overlap_075,pointwise,1.0,normal_force_magnitude,N,15.0,112.19787597656236,constant pointwise pressure
+comparison,c_overlap_075,stock_nodal,1.0,normal_force_magnitude,N,125.79345703125,112.19787597656236,stock pair-wise formula with exact intersections
+native,c_overlap_050,default,0.25,projected_area,mm^2,50.0,46.874999999999986,rectangle intersection
+native,c_overlap_050,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,c_overlap_050,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.25,reaction_z,N,,13.562689887152771,signed nodal sum
+native,c_overlap_050,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_x,N,,1.7516230804060213e-46,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_y,N,,8.896630413374818e-46,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_z,N,,-13.562689887152771,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_moment_x,N mm,,-1.5140721557673785e-12,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_moment_y,N mm,,-1.64751242315021e-12,signed nodal sum
+native,c_overlap_050,slave,0.25,reaction_moment_z,N mm,,1.7530242338244698e-29,signed nodal sum
+native,c_overlap_050,default,0.5,projected_area,mm^2,50.0,46.874999999999986,rectangle intersection
+native,c_overlap_050,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,c_overlap_050,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.5,reaction_z,N,,34.87548828124998,signed nodal sum
+native,c_overlap_050,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_x,N,,3.503246160812043e-46,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_y,N,,1.7793260826749636e-45,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_z,N,,-34.87548828124998,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_moment_x,N mm,,-3.028144311534757e-12,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_moment_y,N mm,,-3.29502484630042e-12,signed nodal sum
+native,c_overlap_050,slave,0.5,reaction_moment_z,N mm,,3.5060484676489396e-29,signed nodal sum
+native,c_overlap_050,default,0.75,projected_area,mm^2,50.0,46.874999999999986,rectangle intersection
+native,c_overlap_050,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,c_overlap_050,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_050,master,0.75,reaction_z,N,,56.1882866753472,signed nodal sum
+native,c_overlap_050,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_x,N,,3.5032461608120427e-45,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_y,N,,-1.7516230804060213e-45,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_z,N,,-56.18828667534721,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_moment_x,N mm,,-3.22168011320096e-13,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_moment_y,N mm,,-4.556082787029275e-13,signed nodal sum
+native,c_overlap_050,slave,0.75,reaction_moment_z,N mm,,1.5777218104420236e-28,signed nodal sum
+native,c_overlap_050,default,1.0,projected_area,mm^2,50.0,46.874999999999986,rectangle intersection
+native,c_overlap_050,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,c_overlap_050,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_050,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_050,master,1.0,reaction_z,N,,77.50108506944441,signed nodal sum
+native,c_overlap_050,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_050,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_x,N,,7.006492321624085e-46,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_y,N,,3.558652165349927e-45,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_z,N,,-77.50108506944441,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_moment_x,N mm,,-6.056288623069514e-12,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_moment_y,N mm,,-6.59004969260084e-12,signed nodal sum
+native,c_overlap_050,slave,1.0,reaction_moment_z,N mm,,7.012096935297879e-29,signed nodal sum
+comparison,c_overlap_050,pointwise,1.0,normal_force_magnitude,N,10.0,77.50108506944441,constant pointwise pressure
+comparison,c_overlap_050,stock_nodal,1.0,normal_force_magnitude,N,81.16319444444444,77.50108506944441,stock pair-wise formula with exact intersections
+native,c_overlap_025,default,0.25,projected_area,mm^2,25.0,24.999999999999993,rectangle intersection
+native,c_overlap_025,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,c_overlap_025,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.25,reaction_z,N,,5.968390570746527,signed nodal sum
+native,c_overlap_025,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_x,N,,1.7516230804060213e-46,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_y,N,,8.896630413374818e-46,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_z,N,,-5.968390570746527,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_moment_x,N mm,,-1.5140721557673785e-12,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_moment_y,N mm,,-1.64751242315021e-12,signed nodal sum
+native,c_overlap_025,slave,0.25,reaction_moment_z,N mm,,1.7530242338244698e-29,signed nodal sum
+native,c_overlap_025,default,0.5,projected_area,mm^2,25.0,24.999999999999993,rectangle intersection
+native,c_overlap_025,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,c_overlap_025,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.5,reaction_z,N,,15.347290039062496,signed nodal sum
+native,c_overlap_025,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_x,N,,3.503246160812043e-46,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_y,N,,1.7793260826749636e-45,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_z,N,,-15.3472900390625,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_moment_x,N mm,,-3.028144311534757e-12,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_moment_y,N mm,,-3.29502484630042e-12,signed nodal sum
+native,c_overlap_025,slave,0.5,reaction_moment_z,N mm,,3.5060484676489396e-29,signed nodal sum
+native,c_overlap_025,default,0.75,projected_area,mm^2,25.0,24.999999999999993,rectangle intersection
+native,c_overlap_025,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,c_overlap_025,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_025,master,0.75,reaction_z,N,,24.72618950737847,signed nodal sum
+native,c_overlap_025,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_x,N,,3.5032461608120427e-45,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_y,N,,-1.7516230804060213e-45,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_z,N,,-24.72618950737847,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_moment_x,N mm,,-3.22168011320096e-13,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_moment_y,N mm,,-4.556082787029275e-13,signed nodal sum
+native,c_overlap_025,slave,0.75,reaction_moment_z,N mm,,1.5777218104420236e-28,signed nodal sum
+native,c_overlap_025,default,1.0,projected_area,mm^2,25.0,24.999999999999993,rectangle intersection
+native,c_overlap_025,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,c_overlap_025,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_025,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_025,master,1.0,reaction_z,N,,34.10508897569444,signed nodal sum
+native,c_overlap_025,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_025,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_x,N,,7.006492321624085e-46,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_y,N,,3.558652165349927e-45,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_z,N,,-34.10508897569444,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_moment_x,N mm,,-6.056288623069514e-12,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_moment_y,N mm,,-6.59004969260084e-12,signed nodal sum
+native,c_overlap_025,slave,1.0,reaction_moment_z,N mm,,7.012096935297879e-29,signed nodal sum
+comparison,c_overlap_025,pointwise,1.0,normal_force_magnitude,N,5.0,34.10508897569444,constant pointwise pressure
+comparison,c_overlap_025,stock_nodal,1.0,normal_force_magnitude,N,34.10508897569445,34.10508897569444,stock pair-wise formula with exact intersections
+native,c_overlap_000,default,0.25,projected_area,mm^2,0.0,0.0,rectangle intersection
+native,c_overlap_000,default,0.25,midsurface_gap,mm,,-0.0175,mesh coordinates
+native,c_overlap_000,master,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.25,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.25,reaction_z,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.25,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.25,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.25,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_y,N,,-3.503246160812043e-46,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_z,N,,-1.8932661725304283e-29,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_moment_x,N mm,,1.0008020053712328e-13,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_moment_y,N mm,,3.0024060161137023e-13,signed nodal sum
+native,c_overlap_000,slave,0.25,reaction_moment_z,N mm,,8.765121169122353e-29,signed nodal sum
+native,c_overlap_000,default,0.5,projected_area,mm^2,0.0,0.0,rectangle intersection
+native,c_overlap_000,default,0.5,midsurface_gap,mm,,-0.045,mesh coordinates
+native,c_overlap_000,master,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.5,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.5,reaction_z,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.5,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.5,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.5,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_y,N,,-7.006492321624085e-46,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_z,N,,-3.7865323450608567e-29,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_moment_x,N mm,,2.0016040107424655e-13,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_moment_y,N mm,,6.004812032227405e-13,signed nodal sum
+native,c_overlap_000,slave,0.5,reaction_moment_z,N mm,,1.7530242338244705e-28,signed nodal sum
+native,c_overlap_000,default,0.75,projected_area,mm^2,0.0,0.0,rectangle intersection
+native,c_overlap_000,default,0.75,midsurface_gap,mm,,-0.07250000000000001,mesh coordinates
+native,c_overlap_000,master,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.75,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.75,reaction_z,N,,0.0,signed nodal sum
+native,c_overlap_000,master,0.75,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.75,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,0.75,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_y,N,,2.015260971909619e-45,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_z,N,,3.7865323450608567e-29,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_moment_x,N mm,,2.4019248128909623e-12,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_moment_y,N mm,,3.7363274867192755e-12,signed nodal sum
+native,c_overlap_000,slave,0.75,reaction_moment_z,N mm,,1.6815581571897805e-44,signed nodal sum
+native,c_overlap_000,default,1.0,projected_area,mm^2,0.0,0.0,rectangle intersection
+native,c_overlap_000,default,1.0,midsurface_gap,mm,,-0.1,mesh coordinates
+native,c_overlap_000,master,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,master,1.0,reaction_y,N,,0.0,signed nodal sum
+native,c_overlap_000,master,1.0,reaction_z,N,,0.0,signed nodal sum
+native,c_overlap_000,master,1.0,reaction_moment_x,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,1.0,reaction_moment_y,N mm,,0.0,signed nodal sum
+native,c_overlap_000,master,1.0,reaction_moment_z,N mm,,0.0,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_x,N,,0.0,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_y,N,,-1.401298464324817e-45,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_z,N,,-7.573064690121713e-29,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_moment_x,N mm,,4.003208021484931e-13,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_moment_y,N mm,,1.200962406445481e-12,signed nodal sum
+native,c_overlap_000,slave,1.0,reaction_moment_z,N mm,,3.506048467648941e-28,signed nodal sum
+comparison,c_overlap_000,pointwise,1.0,normal_force_magnitude,N,0.0,0.0,constant pointwise pressure
+comparison,c_overlap_000,stock_nodal,1.0,normal_force_magnitude,N,0.0,0.0,stock pair-wise formula with exact intersections
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,tri_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,99.99999999999999,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,99.99999999999999,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000001,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000001,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000001,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,99.99999999999991,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,99.99999999999991,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,99.9999999999999,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,99.99999999999991,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.0,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000006,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000006,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,100.0,100.00000000000003,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,100.0,100.00000000000004,convex polygon intersection
+geometry_only,quad_identical,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,100.0,100.00000000000006,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,24.99999999999999,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,24.99999999999999,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,24.999999999999986,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,24.99999999999999,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000036,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000036,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000007,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000007,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000036,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000036,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000007,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,24.999999999999996,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,24.999999999999996,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,25.0,24.999999999999996,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,25.0,24.999999999999996,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,25.0,25.0,convex polygon intersection
+geometry_only,tri_nonmatching,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,25.0,25.000000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.125,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.125,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.12500000000003,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.125,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.125,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.125000000000004,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12499999999999,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.12499999999999,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12499999999999,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,28.125,28.12500000000001,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,28.125,28.124999999999993,convex polygon intersection
+geometry_only,tri_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,28.125,28.124999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.5,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999996,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.49999999999997,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999994,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999994,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,67.5,67.49999999999994,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,67.5,67.49999999999994,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,quad_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,67.5,67.50000000000001,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.000000000000014,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.000000000000014,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.00000000000002,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.00000000000002,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.000000000000014,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.000000000000014,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.000000000000014,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.00000000000002,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.999999999999936,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.999999999999936,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,50.0,49.99999999999999,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,50.0,50.0,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,50.0,49.99999999999993,convex polygon intersection
+geometry_only,mixed_inside,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,50.0,49.999999999999936,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000036,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.375000000000036,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000001,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000036,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.375000000000036,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.374999999999964,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.374999999999964,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,39.375,39.374999999999964,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,39.375,39.374999999999964,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,39.375,39.375000000000014,convex polygon intersection
+geometry_only,mixed_partial,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,39.375,39.37500000000002,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,quad_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=False,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=False,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=False,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=1,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.0",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,weight_sum_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,mixed_disjoint,"exchange=True,cyclic=True,tilted=True,order=2,gap_mm=0.05",,cell_area_mm2,mm^2,0.0,0.0,convex polygon intersection
+geometry_only,tri_zero_area,stock_default/order=1,,weight_sum_mm2,mm^2,14.0625,0.0,convex polygon intersection
+geometry_only,tri_zero_area,stock_default/order=1,,cell_area_mm2,mm^2,14.0625,0.0,convex polygon intersection
+geometry_only,tri_zero_area,stock_delaunator/order=1,,weight_sum_mm2,mm^2,14.0625,14.062499999999988,convex polygon intersection
+geometry_only,tri_zero_area,stock_delaunator/order=1,,cell_area_mm2,mm^2,14.0625,14.062499999999988,convex polygon intersection
+geometry_only,tri_zero_area,cyclic_slave/order=1,,weight_sum_mm2,mm^2,14.0625,14.062500000000004,convex polygon intersection
+geometry_only,tri_zero_area,cyclic_slave/order=1,,cell_area_mm2,mm^2,14.0625,14.062500000000004,convex polygon intersection
+geometry_only,tri_zero_area,stock_default/order=2,,weight_sum_mm2,mm^2,14.0625,0.0,convex polygon intersection
+geometry_only,tri_zero_area,stock_default/order=2,,cell_area_mm2,mm^2,14.0625,0.0,convex polygon intersection
+geometry_only,tri_zero_area,stock_delaunator/order=2,,weight_sum_mm2,mm^2,14.0625,14.062499999999986,convex polygon intersection
+geometry_only,tri_zero_area,stock_delaunator/order=2,,cell_area_mm2,mm^2,14.0625,14.062499999999988,convex polygon intersection
+geometry_only,tri_zero_area,cyclic_slave/order=2,,weight_sum_mm2,mm^2,14.0625,14.062500000000004,convex polygon intersection
+geometry_only,tri_zero_area,cyclic_slave/order=2,,cell_area_mm2,mm^2,14.0625,14.062500000000004,convex polygon intersection
+geometry_only,tri_half_area,stock_default/order=1,,weight_sum_mm2,mm^2,6.25,3.1249999999999987,convex polygon intersection
+geometry_only,tri_half_area,stock_default/order=1,,cell_area_mm2,mm^2,6.25,3.1249999999999987,convex polygon intersection
+geometry_only,tri_half_area,stock_delaunator/order=1,,weight_sum_mm2,mm^2,6.25,6.249999999999998,convex polygon intersection
+geometry_only,tri_half_area,stock_delaunator/order=1,,cell_area_mm2,mm^2,6.25,6.249999999999998,convex polygon intersection
+geometry_only,tri_half_area,cyclic_slave/order=1,,weight_sum_mm2,mm^2,6.25,6.250000000000001,convex polygon intersection
+geometry_only,tri_half_area,cyclic_slave/order=1,,cell_area_mm2,mm^2,6.25,6.250000000000001,convex polygon intersection
+geometry_only,tri_half_area,stock_default/order=2,,weight_sum_mm2,mm^2,6.25,3.1249999999999982,convex polygon intersection
+geometry_only,tri_half_area,stock_default/order=2,,cell_area_mm2,mm^2,6.25,3.1249999999999987,convex polygon intersection
+geometry_only,tri_half_area,stock_delaunator/order=2,,weight_sum_mm2,mm^2,6.25,6.249999999999998,convex polygon intersection
+geometry_only,tri_half_area,stock_delaunator/order=2,,cell_area_mm2,mm^2,6.25,6.249999999999998,convex polygon intersection
+geometry_only,tri_half_area,cyclic_slave/order=2,,weight_sum_mm2,mm^2,6.25,6.25,convex polygon intersection
+geometry_only,tri_half_area,cyclic_slave/order=2,,cell_area_mm2,mm^2,6.25,6.250000000000001,convex polygon intersection
+geometry_only,quad_area_loss,stock_default/order=1,,weight_sum_mm2,mm^2,98.5,65.1666666666667,convex polygon intersection
+geometry_only,quad_area_loss,stock_default/order=1,,cell_area_mm2,mm^2,98.5,65.1666666666667,convex polygon intersection
+geometry_only,quad_area_loss,stock_delaunator/order=1,,weight_sum_mm2,mm^2,98.5,99.25000000000003,convex polygon intersection
+geometry_only,quad_area_loss,stock_delaunator/order=1,,cell_area_mm2,mm^2,98.5,99.25000000000003,convex polygon intersection
+geometry_only,quad_area_loss,cyclic_slave/order=1,,weight_sum_mm2,mm^2,98.5,98.49999999999997,convex polygon intersection
+geometry_only,quad_area_loss,cyclic_slave/order=1,,cell_area_mm2,mm^2,98.5,98.49999999999997,convex polygon intersection
+geometry_only,quad_area_loss,stock_default/order=2,,weight_sum_mm2,mm^2,98.5,65.16666666666669,convex polygon intersection
+geometry_only,quad_area_loss,stock_default/order=2,,cell_area_mm2,mm^2,98.5,65.1666666666667,convex polygon intersection
+geometry_only,quad_area_loss,stock_delaunator/order=2,,weight_sum_mm2,mm^2,98.5,99.25000000000003,convex polygon intersection
+geometry_only,quad_area_loss,stock_delaunator/order=2,,cell_area_mm2,mm^2,98.5,99.25000000000003,convex polygon intersection
+geometry_only,quad_area_loss,cyclic_slave/order=2,,weight_sum_mm2,mm^2,98.5,98.49999999999997,convex polygon intersection
+geometry_only,quad_area_loss,cyclic_slave/order=2,,cell_area_mm2,mm^2,98.5,98.49999999999997,convex polygon intersection

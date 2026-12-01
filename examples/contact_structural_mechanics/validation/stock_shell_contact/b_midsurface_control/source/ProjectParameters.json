@@ -1,0 +1,158 @@
+{
+    "problem_data": {
+        "problem_name": "b_midsurface_control",
+        "parallel_type": "OpenMP",
+        "start_time": 0.0,
+        "end_time": 2.0,
+        "echo_level": 0
+    },
+    "solver_settings": {
+        "solver_type": "Static",
+        "model_part_name": "Structure",
+        "domain_size": 3,
+        "analysis_type": "non_linear",
+        "echo_level": 0,
+        "model_import_settings": {
+            "input_type": "mdpa",
+            "input_filename": "Mesh"
+        },
+        "material_import_settings": {
+            "materials_filename": "StructuralMaterials.json"
+        },
+        "time_stepping": {
+            "time_step": 0.25
+        },
+        "rotation_dofs": true,
+        "compute_reactions": true,
+        "move_mesh_flag": true,
+        "reform_dofs_at_each_step": true,
+        "convergence_criterion": "contact_residual_criterion",
+        "max_iteration": 15,
+        "linear_solver_settings": {
+            "solver_type": "skyline_lu_factorization"
+        },
+        "contact_settings": {
+            "mortar_type": "PenaltyContactFrictional",
+            "print_convergence_criterion": false
+        },
+        "clear_storage": true
+    },
+    "processes": {
+        "constraints_process_list": [
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.Master",
+                    "variable_name": "DISPLACEMENT",
+                    "value": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "interval": [
+                        0.0,
+                        "End"
+                    ]
+                }
+            },
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.Shells",
+                    "variable_name": "ROTATION",
+                    "value": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "interval": [
+                        0.0,
+                        "End"
+                    ]
+                }
+            },
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.Slave",
+                    "variable_name": "DISPLACEMENT",
+                    "value": [
+                        0.0,
+                        0.0,
+                        "-0.11*t"
+                    ],
+                    "interval": [
+                        0.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.Slave",
+                    "variable_name": "DISPLACEMENT",
+                    "value": [
+                        "0.2*(t-1)",
+                        0.0,
+                        -0.11
+                    ],
+                    "interval": [
+                        1.0,
+                        "End"
+                    ]
+                }
+            }
+        ],
+        "loads_process_list": [],
+        "contact_process_list": [
+            {
+                "python_module": "penalty_contact_process",
+                "kratos_module": "KratosMultiphysics.ContactStructuralMechanicsApplication",
+                "process_name": "PenaltyContactProcess",
+                "Parameters": {
+                    "model_part_name": "Structure",
+                    "contact_model_part": {
+                        "0": [
+                            "Master",
+                            "Slave"
+                        ]
+                    },
+                    "assume_master_slave": {
+                        "0": [
+                            "Slave"
+                        ]
+                    },
+                    "contact_property_ids": {
+                        "0": 3
+                    },
+                    "contact_type": "Frictional",
+                    "friction_coefficients": {
+                        "0": 0.3
+                    },
+                    "tangent_factor": 100.0,
+                    "integration_order": 2,
+                    "search_parameters": {
+                        "type_search": "in_radius",
+                        "simple_search": true,
+                        "check_gap": "check_mapping"
+                    },
+                    "advance_ALM_parameters": {
+                        "manual_ALM": true,
+                        "penalty": 2.0,
+                        "adapt_penalty": false
+                    }
+                }
+            }
+        ]
+    },
+    "output_processes": {}
+}
