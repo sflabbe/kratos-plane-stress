@@ -1,0 +1,156 @@
+{
+  "task": "Task 01 stock Kratos plane-stress J2 diagnostic",
+  "run_date": "2026-12-01",
+  "timezone": "Europe/Berlin",
+  "repository_head": "cebd6c2ac4ce6250bf917f2fa71105197276fd2e",
+  "upstream_source": {
+    "tag": "v10.4.3",
+    "commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "url": "https://github.com/KratosMultiphysics/Kratos/tree/96bad120e292818e24589cb5edc5a1237c89c550",
+    "tag_verification_command": "git ls-remote https://github.com/KratosMultiphysics/Kratos.git 'refs/tags/v10.4.3*'"
+  },
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "uv": "uv 0.13.6 (329bf9448 2026-10-26 x86_64-pc-windows-msvc)",
+    "packages": {
+      "KratosMultiphysics": "10.4.3",
+      "KratosConstitutiveLawsApplication": "10.4.3",
+      "KratosStructuralMechanicsApplication": "10.4.3",
+      "KratosLinearSolversApplication": "10.4.3",
+      "numpy": "2.5.5"
+    },
+    "imported_from": {
+      "KratosMultiphysics": ".venv-stock/Lib/site-packages/KratosMultiphysics/__init__.py",
+      "ConstitutiveLawsApplication": ".venv-stock/Lib/site-packages/KratosMultiphysics/ConstitutiveLawsApplication/__init__.py"
+    }
+  },
+  "setup_commands": [
+    "uv --no-cache venv --python 3.12 .venv-stock",
+    "uv --no-cache pip install --python .venv-stock\\Scripts\\python.exe KratosMultiphysics==10.4.3 KratosConstitutiveLawsApplication==10.4.3",
+    "uv --no-cache pip install --python .venv-stock\\Scripts\\python.exe KratosStructuralMechanicsApplication==10.4.3",
+    "uv --no-cache pip check --python .venv-stock\\Scripts\\python.exe"
+  ],
+  "final_executions": [
+    {
+      "mode": "reference-only",
+      "command": ".\\.venv-stock\\Scripts\\python.exe -u tests\\test_upstream_s235.py --reference-only",
+      "exit_code": 0
+    },
+    {
+      "mode": "stock",
+      "command": ".\\.venv-stock\\Scripts\\python.exe -u tests\\test_upstream_s235.py --csv results\\stock_s235\\stresses.csv",
+      "exit_code": 0
+    }
+  ],
+  "stock_law": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises",
+  "units": {
+    "force": "N",
+    "length": "mm",
+    "stress": "MPa",
+    "strain": "dimensionless"
+  },
+  "material": {
+    "YOUNG_MODULUS": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS": 235.0,
+    "HARDENING_CURVE": 3,
+    "DENSITY": 0.0,
+    "FRACTURE_ENERGY_baseline_n_per_mm": 1000.0,
+    "flow": "associated plane-stress von Mises, perfect plasticity",
+    "initial_state": "virgin for each case"
+  },
+  "configuration": {
+    "geometry": "Triangle2D3",
+    "reference_nodes": [
+      "(0,0,0)",
+      "(leg,0,0)",
+      "(0,leg,0)"
+    ],
+    "triangle_leg_baseline_mm": 1.0,
+    "shape_functions": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "DOMAIN_SIZE": 2,
+    "NL_ITERATION_NUMBER": 1,
+    "first_STEP": 2,
+    "stress_measure": "Cauchy",
+    "stress_components": [
+      "sigma_x",
+      "sigma_y",
+      "tau_xy"
+    ],
+    "strain_components": [
+      "epsilon_x",
+      "epsilon_y",
+      "gamma_xy (engineering)"
+    ],
+    "USE_ELEMENT_PROVIDED_STRAIN": true,
+    "COMPUTE_STRESS": true,
+    "COMPUTE_CONSTITUTIVE_TENSOR": false,
+    "elastic_control_total_strain": [
+      0.0001,
+      0.0,
+      0.0
+    ],
+    "elastic_control_component_tolerance_mpa": 1e-06,
+    "elastic_control_finalize_calls_per_case": 0,
+    "finalize_calls_per_accepted_increment": 1,
+    "target_total_strain": [
+      0.002,
+      0.0,
+      0.0
+    ],
+    "increments": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "sensitivities": [
+      {
+        "case": "fracture_energy",
+        "increments": 1,
+        "fracture_energy_n_per_mm": 10000.0,
+        "triangle_leg_mm": 1.0
+      },
+      {
+        "case": "geometry_size",
+        "increments": 1,
+        "fracture_energy_n_per_mm": 1000.0,
+        "triangle_leg_mm": 10.0
+      }
+    ],
+    "stock_local_yield_tolerance_mpa": 0.0235,
+    "reference": "projected backward Euler, modal bisection, matching linear strain ramp",
+    "refined_reference_increments": 4096
+  },
+  "execution_summary": {
+    "elastic_controls_passed": 11,
+    "stock_increments_completed": 513,
+    "csv_data_rows": 525,
+    "maximum_stock_yield_residual": {
+      "mpa": 0.02043349689080287,
+      "case": "baseline",
+      "increments": 32,
+      "increment": 25
+    },
+    "warnings_in_final_executions": 0,
+    "exceptions_in_final_executions": 0,
+    "constitutive_convergence_warnings_in_final_executions": 0
+  },
+  "sha256": {
+    "tests/test_upstream_s235.py": "ca8358196d6348909f803866080852840c051b45c01de7da37db290bebd0bdc1",
+    "results/stock_s235/run.log": "af0706c5328e9dc597901b2a1fac913a93faee50d3d6cf039653310bb288017f",
+    "results/stock_s235/stresses.csv": "1f2b0ac5025aecc01ba59a447def44410f7911c4a48ecaca079a963cddebcb2e"
+  }
+}

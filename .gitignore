@@ -3,7 +3,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 *.csv
-
+!results/stock_s235/stresses.csv
+WORK_PLAN.md
 .venv/
 
 vtk_output/

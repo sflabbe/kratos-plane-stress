@@ -1,0 +1,120 @@
+Task 01 stock S235 diagnostic | 2026-12-01 Europe/Berlin
+Preflight excerpts from the original setup and driver
+uv python list --only-installed: default uv cache lock access denied (os error 5).
+uv --no-cache pip install under default sandbox: PyPI connect failed (os error 10013).
+The approved PyPI install into .venv-stock succeeded.
+Original driver with only the two requested Kratos wheels, exit 1:
+ModuleNotFoundError: No module named 'KratosMultiphysics.StructuralMechanicsApplication'
+Installed KratosStructuralMechanicsApplication==10.4.3 and its declared KratosLinearSolversApplication==10.4.3 dependency.
+Original driver with the dependency installed, exit 0:
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Point. This will overwrite the existing values
+(12 occurrences in that run)
+
+Final executions with the updated driver. Child stdout and stderr are merged.
+
+> .\.venv-stock\Scripts\python.exe -u tests\test_upstream_s235.py --reference-only
+Single-step literature reference (MPa):
+2023 Eq39 radial             264.395657    79.318697 q=  235.000000
+2023 Eq41 alternative        313.211970   128.135011 q=  272.739619
+Modal BE                     269.247118   105.391861 q=  235.000000
+3D oracle (manuscript)       269.247118   105.391861 q=  235.000000
+
+ N     reference_x   reference_y    stock_x       stock_y       |error|_inf      q_stock
+  1   269.24711778   105.39186073
+  2   269.24711778   105.39186073
+  4   269.57251980   107.89774138
+  8   269.75717775   109.41687668
+ 16   269.86202765   110.31669837
+ 32   269.92298349   110.85366652
+ 64   269.95414680   111.13238914
+128   269.97008717   111.27609960
+256   269.97815235   111.34911129
+Fine BE reference N=4096: (269.9857683332375, 111.41824369993145, 0.0) (not exact continuum)
+
+Exit code 0
+
+> .\.venv-stock\Scripts\python.exe -u tests\test_upstream_s235.py --csv results\stock_s235\stresses.csv
+Single-step literature reference (MPa):
+2023 Eq39 radial             264.395657    79.318697 q=  235.000000
+2023 Eq41 alternative        313.211970   128.135011 q=  272.739619
+Modal BE                     269.247118   105.391861 q=  235.000000
+3D oracle (manuscript)       269.247118   105.391861 q=  235.000000
+Kratos packages: 10.4.3 10.4.3
+Running baseline: N=1, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--0-Release-x86_64
+           Compiled for Windows and Python3.12 with MSVC-1929
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 32.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 1 increments: stock=(271.0550681306698, 124.45363017772156, 0.0), q=235.001635775, F=+0.00163577474015 MPa, BE=(269.24711777617586, 105.39186073494304, 0.0), max component difference=19.0617694428 MPa
+Running baseline: N=2, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 2 increments: stock=(271.0550681306698, 124.45363017772156, 0.0), q=235.001635775, F=+0.00163577474015 MPa, BE=(269.24711777617586, 105.39186073494304, 0.0), max component difference=19.0617694428 MPa
+Running baseline: N=4, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 4 increments: stock=(270.7079867376659, 119.13715622996713, 0.0), q=235.000205041, F=+0.000205041312114 MPa, BE=(269.57251979573914, 107.89774137728352, 0.0), max component difference=11.2394148527 MPa
+Running baseline: N=8, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 8 increments: stock=(270.4172725318208, 115.69248638158308, 0.0), q=235.000012913, F=+1.29127003277e-05 MPa, BE=(269.7571777532072, 109.41687668027978, 0.0), max component difference=6.2756097013 MPa
+Running baseline: N=16, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 16 increments: stock=(270.2245589692634, 113.6876167285441, 0.0), q=235.000000802, F=+8.01727168209e-07 MPa, BE=(269.8620276479197, 110.3166983690245, 0.0), max component difference=3.37091835952 MPa
+Running baseline: N=32, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 32 increments: stock=(270.13333093934153, 112.58420699649317, 0.0), q=235.020155098, F=+0.0201550979958 MPa, BE=(269.9229834913603, 110.8536665152256, 0.0), max component difference=1.73054048127 MPa
+Running baseline: N=64, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 64 increments: stock=(270.05549080330104, 112.00854271930459, 0.0), q=235.005020748, F=+0.00502074825928 MPa, BE=(269.95414680395976, 111.13238914092051, 0.0), max component difference=0.876153578384 MPa
+Running baseline: N=128, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 128 increments: stock=(270.01982008924097, 111.71696197562845, 0.0), q=235.001252891, F=+0.00125289137142 MPa, BE=(269.97008717038176, 111.27609959958995, 0.0), max component difference=0.440862376038 MPa
+Running baseline: N=256, FRACTURE_ENERGY=1000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 256 increments: stock=(270.0027838079705, 111.57022396896961, 0.0), q=235.000312933, F=+0.000312933491955 MPa, BE=(269.9781523506756, 111.34911128563132, 0.0), max component difference=0.221112683338 MPa
+Running fracture_energy: N=1, FRACTURE_ENERGY=10000 N/mm, triangle leg=1 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 1 increments: stock=(271.0550681306698, 124.45363017772156, 0.0), q=235.001635775, F=+0.00163577474015 MPa, BE=(269.24711777617586, 105.39186073494304, 0.0), max component difference=19.0617694428 MPa
+Running geometry_size: N=1, FRACTURE_ENERGY=1000 N/mm, triangle leg=10 mm
+Read materials: Started
+Read materials: Finished
+Check=0, elastic control PASS: stress=(23.076923076923077, 6.9230769230769225, 0.0), q=20.5112178861, max component error=0 MPa
+Committed 1 increments: stock=(271.0550681306698, 124.45363017772156, 0.0), q=235.001635775, F=+0.00163577474015 MPa, BE=(269.24711777617586, 105.39186073494304, 0.0), max component difference=19.0617694428 MPa
+Fine BE reference N=4096: (269.9857683332375, 111.41824369993145, 0.0) (not exact continuum)
+Wrote 525 rows to results\stock_s235\stresses.csv
+Deregistering KratosMultiphysics
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+
+Exit code 0
