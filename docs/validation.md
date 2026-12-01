@@ -14,6 +14,10 @@ quadrature weights. [Native baseline](native_baseline_findings.md)
 The native C++ segmentation diagnostic reproduced G01, G02 and G03 with
 both template specializations. [Mortar baseline](mortar_segmentation_findings.md)
 
+## Task 03b · Native plane-stress J2 qualification
+
+Kratos v10.4.3 `96bad120-Release` on Debian WSL2 (GCC 13.3.0, CPython 3.13.5), stock Core with the staging extension from the shared install. Preflight native suite 13/13, then `tests.test_projected_qualification` 8/8, exit 0. Projected law vs independent modal BE: worst 8.64e-11 MPa over 94 increments / 15 histories (target 1e-4). Constrained H=0 vs BE and independent 3D reference: worst 5.6e-7 MPa (target 0.005), no substepping triggered. Analytical tangent vs fixed-history central FD: best 2e-15 to 4.5e-11 relative Frobenius (target 1e-6), continuum-tangent negative control separated by 0.048-0.82. State management 12/12. Stock re-runs match archived Task 01 results within 1e-6 MPa and preserve the finite-step-vs-exact-BE distinction. Modern-shell elements, wrapper and law registrations verified at runtime; no CSDSG3 compatibility claimed. [Findings](projected_qualification_findings.md)
+
 ## Extraction snapshot
 
 | Check | Result |

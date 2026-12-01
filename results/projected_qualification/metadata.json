@@ -1,0 +1,109 @@
+{
+  "task": "03b native plane-stress J2 constitutive qualification",
+  "kratos_version": "10.4.\"3\"--96bad120-Release-x86_64",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550 v10.4.3 Release",
+  "environment": "stock Core + rebuilt pinned Release install (no library interposition); ShellConstitutiveLawsApplication staging extension from .build/install/libs",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "application_modules": {
+    "KratosMultiphysics": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/__init__.py",
+    "KratosMultiphysics.StructuralMechanicsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/__init__.py",
+    "KratosMultiphysics.ConstitutiveLawsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ConstitutiveLawsApplication/__init__.py",
+    "KratosMultiphysics.ShellConstitutiveLawsApplication": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ShellConstitutiveLawsApplication/__init__.py"
+  },
+  "shared_libraries": [
+    "Kratos.cpython-313-x86_64-linux-gnu.so",
+    "KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "libKratosConstitutiveLawsCore.so",
+    "libKratosContactStructuralMechanicsCore.so",
+    "libKratosCore.so",
+    "libKratosLinearSolversCore.so",
+    "libKratosShellConstitutiveLawsCore.so",
+    "libKratosShellContactCore.so",
+    "libKratosStructuralMechanicsCore.so"
+  ],
+  "material": {
+    "YOUNG_MODULUS_MPa": 210000.0,
+    "POISSON_RATIO": 0.3,
+    "YIELD_STRESS_MPa": 235.0,
+    "isotropic_hardening_MPa": 0.0,
+    "convention": "strain=[exx,eyy,gamma_xy] engineering shear; stress=[sxx,syy,tauy]"
+  },
+  "random_seed": 20261201,
+  "reference": "verification.stock_replay.modal_backward_euler (bisection) + tests.test_projected_qualification modal_be_history (200-iteration bisection) + independent constrained 3D radial return",
+  "acceptance": {
+    "projected_stress_abs_MPa": 0.0001,
+    "constrained_stress_abs_MPa": 0.005,
+    "tangent_smooth_rel_frobenius": 1e-06,
+    "yield_residual": 1e-08,
+    "flow_residual": 1e-08,
+    "alpha": 1e-10
+  },
+  "histories": [
+    "elastic",
+    "elastic_plastic_transitions",
+    "equibiaxial_compression",
+    "equibiaxial_tension",
+    "large_increment",
+    "mixed_normal_shear",
+    "nonproportional",
+    "pure_shear",
+    "random_seeded",
+    "reversal",
+    "uniaxial_strain_ramp8",
+    "uniaxial_strain_s235",
+    "uniaxial_stress",
+    "uniaxial_stress_ramp",
+    "unload_reload"
+  ],
+  "perturbations": [
+    1e-05,
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-09,
+    1e-10
+  ],
+  "shell_audit": {
+    "elements": {
+      "CSDSG3ThickShellLinearElement3D3N": "registered (runtime CreateNewElement)",
+      "CSDSG3ThickShellCorotationalElement3D3N": "registered (runtime CreateNewElement)",
+      "MITCThickShellElement3D4N": "registered (runtime CreateNewElement)",
+      "MITCThickShellCorotationalElement3D4N": "registered (runtime CreateNewElement)"
+    },
+    "wrapper": "registered: ConstitutiveLaw",
+    "law_PlaneStressJ2ProjectedLaw": "registered",
+    "interface_PlaneStressJ2ProjectedLaw": {
+      "strain_size": 3,
+      "stress_size": 3,
+      "tangent_shape": [
+        3,
+        3
+      ],
+      "has_clone": true,
+      "has_equivalent_plastic_strain": true
+    },
+    "law_PlaneStressJ2ElastoPlasticLaw": "registered",
+    "interface_PlaneStressJ2ElastoPlasticLaw": {
+      "strain_size": 3,
+      "stress_size": 3,
+      "tangent_shape": [
+        3,
+        3
+      ],
+      "has_clone": true,
+      "has_equivalent_plastic_strain": true
+    }
+  },
+  "reproduction": "wsl bash scripts/run_projected_qualification.sh (Debian WSL2, pinned install)",
+  "sha256": {
+    "state_management.csv": "9970ddba76b6aabfb7371fae616d0b9810bfdba8ea6b96fec6ffadfb38a31cdb",
+    "stress_comparison.csv": "690a247557450538de934e6d981558c0029c3c532d91bfa77c77103b1a3988e4",
+    "tangent_comparison.csv": "6dd892a4c1d9190e439ab261cba9372879302c4af9c7858751548b14ea023522"
+  }
+}

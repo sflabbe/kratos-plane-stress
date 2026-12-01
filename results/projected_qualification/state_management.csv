@@ -1,0 +1,13 @@
+scenario,check,outcome,detail
+1_repeated_trial,identical stress,PASS,"(269.2471177761836, 105.39186073494513, 0.0)"
+1_repeated_trial,committed alpha unchanged,PASS,alpha=0.0
+2_trial_A_then_B,both trials match virgin reference,PASS,"max err A=7.73e-12, B=0"
+2_trial_A_then_B,committed alpha still zero,PASS,
+3_rejected_then_commit,commit equals clean single commit,PASS,
+4_multi_trial_single_finalize,committed state is last finalized strain,PASS,
+5_unload,"elastic unloading, alpha frozen",PASS,max err=2.84e-14
+6_reload,plastic reloading on yield surface,PASS,"alpha 0.000942416 -> 0.00161871, q=235"
+7_stress_only,stress matches combined call,PASS,"(269.2471177761836, 105.39186073494513, 0.0)"
+8_tangent_only,tangent matches combined; stress vector not written,PASS,"tangent max diff=0; stress vector under tangent-only = (-777.0, -777.0, -777.0) (poison value retained: law writes stress only under COMPUTE_STRESS)"
+9_combined,stress+tangent consistent,PASS,
+10_clone,clone independent of source commit,PASS,"main alpha=0.000942416, clone alpha=0.0"

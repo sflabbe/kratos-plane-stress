@@ -10,6 +10,7 @@ __pycache__/
 !results/mortar_segmentation_root_cause/comparison.csv
 !results/mortar_segmentation_fixed/comparison.csv
 !results/mortar_segmentation_review/*.csv
+!results/projected_qualification/*.csv
 WORK_PLAN.md
 .venv/
 
