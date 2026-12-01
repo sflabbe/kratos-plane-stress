@@ -8,6 +8,7 @@ __pycache__/
 !results/stock_shell_contact/comparison.csv
 !results/mortar_segmentation/comparison.csv
 !results/mortar_segmentation_root_cause/comparison.csv
+!results/mortar_segmentation_fixed/comparison.csv
 WORK_PLAN.md
 .venv/
 

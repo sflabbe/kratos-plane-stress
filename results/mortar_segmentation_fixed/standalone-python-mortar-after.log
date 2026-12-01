@@ -1,0 +1,61 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+test_less_basic_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle) ... ok
+test_less_basic_mortar_mapping_triangle_pure_implicit (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle_pure_implicit) ... ok
+test_mortar_mapping_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad) ... ok
+test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri) ... FAIL
+test_mortar_mapping_tri_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_tri_quad) ... ok
+test_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle) ... ok
+test_mortar_mapping_triangle_discontinous_interface (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle_discontinous_interface) ... ok
+test_simple_curvature_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_simple_curvature_mortar_mapping_triangle) ... ok
+test_double_curvature_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad) ... ok
+test_double_curvature_integration_triangle (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_triangle) ... ok
+test_integration_quad_non_matching (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_integration_quad_non_matching) ... ok
+test_moving_mesh_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_moving_mesh_integration_quad) ... ok
+
+======================================================================
+FAIL: test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/tests/test_mortar_mapper.py", line 167, in test_mortar_mapping_quad_tri
+    self._mapper_tests(input_filename, 4, 3, False, False, False, False, True, False)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/tests/test_mortar_mapper.py", line 111, in _mapper_tests
+    check.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable DISPLACEMENT, results:
+Node 744 45.82407!=45.82069; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT, results:
+Node 744 40.02159!=40.01985; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.740s
+
+FAILED (failures=1)
+Exit status: 1

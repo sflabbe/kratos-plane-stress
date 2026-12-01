@@ -1,0 +1,324 @@
+{
+  "wheel": "10.4.\"3\"--0-Release-x86_64",
+  "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+  "order": 2,
+  "t_belong": false,
+  "key": "fixture,offset,frame",
+  "groups": {
+    "G01,0,0": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,100,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,100,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,100,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,100,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,1000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,1000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,1000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,1000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,10000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,10000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,10000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,10000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,100000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,100000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,100000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,100000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,1000000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 1
+    },
+    "G01,1000000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G01,1000000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G01,1000000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,0,0": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,100,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,100,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,100,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,100,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,1000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,10000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,10000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,10000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,10000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,100000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,100000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,100000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,100000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000000,3": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000000,4": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G02,1000000,5": {
+      "geometry_configurations": 9,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G02,1000000,6": {
+      "geometry_configurations": 9,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G03,0,0": {
+      "geometry_configurations": 16,
+      "area_failures": 8,
+      "nonpositive_or_nonfinite_weights": 9
+    },
+    "G03,100,3": {
+      "geometry_configurations": 16,
+      "area_failures": 5,
+      "nonpositive_or_nonfinite_weights": 14
+    },
+    "G03,100,4": {
+      "geometry_configurations": 16,
+      "area_failures": 0,
+      "nonpositive_or_nonfinite_weights": 11
+    },
+    "G03,100,5": {
+      "geometry_configurations": 16,
+      "area_failures": 5,
+      "nonpositive_or_nonfinite_weights": 6
+    },
+    "G03,100,6": {
+      "geometry_configurations": 16,
+      "area_failures": 4,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G03,1000,3": {
+      "geometry_configurations": 16,
+      "area_failures": 12,
+      "nonpositive_or_nonfinite_weights": 5
+    },
+    "G03,1000,4": {
+      "geometry_configurations": 16,
+      "area_failures": 14,
+      "nonpositive_or_nonfinite_weights": 6
+    },
+    "G03,1000,5": {
+      "geometry_configurations": 16,
+      "area_failures": 8,
+      "nonpositive_or_nonfinite_weights": 9
+    },
+    "G03,1000,6": {
+      "geometry_configurations": 16,
+      "area_failures": 3,
+      "nonpositive_or_nonfinite_weights": 0
+    },
+    "G03,10000,3": {
+      "geometry_configurations": 16,
+      "area_failures": 8,
+      "nonpositive_or_nonfinite_weights": 9
+    },
+    "G03,10000,4": {
+      "geometry_configurations": 16,
+      "area_failures": 9,
+      "nonpositive_or_nonfinite_weights": 6
+    },
+    "G03,10000,5": {
+      "geometry_configurations": 16,
+      "area_failures": 5,
+      "nonpositive_or_nonfinite_weights": 6
+    },
+    "G03,10000,6": {
+      "geometry_configurations": 16,
+      "area_failures": 9,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G03,100000,3": {
+      "geometry_configurations": 16,
+      "area_failures": 6,
+      "nonpositive_or_nonfinite_weights": 4
+    },
+    "G03,100000,4": {
+      "geometry_configurations": 16,
+      "area_failures": 8,
+      "nonpositive_or_nonfinite_weights": 4
+    },
+    "G03,100000,5": {
+      "geometry_configurations": 16,
+      "area_failures": 5,
+      "nonpositive_or_nonfinite_weights": 6
+    },
+    "G03,100000,6": {
+      "geometry_configurations": 16,
+      "area_failures": 10,
+      "nonpositive_or_nonfinite_weights": 1
+    },
+    "G03,1000000,3": {
+      "geometry_configurations": 16,
+      "area_failures": 9,
+      "nonpositive_or_nonfinite_weights": 3
+    },
+    "G03,1000000,4": {
+      "geometry_configurations": 16,
+      "area_failures": 1,
+      "nonpositive_or_nonfinite_weights": 9
+    },
+    "G03,1000000,5": {
+      "geometry_configurations": 16,
+      "area_failures": 8,
+      "nonpositive_or_nonfinite_weights": 9
+    },
+    "G03,1000000,6": {
+      "geometry_configurations": 16,
+      "area_failures": 4,
+      "nonpositive_or_nonfinite_weights": 0
+    }
+  }
+}

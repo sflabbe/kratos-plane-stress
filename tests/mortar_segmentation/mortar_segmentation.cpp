@@ -17,7 +17,14 @@ using namespace Kratos;
 using Vec = array_1d<double, 3>;
 using Face = Geometry<Node>;
 using XY = std::array<double, 2>;
-enum class Frame { Original, Translated, Rotated };
+enum class Frame { Original, Translated, Rotated, X, Y, Z, XYZ };
+
+struct CaseOptions {
+    double Scale = 1.0;
+    double Offset = 0.0;
+    double ZeroFactor = 1.0;
+    bool Extended = false;
+};
 
 Vec Transform(double X, double Y, double Z, Frame CoordinateFrame, bool IsPoint)
 {
@@ -32,13 +39,16 @@ Vec Transform(double X, double Y, double Z, Frame CoordinateFrame, bool IsPoint)
 
 template<std::size_t N>
 Face::Pointer MakeFace(const std::array<XY, N>& rPolygon, std::size_t Shift, double Z,
-    Frame CoordinateFrame, std::size_t FirstId)
+    Frame CoordinateFrame, std::size_t FirstId, const CaseOptions& rOptions = {})
 {
     Face::PointsArrayType nodes;
     for (std::size_t i = 0; i < N; ++i) {
         const auto index = (i + Shift) % N;
         const auto& point = rPolygon[index];
-        const auto x = Transform(point[0], point[1], Z, CoordinateFrame, true);
+        auto x = Transform(rOptions.Scale*point[0], rOptions.Scale*point[1], Z, CoordinateFrame, true);
+        if (CoordinateFrame == Frame::X || CoordinateFrame == Frame::XYZ) x[0] += rOptions.Offset;
+        if (CoordinateFrame == Frame::Y || CoordinateFrame == Frame::XYZ) x[1] += rOptions.Offset;
+        if (CoordinateFrame == Frame::Z || CoordinateFrame == Frame::XYZ) x[2] += rOptions.Offset;
         nodes.push_back(Kratos::make_intrusive<Node>(FirstId + index, x[0], x[1], x[2]));
     }
     if constexpr (N == 3) {
@@ -79,14 +89,14 @@ void WriteFace(std::ostream& rOut, const Face& rFace)
     rOut << "]\",";
 }
 
-template<std::size_t N, bool TBelong>
+template<std::size_t N, bool TBelong, std::size_t M = N>
 bool Measure(std::ostream& rOut, std::string_view Fixture, double Target,
     const Face& rSlave, const Vec& rSlaveNormal, const Face& rMaster, const Vec& rMasterNormal,
     std::size_t SlaveShift, std::size_t MasterShift, bool Exchange, Frame CoordinateFrame,
-    double Separation, std::size_t Order)
+    double Separation, std::size_t Order, const CaseOptions& rOptions = {})
 {
-    using Utility = ExactMortarIntegrationUtility<3, N, TBelong>;
-    Utility utility(Order, 1e24); // Same distance threshold as C01a, default triangulation.
+    using Utility = ExactMortarIntegrationUtility<3, N, TBelong, M>;
+    Utility utility(Order, 1e24, 0, rOptions.ZeroFactor); // Same distance threshold as C01a, default triangulation.
     typename Utility::ConditionArrayListType cells;
     typename Utility::IntegrationPointsType quadrature;
     const bool intersects = utility.GetExactIntegration(rSlave, rSlaveNormal, rMaster, rMasterNormal, cells);
@@ -151,7 +161,11 @@ bool Measure(std::ostream& rOut, std::string_view Fixture, double Target,
         && std::abs(area_sum-Target) <= 1e-8 && std::abs(weight_sum-Target) <= 1e-8;
     rOut << "]\",";
     WriteNumber(rOut, weight_sum);
-    rOut << ',' << (passed ? "PASS" : "FAIL") << '\n';
+    rOut << ',' << (passed ? "PASS" : "FAIL");
+    if (rOptions.Extended) {
+        rOut << ',' << rOptions.Scale << ',' << rOptions.Offset << ',' << rOptions.ZeroFactor;
+    }
+    rOut << '\n';
     return passed;
 }
 
@@ -186,30 +200,118 @@ std::size_t Sweep(std::ostream& rOut, std::string_view Fixture, double Target,
     }
     return failures;
 }
+
+template<std::size_t N, std::size_t M>
+void MeasureExtended(std::ostream& rOut, std::string_view Fixture, double Target,
+    const std::array<XY, N>& rSlave, const std::array<XY, M>& rMaster,
+    std::size_t SlaveShift, std::size_t MasterShift, Frame CoordinateFrame, CaseOptions Options)
+{
+    Options.Extended = true;
+    const auto slave = MakeFace(rSlave, SlaveShift, 0, CoordinateFrame, 1, Options);
+    const auto master = MakeFace(rMaster, MasterShift, 0, CoordinateFrame, N+1, Options);
+    const auto area = Target * Options.Scale * Options.Scale;
+    const Vec slave_normal{0, 0, -1}, master_normal{0, 0, 1};
+    for (const std::size_t order : {1, 2, 4}) {
+        Measure<N, false, M>(rOut, Fixture, area, *slave, slave_normal, *master, master_normal,
+            SlaveShift, MasterShift, false, CoordinateFrame, 0, order, Options);
+        Measure<N, true, M>(rOut, Fixture, area, *slave, slave_normal, *master, master_normal,
+            SlaveShift, MasterShift, false, CoordinateFrame, 0, order, Options);
+    }
+}
+
+template<std::size_t N>
+void SweepTranslations(std::ostream& rOut, std::string_view Fixture, double Target,
+    const std::array<XY, N>& rSlave, const std::array<XY, N>& rMaster)
+{
+    for (const double offset : {0.0, 1e2, 1e3, 1e4, 1e5, 1e6}) {
+        for (const auto frame : {Frame::Original, Frame::X, Frame::Y, Frame::Z, Frame::XYZ}) {
+            if ((offset == 0.0) != (frame == Frame::Original)) continue;
+            for (std::size_t s = 0; s < N; ++s) {
+                for (std::size_t m = 0; m < N; ++m) {
+                    MeasureExtended(rOut, Fixture, Target, rSlave, rMaster, s, m, frame, {1, offset});
+                }
+            }
+        }
+    }
+}
+
+void SweepControls(std::ostream& rOut)
+{
+    const std::array<XY, 4> slave{{{0, 0}, {0, 1}, {1, 1}, {1, 0}}};
+    const std::array<XY, 4> disjoint{{{2, 0}, {3, 0}, {3, 1}, {2, 1}}};
+    const std::array<XY, 4> edge{{{1, 0}, {2, 0}, {2, 1}, {1, 1}}};
+    const std::array<XY, 4> point{{{1, 1}, {2, 1}, {2, 2}, {1, 2}}};
+    const std::array<XY, 4> strip_slave{{{0, 0}, {0, 0.01}, {1, 0.01}, {1, 0}}};
+    const std::array<XY, 4> strip{{{1-1e-6, 0}, {2, 0}, {2, 0.01}, {1-1e-6, 0.01}}};
+    constexpr double slope = 0x1p-31;
+    const std::array<XY, 4> nearly_parallel{{{0, 0.25}, {1.5, 0.25}, {1.5, 1+slope}, {0, 1-slope/2}}};
+    const std::array<XY, 3> clockwise_triangle{{{0.25, 0}, {0.25, 1}, {1.25, 0}}};
+    const std::array<XY, 3> triangle{{{0.25, 0}, {1.25, 0}, {0.25, 1}}};
+    const std::array<XY, 4> master{{{0, 0}, {1, 0}, {1, 1}, {0, 1}}};
+    for (const double factor : {1.0, 4.0}) {
+        const CaseOptions options{1, 0, factor};
+        const auto original = Frame::Original;
+        MeasureExtended(rOut, "disjoint", 0, slave, disjoint, 0, 0, original, options);
+        MeasureExtended(rOut, "edge-only", 0, slave, edge, 0, 0, original, options);
+        MeasureExtended(rOut, "point-only", 0, slave, point, 0, 0, original, options);
+        MeasureExtended(rOut, "thin", 1e-8, strip_slave, strip, 0, 0, original, options);
+        MeasureExtended(rOut, "thin-shifted", 1e-8, strip_slave, strip, 0, 0, Frame::XYZ, {1, 1e4, factor});
+        for (const double scale : {1e-3, 1.0, 1e3}) {
+            MeasureExtended(rOut, "near-parallel", 0.75-slope/8, slave, nearly_parallel, 0, 0,
+                original, {scale, 0, factor});
+            MeasureExtended(rOut, "TRI3-QUAD4", 0.46875, clockwise_triangle, master, 0, 0,
+                original, {scale, 0, factor});
+            MeasureExtended(rOut, "QUAD4-TRI3", 0.46875, slave, triangle, 0, 0,
+                original, {scale, 0, factor});
+        }
+    }
+}
+
 }
 
 int main(int argc, char** argv)
 {
-    if (argc != 2) {
-        std::cerr << "Usage: mortar_segmentation <raw.csv>\n";
+    if (argc != 2 && !(argc == 3 && std::string_view(argv[2]) == "--extended")) {
+        std::cerr << "Usage: mortar_segmentation <raw.csv> [--extended]\n";
         return 2;
     }
     std::ofstream out(argv[1]);
     out << std::setprecision(17);
+    const std::array<XY, 3> g01_slave{{{12.5, 0}, {2.5, 10}, {12.5, 10}}};
+    const std::array<XY, 3> g01_master{{{0, 0}, {10, 0}, {10, 10}}};
+    const std::array<XY, 3> g02_slave{{{15, 0}, {5, 10}, {15, 10}}};
+    const std::array<XY, 3> g02_master{{{0, 0}, {10, 10}, {0, 10}}};
+    const std::array<XY, 4> g03_slave{{{0.15, 0}, {0.15, 10}, {10.15, 10}, {10.15, 0}}};
+    const std::array<XY, 4> g03_master{{{0, 0}, {10, 0}, {10, 10}, {0, 10}}};
     out << "fixture,t_belong,slave_shift,master_shift,exchange,frame,separation_mm,order,analytical_mm2,"
            "slave_xyz,master_xyz,slave_normal,master_normal,cell_intersects,quadrature_intersects,"
-           "cell_count,cells,cell_area_mm2,point_count,quadrature,weight_sum_mm2,status\n";
-    std::size_t failures = Sweep<3>(out, "G01", 14.0625,
-        {{{12.5, 0}, {2.5, 10}, {12.5, 10}}}, {{{0, 0}, {10, 0}, {10, 10}}});
-    failures += Sweep<3>(out, "G02", 6.25,
-        {{{15, 0}, {5, 10}, {15, 10}}}, {{{0, 0}, {10, 10}, {0, 10}}});
-    failures += Sweep<4>(out, "G03", 98.5,
-        {{{0.15, 0}, {0.15, 10}, {10.15, 10}, {10.15, 0}}}, {{{0, 0}, {10, 0}, {10, 10}, {0, 10}}});
+           "cell_count,cells,cell_area_mm2,point_count,quadrature,weight_sum_mm2,status";
+    const bool extended = argc == 3;
+    std::size_t failures = 0;
+    if (extended) {
+        out << ",scale,offset,zero_factor\n";
+        SweepTranslations(out, "G01", 14.0625, g01_slave, g01_master);
+        SweepTranslations(out, "G02", 6.25, g02_slave, g02_master);
+        SweepTranslations(out, "G03", 98.5, g03_slave, g03_master);
+        for (const double scale : {1e-3, 1.0, 1e3}) {
+            for (const double offset : {0.0, 1e4}) {
+                MeasureExtended(out, "G03-scaled", 98.5, g03_slave, g03_master, 0, 0,
+                    offset == 0.0 ? Frame::Original : Frame::XYZ, {scale, offset});
+            }
+        }
+        SweepControls(out);
+    } else {
+        out << '\n';
+        failures += Sweep(out, "G01", 14.0625, g01_slave, g01_master);
+        failures += Sweep(out, "G02", 6.25, g02_slave, g02_master);
+        failures += Sweep(out, "G03", 98.5, g03_slave, g03_master);
+    }
     out.close();
     if (!out) {
         std::cerr << "Could not write " << argv[1] << '\n';
         return 2;
     }
+    if (extended) return 0;
     std::cout << failures << " rows failed the analytical area tolerance of 1e-8 mm^2\n";
     return failures == 0 ? 0 : 1;
 }

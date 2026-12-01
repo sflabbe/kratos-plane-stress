@@ -93,9 +93,9 @@ if mode == "jacobian":
 (target / (stem + ".cpp")).write_text(c)
 
 d = diagnostic.read_text()
-d = d.replace("    using Utility = ExactMortarIntegrationUtility<3, N, TBelong>;", """    if (Order != 2 || CoordinateFrame != Frame::Original || Separation != 0.0 || Exchange ||
+d = d.replace("    using Utility = ExactMortarIntegrationUtility<3, N, TBelong, M>;", """    if (Order != 2 || CoordinateFrame != Frame::Original || Separation != 0.0 || Exchange ||
         !((SlaveShift == 0 && MasterShift == 0) || (Fixture == "G03" && SlaveShift == 1 && MasterShift == 2))) return true;
     std::clog << std::setprecision(17) << "\\n" << Fixture << " belong=" << TBelong
               << " shifts=" << SlaveShift << "," << MasterShift << "\\n";
-    using Utility = ExactMortarIntegrationUtility<3, N, TBelong>;""")
+    using Utility = ExactMortarIntegrationUtility<3, N, TBelong, M>;""")
 (target / "trace.cpp").write_text(d)

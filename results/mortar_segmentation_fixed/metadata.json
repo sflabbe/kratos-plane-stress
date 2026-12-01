@@ -1,0 +1,317 @@
+{
+  "task": "G01b",
+  "pinned_kratos_commit": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_local_branch": "bugfix/exact-mortar-segmentation",
+  "upstream_patch": "0001-exact-mortar-segmentation.patch",
+  "patch_sha256": "b3e4dcd57f9384dbcec8c91e9389e713aa2d5abb2fc6b3b93cdf98234bc2b77e",
+  "build": {
+    "os": "Debian WSL2",
+    "compiler": "GCC 13.3.0",
+    "python": "CPython 3.13",
+    "generator": "Ninja",
+    "configuration": "Release",
+    "KRATOS_BUILD_TESTING": false,
+    "omp_num_threads": 1,
+    "stock_core_sha256": "d59b91b38157407f2e69f7a5b7cdbe0dbaa4938b3f94eda28b1d60fa2c1327cb",
+    "centered_without_inverse_check_core_sha256": "9e706b9f39404a60827f70cd4cca39583f6e4189c441d4a7c838557c4431ce4c",
+    "patched_core_sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+  },
+  "tolerance_model": {
+    "machine_epsilon": 2.220446049250313e-16,
+    "roundoff_multiplier": 8,
+    "point_distance": "8 * zero_factor * epsilon * max_projected_edge",
+    "parallel_determinant": "8 * zero_factor * epsilon * slave_edge_length * master_edge_length",
+    "dimensionless_segment_parameter_slack": 1e-15,
+    "quad_inverse_distance": "sqrt(epsilon) * max_projected_quad_edge",
+    "archived_absolute_area_tolerance_mm2": 1e-08
+  },
+  "geometry_sweeps": {
+    "archived": {
+      "geometry_configurations": 408,
+      "implementations": {
+        "stock": {
+          "rows": 2448,
+          "area_fail_rows": 390,
+          "agreement_fail_rows": 150,
+          "flags_fail_rows": 0,
+          "weights_fail_rows": 972,
+          "cells_fail_rows": 1176,
+          "belonging_fail_rows": 390,
+          "failed_rows": 1206,
+          "max_abs_cell_area_mm2_error": 48.500000000000014,
+          "max_abs_relative_cell_area_mm2_error": 48.50000000000003,
+          "max_abs_weight_sum_mm2_error": 48.50000000000009,
+          "nonfinite_weight_sum_rows": 108,
+          "failed_geometry_configurations": 206,
+          "area_failed_geometry_configurations": 65
+        },
+        "two": {
+          "rows": 2448,
+          "area_fail_rows": 0,
+          "agreement_fail_rows": 0,
+          "flags_fail_rows": 0,
+          "weights_fail_rows": 0,
+          "cells_fail_rows": 0,
+          "belonging_fail_rows": 0,
+          "max_abs_cell_area_mm2_error": 5.684341886080802e-14,
+          "max_abs_relative_cell_area_mm2_error": 5.684341886080802e-14,
+          "max_abs_weight_sum_mm2_error": 1.5631940186722204e-13,
+          "failed_geometry_configurations": 0,
+          "area_failed_geometry_configurations": 0
+        },
+        "patched": {
+          "rows": 2448,
+          "area_fail_rows": 0,
+          "agreement_fail_rows": 0,
+          "flags_fail_rows": 0,
+          "weights_fail_rows": 0,
+          "cells_fail_rows": 0,
+          "belonging_fail_rows": 0,
+          "max_abs_cell_area_mm2_error": 4.263256414560601e-14,
+          "max_abs_relative_cell_area_mm2_error": 5.684341886080802e-14,
+          "max_abs_weight_sum_mm2_error": 1.5631940186722204e-13,
+          "failed_geometry_configurations": 0,
+          "area_failed_geometry_configurations": 0
+        }
+      }
+    },
+    "extended": {
+      "geometry_configurations": 748,
+      "implementations": {
+        "stock": {
+          "rows": 4488,
+          "area_fail_rows": 1164,
+          "agreement_fail_rows": 132,
+          "flags_fail_rows": 60,
+          "weights_fail_rows": 1056,
+          "cells_fail_rows": 1296,
+          "belonging_fail_rows": 603,
+          "failed_rows": 1881,
+          "max_abs_cell_area_mm2_error": 124999.93744178221,
+          "max_abs_relative_cell_area_mm2_error": 124999.93744178221,
+          "max_abs_weight_sum_mm2_error": 124999.93744178268,
+          "nonfinite_weight_sum_rows": 120,
+          "failed_geometry_configurations": 333,
+          "area_failed_geometry_configurations": 194
+        },
+        "two": {
+          "rows": 4488,
+          "area_fail_rows": 630,
+          "agreement_fail_rows": 42,
+          "flags_fail_rows": 48,
+          "weights_fail_rows": 300,
+          "cells_fail_rows": 270,
+          "belonging_fail_rows": 249,
+          "max_abs_cell_area_mm2_error": 98.50000000005821,
+          "max_abs_relative_cell_area_mm2_error": 98.50000000005821,
+          "max_abs_weight_sum_mm2_error": 98.50000000005821,
+          "failed_rows": 774,
+          "nonfinite_weight_sum_rows": 30,
+          "failed_geometry_configurations": 137,
+          "area_failed_geometry_configurations": 105
+        },
+        "patched": {
+          "rows": 4488,
+          "area_fail_rows": 0,
+          "agreement_fail_rows": 0,
+          "flags_fail_rows": 0,
+          "weights_fail_rows": 0,
+          "cells_fail_rows": 0,
+          "belonging_fail_rows": 0,
+          "max_abs_cell_area_mm2_error": 4.470348358154297e-08,
+          "max_abs_relative_cell_area_mm2_error": 2.9802322387695312e-08,
+          "max_abs_weight_sum_mm2_error": 1.1920928955078125e-07,
+          "failed_geometry_configurations": 0,
+          "area_failed_geometry_configurations": 0
+        }
+      }
+    }
+  },
+  "zero_tolerance_factors_in_controls": [
+    1.0,
+    4.0
+  ],
+  "control_scales": [
+    0.001,
+    1,
+    1000.0
+  ],
+  "measurement_rows_per_geometry": 6,
+  "belonging_specializations": [
+    false,
+    true
+  ],
+  "integration_orders": [
+    1,
+    2,
+    4
+  ],
+  "extended_geometry_matrix": {
+    "translation_configurations": 714,
+    "analytical_control_configurations": 34,
+    "common_offsets": [
+      0,
+      100,
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "translation_axes": [
+      "X",
+      "Y",
+      "Z",
+      "XYZ"
+    ],
+    "configurations_and_failures_by_offset": {
+      "0": {
+        "geometry_configurations": 34,
+        "stock_failed": 22,
+        "two_failed": 0,
+        "patched_failed": 0
+      },
+      "100": {
+        "geometry_configurations": 136,
+        "stock_failed": 65,
+        "two_failed": 4,
+        "patched_failed": 0
+      },
+      "1000": {
+        "geometry_configurations": 136,
+        "stock_failed": 62,
+        "two_failed": 38,
+        "patched_failed": 0
+      },
+      "10000": {
+        "geometry_configurations": 136,
+        "stock_failed": 63,
+        "two_failed": 41,
+        "patched_failed": 0
+      },
+      "100000": {
+        "geometry_configurations": 136,
+        "stock_failed": 57,
+        "two_failed": 29,
+        "patched_failed": 0
+      },
+      "1000000": {
+        "geometry_configurations": 136,
+        "stock_failed": 53,
+        "two_failed": 21,
+        "patched_failed": 0
+      },
+      "controls": {
+        "geometry_configurations": 34,
+        "stock_failed": 11,
+        "two_failed": 4,
+        "patched_failed": 0
+      }
+    }
+  },
+  "upstream_python_exact_integration": {
+    "tests": 22,
+    "stock_failed_tests_or_subtests": 10,
+    "patched_failed": 0
+  },
+  "native_mortar": {
+    "passed_on_each_build": 56,
+    "derivative_tests": 49,
+    "pending_derivative_tests": []
+  },
+  "standalone_python_mortar_mapper_and_curvature": {
+    "tests": 12,
+    "stock_passed": 12,
+    "patched_passed": 11,
+    "changed_reference": "test_mortar_mapping_quad_tri",
+    "affected_node": 744,
+    "pairs": "mixed_mapper_pairs.json"
+  },
+  "upstream_contact": {
+    "nightly_passed_on_each_build": 85,
+    "isolated_validation_only_configurations": 36,
+    "passed_on_each_build": 29,
+    "baseline_failures_seen_on_both_builds": [
+      "ValidationTests.ALMSelfContactContactTest.test_execution",
+      "ValidationTests.ComponentsALMSelfContactContactTest.test_execution",
+      "NightlyTests.ALMEvolutionLoadFrictionTestContact.test_execution",
+      "ValidationTests.ALMMeshMovingMatchingTestFrictionalPureSlipContact.test_execution",
+      "ValidationTests.ALMHertzTestFrictionalContact.test_execution",
+      "ValidationTests.ALMBlockTestFrictionalContact.test_execution",
+      "NightlyTests.PlateTest.test_execution"
+    ],
+    "grouped_validation_on_each_build": {
+      "tests": 207,
+      "failures": 5,
+      "errors": 2
+    }
+  },
+  "canonical_shell_contact": {
+    "passed": [
+      "friction_cycle",
+      "normal_free_dofs",
+      "normal_full_overlap",
+      "normal_no_overlap",
+      "normal_partial_overlap"
+    ],
+    "normal_partial_overlap": {
+      "condition_pairs": [
+        {
+          "slave": 3,
+          "master": 1,
+          "cell_area_mm2": 31.250000000000014,
+          "weight_sum_mm2": 31.249999999999982,
+          "quadrature_points": 18
+        },
+        {
+          "slave": 3,
+          "master": 2,
+          "cell_area_mm2": 6.249999999999997,
+          "weight_sum_mm2": 6.249999999999991,
+          "quadrature_points": 6
+        },
+        {
+          "slave": 4,
+          "master": 1,
+          "cell_area_mm2": 6.249999999999995,
+          "weight_sum_mm2": 6.2499999999999885,
+          "quadrature_points": 6
+        },
+        {
+          "slave": 4,
+          "master": 2,
+          "cell_area_mm2": 6.2500000000000036,
+          "weight_sum_mm2": 6.249999999999997,
+          "quadrature_points": 6
+        }
+      ],
+      "total_quadrature_area_mm2": 49.99999999999996,
+      "final_slave_contact_force_N": 9.999999999999993,
+      "final_reactions_N": {
+        "master": [
+          0.0,
+          0.0,
+          9.999999999999993
+        ],
+        "slave": [
+          -1.0509738482436128e-45,
+          -1.401298464324817e-45,
+          -9.999999999999991
+        ]
+      },
+      "equilibrium_absolute_tolerance_N": 1e-05,
+      "steps_converged": 4,
+      "free_dofs": 0,
+      "final_slave_contact_gap_mm": [
+        -0.10000000000000002,
+        -0.09999999999999999
+      ],
+      "known_fully_prescribed_displacement_norm": "NaN with zero displacement ratio"
+    }
+  },
+  "native_constitutive_tests_passed": 9,
+  "canonical_constitutive_launchers_passed": 4,
+  "separate_qualification": [
+    "Skinny triangle Heron Jacobian",
+    "Mixed-mapper stored nodal displacement reference"
+  ]
+}

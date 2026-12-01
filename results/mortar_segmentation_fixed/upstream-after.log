@@ -1,0 +1,46 @@
+$ python3 /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/tests/test_exact_integration.py -v
+test_line_exact_integration_1 (__main__.TestExactIntegration.test_line_exact_integration_1) ... ok
+test_line_exact_integration_2 (__main__.TestExactIntegration.test_line_exact_integration_2) ... ok
+test_line_exact_integration_3 (__main__.TestExactIntegration.test_line_exact_integration_3) ... ok
+test_mixed_surface_overlap (__main__.TestExactIntegration.test_mixed_surface_overlap) ... ok
+test_nearly_parallel_surface_overlap (__main__.TestExactIntegration.test_nearly_parallel_surface_overlap) ... ok
+test_quadrilateral_exact_integration_1 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1) ... ok
+test_quadrilateral_exact_integration_1_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_1_delaunator) ... ok
+test_quadrilateral_exact_integration_2 (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2) ... ok
+test_quadrilateral_exact_integration_2_delaunator (__main__.TestExactIntegration.test_quadrilateral_exact_integration_2_delaunator) ... ok
+test_shifted_quadrilateral_cyclic_quadrature (__main__.TestExactIntegration.test_shifted_quadrilateral_cyclic_quadrature) ... ok
+test_shifted_quadrilateral_overlap (__main__.TestExactIntegration.test_shifted_quadrilateral_overlap) ... ok
+test_thin_surface_overlap (__main__.TestExactIntegration.test_thin_surface_overlap) ... ok
+test_translated_and_scaled_quadrilateral_overlap (__main__.TestExactIntegration.test_translated_and_scaled_quadrilateral_overlap) ... ok
+test_triangle_corner_overlap (__main__.TestExactIntegration.test_triangle_corner_overlap) ... ok
+test_triangle_edge_overlap (__main__.TestExactIntegration.test_triangle_edge_overlap) ... ok
+test_triangle_exact_integration_1 (__main__.TestExactIntegration.test_triangle_exact_integration_1) ... ok
+test_triangle_exact_integration_1_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_1_delanautor) ... ok
+test_triangle_exact_integration_2 (__main__.TestExactIntegration.test_triangle_exact_integration_2) ... ok
+test_triangle_exact_integration_2_delanautor (__main__.TestExactIntegration.test_triangle_exact_integration_2_delanautor) ... ok
+test_triangle_exact_integration_3 (__main__.TestExactIntegration.test_triangle_exact_integration_3) ... ok
+test_triangle_exact_integration_3_delaunator (__main__.TestExactIntegration.test_triangle_exact_integration_3_delaunator) ... ok
+test_zero_area_surface_intersections (__main__.TestExactIntegration.test_zero_area_surface_intersections) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.012s
+
+OK
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+[WARNING] Geometry: Your geometry is not linear, please provide local coordinates or a GP index. Normal will be computed at zero local coordinates.
+Deregistering KratosMultiphysics
+Exit status: 0

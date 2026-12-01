@@ -1,0 +1,357 @@
+--- a/kratos/utilities/exact_mortar_segmentation_utility.h
++++ b/kratos/utilities/exact_mortar_segmentation_utility.h
+@@ -442,7 +442,7 @@
+      * @param rPointIntersection The intersection point if there is any
+      * @return True if there is a intersection point, false otherwise
+      */
+-    static inline bool Clipping2D(
++    inline bool Clipping2D(
+         Point& rPointIntersection,
+         const Point& rPointOrig1,
+         const Point& rPointOrig2,
+@@ -463,10 +463,12 @@
+         const double denom = s_orig1_orig2_x * s_dest1_dest2_y -
+                              s_dest1_dest2_x * s_orig1_orig2_y;
+ 
+-        const double tolerance = 1.0e-15;
+-//         const double tolerance = std::numeric_limits<double>::epsilon();
+-
+-        if (std::abs(denom) < tolerance) // NOTE: Collinear
++        // The determinant has units of area. Allow for roundoff in the projected
++        // edge directions and the two products in their cross product.
++        const double determinant_tolerance = RoundoffTolerance()
++            * std::hypot(s_orig1_orig2_x, s_orig1_orig2_y)
++            * std::hypot(s_dest1_dest2_x, s_dest1_dest2_y);
++        if (std::abs(denom) <= determinant_tolerance) // Collinear overlap is handled by the inside endpoints.
+             return false;
+ 
+         const double s_orig1_dest1_x = r_coord_point_orig1[0] - r_coord_point_dest1[0];
+@@ -476,7 +478,10 @@
+ 
+         const double t = (s_dest1_dest2_x * s_orig1_dest1_y - s_dest1_dest2_y * s_orig1_dest1_x)/denom;
+ 
+-        if (s >= -tolerance && s <= (1.0 + tolerance) && t >= -tolerance && t <= (1.0 + tolerance)) {
++        // Preserve the endpoint slack in the dimensionless segment parameters.
++        constexpr double parameter_tolerance = 1.0e-15;
++        if (s >= -parameter_tolerance && s <= (1.0 + parameter_tolerance) &&
++            t >= -parameter_tolerance && t <= (1.0 + parameter_tolerance)) {
+             rPointIntersection.Coordinates()[0] = r_coord_point_orig1[0] + t * s_orig1_orig2_x;
+             rPointIntersection.Coordinates()[1] = r_coord_point_orig1[1] + t * s_orig1_orig2_y;
+ 
+@@ -534,12 +539,34 @@
+      */
+     static inline bool CheckPoints(
+         const Point& rPointOrig,
+-        const Point& rPointDest
++        const Point& rPointDest,
++        const double Tolerance
+         )
+     {
+-//         const double tolerance = std::numeric_limits<double>::epsilon(); // NOTE: Giving some problems, too tight
+-        const double tolerance = 1.0e-15;
+-        return rPointDest.Distance(rPointOrig) < tolerance;
++        return rPointDest.Distance(rPointOrig) <= Tolerance;
++    }
++
++    double RoundoffTolerance() const
++    {
++        // Eight epsilons provide a roundoff allowance for the projection, rotation,
++        // edge subtraction and intersection arithmetic. The factor scales this allowance.
++        return 8.0 * mZeroToleranceFactor * ZeroTolerance;
++    }
++
++    double PointTolerance(
++        const GeometryPointType& rSlaveGeometry,
++        const GeometryPointType& rMasterGeometry
++        ) const
++    {
++        const auto longest_edge = [](const GeometryPointType& rGeometry) {
++            double length = 0.0;
++            const auto num_points = rGeometry.PointsNumber();
++            for (IndexType i = 0; i < num_points; ++i) {
++                length = std::max(length, rGeometry[i].Distance(rGeometry[(i + 1) % num_points]));
++            }
++            return length;
++        };
++        return RoundoffTolerance() * std::max(longest_edge(rSlaveGeometry), longest_edge(rMasterGeometry));
+     }
+ 
+     /**
+@@ -574,12 +601,14 @@
+      * @param rPointList The intersection points
+      * @param rAllInside The nodes that are already known as inside the other geometry
+      * @param rThisGeometry The geometry considered
++     * @param PointTolerance The distance tolerance for coincident vertices
+      */
+     template<SizeType TSizeCheck = TNumNodes>
+     inline void PushBackPoints(
+         VectorPoints& rPointList,
+         const array_1d<bool, TSizeCheck>& rAllInside,
+-        GeometryPointType& rThisGeometry
++        GeometryPointType& rThisGeometry,
++        const double PointTolerance
+         )
+     {
+         for (IndexType i_node = 0; i_node < TSizeCheck; ++i_node) {
+@@ -587,7 +616,7 @@
+                 // We check if the node already exists
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter)
+-                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter])) add_point = false;
++                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter], PointTolerance)) add_point = false;
+ 
+                 if (add_point)
+                     rPointList.push_back(rThisGeometry[i_node]);
+@@ -600,6 +629,7 @@
+      * @param rPointList The intersection points
+      * @param rAllInside The nodes that are already known as inside the other geometry
+      * @param rThisGeometry The geometry considered
++     * @param PointTolerance The distance tolerance for coincident vertices
+      * @param rThisBelongs This determine where it belongs each intersection
+      */
+     template<SizeType TSizeCheck = TNumNodes>
+@@ -607,6 +637,7 @@
+         VectorPointsBelong& rPointList,
+         const array_1d<bool, TSizeCheck>& rAllInside,
+         GeometryPointType& rThisGeometry,
++        const double PointTolerance,
+         const PointBelongs& rThisBelongs
+         )
+     {
+@@ -615,7 +646,7 @@
+                 // We check if the node already exists
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter) {
+-                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter])) {
++                    if (CheckPoints(rThisGeometry[i_node], rPointList[iter], PointTolerance)) {
+                         add_point = false;
+                     }
+                 }
+--- a/kratos/utilities/exact_mortar_segmentation_utility.cpp
++++ b/kratos/utilities/exact_mortar_segmentation_utility.cpp
+@@ -180,6 +180,7 @@
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside;
+@@ -204,13 +205,13 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -268,6 +269,7 @@
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -281,18 +283,18 @@
+     // All the master points are inside the slave geometry, we divide into two triangles
+     if (CheckAllInside(all_inside)) {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center, true);
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -350,6 +352,7 @@
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -379,14 +382,14 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<4>(point_list, all_inside_master, master_geometry);
++        PushBackPoints<4>(point_list, all_inside_master, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 3> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -452,6 +455,7 @@
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+@@ -476,14 +480,14 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<3>(point_list, all_inside_master, master_geometry);
++        PushBackPoints<3>(point_list, all_inside_master, master_geometry, point_tolerance);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 4> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -661,6 +665,7 @@
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside;
+@@ -685,13 +690,13 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -749,6 +754,7 @@
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside;
+@@ -762,18 +768,18 @@
+     // All the master points are inside the slave geometry
+     if (CheckAllInside(all_inside)) {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry,  master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center,  true);
+     } else {
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, master_geometry, PointBelongs::Master);
++        PushBackPoints(point_list, all_inside, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         CheckInside(all_inside, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -831,6 +837,7 @@
+ 
+     Triangle3D3<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 4> all_inside_master;
+@@ -860,14 +867,14 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<4>(point_list, all_inside_master, master_geometry, PointBelongs::Master);
++        PushBackPoints<4>(point_list, all_inside_master, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 3> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryType>(rConditionsPointsSlave, point_list, rOriginalSlaveGeometry, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -933,6 +940,7 @@
+     Quadrilateral3D4<Point> slave_geometry(points_array_slave);
+     Quadrilateral3D4<Point> slave_geometry_not_rotated(points_array_slave_not_rotated);
+     Triangle3D3<Point> master_geometry(points_array_master);
++    const double point_tolerance = PointTolerance(slave_geometry, master_geometry);
+ 
+     // No we project both nodes from the slave side and the master side
+     array_1d<bool, 3> all_inside_master;
+@@ -957,14 +965,14 @@
+         return true;
+     } else {
+         // We add the internal nodes
+-        PushBackPoints<3>(point_list, all_inside_master, master_geometry, PointBelongs::Master);
++        PushBackPoints<3>(point_list, all_inside_master, master_geometry, point_tolerance, PointBelongs::Master);
+ 
+         // We check if the nodes are inside
+         array_1d<bool, 4> all_inside_slave;
+         CheckInside(all_inside_slave, master_geometry, slave_geometry, mZeroToleranceFactor * ZeroTolerance);
+ 
+         // We add the internal nodes
+-        PushBackPoints(point_list, all_inside_slave, slave_geometry, PointBelongs::Slave);
++        PushBackPoints(point_list, all_inside_slave, slave_geometry, point_tolerance, PointBelongs::Slave);
+ 
+         return TriangleIntersections<GeometryPointType>(rConditionsPointsSlave, point_list, slave_geometry_not_rotated, slave_geometry, master_geometry, slave_tangent_xi, slave_tangent_eta, slave_center);
+     }
+@@ -1417,6 +1425,8 @@
+     // We consider the Z coordinate constant
+     const double z_ref = rRefCenter.Coordinates()[2];
+ 
++    const double point_tolerance = PointTolerance(rSlaveGeometry, rMasterGeometry);
++
+     // We find the intersection in each side
+     for (IndexType i_edge = 0; i_edge < TNumNodes; ++i_edge) {
+         const IndexType ip_edge = (i_edge == (TNumNodes - 1)) ? 0 : i_edge + 1;
+@@ -1433,7 +1443,7 @@
+                 // Ititialize the check
+                 bool add_point = true;
+                 for (IndexType iter = 0; iter < rPointList.size(); ++iter) {
+-                    if (CheckPoints(intersected_point, rPointList[iter])) {
++                    if (CheckPoints(intersected_point, rPointList[iter], point_tolerance)) {
+                         add_point = false;
+                         break;
+                     }

@@ -1,0 +1,41 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+test_less_basic_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle) ... ok
+test_less_basic_mortar_mapping_triangle_pure_implicit (test_mortar_mapper.TestMortarMapperCore.test_less_basic_mortar_mapping_triangle_pure_implicit) ... ok
+test_mortar_mapping_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad) ... ok
+test_mortar_mapping_quad_tri (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad_tri) ... ok
+test_mortar_mapping_tri_quad (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_tri_quad) ... ok
+test_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle) ... ok
+test_mortar_mapping_triangle_discontinous_interface (test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle_discontinous_interface) ... ok
+test_simple_curvature_mortar_mapping_triangle (test_mortar_mapper.TestMortarMapperCore.test_simple_curvature_mortar_mapping_triangle) ... ok
+test_double_curvature_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad) ... ok
+test_double_curvature_integration_triangle (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_triangle) ... ok
+test_integration_quad_non_matching (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_integration_quad_non_matching) ... ok
+test_moving_mesh_integration_quad (test_double_curvature_integration.TestDoubleCurvatureIntegration.test_moving_mesh_integration_quad) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.923s
+
+OK
+Exit status: 0

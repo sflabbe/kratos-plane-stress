@@ -1,0 +1,379 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+   0 NightlyTests.ALMHertzSimpleTestContact.test_execution
+   0 NightlyTests.ALMHertzCompleteTestContact.test_execution
+   0 NightlyTests.ComponentsALMHertzSimpleTestContact.test_execution
+   0 NightlyTests.ComponentsALMHertzCompleteTestContact.test_execution
+   0 ValidationTests.ExplicitPenaltyThreeDSimplestPatchMatchingTestContact.test_execution
+   0 test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_triangle
+   0 test_double_curvature_integration.TestDoubleCurvatureIntegration.test_double_curvature_integration_quad
+   0 test_dynamic_search.TestDynamicSearch.test_dynamic_search_triangle
+   0 test_dynamic_search.TestDynamicSearch.test_dynamic_search_quad
+   0 test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_triangle
+   0 test_mortar_mapper.TestMortarMapperCore.test_mortar_mapping_quad
+   0 ValidationTests.LargeDisplacementPatchTestHexa.test_execution
+   0 ValidationTests.MeshTyingValidationTest.test_execution
+   0 ValidationTests.ALMTaylorPatchDynamicTestContact.test_execution
+   0 ValidationTests.ALMMeshMovingMatchingTestContact.test_execution
+   0 ValidationTests.ALMMeshMovingNotMatchingTestContact.test_execution
+   0 ValidationTests.ALMLargeDisplacementPatchTestTetra.test_execution
+   0 ValidationTests.ALMLargeDisplacementPatchTestHexa.test_execution
+   0 ValidationTests.ALMMultiLayerContactTest.test_execution
+   1 ValidationTests.ALMSelfContactContactTest.test_execution
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+test_execution (ValidationTests.ALMSelfContactContactTest.test_execution) ... ERROR
+
+======================================================================
+ERROR: test_execution (ValidationTests.ALMSelfContactContactTest.test_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01b/contact-final-isolated/contact_structural_mechanics_test_factory.py", line 65, in setUp
+    self.test.Initialize()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/structural_mechanics_analysis.py", line 42, in Initialize
+    super().Initialize()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 90, in Initialize
+    process.ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ContactStructuralMechanicsApplication/alm_contact_process.py", line 203, in ExecuteInitialize
+    super().ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ContactStructuralMechanicsApplication/search_base_process.py", line 201, in ExecuteInitialize
+    self.search_utility_list[key].ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Error: mPointListDestination not initialized
+
+
+
+
+in applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:1042: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::FillPointListDestination() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:1044: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::FillPointListDestination() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:431: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::CreatePointListMortar() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:174: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::ExecuteInitialize() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.053s
+
+FAILED (errors=1)
+   0 ValidationTests.ComponentsALMTaylorPatchDynamicTestContact.test_execution
+   0 ValidationTests.ComponentsALMMeshMovingMatchingTestContact.test_execution
+   0 ValidationTests.ComponentsALMMeshMovingNotMatchingTestContact.test_execution
+   0 ValidationTests.ComponentsALMLargeDisplacementPatchTestTetra.test_execution
+   0 ValidationTests.ComponentsALMLargeDisplacementPatchTestHexa.test_execution
+   0 ValidationTests.ComponentsALMMultiLayerContactTest.test_execution
+   1 ValidationTests.ComponentsALMSelfContactContactTest.test_execution
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+test_execution (ValidationTests.ComponentsALMSelfContactContactTest.test_execution) ... ERROR
+
+======================================================================
+ERROR: test_execution (ValidationTests.ComponentsALMSelfContactContactTest.test_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01b/contact-final-isolated/contact_structural_mechanics_test_factory.py", line 65, in setUp
+    self.test.Initialize()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/structural_mechanics_analysis.py", line 42, in Initialize
+    super().Initialize()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 90, in Initialize
+    process.ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ContactStructuralMechanicsApplication/alm_contact_process.py", line 203, in ExecuteInitialize
+    super().ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ContactStructuralMechanicsApplication/search_base_process.py", line 201, in ExecuteInitialize
+    self.search_utility_list[key].ExecuteInitialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Error: mPointListDestination not initialized
+
+
+
+
+in applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:1042: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::FillPointListDestination() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:1044: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::FillPointListDestination() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:431: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::CreatePointListMortar() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+   applications/ContactStructuralMechanicsApplication/custom_processes/base_contact_search_process.cpp:174: void BaseContactSearchProcess<TDim, TNumNodes, TNumNodesMaster>::ExecuteInitialize() [with long unsigned int TDim = 3; long unsigned int TNumNodes = 3; long unsigned int TNumNodesMaster = 3]
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.046s
+
+FAILED (errors=1)
+   1 NightlyTests.ALMEvolutionLoadFrictionTestContact.test_execution
+|   2| 1.093E-09| 1.000E-04| 4.362E-09| 1.000E-09| 4.143E-10| 1.000E-04| 1.883E-11| 1.000E-09| 7.573E+05| 1.000E-04| 7.805E-11| 1.000E-09| 0.000E+00| 1.000E-04| 0.000E+00| 1.000E-09|[1m[32m       Achieved[0m[0m|[1m[32m       Achieved[0m[0m|[1m[32m       Achieved[0m[0m|
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+FAIL
+
+======================================================================
+FAIL: test_execution (NightlyTests.ALMEvolutionLoadFrictionTestContact.test_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01b/contact-final-isolated/contact_structural_mechanics_test_factory.py", line 76, in test_execution
+    self.test.RunSolutionLoop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 67, in RunSolutionLoop
+    self.FinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 171, in FinalizeSolutionStep
+    process.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable AUGMENTED_NORMAL_CONTACT_PRESSURE, results:
+Node 63 -1.061106!=-1.01236; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_NORMAL_CONTACT_PRESSURE, results:
+Node 68 -0.9490702!=-0.8433767; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_NORMAL_CONTACT_PRESSURE, results:
+Node 73 -0.8754419!=-0.8517567; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 63 -0.8038535!=-0.847794; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 68 -0.5602204!=-0.5777749; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 73 -0.55065!=-0.5527765; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 103 -0.5476148!=-0.5449613; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 108 -0.5528348!=-0.5553193; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable AUGMENTED_TANGENT_CONTACT_PRESSURE_X, results:
+Node 113 0.02994913!=-0.06475428; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.054s
+
+FAILED (failures=1)
+   0 ValidationTests.ALMTaylorPatchFrictionalTestContact.test_execution
+   1 ValidationTests.ALMMeshMovingMatchingTestFrictionalPureSlipContact.test_execution
+|  10| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  11| 1.000E+00| 1.000E-04| 1.013E+01| 1.000E-09| 7.886E-01| 1.000E-04| 3.724E-01| 1.000E-09| 2.054E-02| 1.000E-04| 1.490E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  12| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  13| 1.000E+00| 1.000E-04| 1.013E+01| 1.000E-09| 7.886E-01| 1.000E-04| 3.724E-01| 1.000E-09| 2.054E-02| 1.000E-04| 1.490E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  14| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  15| 1.000E+00| 1.000E-04| 1.013E+01| 1.000E-09| 7.886E-01| 1.000E-04| 3.724E-01| 1.000E-09| 2.054E-02| 1.000E-04| 1.490E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  16| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  17| 1.000E+00| 1.000E-04| 1.013E+01| 1.000E-09| 7.886E-01| 1.000E-04| 3.724E-01| 1.000E-09| 2.054E-02| 1.000E-04| 1.490E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  18| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  19| 1.000E+00| 1.000E-04| 1.013E+01| 1.000E-09| 7.886E-01| 1.000E-04| 3.724E-01| 1.000E-09| 2.054E-02| 1.000E-04| 1.490E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|  20| 6.356E-01| 1.000E-04| 6.433E+00| 1.000E-09| 6.815E-01| 1.000E-04| 3.218E-01| 1.000E-09| 1.775E-02| 1.000E-04| 1.287E+00| 1.000E-09|[1m[31m   Not achieved[0m[0m|[1m[32m       Achieved[0m[0m|
+|----------------------------------------------------|
+|        [1m[31mATTENTION: Max iterations exceeded[0m[0m          |
+|----------------------------------------------------|
+FAIL
+
+======================================================================
+FAIL: test_execution (ValidationTests.ALMMeshMovingMatchingTestFrictionalPureSlipContact.test_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01b/contact-final-isolated/contact_structural_mechanics_test_factory.py", line 76, in test_execution
+    self.test.RunSolutionLoop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 67, in RunSolutionLoop
+    self.FinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 171, in FinalizeSolutionStep
+    process.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable DISPLACEMENT_X, results:
+Node 15 0.02551319!=0.02418485; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 20 0.003352874!=0.002019404; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 26 -0.01897139!=-0.02026754; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.205s
+
+FAILED (failures=1)
+   0 ValidationTests.ALMMeshMovingNotMatchingTestFrictionalPureSlipContact.test_execution
+   1 ValidationTests.ALMHertzTestFrictionalContact.test_execution
+|   3| 9.352E-07| 1.000E-04| 4.897E-17| 1.000E-09| 2.223E-06| 1.000E-04| 5.154E-16| 1.000E-09| 1.481E-09| 1.000E-04| 1.395E-18| 1.000E-09| 3.545E-04| 1.000E-04| 2.080E-15| 1.000E-09|[1m[32m       Achieved[0m[0m|[1m[32m       Achieved[0m[0m|[1m[32m       Achieved[0m[0m|
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+FAIL
+
+======================================================================
+FAIL: test_execution (ValidationTests.ALMHertzTestFrictionalContact.test_execution)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/sebastian/task03a-kratos-v10.4.3/g01b/contact-final-isolated/contact_structural_mechanics_test_factory.py", line 76, in test_execution
+    self.test.RunSolutionLoop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 67, in RunSolutionLoop
+    self.FinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 171, in FinalizeSolutionStep
+    process.ExecuteFinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/from_json_check_result_process.py", line 51, in ExecuteFinalizeSolutionStep
+    self.assertTrue(self.process.IsCorrectResult(), "Results do not coincide with the JSON reference\n" + self.process.GetErrorMessage())
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Results do not coincide with the JSON reference
+Error checking for variable DISPLACEMENT_X, results:
+Node 4187 0.01111143!=0.01011057; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 4218 0.01063879!=0.00960842; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 4244 0.005353096!=0.006365016; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 4247 0.01010552!=0.009080777; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 4273 0.00513445!=0.00614829; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 5155 -0.009858869!=-0.008858587; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 5175 -0.004919223!=-0.005930152; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 5178 -0.01039093!=-0.009387946; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 5200 -0.00514239!=-0.006148525; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 1 test in 97.182s
+
+FAILED (failures=1)
+   1 ValidationTests.ALMBlockTestFrictionalContact.test_execution
+Node 147 0.2991415!=1.748033; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 152 3984.192!=4179.901; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 157 -5974.648!=-6163.904; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 159 0.5523304!=4.519909; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 165 5974.538!=6163; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 188 -7171.527!=-7256.409; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 192 0.5999873!=9.130655; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 200 7171.407!=7254.584; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 225 -7230.029!=-7216.654; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 228 0.164692!=13.67806; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 236 7229.996!=7213.919; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 262 -6081.687!=-6085.251; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 265 -0.2862066!=14.24872; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 273 6081.744!=6082.402; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 297 -4297.155!=-4363.591; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 300 -0.3789125!=10.21581; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 309 4297.231!=4361.548; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 334 -1916.081!=-1954.039; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 338 -0.3493558!=5.768445; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable REACTION_Z, results:
+Node 344 1916.02!=1954.837; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 1 test in 3.417s
+
+FAILED (failures=1)
+   0 NightlyTests.BeamAxilContactTest.test_execution
+   0 NightlyTests.BeamAxilTetraContactTest.test_execution
+   1 NightlyTests.PlateTest.test_execution
+Node 1242 0.004344424!=0.002815764; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1245 0.004315327!=0.002719831; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1251 0.004286333!=0.002625025; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1257 0.004257432!=0.002531584; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1267 0.004968655!=0.003323588; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1270 0.004939648!=0.003229118; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1274 0.004910647!=0.003134888; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1281 0.004881656!=0.003040828; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1301 0.005593042!=0.003832269; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1306 0.005564034!=0.003738163; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1313 0.005535035!=0.003644094; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1323 0.005506044!=0.003550072; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1340 0.006217377!=0.004341231; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1344 0.006188359!=0.00424719; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1348 0.006159359!=0.004153178; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1354 0.006130379!=0.004059187; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1376 0.006841962!=0.004850495; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1379 0.00681296!=0.004756494; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1385 0.006783961!=0.004662508; rel_tol=1e-06, abs_tol=0.001
+Error checking for variable DISPLACEMENT_X, results:
+Node 1393 0.006754964!=0.004568522; rel_tol=1e-06, abs_tol=0.001
+
+
+----------------------------------------------------------------------
+Ran 1 test in 1.307s
+
+FAILED (failures=1)
+{0: 29, 1: 7}
+Deregistering ContactStructuralMechanicsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
