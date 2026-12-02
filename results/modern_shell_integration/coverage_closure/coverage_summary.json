@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "original_regressions": {
+    "canonical_examples": 14,
+    "linear_examples": 8,
+    "tests": {
+      "native_constitutive": 14,
+      "qualification": 22,
+      "fused_contracts": 14
+    },
+    "legacy_constrained_rotation_rows": 16,
+    "legacy_rotation_reclassification": "ROTATION_CONSTRAINED_DIAGNOSTIC"
+  },
+  "compatible_rigid_motion": {
+    "accepted_steps": 890,
+    "orientation_matrix_error": 9.43689570931383e-16,
+    "maximum_translational_reaction_N": 2.0142996336319166e-09,
+    "maximum_rotational_reaction_N_mm": 5.3495669432707526e-09,
+    "maximum_material_stress_MPa": 1.8642476838448609e-10,
+    "maximum_committed_plastic_strain": 0.0,
+    "energy_equivalent_N_mm": 1.570809011211419e-23
+  },
+  "covariance": {
+    "pairs": 4,
+    "accepted_steps": 24,
+    "stress_error_MPa": 9.913492249324918e-11,
+    "max_scaled_strain_difference": 3.708513530986668e-16,
+    "rotated_nodal_force_error_N": 1.0352323442930356e-09,
+    "rotated_nodal_moment_error_N_mm": 2.452452463330701e-09,
+    "max_plastic_history_difference": 2.454633718507182e-16,
+    "public_surface_mises_covariance_error_MPa": 9.245582077710424e-11
+  },
+  "tangent": {
+    "cases": {
+      "asymmetric_plastic": {
+        "step_scaled": 1e-08,
+        "relative": 2.5406201989743465e-11,
+        "worst_column_relative": 1.2983823503611355e-10,
+        "mixed_direction_relative": 5.621138453305244e-11,
+        "coupling_norm_N_per_mm": 34147.12700634786,
+        "branches": "PPPPE",
+        "maximum_acceptance_error": 1.2983823503611355e-10
+      },
+      "elastic_unloading": {
+        "step_scaled": 0.0001,
+        "relative": 9.165609897129442e-16,
+        "worst_column_relative": 9.017019386279266e-15,
+        "mixed_direction_relative": 6.800786568684357e-16,
+        "coupling_norm_N_per_mm": 2.5724394843074972e-12,
+        "branches": "EEEEE",
+        "maximum_acceptance_error": 9.017019386279266e-15
+      },
+      "fully_elastic": {
+        "step_scaled": 0.0001,
+        "relative": 2.4461876807182475e-16,
+        "worst_column_relative": 6.092674392898334e-16,
+        "mixed_direction_relative": 4.123801738694276e-16,
+        "coupling_norm_N_per_mm": 2.5724394843074972e-12,
+        "branches": "EEEEE",
+        "maximum_acceptance_error": 6.092674392898334e-16
+      },
+      "nonproportional": {
+        "step_scaled": 3e-08,
+        "relative": 6.455223151193301e-11,
+        "worst_column_relative": 1.3985954162502313e-10,
+        "mixed_direction_relative": 3.67204874898785e-11,
+        "coupling_norm_N_per_mm": 14713.493048753257,
+        "branches": "PPPPP",
+        "maximum_acceptance_error": 2.335762229792546e-10
+      },
+      "symmetric_partial_bending": {
+        "step_scaled": 1e-08,
+        "relative": 2.8808804164549032e-11,
+        "worst_column_relative": 1.236929979816307e-10,
+        "mixed_direction_relative": 3.3560007094745354e-11,
+        "coupling_norm_N_per_mm": 2.140137734956704e-12,
+        "branches": "PPEPP",
+        "maximum_acceptance_error": 1.236929979816307e-10
+      },
+      "uniform_plastic": {
+        "step_scaled": 1e-07,
+        "relative": 5.219035401623422e-10,
+        "worst_column_relative": 1.950749763783006e-09,
+        "mixed_direction_relative": 2.1770436746317555e-10,
+        "coupling_norm_N_per_mm": 9.119339214938944e-13,
+        "branches": "PPPPP",
+        "maximum_acceptance_error": 1.950749763783006e-09
+      }
+    },
+    "nonproportional_tensor_angle_deg": [
+      69.28608264524122,
+      70.60475950231213,
+      72.5502250592192,
+      75.62094992969672,
+      80.87252172459921
+    ],
+    "omitted_B_negative_control_relative": 0.10778206388352833
+  },
+  "elastic": {
+    "linear": {
+      "scaled_tangent_error": 2.32205071732796e-16,
+      "central_FD_vs_returned_tangent": 4.841210878899123e-13
+    },
+    "stvk_at_legacy_amplitude": {
+      "legacy_unscaled_max_entry_difference": 3.000002999954935e-06,
+      "scaled_tangent_error": 3.4188236172861036e-16,
+      "central_FD_vs_returned_tangent": 1.5892296956488992e-06
+    }
+  },
+  "history": {
+    "shared_properties_rows": 62,
+    "surface_gp_rows": 28,
+    "surface_maxima": {
+      "stress_error_MPa": 1.3085355021758005e-10,
+      "strain_error": 3.009265538105056e-36,
+      "plastic_strain_error": 5.731092683758376e-16
+    }
+  },
+  "corrected_resultants": {
+    "PlaneStressJ2ElastoPlasticLaw": {
+      "N_error_N_per_mm": 2.8101965199311962e-08,
+      "M_error_N_mm_per_mm": 1.70281566624908e-10,
+      "V_error_N_per_mm": 0.0,
+      "surface_mises_error_MPa": 1.6206058717216365e-10,
+      "max_error_over_tolerance": 2.8101965199311962e-06
+    },
+    "PlaneStressJ2ProjectedLaw": {
+      "N_error_N_per_mm": 2.3794655135134235e-10,
+      "M_error_N_mm_per_mm": 7.935341272968799e-11,
+      "V_error_N_per_mm": 0.0,
+      "surface_mises_error_MPa": 1.1590373105718754e-10,
+      "max_error_over_tolerance": 1.1897327567567118e-06
+    }
+  },
+  "unavailable_diagnostics": [
+    "The linear elastic law has no plastic history.",
+    "The MITC4 scalar drilling contribution is recorded on the elastic branch; projected inelastic covariance compares the full transformed residual and reactions.",
+    "Internal work observable is an equivalent half-contraction; the test does not infer a plastic stored energy.",
+    "Covariance covers the prescribed affine membrane histories on one flat element per family, with material strains at or below 0.0035."
+  ]
+}

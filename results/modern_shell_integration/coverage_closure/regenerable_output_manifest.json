@@ -1,0 +1,2082 @@
+{
+  "category": "regenerable output",
+  "included_in_portable_evidence": false,
+  "command": "bash scripts/task06a1/regression.sh \"$FRESH_TASK06A1_OUT/regression\"",
+  "precondition": "From repo root in Debian WSL, set FRESH_TASK06A1_OUT to a new directory and run mkdir \"$FRESH_TASK06A1_OUT\".",
+  "expected_total_vtk_files": 112,
+  "extracted_fields": "canonical_nodal_fields.csv",
+  "examples": [
+    {
+      "example": "csdsg3_elastic_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/Mesh.mdpa": {
+          "bytes": 683,
+          "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/ProjectParameters.json": {
+          "bytes": 3885,
+          "raw_sha256": "6ba8f716f1c394f9f039b4926686335b41a4eb594c40d6d02919fbde38eb7c74",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "60c25e5abebd182e2970851481434271df79228a117070385b1c171fc2630526"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/StructuralMaterials.json": {
+          "bytes": 1122,
+          "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1156,
+          "raw_sha256": "45c40880f53519b0dd3c476ccd4a777763b0f563db3df39fe3741be8b8dafe3f",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "45c40880f53519b0dd3c476ccd4a777763b0f563db3df39fe3741be8b8dafe3f",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8682.7891,
+            "REACTION_MOMENT": 5768.3369
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1156,
+          "raw_sha256": "d036148a1caf98e9084432be51cd5f4729db50a581e11bfafa935eefc2a729be",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d036148a1caf98e9084432be51cd5f4729db50a581e11bfafa935eefc2a729be",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 12299.43,
+            "REACTION_MOMENT": 8191.0815
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1157,
+          "raw_sha256": "a4c91e7c2139c1b21bf4134b0b2e3b46ca2684e61b4875484e6e1147e4da6d03",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a4c91e7c2139c1b21bf4134b0b2e3b46ca2684e61b4875484e6e1147e4da6d03",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8682.7891,
+            "REACTION_MOMENT": 5768.3369
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1157,
+          "raw_sha256": "f3d1be53d91e687681d13c6cc96a8c90e2e58db7ea46f0a8f5de997a39930cd3",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "f3d1be53d91e687681d13c6cc96a8c90e2e58db7ea46f0a8f5de997a39930cd3",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 3.9565511e-13,
+            "REACTION_MOMENT": 1.4837067e-12
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1164,
+          "raw_sha256": "a49ed8fdf0bc721d70a1ec49404273afacb4c7f4b8d444ec0a3eb6e056524990",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a49ed8fdf0bc721d70a1ec49404273afacb4c7f4b8d444ec0a3eb6e056524990",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8614.1357,
+            "REACTION_MOMENT": 5654.106
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1164,
+          "raw_sha256": "61c17882d11abe2efbf0935484acc7e00239c66f6d04e6494fa454c2a95fa053",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "61c17882d11abe2efbf0935484acc7e00239c66f6d04e6494fa454c2a95fa053",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 12162.122,
+            "REACTION_MOMENT": 7962.6191
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1164,
+          "raw_sha256": "21f06e8691bac17ea9eddabb043db89535a960e9edc591e5cebce84d0efcc8e3",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "21f06e8691bac17ea9eddabb043db89535a960e9edc591e5cebce84d0efcc8e3",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8614.1357,
+            "REACTION_MOMENT": 5654.106
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_elastic_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1163,
+          "raw_sha256": "ef813e6c6f34416fa354856d7f38b192a561395d62a7c5d318da3a6f8b442732",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "ef813e6c6f34416fa354856d7f38b192a561395d62a7c5d318da3a6f8b442732",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 7.9131021e-13,
+            "REACTION_MOMENT": 2.9674134e-12
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_projected_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/Mesh.mdpa": {
+          "bytes": 683,
+          "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/ProjectParameters.json": {
+          "bytes": 3887,
+          "raw_sha256": "f0194ef5dd0b51b3dff4201c342e2f0df6d29a928285a94a0eb20a3c60d7c33f",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "eb8ba85d695dfa23e72a4a918a386cd6e70a6c6834d932e1a9ae289e581a02ed"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1156,
+          "raw_sha256": "3c0aca8b3bf9f3a37f1754f2561365705ffe45c6f46ad2be1895a67f1d7337ac",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "3c0aca8b3bf9f3a37f1754f2561365705ffe45c6f46ad2be1895a67f1d7337ac",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 1438.5155
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1154,
+          "raw_sha256": "68ef70741a1bd3b6f3205dd0891f8413a64e26f0cb43208d2a26e336695d6b45",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "68ef70741a1bd3b6f3205dd0891f8413a64e26f0cb43208d2a26e336695d6b45",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2788.322,
+            "REACTION_MOMENT": 1324.0341
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1156,
+          "raw_sha256": "4874cbfe6193d06129af197634fe5d2fb8b695d7e97a4734c0325b371904d2ec",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "4874cbfe6193d06129af197634fe5d2fb8b695d7e97a4734c0325b371904d2ec",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 793.98724,
+            "REACTION_MOMENT": 1041.6418
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1154,
+          "raw_sha256": "e6a40c40ed070ed996402db79fcd6df186a9e4883f7d86514e17a58c4d551457",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "e6a40c40ed070ed996402db79fcd6df186a9e4883f7d86514e17a58c4d551457",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2849.4966,
+            "REACTION_MOMENT": 1574.0341
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1165,
+          "raw_sha256": "7f9e477377b00e0156d34abd065a667d5f6cade1439ffbc208edb1c7f3a63a63",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "7f9e477377b00e0156d34abd065a667d5f6cade1439ffbc208edb1c7f3a63a63",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1086,
+            "REACTION_MOMENT": 1319.3596
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1165,
+          "raw_sha256": "d2bd1308c08d4019f07070d90cf2ef3cde6863d4f9fe9c779ec6003359f72b26",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d2bd1308c08d4019f07070d90cf2ef3cde6863d4f9fe9c779ec6003359f72b26",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2777.0747,
+            "REACTION_MOMENT": 1281.0687
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1164,
+          "raw_sha256": "6c77ec6ccde06ce2955bc458a2cd3cf5db5e60e5a149542b246a6f758fa5903d",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "6c77ec6ccde06ce2955bc458a2cd3cf5db5e60e5a149542b246a6f758fa5903d",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 805.23462,
+            "REACTION_MOMENT": 1084.6073
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_projected_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1164,
+          "raw_sha256": "c432d1a88d9ef2ad4eda0eb98fd949e0491610f0136881d11ba48b8bf251b156",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "c432d1a88d9ef2ad4eda0eb98fd949e0491610f0136881d11ba48b8bf251b156",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2851.8323,
+            "REACTION_MOMENT": 1584.2245
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_constrained_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/Mesh.mdpa": {
+          "bytes": 683,
+          "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/ProjectParameters.json": {
+          "bytes": 3889,
+          "raw_sha256": "6d734b18c4aef31cf9ad4936688ad6a6f309e815ab65b187b0c688b178884c8d",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d195e836e3cf1de130eaff6644f1216d90959df90ac5ac3683f97303a3f2ad67"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/StructuralMaterials.json": {
+          "bytes": 1241,
+          "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1156,
+          "raw_sha256": "5244d25b4d383f77accefaeeb3c420e79396fb52ee32aae19863a191abacf4fb",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "5244d25b4d383f77accefaeeb3c420e79396fb52ee32aae19863a191abacf4fb",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 1438.5155
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1157,
+          "raw_sha256": "00a761cb8c24fd430ddd22b01bc006923631ce353f4ff917fc6ef8b0e4b3bb4a",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "00a761cb8c24fd430ddd22b01bc006923631ce353f4ff917fc6ef8b0e4b3bb4a",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2788.322,
+            "REACTION_MOMENT": 1324.0341
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1156,
+          "raw_sha256": "375c16571caca36c4ec877f6145dc816799aa2dfbfe4b5596ea8ca5816d0cb72",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "375c16571caca36c4ec877f6145dc816799aa2dfbfe4b5596ea8ca5816d0cb72",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 793.98724,
+            "REACTION_MOMENT": 1041.6418
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1155,
+          "raw_sha256": "9c95947ad7a1eaad9b6c621716321fbde836565983695f285e9e1a477a1b0055",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "9c95947ad7a1eaad9b6c621716321fbde836565983695f285e9e1a477a1b0055",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2849.4966,
+            "REACTION_MOMENT": 1574.0341
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1167,
+          "raw_sha256": "74bf5222e2731c011e3386a1c4f288f9242d9a8fe3f815bf80225b8eac28932c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "74bf5222e2731c011e3386a1c4f288f9242d9a8fe3f815bf80225b8eac28932c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1086,
+            "REACTION_MOMENT": 1319.3596
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1165,
+          "raw_sha256": "0827f16b1fff2b4a7e55562a8e8747e1dc0da6930999e3dd21922c3356fe9f29",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "0827f16b1fff2b4a7e55562a8e8747e1dc0da6930999e3dd21922c3356fe9f29",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2777.0747,
+            "REACTION_MOMENT": 1281.0687
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1164,
+          "raw_sha256": "dbf1f3e0cb46912eb11084d3ee22b0507ac49181da4b611503b55d938a3426c3",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "dbf1f3e0cb46912eb11084d3ee22b0507ac49181da4b611503b55d938a3426c3",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 805.23462,
+            "REACTION_MOMENT": 1084.6073
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_constrained_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1165,
+          "raw_sha256": "a806bc47b98f96d2b06d2bb0593787fad98d0970da3e2fec91b1de7d6fd24d03",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a806bc47b98f96d2b06d2bb0593787fad98d0970da3e2fec91b1de7d6fd24d03",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2851.8323,
+            "REACTION_MOMENT": 1584.2245
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_stock_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/Mesh.mdpa": {
+          "bytes": 683,
+          "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/ProjectParameters.json": {
+          "bytes": 3883,
+          "raw_sha256": "dc05f0ec3bc9680ca503fa9932f8fb5dc371c9252737c9a1adf8ea54f19a9fe2",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "88d9a8161d16ed5fbdf904e4cedc27c5c0a7361e3a5fa10352c95c059f976c69"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/StructuralMaterials.json": {
+          "bytes": 1302,
+          "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1156,
+          "raw_sha256": "71744df63f0341632cfc568830e11835bfe5b816d798391f6a4778cae31fc5d2",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "71744df63f0341632cfc568830e11835bfe5b816d798391f6a4778cae31fc5d2",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8648.46,
+            "REACTION_MOMENT": 5711.2471
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1155,
+          "raw_sha256": "254c8eb9a461a11437732420ed7c689303e03c3a0c8fa46288cb943e9d64ed86",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "254c8eb9a461a11437732420ed7c689303e03c3a0c8fa46288cb943e9d64ed86",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2493.5774,
+            "REACTION_MOMENT": 377.12689
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1154,
+          "raw_sha256": "37d77cdca41ffb610ebb697da32ee6e40fd9ece0b28da1c6e4ec809f26f01fa3",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "37d77cdca41ffb610ebb697da32ee6e40fd9ece0b28da1c6e4ec809f26f01fa3",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 1088.7319,
+            "REACTION_MOMENT": 1988.5491
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1156,
+          "raw_sha256": "08b53304ffd5c7b54d4020303461499736ad99b7b1e91fc32fb6f8b910f00b6b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "08b53304ffd5c7b54d4020303461499736ad99b7b1e91fc32fb6f8b910f00b6b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2415.0793,
+            "REACTION_MOMENT": 166.20074
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1165,
+          "raw_sha256": "e995475bd64b7c511127117bd6b5bf1f84e9f14b196d7615ad83f4ba92d301e6",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "e995475bd64b7c511127117bd6b5bf1f84e9f14b196d7615ad83f4ba92d301e6",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2588.2146,
+            "REACTION_MOMENT": 649.28027
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1164,
+          "raw_sha256": "cafbf89a3c2e4420a1cb108c1fbcbedca99736c2c997c3a7e1dee916d4acefdb",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "cafbf89a3c2e4420a1cb108c1fbcbedca99736c2c997c3a7e1dee916d4acefdb",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2450.5471,
+            "REACTION_MOMENT": 260.00397
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1164,
+          "raw_sha256": "5d76261348803c730718fad37fbf8a4a587f8d46851eca6bc7a3112036735455",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "5d76261348803c730718fad37fbf8a4a587f8d46851eca6bc7a3112036735455",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 1131.7623,
+            "REACTION_MOMENT": 2105.6721
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_stock_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1165,
+          "raw_sha256": "c91514572177b1953cf1bb43196cfea28aa2ccff3cfc15f32d678b7c9c7eb2ab",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "c91514572177b1953cf1bb43196cfea28aa2ccff3cfc15f32d678b7c9c7eb2ab",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2419.7502,
+            "REACTION_MOMENT": 178.4106
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_elastic_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/Mesh.mdpa": {
+          "bytes": 649,
+          "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/ProjectParameters.json": {
+          "bytes": 3884,
+          "raw_sha256": "7eaea43c13323e89207d8e536ccd8fb5da5eb596be041b09d4c1d2a0135de5e6",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "ba4ada1e8c80cd99227a0cdb6d12f41bc6bfa2bdadd2fdf112c555d2e71c4013"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/StructuralMaterials.json": {
+          "bytes": 1122,
+          "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1150,
+          "raw_sha256": "d2ec7e57df860d0c9b4435558bc94f2ceadfa9a74e06706b01e6e09323ab275c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d2ec7e57df860d0c9b4435558bc94f2ceadfa9a74e06706b01e6e09323ab275c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8682.7891,
+            "REACTION_MOMENT": 6.7035014e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1146,
+          "raw_sha256": "0c7c0f010ad167f8ba9cc05a9dc3e125245bc7c12dc91b0de0d5fc0acb4ee722",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "0c7c0f010ad167f8ba9cc05a9dc3e125245bc7c12dc91b0de0d5fc0acb4ee722",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 12299.43,
+            "REACTION_MOMENT": 9.5535111e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1150,
+          "raw_sha256": "29b15456d7eb8a30bafe5bd31909072a36d24e7ff5492c3b783d6bbfcf7b7f27",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "29b15456d7eb8a30bafe5bd31909072a36d24e7ff5492c3b783d6bbfcf7b7f27",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8682.7891,
+            "REACTION_MOMENT": 8.5356371e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1146,
+          "raw_sha256": "3b1785012c2c55d6b0d12dccad11978bb192444075f1551d5a85d2b7353fbe0b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "3b1785012c2c55d6b0d12dccad11978bb192444075f1551d5a85d2b7353fbe0b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 1.9782755e-13,
+            "REACTION_MOMENT": 4.0906643e-30
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1154,
+          "raw_sha256": "98e7c9d8588fcad93f1ad4c28ca0ae6ccd44a88771936bfe05df2fc52c72886d",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "98e7c9d8588fcad93f1ad4c28ca0ae6ccd44a88771936bfe05df2fc52c72886d",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8614.1357,
+            "REACTION_MOMENT": 1.4911339e-13
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1160,
+          "raw_sha256": "e86f54e18515bbaafba99d97b9072489810b6139c2b0b96fc5f709c04f6ca91c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "e86f54e18515bbaafba99d97b9072489810b6139c2b0b96fc5f709c04f6ca91c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 12162.122,
+            "REACTION_MOMENT": 1.4210855e-13
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1154,
+          "raw_sha256": "206b27feb184f5d19b676ea93c5419806e4cda1d1adb9113baba4032b55d4997",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "206b27feb184f5d19b676ea93c5419806e4cda1d1adb9113baba4032b55d4997",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8614.1357,
+            "REACTION_MOMENT": 1.4911339e-13
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_elastic_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1158,
+          "raw_sha256": "1d7419f4859e5c3f7c854b11a43ab91d4eadb55d6be6a6a9a21a39cd23f961d5",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "1d7419f4859e5c3f7c854b11a43ab91d4eadb55d6be6a6a9a21a39cd23f961d5",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 3.9565511e-13,
+            "REACTION_MOMENT": 9.3323245e-30
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_projected_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/Mesh.mdpa": {
+          "bytes": 649,
+          "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/ProjectParameters.json": {
+          "bytes": 3886,
+          "raw_sha256": "d3cabd86fde7e5ff7174d738b2ea7744318a30e198f1bc191ba681a6a3e1699c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "f3a3d997bee662aa491e538be8dc14fe7284b931e88cccbd45b0e18fb4d14869"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1150,
+          "raw_sha256": "d614bbe1c1ba4dc9ceba56fa973007ee24ba95cf1e36dcfd2ab5097e1b2b76ba",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d614bbe1c1ba4dc9ceba56fa973007ee24ba95cf1e36dcfd2ab5097e1b2b76ba",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 1.7763568e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1146,
+          "raw_sha256": "fde3de456c38f8d737359b531f86e6d53c74edffe2bfe8f65f6354591b37f2af",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "fde3de456c38f8d737359b531f86e6d53c74edffe2bfe8f65f6354591b37f2af",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2788.322,
+            "REACTION_MOMENT": 3.1547552e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1146,
+          "raw_sha256": "de62e70f8defe12e88cf2719672a1eda24d9fc0303993fc4321f398a517c6d8e",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "de62e70f8defe12e88cf2719672a1eda24d9fc0303993fc4321f398a517c6d8e",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 793.98724,
+            "REACTION_MOMENT": 8.4994986e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1146,
+          "raw_sha256": "40b1e20d182049534f0ea7a1f26afd6c4816469455afa8f578f8770fe4058b9e",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "40b1e20d182049534f0ea7a1f26afd6c4816469455afa8f578f8770fe4058b9e",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2849.4966,
+            "REACTION_MOMENT": 1.4009684e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1154,
+          "raw_sha256": "97055f43f1e33f21606c41e69a9dcf953d51981144976deb4757827c6b3f7f3e",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "97055f43f1e33f21606c41e69a9dcf953d51981144976deb4757827c6b3f7f3e",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1086,
+            "REACTION_MOMENT": 1.4009684e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1158,
+          "raw_sha256": "d123d5fc3a5105026675ffd9ebf7bd4439132c26ec0ec814ead67ad465afa07c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d123d5fc3a5105026675ffd9ebf7bd4439132c26ec0ec814ead67ad465afa07c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2777.0747,
+            "REACTION_MOMENT": 3.1605557e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1153,
+          "raw_sha256": "9f21f02e6cfcef4ae7903b8df5924d6bf473a13148031be812189dc19cf142b1",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "9f21f02e6cfcef4ae7903b8df5924d6bf473a13148031be812189dc19cf142b1",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 805.23462,
+            "REACTION_MOMENT": 3.4532209e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_projected_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1158,
+          "raw_sha256": "22435f993fe51ec048653f45ae6c5e3407da8248703b24d0221933cbe36e2815",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "22435f993fe51ec048653f45ae6c5e3407da8248703b24d0221933cbe36e2815",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2851.8323,
+            "REACTION_MOMENT": 3.2116759e-14
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_constrained_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/Mesh.mdpa": {
+          "bytes": 649,
+          "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/ProjectParameters.json": {
+          "bytes": 3888,
+          "raw_sha256": "11d06b417a673891fd18fa46f5992fd3c39e6490ceb8879bd6014fd53eb85803",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "3be288b6005c83812e88f5cc92f6b5cc3d1e1c192de31112b9a78badc8bae244"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/StructuralMaterials.json": {
+          "bytes": 1241,
+          "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1150,
+          "raw_sha256": "5911cd6985a5a9c747cf890f84480a21391a22f082ed66a81c95fe5b14b906c5",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "5911cd6985a5a9c747cf890f84480a21391a22f082ed66a81c95fe5b14b906c5",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 1.5951734e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1146,
+          "raw_sha256": "10d17214a12b35e13dbe9dc3b938d369b7eda913975b39a628fcdb94233e7964",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "10d17214a12b35e13dbe9dc3b938d369b7eda913975b39a628fcdb94233e7964",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2788.322,
+            "REACTION_MOMENT": 3.4462935e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1146,
+          "raw_sha256": "3f019392b006fb1ea54b14260fc67793cb201950b0e5a905b46d545326c14a2b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "3f019392b006fb1ea54b14260fc67793cb201950b0e5a905b46d545326c14a2b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 793.98724,
+            "REACTION_MOMENT": 8.4994986e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1146,
+          "raw_sha256": "1b0e21b6d7451ec7954384c848a18c42fb71cd781d3946e67ac120973540cc75",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "1b0e21b6d7451ec7954384c848a18c42fb71cd781d3946e67ac120973540cc75",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2849.4966,
+            "REACTION_MOMENT": 1.447892e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1154,
+          "raw_sha256": "6bb11165bf6f1ea420b68d0ec185ae7284bb15b6d44be86e9b18ed348c49380c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "6bb11165bf6f1ea420b68d0ec185ae7284bb15b6d44be86e9b18ed348c49380c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1086,
+            "REACTION_MOMENT": 1.9514779e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1158,
+          "raw_sha256": "285d43f4ac374cfd007861e83fab4c55975d6e56b61ff7f53b99ad1def101ed0",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "285d43f4ac374cfd007861e83fab4c55975d6e56b61ff7f53b99ad1def101ed0",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2777.0747,
+            "REACTION_MOMENT": 3.3993699e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1153,
+          "raw_sha256": "a15dbc03efda716e8b5dc7bda2967f2e7997de6c81b57894b43ebd5ce2d1799b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a15dbc03efda716e8b5dc7bda2967f2e7997de6c81b57894b43ebd5ce2d1799b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 805.23462,
+            "REACTION_MOMENT": 3.4532209e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_constrained_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1158,
+          "raw_sha256": "a08961c40bd5fc310c90af5e9ba7f04c3d93650e0a8ad821b575fec0b41844b0",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a08961c40bd5fc310c90af5e9ba7f04c3d93650e0a8ad821b575fec0b41844b0",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2851.8323,
+            "REACTION_MOMENT": 2.1735225e-14
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_stock_patch",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/Mesh.mdpa": {
+          "bytes": 649,
+          "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/ProjectParameters.json": {
+          "bytes": 3882,
+          "raw_sha256": "dfc53f44bd79fbb953274a87e3c8d1bd5abbfd470fe490547bbcef1d3600b1a4",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "32cee6bdc3768378f607f76a7b6d48ae2112188d594bacd3b3583ae62c6db314"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/StructuralMaterials.json": {
+          "bytes": 1302,
+          "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_1.vtk",
+          "bytes": 1152,
+          "raw_sha256": "216adbf425c01bb0b97b25da8e346978cdc5b6d09503923d53686f127538b33e",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "216adbf425c01bb0b97b25da8e346978cdc5b6d09503923d53686f127538b33e",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 8648.46,
+            "REACTION_MOMENT": 1.1207748e-13
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_2.vtk",
+          "bytes": 1146,
+          "raw_sha256": "5d4495ae8e1358057cee580dc0d988f0f4caf0756232025f32e170815e7db599",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "5d4495ae8e1358057cee580dc0d988f0f4caf0756232025f32e170815e7db599",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2493.5774,
+            "REACTION_MOMENT": 2.4382794e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_3.vtk",
+          "bytes": 1147,
+          "raw_sha256": "061fe7deff4474a9955216c4f70121efef1cf138c16ab9c295f61c9b6fe9c12c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "061fe7deff4474a9955216c4f70121efef1cf138c16ab9c295f61c9b6fe9c12c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 1088.7319,
+            "REACTION_MOMENT": 8.4994986e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_4.vtk",
+          "bytes": 1146,
+          "raw_sha256": "3b372e96772dec4eb0d3a19f6afc761a83435bba3d9d691aaae145cf5b621840",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "3b372e96772dec4eb0d3a19f6afc761a83435bba3d9d691aaae145cf5b621840",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.1232338e-18,
+            "ROTATION": 0.0,
+            "REACTION": 2415.0793,
+            "REACTION_MOMENT": 1.7763568e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_5.vtk",
+          "bytes": 1158,
+          "raw_sha256": "d0086952ccef9c775f5e14f15778d1ba9cbeb12c4a01f5d570573c439626ef12",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d0086952ccef9c775f5e14f15778d1ba9cbeb12c4a01f5d570573c439626ef12",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2588.2146,
+            "REACTION_MOMENT": 1.0255801e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_6.vtk",
+          "bytes": 1158,
+          "raw_sha256": "1bfc476da62356bd9cec5ddb9abd9a9b3ba876eee06346ff73d849a378920904",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "1bfc476da62356bd9cec5ddb9abd9a9b3ba876eee06346ff73d849a378920904",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050000001,
+            "ROTATION": 0.0,
+            "REACTION": 2450.5471,
+            "REACTION_MOMENT": 1.7810059e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_7.vtk",
+          "bytes": 1155,
+          "raw_sha256": "633fea8633589796f9bbaede0beb1cd5e07bee03931ff3b3a7b0c30727d8c633",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "633fea8633589796f9bbaede0beb1cd5e07bee03931ff3b3a7b0c30727d8c633",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 1131.7623,
+            "REACTION_MOMENT": 3.4532209e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_stock_patch/vtk_output/Structure_0_8.vtk",
+          "bytes": 1158,
+          "raw_sha256": "87e2bdf89fcf4d25b0c40f1f04d61ddf7590bf42c3a72c0f82f50b6d4c3701af",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "87e2bdf89fcf4d25b0c40f1f04d61ddf7590bf42c3a72c0f82f50b6d4c3701af",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.2246468e-17,
+            "ROTATION": 0.0,
+            "REACTION": 2419.7502,
+            "REACTION_MOMENT": 2.8238271e-14
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_corotational_rigid",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/Mesh.mdpa": {
+          "bytes": 689,
+          "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/ProjectParameters.json": {
+          "bytes": 3764,
+          "raw_sha256": "f9c42b8f14d58a03419dd91f67ea95141d429c7f536943c1821002daebb817fb",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "7dd65053c902f38b663797fa5f7a46ff9af39abcf1acb6fe82ffcc8963aaaa07"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_1.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_2.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_3.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_4.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_5.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_6.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_7.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rigid/vtk_output/Structure_0_8.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d82f9067774b70b228f450f71dd48aed6185d7965d16c438dfeaf4bb7e86d3e8",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 7.4688089e-10,
+            "REACTION_MOMENT": 2.7523765e-09
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_corotational_rigid",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/Mesh.mdpa": {
+          "bytes": 661,
+          "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/ProjectParameters.json": {
+          "bytes": 3763,
+          "raw_sha256": "0f14a67606b11d64dc802565847fd13ead37ed5388901ec0a43cf0cfaa4fe12e",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "123414d7c8f2faeead47b7e9aeb3cbf9fb6dd4b7a005627ccc48d9fb20849ac1"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_1.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_2.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_3.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_4.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_5.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_6.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_7.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rigid/vtk_output/Structure_0_8.vtk",
+          "bytes": 1157,
+          "raw_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d522317f716efffd8cf43700b30a19a9e6ca587a1e4d56ea56f5acdcbaed27bf",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.69999999,
+            "ROTATION": 0.0,
+            "REACTION": 2.0496425e-10,
+            "REACTION_MOMENT": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_corotational_deformation",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/Mesh.mdpa": {
+          "bytes": 689,
+          "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/ProjectParameters.json": {
+          "bytes": 4846,
+          "raw_sha256": "1554b6ee76ddd3a15af274eb1eadd0fca97b732dc3649e7b402d8421a91fa52d",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "061fbdccfc4888569875c969ed62a545c23520ec3fd6c6ca3559d597a06c1c44"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_1.vtk",
+          "bytes": 1155,
+          "raw_sha256": "ee9b2601727b0cb85edbc11e70b76152a6d843b1f1c77c9b74d8cdacd95261a2",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "ee9b2601727b0cb85edbc11e70b76152a6d843b1f1c77c9b74d8cdacd95261a2",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 1438.5155
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_2.vtk",
+          "bytes": 1153,
+          "raw_sha256": "7ea475659da568e1a7e4ba3b6ffdd47579012f6ee23f9786f5474289d13482fb",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "7ea475659da568e1a7e4ba3b6ffdd47579012f6ee23f9786f5474289d13482fb",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050162636,
+            "ROTATION": 0.0,
+            "REACTION": 2789.3137,
+            "REACTION_MOMENT": 1327.8612
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_3.vtk",
+          "bytes": 1153,
+          "raw_sha256": "4e14bc49af4081ef829e224e742966b2b30ac71df91a9edd35eb880129c5218c",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "4e14bc49af4081ef829e224e742966b2b30ac71df91a9edd35eb880129c5218c",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.03551849,
+            "ROTATION": 0.0,
+            "REACTION": 792.88129,
+            "REACTION_MOMENT": 1037.6976
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_4.vtk",
+          "bytes": 1159,
+          "raw_sha256": "b6b08da62369fc5ec18df6095c062341f8135d6a7ac3272e1e6959f06544229b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "b6b08da62369fc5ec18df6095c062341f8135d6a7ac3272e1e6959f06544229b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.30000001,
+            "ROTATION": 0.0,
+            "REACTION": 2849.6416,
+            "REACTION_MOMENT": 1574.6654
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_5.vtk",
+          "bytes": 1160,
+          "raw_sha256": "0cc979e2eb47ede417c92d02d2878fc659921182e362ee15f503b98f35c0e447",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "0cc979e2eb47ede417c92d02d2878fc659921182e362ee15f503b98f35c0e447",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29929289,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1404,
+            "REACTION_MOMENT": 1319.4813
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_6.vtk",
+          "bytes": 1159,
+          "raw_sha256": "01c32dddeac8e5290291ee3198490482bfde106235768cf52036a9d0e7557eae",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "01c32dddeac8e5290291ee3198490482bfde106235768cf52036a9d0e7557eae",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29900277,
+            "ROTATION": 0.0,
+            "REACTION": 2775.991,
+            "REACTION_MOMENT": 1276.9709
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_7.vtk",
+          "bytes": 1159,
+          "raw_sha256": "1b2ef17a893ae24e0527c7799ef9c139eccad88b85f3ddd3685c729bea9f694b",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "1b2ef17a893ae24e0527c7799ef9c139eccad88b85f3ddd3685c729bea9f694b",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29929563,
+            "ROTATION": 0.0,
+            "REACTION": 806.20404,
+            "REACTION_MOMENT": 1088.588
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_deformation/vtk_output/Structure_0_8.vtk",
+          "bytes": 1158,
+          "raw_sha256": "c81f8f595f172902ed26412af13266280ccd436089a047b5f1894de818c57f8f",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "c81f8f595f172902ed26412af13266280ccd436089a047b5f1894de818c57f8f",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.30000001,
+            "ROTATION": 0.0,
+            "REACTION": 2851.71,
+            "REACTION_MOMENT": 1583.6892
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_corotational_deformation",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/Mesh.mdpa": {
+          "bytes": 661,
+          "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/ProjectParameters.json": {
+          "bytes": 4845,
+          "raw_sha256": "9c716dbbb55655fd3d49c7af30cb3a291e05e2ad4c9e1b660238c96d13ade2bc",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "a21a98b07aff5a9ac9dbd50a42f040b55cf9a08c0653ed7b931db2da3a59faa3"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_1.vtk",
+          "bytes": 1144,
+          "raw_sha256": "87faa4284bd204a93f595498bd2ac4c88daed2fa831243086262d8d8251c3588",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "87faa4284bd204a93f595498bd2ac4c88daed2fa831243086262d8d8251c3588",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.035355341,
+            "ROTATION": 0.0,
+            "REACTION": 2817.2495,
+            "REACTION_MOMENT": 8.2004984e-12
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_2.vtk",
+          "bytes": 1144,
+          "raw_sha256": "5b057b74fe3b2d27fac637a7d0112a91dc2a131b4a35d4c7a14e52382e4e5eb5",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "5b057b74fe3b2d27fac637a7d0112a91dc2a131b4a35d4c7a14e52382e4e5eb5",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.050162636,
+            "ROTATION": 0.0,
+            "REACTION": 2789.3137,
+            "REACTION_MOMENT": 6.3055954e-12
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_3.vtk",
+          "bytes": 1143,
+          "raw_sha256": "fb039af570809556305e5664e50b90674a1fe6265973a1dd750cc00d55c37dc9",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "fb039af570809556305e5664e50b90674a1fe6265973a1dd750cc00d55c37dc9",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.03551849,
+            "ROTATION": 0.0,
+            "REACTION": 792.88129,
+            "REACTION_MOMENT": 1.3319579e-11
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_4.vtk",
+          "bytes": 1152,
+          "raw_sha256": "15bf7d822900d3f20888887afc916b29cfd600a9d8f8609ed683c97f08345622",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "15bf7d822900d3f20888887afc916b29cfd600a9d8f8609ed683c97f08345622",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.30000001,
+            "ROTATION": 0.0,
+            "REACTION": 2849.6416,
+            "REACTION_MOMENT": 1.9514779e-14
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_5.vtk",
+          "bytes": 1148,
+          "raw_sha256": "61f8b22bec9ad7cfddd670a0cb1fae0d9487e1c666c81e984f7f7d66e38970ed",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "61f8b22bec9ad7cfddd670a0cb1fae0d9487e1c666c81e984f7f7d66e38970ed",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29929289,
+            "ROTATION": 0.0,
+            "REACTION": 2787.1404,
+            "REACTION_MOMENT": 8.0655014e-12
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_6.vtk",
+          "bytes": 1150,
+          "raw_sha256": "8d54c6fa385c9122afb769518fbfbeb955b71c30a1c3ceeb629329a55d4a7c57",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "8d54c6fa385c9122afb769518fbfbeb955b71c30a1c3ceeb629329a55d4a7c57",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29900277,
+            "ROTATION": 0.0,
+            "REACTION": 2775.991,
+            "REACTION_MOMENT": 3.8416744e-12
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_7.vtk",
+          "bytes": 1149,
+          "raw_sha256": "e2d049f7d8d5334cab03d24eacc610a164eb0b08728677b60f58180b2a65e7d9",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "e2d049f7d8d5334cab03d24eacc610a164eb0b08728677b60f58180b2a65e7d9",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.29929563,
+            "ROTATION": 0.0,
+            "REACTION": 806.20404,
+            "REACTION_MOMENT": 1.4908349e-11
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_deformation/vtk_output/Structure_0_8.vtk",
+          "bytes": 1152,
+          "raw_sha256": "eb8f9f0000ffbc35d0857e73f4cf9ec1474ceaa11cfceb4768f6cd166faca649",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "eb8f9f0000ffbc35d0857e73f4cf9ec1474ceaa11cfceb4768f6cd166faca649",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.30000001,
+            "ROTATION": 0.0,
+            "REACTION": 2851.71,
+            "REACTION_MOMENT": 2.4734721e-14
+          }
+        }
+      ]
+    },
+    {
+      "example": "csdsg3_corotational_rotation",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/Mesh.mdpa": {
+          "bytes": 689,
+          "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/ProjectParameters.json": {
+          "bytes": 3820,
+          "raw_sha256": "fb5816dfaf5ec04000aef361862ac59664ebc22094ae3c44a46d3d3e4be8857c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "d3c7c62440f59aa52bb2b751cd95b735921983018b21fa1117894c7d94519695"
+        },
+        "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_1.vtk",
+          "bytes": 1162,
+          "raw_sha256": "94fdc38584719c00d51a548911e63410eefad2f9642759ab6f374000e9dd402e",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "94fdc38584719c00d51a548911e63410eefad2f9642759ab6f374000e9dd402e",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.7774089,
+            "ROTATION": 0.0,
+            "REACTION": 1190.9917,
+            "REACTION_MOMENT": 10835.01
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_2.vtk",
+          "bytes": 1159,
+          "raw_sha256": "ba4162c8cb585eb6ce37990af602c0b06ba990eca089b5f94b472904c4914f5d",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "ba4162c8cb585eb6ce37990af602c0b06ba990eca089b5f94b472904c4914f5d",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.7057136,
+            "ROTATION": 0.0,
+            "REACTION": 1814.2334,
+            "REACTION_MOMENT": 10193.36
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_3.vtk",
+          "bytes": 1160,
+          "raw_sha256": "a118298d62acb8fd0b0471efb0960911ecfc2d257a8d6d10e87caa9a66082793",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "a118298d62acb8fd0b0471efb0960911ecfc2d257a8d6d10e87caa9a66082793",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 2.7207561,
+            "ROTATION": 0.0,
+            "REACTION": 2094.0117,
+            "REACTION_MOMENT": 8625.793
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_4.vtk",
+          "bytes": 1161,
+          "raw_sha256": "506f404e379ea8dee49061cb3f66eced141fdd8a99366d9e45799ed472be8301",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "506f404e379ea8dee49061cb3f66eced141fdd8a99366d9e45799ed472be8301",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 3.7433233,
+            "ROTATION": 0.0,
+            "REACTION": 2080.8096,
+            "REACTION_MOMENT": 6816.9751
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_5.vtk",
+          "bytes": 1162,
+          "raw_sha256": "2de8e2c94ae6c9027441b1c5942779adfbdc7fcbd96d4ed02c684eaae851a1ce",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "2de8e2c94ae6c9027441b1c5942779adfbdc7fcbd96d4ed02c684eaae851a1ce",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 4.696208,
+            "ROTATION": 0.0,
+            "REACTION": 2425.2415,
+            "REACTION_MOMENT": 5267.374
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_6.vtk",
+          "bytes": 1162,
+          "raw_sha256": "9c2f090429f48172e63b689a8f9e143583f73ee97ebbf69c684161c4ff4917ff",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "9c2f090429f48172e63b689a8f9e143583f73ee97ebbf69c684161c4ff4917ff",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 5.5227761,
+            "ROTATION": 0.0,
+            "REACTION": 2717.1941,
+            "REACTION_MOMENT": 4109.7437
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_7.vtk",
+          "bytes": 1162,
+          "raw_sha256": "df80ae52db50ca7717a942e129f1596b524851a1de9ac7c83d208421c73bddc7",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "df80ae52db50ca7717a942e129f1596b524851a1de9ac7c83d208421c73bddc7",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.19841,
+            "ROTATION": 0.0,
+            "REACTION": 2889.7439,
+            "REACTION_MOMENT": 3255.2385
+          }
+        },
+        {
+          "relative_path": "regression/examples/csdsg3_corotational_rotation/vtk_output/Structure_0_8.vtk",
+          "bytes": 1161,
+          "raw_sha256": "d8936ccc343e8da6eb2ca03cd180c9bb0fb475ed6885b6c8d45287604d63c36d",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "d8936ccc343e8da6eb2ca03cd180c9bb0fb475ed6885b6c8d45287604d63c36d",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.7285719,
+            "ROTATION": 0.0,
+            "REACTION": 2998.0171,
+            "REACTION_MOMENT": 2602.738
+          }
+        }
+      ]
+    },
+    {
+      "example": "mitc4_corotational_rotation",
+      "expected_count": 8,
+      "input_hashes": {
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/MainKratos.py": {
+          "bytes": 486,
+          "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/Mesh.mdpa": {
+          "bytes": 661,
+          "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/ProjectParameters.json": {
+          "bytes": 3819,
+          "raw_sha256": "8293bba01cb01ed21fb27d497d811953bf21fd429a9a797f23b2a24a7a09fdd7",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "70aba860e3d6373ee6c7583545e607041b7eac5a03028212aec0f7b31de2f713"
+        },
+        "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/StructuralMaterials.json": {
+          "bytes": 1163,
+          "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+          "encoding": "UTF-8",
+          "line_endings": "CRLF",
+          "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+        }
+      },
+      "outputs": [
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_1.vtk",
+          "bytes": 1153,
+          "raw_sha256": "45ff12767d796102cebf162f5dcf0d64a638fe7e0cdfce0c93df17494b713c61",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "45ff12767d796102cebf162f5dcf0d64a638fe7e0cdfce0c93df17494b713c61",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 0.7774089,
+            "ROTATION": 0.0,
+            "REACTION": 3247.282,
+            "REACTION_MOMENT": 30288.461
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_2.vtk",
+          "bytes": 1153,
+          "raw_sha256": "270379b0c1653bdd71739cdf401dd39202e706e6fca810ae2bc0ef6d848595e6",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "270379b0c1653bdd71739cdf401dd39202e706e6fca810ae2bc0ef6d848595e6",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 1.7057136,
+            "ROTATION": 0.0,
+            "REACTION": 2447.0249,
+            "REACTION_MOMENT": 2695.0876
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_3.vtk",
+          "bytes": 1153,
+          "raw_sha256": "3ffba0d5be80c1d65d6449deabcb34cdf25f70c1fbdf7a828a73fe8c3943fc65",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "3ffba0d5be80c1d65d6449deabcb34cdf25f70c1fbdf7a828a73fe8c3943fc65",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 2.7207561,
+            "ROTATION": 0.0,
+            "REACTION": 2663.7007,
+            "REACTION_MOMENT": 1914.7279
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_4.vtk",
+          "bytes": 1152,
+          "raw_sha256": "11a63123dddece35ce23aa177ee8679fded416146d4eb222a3e88e320b777d25",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "11a63123dddece35ce23aa177ee8679fded416146d4eb222a3e88e320b777d25",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 3.7433233,
+            "ROTATION": 0.0,
+            "REACTION": 2802.4297,
+            "REACTION_MOMENT": 1745.4187
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_5.vtk",
+          "bytes": 1153,
+          "raw_sha256": "ff5dfec842a86e7816f02278bed467bdbe20c645308a7a4b2a1fdb37c49be89f",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "ff5dfec842a86e7816f02278bed467bdbe20c645308a7a4b2a1fdb37c49be89f",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 4.696208,
+            "ROTATION": 0.0,
+            "REACTION": 2904.4761,
+            "REACTION_MOMENT": 1719.1239
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_6.vtk",
+          "bytes": 1153,
+          "raw_sha256": "ba58f2c6de48b6617a1b81f59394253a4adb86be67876a42784d382dd10e36b2",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "ba58f2c6de48b6617a1b81f59394253a4adb86be67876a42784d382dd10e36b2",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 5.5227761,
+            "ROTATION": 0.0,
+            "REACTION": 2976.7905,
+            "REACTION_MOMENT": 1782.8596
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_7.vtk",
+          "bytes": 1153,
+          "raw_sha256": "4275270696b8efbf54a2026debf81adb6e1e6010deb059f49070c872ec68d814",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "4275270696b8efbf54a2026debf81adb6e1e6010deb059f49070c872ec68d814",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.19841,
+            "ROTATION": 0.0,
+            "REACTION": 3024.7437,
+            "REACTION_MOMENT": 1922.0922
+          }
+        },
+        {
+          "relative_path": "regression/examples/mitc4_corotational_rotation/vtk_output/Structure_0_8.vtk",
+          "bytes": 1153,
+          "raw_sha256": "931619d485a10d92036ec17e5395769dd72b67ae14502c33404fd95c9a3bf493",
+          "encoding": "UTF-8",
+          "line_endings": "LF",
+          "canonical_lf_sha256": "931619d485a10d92036ec17e5395769dd72b67ae14502c33404fd95c9a3bf493",
+          "maximum_absolute_field_value": {
+            "DISPLACEMENT": 6.7285719,
+            "ROTATION": 0.0,
+            "REACTION": 3053.8484,
+            "REACTION_MOMENT": 2126.2107
+          }
+        }
+      ]
+    }
+  ]
+}

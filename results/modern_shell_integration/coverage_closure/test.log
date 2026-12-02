@@ -1,0 +1,35 @@
+Task 06a.1 verification process record
+native_install: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+task06a_section: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a/section_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression
+task06a_element: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a/element_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression
+task06a_examples: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a/run_examples.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression
+native_constitutive: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u -m unittest -v tests.test_native tests.test_reference tests.test_canonical_native tests.test_canonical_inputs
+qualification: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u -m unittest -v tests.test_projected_qualification tests.test_projected_coverage_closure tests.test_scientific_qualification
+fused_contracts: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts
+provenance: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/metadata.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure
+native_observer_build: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=bash scripts/task06a1/build_trace.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1
+section_tangent: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/section.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure
+elastic: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/elastic.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure
+dimensional_resultants: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/resultants.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure
+history: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/history.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure /mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1
+CSDSG3_rigid_motion: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/rotation.py /tmp/tmp.nghrWJdXAk/CSDSG3 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1 examples/structural_mechanics/modern_shell_coverage/rigid_motion.json CSDSG3
+MITC4_rigid_motion: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress argv=python3 -u scripts/task06a1/rotation.py /tmp/tmp.nghrWJdXAk/MITC4 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1 examples/structural_mechanics/modern_shell_coverage/rigid_motion.json MITC4
+csdsg3_elastic_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch log=regression/examples/csdsg3_elastic_patch/run.log
+csdsg3_projected_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch log=regression/examples/csdsg3_projected_patch/run.log
+csdsg3_constrained_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch log=regression/examples/csdsg3_constrained_patch/run.log
+csdsg3_stock_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch log=regression/examples/csdsg3_stock_patch/run.log
+mitc4_elastic_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch log=regression/examples/mitc4_elastic_patch/run.log
+mitc4_projected_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch log=regression/examples/mitc4_projected_patch/run.log
+mitc4_constrained_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch log=regression/examples/mitc4_constrained_patch/run.log
+mitc4_stock_patch: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch log=regression/examples/mitc4_stock_patch/run.log
+csdsg3_corotational_rigid: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid log=regression/examples/csdsg3_corotational_rigid/run.log
+mitc4_corotational_rigid: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid log=regression/examples/mitc4_corotational_rigid/run.log
+csdsg3_corotational_deformation: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation log=regression/examples/csdsg3_corotational_deformation/run.log
+mitc4_corotational_deformation: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation log=regression/examples/mitc4_corotational_deformation/run.log
+csdsg3_corotational_rotation: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation log=regression/examples/csdsg3_corotational_rotation/run.log
+mitc4_corotational_rotation: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation log=regression/examples/mitc4_corotational_rotation/run.log
+Native unittest totals: 50
+Regenerable VTK files: 112
+Compatible accepted rigid steps: 890
+Covariance accepted steps: 24
+Verified six smooth targets in all eight columns and one mixed direction.

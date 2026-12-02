@@ -1,0 +1,43 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=python3 -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts 
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_all_measures_and_response_flags (tests.test_projected_combined_response.TestProjectedCombinedResponse.test_all_measures_and_response_flags) ... ok
+test_rejected_trial_then_finalize_different_target (tests.test_projected_combined_response.TestProjectedCombinedResponse.test_rejected_trial_then_finalize_different_target) ... ok
+test_check_requires_yield_stress (tests.test_projected_task05b_contracts.TestFailureBehavior.test_check_requires_yield_stress) ... ok
+test_invalid_material_parameters_raise (tests.test_projected_task05b_contracts.TestFailureBehavior.test_invalid_material_parameters_raise) ... ok
+test_nonfinite_strain_raises (tests.test_projected_task05b_contracts.TestFailureBehavior.test_nonfinite_strain_raises) ... ok
+test_deformation_gradient_response_matches_element_strain (tests.test_projected_task05b_contracts.TestInternallyCalculatedStrain.test_deformation_gradient_response_matches_element_strain) ... ok
+test_clone_independence (tests.test_projected_task05b_contracts.TestMaterialHistory.test_clone_independence) ... ok
+test_elastic_unloading_and_renewed_yielding (tests.test_projected_task05b_contracts.TestMaterialHistory.test_elastic_unloading_and_renewed_yielding) ... ok
+test_multiple_trials_one_finalize (tests.test_projected_task05b_contracts.TestMaterialHistory.test_multiple_trials_one_finalize) ... ok
+test_reinitialization (tests.test_projected_task05b_contracts.TestMaterialHistory.test_reinitialization) ... ok
+test_rejected_trial_then_accepted_target (tests.test_projected_task05b_contracts.TestMaterialHistory.test_rejected_trial_then_accepted_target) ... ok
+test_trial_a_then_trial_b (tests.test_projected_task05b_contracts.TestMaterialHistory.test_trial_a_then_trial_b) ... ok
+test_trial_idempotence (tests.test_projected_task05b_contracts.TestMaterialHistory.test_trial_idempotence) ... ok
+test_resize_and_untouched_buffers (tests.test_projected_task05b_contracts.TestOutputDimensions.test_resize_and_untouched_buffers) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.013s
+
+OK
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+exit=0

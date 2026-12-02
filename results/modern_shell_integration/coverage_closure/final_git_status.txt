@@ -1,0 +1,7 @@
+## main...origin/main
+ M .gitignore
+ M docs/VERIFICATION_PLAN.md
+ M docs/modern_shell_integration_findings.md
+?? examples/structural_mechanics/modern_shell_coverage/
+?? results/modern_shell_integration/coverage_closure/
+?? scripts/task06a1/

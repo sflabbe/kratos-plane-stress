@@ -1,0 +1,44 @@
+{
+  "system": "N-mm",
+  "unit_by_quantity": {
+    "material_stress": "MPa = N/mm²",
+    "membrane_resultant": "N/mm",
+    "bending_resultant": "N·mm/mm",
+    "transverse_shear_resultant": "N/mm",
+    "nodal_translational_reaction_or_rhs": "N",
+    "nodal_rotational_reaction_or_rhs": "N·mm",
+    "curvature": "1/mm",
+    "strain": "dimensionless",
+    "section_work_integrated_over_area": "N·mm"
+  },
+  "quadrature": {
+    "thickness_mm": 2.0,
+    "z_mm": [1.0, 0.5, 0.0, -0.5, -1.0],
+    "w_mm": [0.16666666666666666, 0.6666666666666666, 0.3333333333333333, 0.6666666666666666, 0.16666666666666666],
+    "sum_w_mm": 2.0,
+    "sum_w_abs_z_mm2": 1.0,
+    "derivation": "For each matched material stress component, |δN_i| <= Σ w |δσ_i| and |δM_i| <= Σ w |z| |δσ_i|; use the corresponding component error bound before taking maxima. Shear is elastic with τ_i = sG_iγ_i, so |δV_i| <= Σ w |δτ_i|. The same 1e-4 MPa or 0.005 MPa equivalent stress budget is used as a conservative bound on δτ_i; the shear formula is verified independently.",
+    "normalization": "For the corrected plastic regression, divide component errors by FY times the corresponding weight sum. The history and covariance evidence also gives absolute component-group errors."
+  },
+  "projected": {"material_stress_abs_MPa": 0.0001, "N_abs_N_per_mm": 0.0002, "M_abs_N_mm_per_mm": 0.0001, "V_abs_N_per_mm": 0.0002},
+  "constrained_equivalent_discrete_path": {"material_stress_abs_MPa": 0.005, "N_abs_N_per_mm": 0.01, "M_abs_N_mm_per_mm": 0.005, "V_abs_N_per_mm": 0.01},
+  "tangent": {
+    "target_relative": 0.000001,
+    "strain_transform": "q_s = S q, S = diag(1,1,1,h,h,h,1,1); q = S^-1 q_s",
+    "resultant_transform": "r^T δq = r_s^T δq_s implies r_s = S^-T r; all components of r_s have units N/mm",
+    "matrix_transform": "K_s = ∂r_s/∂q_s = S^-T K S^-1, with every entry in N/mm",
+    "normalization": "Full matrix Frobenius errors use the modal reference matrix norm. Each column and the mixed direction use their own reference norms. Nonzero blocks use their reference block norm, and zero blocks use the full matrix norm (zero threshold 1e-12 times that norm). All eight central differences and the mixed direction must preserve every layer branch at a common perturbation size.",
+    "steps_scaled": [0.0001, 0.00003, 0.00001, 0.000003, 0.000001, 0.0000003, 0.0000001, 0.00000003, 0.00000001]
+  },
+  "rigid_motion_and_covariance": {
+    "nodal_force_scale_N": 4700.0,
+    "nodal_moment_scale_N_mm": 47000.0,
+    "derivation": "F* = FY h L and M* = F* L with FY=235 MPa, h=2 mm, L=10 mm. Component maxima over all nodes are checked separately at a relative 1e-10.",
+    "material_stress_abs_MPa": 0.0001,
+    "scaled_strain_or_difference": 1e-12,
+    "position_abs_mm": 1e-12,
+    "orientation_matrix_entry_abs": 1e-12,
+    "energy_equivalent": "Half q·r integrated over area at a step. This is a corroborating elastic work measure for rigid controls. It is not a plastic stored-energy functional."
+  },
+  "legacy_evidence": "The original mixed membrane/bending/shear maximum is a numerical aggregate of different dimensions. A header or report describing it as MPa is not a material stress measurement. Use section_resultant_acceptance.csv for separated, corrected P/C regression comparisons."
+}

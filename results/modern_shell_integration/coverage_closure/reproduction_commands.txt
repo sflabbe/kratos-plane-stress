@@ -1,0 +1,49 @@
+Task 06a.1, Debian WSL2, pinned Kratos v10.4.3 Release.
+Run from the repository root in Debian. The source and installation are read-only inputs.
+No historical evidence directory is a destination.
+
+The runner defaults to these existing locations. Override the exported values
+if the corresponding pinned source and same optimized installation were relocated.
+
+export KRATOS_SOURCE=/home/sebastian/task03a-kratos-v10.4.3/Kratos
+export KRATOS_INSTALL=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+FRESH_TASK06A1_OUT="$PWD/.build/task06a1-reproduction"
+mkdir "$FRESH_TASK06A1_OUT"
+
+# Run the original tests and canonical examples. This also regenerates all 112 VTK files.
+bash scripts/task06a1/regression.sh "$FRESH_TASK06A1_OUT/regression"
+
+# Run the supplemental section, native shell, history and rotation cases.
+# Only the standalone read-only observation module is compiled.
+bash scripts/task06a1/supplement.sh "$FRESH_TASK06A1_OUT" "$PWD/.build/task06a1-reproduction-observer"
+
+# Check regression outcomes and recreate the coverage summary, process rollup,
+# regenerable-output manifest and extracted canonical numerical fields.
+bash scripts/task06a1/run_python.sh scripts/task06a1/package.py summary "$FRESH_TASK06A1_OUT"
+
+# Optional standalone minimal runs from the same repo root, after building the observer.
+mkdir "$FRESH_TASK06A1_OUT/csdsg3-only" "$FRESH_TASK06A1_OUT/mitc4-only"
+bash scripts/task06a1/run_python.sh scripts/task06a1/rotation.py "$FRESH_TASK06A1_OUT/csdsg3-only" "$PWD/.build/task06a1-reproduction-observer" examples/structural_mechanics/modern_shell_coverage/rigid_motion.json CSDSG3
+bash scripts/task06a1/run_python.sh scripts/task06a1/rotation.py "$FRESH_TASK06A1_OUT/mitc4-only" "$PWD/.build/task06a1-reproduction-observer" examples/structural_mechanics/modern_shell_coverage/rigid_motion.json MITC4
+
+# Validate the repository's portable evidence and check a local export.
+# The output ZIP is for verification and excludes all VTK trees.
+python3 scripts/task06a1/package.py verify results/modern_shell_integration/coverage_closure --archive "$FRESH_TASK06A1_OUT/portable-export.zip"
+
+# Test the ZIP as the only source of project files. Use a fresh directory.
+EXPORTED_TASK06A1_ROOT="$PWD/.build/task06a1-export-reproduction"
+mkdir "$EXPORTED_TASK06A1_ROOT"
+unzip -q "$FRESH_TASK06A1_OUT/portable-export.zip" -d "$EXPORTED_TASK06A1_ROOT"
+(
+    cd "$EXPORTED_TASK06A1_ROOT"
+    mkdir reproduction
+    bash scripts/task06a1/regression.sh reproduction/regression
+    bash scripts/task06a1/supplement.sh reproduction reproduction/observer
+    python3 scripts/task06a1/package.py summary reproduction
+)
+python3 scripts/task06a1/package.py compare results/modern_shell_integration/coverage_closure --rerun "$EXPORTED_TASK06A1_ROOT/reproduction"
+
+The original incompatible in-plane controls are the two
+*_corotational_rotation source directories under modern_shell_validation.
+Their fresh executions are part of regression.sh. The new rotation deck also
+contains controlled subdivision, constrained-drilling and absolute-log rows.

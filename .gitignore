@@ -27,3 +27,5 @@ vtk_output/
 !results/constitutive_optimization/preflight_rerun/*.csv
 # Task 06a modern shell integration evidence
 !results/modern_shell_integration/*.csv
+# Task 06a.1 portable numerical evidence, including fresh regression CSVs.
+!results/modern_shell_integration/coverage_closure/**/*.csv

@@ -1,0 +1,2255 @@
+{
+  "category": "portable required evidence",
+  "file_count": 281,
+  "manifest_self_hash": "excluded to avoid recursion",
+  "entries": [
+    {
+      "path": ".gitignore",
+      "bytes": 1190,
+      "raw_sha256": "3698846a023b03dd1f3e8bdc5984104c2c78c98f6f322277f5993c420a966f51",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "159b4f41a9b3441dd7e4bb1c8ead12b373718ed83f4c9b8d4bddf1c821c0d6ba"
+    },
+    {
+      "path": "docs/VERIFICATION_PLAN.md",
+      "bytes": 69484,
+      "raw_sha256": "f71efdba6dea6af98cdc625fce05520d6a221f3a3523a67c9dab7ab8612788c9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5ae76e801bb97f0a023050e8b17a5aa0fd02a87a65e42f09c76826b5b14f780f"
+    },
+    {
+      "path": "docs/modern_shell_integration_findings.md",
+      "bytes": 25020,
+      "raw_sha256": "ed58f9baa82019a07a1898cfa4fd745cf955ad7a22b63e19077ab4c5581c41fb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ed58f9baa82019a07a1898cfa4fd745cf955ad7a22b63e19077ab4c5581c41fb"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_coverage/README.md",
+      "bytes": 724,
+      "raw_sha256": "b414bf6d13e22f4f9754cc8095ee48bac0b2f732e53951a11b561744c571bc1b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b414bf6d13e22f4f9754cc8095ee48bac0b2f732e53951a11b561744c571bc1b"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_coverage/rigid_motion.json",
+      "bytes": 737,
+      "raw_sha256": "acd936429206833cfe2b826ddb3b4d8ea71d30cf0acd1702cd1c4ba60a6f1594",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "acd936429206833cfe2b826ddb3b4d8ea71d30cf0acd1702cd1c4ba60a6f1594"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/README.md",
+      "bytes": 936,
+      "raw_sha256": "9f7c5c9db1b1de40319ccdf9e1cb20c2d4931dd9743d27b2b04dc2f2e085a884",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "fd3541ab060a779c0c562ff539972bf36856dbf2218090ebde88e3ce4945bedc"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/README.md",
+      "bytes": 1002,
+      "raw_sha256": "e20e8f2fbaa8ead951e779d80ddba07a14f342c7634b30241c54acbcf175684b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "04f441f1dd3785bdb5fbcbd051b208694c6b63f56a7c1c809a62beecdb764e8e"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/ProjectParameters.json",
+      "bytes": 3889,
+      "raw_sha256": "6d734b18c4aef31cf9ad4936688ad6a6f309e815ab65b187b0c688b178884c8d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d195e836e3cf1de130eaff6644f1216d90959df90ac5ac3683f97303a3f2ad67"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_constrained_patch/source/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/README.md",
+      "bytes": 592,
+      "raw_sha256": "0fe6687b780dd90a3e6a9da4ed39c7626d629fda119a6c481623b02482eb7d29",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0db8b8125d91f193d0274fbe33dd43ea85142000f0c07721fa4d3023793c0e3e"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/ProjectParameters.json",
+      "bytes": 4846,
+      "raw_sha256": "1554b6ee76ddd3a15af274eb1eadd0fca97b732dc3649e7b402d8421a91fa52d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "061fbdccfc4888569875c969ed62a545c23520ec3fd6c6ca3559d597a06c1c44"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_deformation/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/README.md",
+      "bytes": 555,
+      "raw_sha256": "ad23ec850b361265cea189dbc7e0b9d98bb9c5b9cbb7c374acb19b08c74b0773",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "ea27b89a17a7376025883f74db9b38a92a076778e3b04c67fa0d4452d59d2967"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/ProjectParameters.json",
+      "bytes": 3764,
+      "raw_sha256": "f9c42b8f14d58a03419dd91f67ea95141d429c7f536943c1821002daebb817fb",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7dd65053c902f38b663797fa5f7a46ff9af39abcf1acb6fe82ffcc8963aaaa07"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rigid/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/README.md",
+      "bytes": 787,
+      "raw_sha256": "03d908ff5572eef5dcd0c5917eae891ac33fff5316e96ccff89e747b7a747eec",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0000d7ad38cba98a1f360c4093a0bc3003a2471a6ab88ed093ebdb9637c78613"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/ProjectParameters.json",
+      "bytes": 3820,
+      "raw_sha256": "fb5816dfaf5ec04000aef361862ac59664ebc22094ae3c44a46d3d3e4be8857c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d3c7c62440f59aa52bb2b751cd95b735921983018b21fa1117894c7d94519695"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_corotational_rotation/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/README.md",
+      "bytes": 1005,
+      "raw_sha256": "efce6985944b204ee8a3be61b23c352412135d24682500c46d2b04909b68ef88",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d2627d4bf9107f312075e792d5b46cfd054f15ee4a616acbb51490896d2302b7"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/ProjectParameters.json",
+      "bytes": 3885,
+      "raw_sha256": "6ba8f716f1c394f9f039b4926686335b41a4eb594c40d6d02919fbde38eb7c74",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "60c25e5abebd182e2970851481434271df79228a117070385b1c171fc2630526"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_elastic_patch/source/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/README.md",
+      "bytes": 996,
+      "raw_sha256": "3cfa0be186b1e65e0b9fede2c0c009cb4562d9fc956d16de319a7ee6883381bb",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d87ab690e5a0216b40e02453aa3a32224a0422c0b05d291c21d844347a622b22"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/ProjectParameters.json",
+      "bytes": 3887,
+      "raw_sha256": "f0194ef5dd0b51b3dff4201c342e2f0df6d29a928285a94a0eb20a3c60d7c33f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "eb8ba85d695dfa23e72a4a918a386cd6e70a6c6834d932e1a9ae289e581a02ed"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_projected_patch/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/README.md",
+      "bytes": 1024,
+      "raw_sha256": "8074c4e171385e252392065e48bcedadd0100f4547b3d2440c5949086315c5cb",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "02777a278be01c7b4a3e11266f5544c6312d0c8b99886d306132b9101f9473c4"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/ProjectParameters.json",
+      "bytes": 3883,
+      "raw_sha256": "dc05f0ec3bc9680ca503fa9932f8fb5dc371c9252737c9a1adf8ea54f19a9fe2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "88d9a8161d16ed5fbdf904e4cedc27c5c0a7361e3a5fa10352c95c059f976c69"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/csdsg3_stock_patch/source/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/README.md",
+      "bytes": 993,
+      "raw_sha256": "de66318592b9256b259bc5aa02d798b0b8e732382f213b00e2a94c143a4b11d9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3704b13a27f8bad52b3a148e17734d440b6c50caab3dfc4a11216a4c26a672ba"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/ProjectParameters.json",
+      "bytes": 3888,
+      "raw_sha256": "11d06b417a673891fd18fa46f5992fd3c39e6490ceb8879bd6014fd53eb85803",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3be288b6005c83812e88f5cc92f6b5cc3d1e1c192de31112b9a78badc8bae244"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_constrained_patch/source/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/README.md",
+      "bytes": 589,
+      "raw_sha256": "c203351b27ac77f469833e971ce0ed882c8055e428a9834061f30e0f3d147824",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6fec8f7d1cc78b53b128589b253b78fb873bf609f69d5a20f1afd27198f66b0a"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/ProjectParameters.json",
+      "bytes": 4845,
+      "raw_sha256": "9c716dbbb55655fd3d49c7af30cb3a291e05e2ad4c9e1b660238c96d13ade2bc",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a21a98b07aff5a9ac9dbd50a42f040b55cf9a08c0653ed7b931db2da3a59faa3"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_deformation/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/README.md",
+      "bytes": 552,
+      "raw_sha256": "e604a429b11babf80374ca90ef77271fab80b1b27130266b849c7e13e0e76bcd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3c1ae630e8c385ad7affb46a7775ffd20beff9a4eeb162f5287331b3d522ff2e"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/ProjectParameters.json",
+      "bytes": 3763,
+      "raw_sha256": "0f14a67606b11d64dc802565847fd13ead37ed5388901ec0a43cf0cfaa4fe12e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "123414d7c8f2faeead47b7e9aeb3cbf9fb6dd4b7a005627ccc48d9fb20849ac1"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rigid/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/README.md",
+      "bytes": 784,
+      "raw_sha256": "2b0a2680a9d2996d8a0968197faca6b85dbdf6cbcd111092dc0e62128189b220",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "9cae642843e2c1649ddc205ec0ee559175b10f1377015ec3a116db4834bc31bc"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/ProjectParameters.json",
+      "bytes": 3819,
+      "raw_sha256": "8293bba01cb01ed21fb27d497d811953bf21fd429a9a797f23b2a24a7a09fdd7",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70aba860e3d6373ee6c7583545e607041b7eac5a03028212aec0f7b31de2f713"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_corotational_rotation/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/README.md",
+      "bytes": 996,
+      "raw_sha256": "d287222a8788a13414a0e906985f6274c8fc5b880364c2afbdf50f7c75c9a48e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3ee00f0cadf343795be5dd08ef8ca44dda7aafb6b4f2d7615523ed6a663cd136"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/ProjectParameters.json",
+      "bytes": 3884,
+      "raw_sha256": "7eaea43c13323e89207d8e536ccd8fb5da5eb596be041b09d4c1d2a0135de5e6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "ba4ada1e8c80cd99227a0cdb6d12f41bc6bfa2bdadd2fdf112c555d2e71c4013"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_elastic_patch/source/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/README.md",
+      "bytes": 987,
+      "raw_sha256": "7b0f3bd31b75095636fe508209a3a966b1ae0797a12417b0394a0ad2762b64b6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8b5c8e414ea78acbeac2a57984acf833f5bed9f1d960062a0f381726417b8a07"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/ProjectParameters.json",
+      "bytes": 3886,
+      "raw_sha256": "d3cabd86fde7e5ff7174d738b2ea7744318a30e198f1bc191ba681a6a3e1699c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "f3a3d997bee662aa491e538be8dc14fe7284b931e88cccbd45b0e18fb4d14869"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_projected_patch/source/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/README.md",
+      "bytes": 1015,
+      "raw_sha256": "4122358bab9485390da9a4b6bdc793aa5fdeedddff91a930bd8c6e23612ebcab",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6272b60267ed07aebe0e989d10aab1110414dcc446c26467d075baa8675ef7a8"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/ProjectParameters.json",
+      "bytes": 3882,
+      "raw_sha256": "dfc53f44bd79fbb953274a87e3c8d1bd5abbfd470fe490547bbcef1d3600b1a4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "32cee6bdc3768378f607f76a7b6d48ae2112188d594bacd3b3583ae62c6db314"
+    },
+    {
+      "path": "examples/structural_mechanics/modern_shell_validation/mitc4_stock_patch/source/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_hardening_shell_patch/source/MainKratos.py",
+      "bytes": 477,
+      "raw_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_hardening_shell_patch/source/Mesh.mdpa",
+      "bytes": 586,
+      "raw_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_hardening_shell_patch/source/ProjectParameters.json",
+      "bytes": 3619,
+      "raw_sha256": "d9bc4cd66e5a7f9410a78f55ba6cdfc12487b27663e2b7a59aeb68cb66a155a6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d9bc4cd66e5a7f9410a78f55ba6cdfc12487b27663e2b7a59aeb68cb66a155a6"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_hardening_shell_patch/source/StructuralMaterials.json",
+      "bytes": 641,
+      "raw_sha256": "71c754d852b3f9bfd822b9c13f477f9ab5d504ac2d460eb02d9b106a20c5269e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "71c754d852b3f9bfd822b9c13f477f9ab5d504ac2d460eb02d9b106a20c5269e"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_mitc4_patch/source/MainKratos.py",
+      "bytes": 477,
+      "raw_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_mitc4_patch/source/Mesh.mdpa",
+      "bytes": 577,
+      "raw_sha256": "220b768caf34ca382cf7573e1266cef64d9a803eb7ceb8c657a48844304873cc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "220b768caf34ca382cf7573e1266cef64d9a803eb7ceb8c657a48844304873cc"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_mitc4_patch/source/ProjectParameters.json",
+      "bytes": 3619,
+      "raw_sha256": "beb23da0098c31b7a19313985f320687b92441089139224b2fd592b705e09167",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "beb23da0098c31b7a19313985f320687b92441089139224b2fd592b705e09167"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_mitc4_patch/source/StructuralMaterials.json",
+      "bytes": 1073,
+      "raw_sha256": "f92f1eb167609507abacadc09af1332911a11820fc4f38e9beb29117b73f12ce",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f92f1eb167609507abacadc09af1332911a11820fc4f38e9beb29117b73f12ce"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_shell_patch/source/MainKratos.py",
+      "bytes": 477,
+      "raw_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_shell_patch/source/Mesh.mdpa",
+      "bytes": 586,
+      "raw_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_shell_patch/source/ProjectParameters.json",
+      "bytes": 3619,
+      "raw_sha256": "a8824a029ad24327073a91ffc46af4cd2a6098414a7fd906a45fcf8aee6a4777",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a8824a029ad24327073a91ffc46af4cd2a6098414a7fd906a45fcf8aee6a4777"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/j2_projected_shell_patch/source/StructuralMaterials.json",
+      "bytes": 569,
+      "raw_sha256": "319fcb2224c7471bae7168873a773bd45f022a2a7b2b5f255a876a63ae1207db",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "319fcb2224c7471bae7168873a773bd45f022a2a7b2b5f255a876a63ae1207db"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/no_tension_shell_patch/source/MainKratos.py",
+      "bytes": 477,
+      "raw_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/no_tension_shell_patch/source/Mesh.mdpa",
+      "bytes": 586,
+      "raw_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "471ffe0a841cc99e15defdd4ae4f60d43a1e5eb1560f189bf27d914496ab64f1"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/no_tension_shell_patch/source/ProjectParameters.json",
+      "bytes": 3635,
+      "raw_sha256": "5df06c228968a552d2f82d066c29a03dcce4d94f851c6914e4e21a5d9e76cce0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5df06c228968a552d2f82d066c29a03dcce4d94f851c6914e4e21a5d9e76cce0"
+    },
+    {
+      "path": "examples/structural_mechanics/validation/no_tension_shell_patch/source/StructuralMaterials.json",
+      "bytes": 537,
+      "raw_sha256": "4b131a58e50c46ba7b8f09e75ae9a1675777fbe0730b9279212766e097421074",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4b131a58e50c46ba7b8f09e75ae9a1675777fbe0730b9279212766e097421074"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/acceptance_metrics.json",
+      "bytes": 3300,
+      "raw_sha256": "9a779f1a2a4fc1f3ced81e6e8fca1021435f2d45d16263f445917090670b02cc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9a779f1a2a4fc1f3ced81e6e8fca1021435f2d45d16263f445917090670b02cc"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/canonical_nodal_fields.csv",
+      "bytes": 126528,
+      "raw_sha256": "8d3da4849dec57aa4f42a36fb22a136e990c150bad577da20993def7720309bb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8d3da4849dec57aa4f42a36fb22a136e990c150bad577da20993def7720309bb"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/coverage_summary.json",
+      "bytes": 5431,
+      "raw_sha256": "7e9abcbd515bc381ccf526f2889d2c3bc2b4fd15be2e20f8dc23abe8d093ac87",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9abcbd515bc381ccf526f2889d2c3bc2b4fd15be2e20f8dc23abe8d093ac87"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/dimensional_resultants.log",
+      "bytes": 1290,
+      "raw_sha256": "b3299a567df187aa18090d8557615c6ad9c29d9c8fc25ef36e033a5da7e071d3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b3299a567df187aa18090d8557615c6ad9c29d9c8fc25ef36e033a5da7e071d3"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/elastic.log",
+      "bytes": 1252,
+      "raw_sha256": "832d11929af257e110dbf131afaeb56643daa8969ce21fd825560369e076ef67",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "832d11929af257e110dbf131afaeb56643daa8969ce21fd825560369e076ef67"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/examples/CSDSG3_rigid_motion.log",
+      "bytes": 50123,
+      "raw_sha256": "5ecec7e880a603ed1b8a92644aee27cdb9312c6826ee0ee249429569bb1d5159",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5ecec7e880a603ed1b8a92644aee27cdb9312c6826ee0ee249429569bb1d5159"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/examples/MITC4_rigid_motion.log",
+      "bytes": 55287,
+      "raw_sha256": "fb4a55b4998994806c0ec6bcf026a4bb9cf20e9e3d43d8e1a224e4505789779c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fb4a55b4998994806c0ec6bcf026a4bb9cf20e9e3d43d8e1a224e4505789779c"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/export_reproduction.log",
+      "bytes": 1741,
+      "raw_sha256": "5cda164da0042a5b8997c5ad0655fbe5c8928d2fbc3284c16cb184e8618f1613",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5cda164da0042a5b8997c5ad0655fbe5c8928d2fbc3284c16cb184e8618f1613"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/final_git_status.txt",
+      "bytes": 248,
+      "raw_sha256": "91181131fa92016cb09b387e81aed6ba6e37527ddd6b137811e271cedcb20686",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "63cab540c59adc6f34a8e7c5e02e07e42bfd19bca63806e6b5de7de2ea64c20b"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/history.log",
+      "bytes": 2643,
+      "raw_sha256": "069992ccb0393baafacb2d130e57a1194c97ee0c3e14f5f96849db8ae27888b1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "069992ccb0393baafacb2d130e57a1194c97ee0c3e14f5f96849db8ae27888b1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/initial_git_status.txt",
+      "bytes": 23,
+      "raw_sha256": "cc0e3ee75e7686ebcfd886b4de1ec508c1b4af8f1ff2c6ae3a7f5e900c0e0776",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5fbcb2990ad25e368c12219bf3ddca36e464d044e7acac16696fa8cd54159185"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/kratos_source_status.txt",
+      "bytes": 192,
+      "raw_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/metadata.json",
+      "bytes": 1880,
+      "raw_sha256": "bfe47f9dc384dbeb8d39dcc27437bec275cf6a46a70be15f15b7232715506215",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bfe47f9dc384dbeb8d39dcc27437bec275cf6a46a70be15f15b7232715506215"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/native_observer_build.log",
+      "bytes": 841,
+      "raw_sha256": "be985302b091e0c41afac22c0cf35a2af5ccd39d1c859d1da7ae3f3470f3efd0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "be985302b091e0c41afac22c0cf35a2af5ccd39d1c859d1da7ae3f3470f3efd0"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/processes.tsv",
+      "bytes": 1669,
+      "raw_sha256": "2210457895c8f831a1c94bf91e4389bac543e91419940eb1243cb5eeaf10a744",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2210457895c8f831a1c94bf91e4389bac543e91419940eb1243cb5eeaf10a744"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/provenance.log",
+      "bytes": 1281,
+      "raw_sha256": "1725f943d2831c543d54c7d66b97b7bb687f76d2c44ee9f0421e1416a8df0dd3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1725f943d2831c543d54c7d66b97b7bb687f76d2c44ee9f0421e1416a8df0dd3"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regenerable_output_manifest.json",
+      "bytes": 93517,
+      "raw_sha256": "70c16e78f35158946010bfc474fe8bac3f98946b72110e3ab721f443b2546ec8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "70c16e78f35158946010bfc474fe8bac3f98946b72110e3ab721f443b2546ec8"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/corotational_checks.csv",
+      "bytes": 4654,
+      "raw_sha256": "60660d46ec6b0089faea829791441cb1aee134faf40c43e18f8724f1c774137a",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "4ae27e430c66494d127259ed4222bf9f110ae54e2634ab6b625640b1a5a18408"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/element_history_checks.csv",
+      "bytes": 379,
+      "raw_sha256": "72ee091fcdb97829c5d6a73305c4acb11fdaa2fe864999da4ebfc66dfb505ed8",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "89b94287c1eaa7954b873ce1f4b78d62e5c171b103eb49f3e1abdc30a54a8288"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/example_run_summary.json",
+      "bytes": 4370,
+      "raw_sha256": "982dcd9339fd9a986aa4db22bc04e1e83a05996605598cf224b3a572f4a4a507",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "982dcd9339fd9a986aa4db22bc04e1e83a05996605598cf224b3a572f4a4a507"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/ProjectParameters.json",
+      "bytes": 3889,
+      "raw_sha256": "6d734b18c4aef31cf9ad4936688ad6a6f309e815ab65b187b0c688b178884c8d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d195e836e3cf1de130eaff6644f1216d90959df90ac5ac3683f97303a3f2ad67"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "e6a8c094e4a557fd36ae2c9823330e2c424b76ddcfd326753f39702afdd60bdc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e6a8c094e4a557fd36ae2c9823330e2c424b76ddcfd326753f39702afdd60bdc"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/run.log",
+      "bytes": 9535,
+      "raw_sha256": "5c875ac8fbdd109320b4832bf0a4fb68bea266942384ffc35633455977b848a5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5c875ac8fbdd109320b4832bf0a4fb68bea266942384ffc35633455977b848a5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "5c07e9436736c80909b9172b5d53bf2840eb1de11c79e47fd1357a7ac60663b8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5c07e9436736c80909b9172b5d53bf2840eb1de11c79e47fd1357a7ac60663b8"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/ProjectParameters.json",
+      "bytes": 4846,
+      "raw_sha256": "1554b6ee76ddd3a15af274eb1eadd0fca97b732dc3649e7b402d8421a91fa52d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "061fbdccfc4888569875c969ed62a545c23520ec3fd6c6ca3559d597a06c1c44"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "1aae643eff486093fdc2167288a0753ab1ec1f4933fbb2193fd7099d5a20631f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1aae643eff486093fdc2167288a0753ab1ec1f4933fbb2193fd7099d5a20631f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/run.log",
+      "bytes": 10030,
+      "raw_sha256": "1f96b3b0401829580250b8cb6c9c9ad5481a9a69c879abb6bf30a1b007c2872d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1f96b3b0401829580250b8cb6c9c9ad5481a9a69c879abb6bf30a1b007c2872d"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "48fee99fdb69597e2b251863b85d07b267a368722c53f0dd37add3110a49c8b8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "48fee99fdb69597e2b251863b85d07b267a368722c53f0dd37add3110a49c8b8"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/ProjectParameters.json",
+      "bytes": 3764,
+      "raw_sha256": "f9c42b8f14d58a03419dd91f67ea95141d429c7f536943c1821002daebb817fb",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7dd65053c902f38b663797fa5f7a46ff9af39abcf1acb6fe82ffcc8963aaaa07"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "678320624fde5210d24184297d6ea7b7138e311f011cd31f89bf9197c28bac74",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "678320624fde5210d24184297d6ea7b7138e311f011cd31f89bf9197c28bac74"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/run.log",
+      "bytes": 10021,
+      "raw_sha256": "8cb63cd335e1d5816107da86e80968a286e24714cb077c2a2823a6c0eaba4e80",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8cb63cd335e1d5816107da86e80968a286e24714cb077c2a2823a6c0eaba4e80"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "4e613ab7324e96d60050c76a9388e80bc12d38a7e8705abbbe56255334c69716",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4e613ab7324e96d60050c76a9388e80bc12d38a7e8705abbbe56255334c69716"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/ProjectParameters.json",
+      "bytes": 3820,
+      "raw_sha256": "fb5816dfaf5ec04000aef361862ac59664ebc22094ae3c44a46d3d3e4be8857c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d3c7c62440f59aa52bb2b751cd95b735921983018b21fa1117894c7d94519695"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "67c51819b1ef46588144da630e794eda16ab1368849c5bee5c4a007cacc603ee",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "67c51819b1ef46588144da630e794eda16ab1368849c5bee5c4a007cacc603ee"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/run.log",
+      "bytes": 10024,
+      "raw_sha256": "662079d5c36213eb7d5fd2c268ad02ab1102df7a6101417e02f983a97498b66f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "662079d5c36213eb7d5fd2c268ad02ab1102df7a6101417e02f983a97498b66f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "d7a410134c15ead8bc729f5a75f793512e4ed0f5c5f02784ec2de9e4575305ac",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d7a410134c15ead8bc729f5a75f793512e4ed0f5c5f02784ec2de9e4575305ac"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/ProjectParameters.json",
+      "bytes": 3885,
+      "raw_sha256": "6ba8f716f1c394f9f039b4926686335b41a4eb594c40d6d02919fbde38eb7c74",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "60c25e5abebd182e2970851481434271df79228a117070385b1c171fc2630526"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "ee1ca609ed9ddb6a7632a387dc5d96053911ccd50134f2124bba85924750751a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ee1ca609ed9ddb6a7632a387dc5d96053911ccd50134f2124bba85924750751a"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/run.log",
+      "bytes": 9532,
+      "raw_sha256": "a21cbc41acea11006a699141ff6a70fc46d474752fc7b943cd143e55ff970ec0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a21cbc41acea11006a699141ff6a70fc46d474752fc7b943cd143e55ff970ec0"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "54756b1412ea2fe040abc359802e36d7884226cdc0ca982ea6940654912bd620",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "54756b1412ea2fe040abc359802e36d7884226cdc0ca982ea6940654912bd620"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/ProjectParameters.json",
+      "bytes": 3887,
+      "raw_sha256": "f0194ef5dd0b51b3dff4201c342e2f0df6d29a928285a94a0eb20a3c60d7c33f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "eb8ba85d695dfa23e72a4a918a386cd6e70a6c6834d932e1a9ae289e581a02ed"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "c1607dc17a89e18bb9910f104604b27ee2772ad83ee4e5fb709585627cfc6038",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c1607dc17a89e18bb9910f104604b27ee2772ad83ee4e5fb709585627cfc6038"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/run.log",
+      "bytes": 9535,
+      "raw_sha256": "f191d3d6298dd8bb20ac768110c01de8c59d2633af75e58dcf5164a1ca1b06cc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f191d3d6298dd8bb20ac768110c01de8c59d2633af75e58dcf5164a1ca1b06cc"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "4bd6757593db3837db901106c32598686bdf56b06bd60d4ffa58cd10cd7d85b3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4bd6757593db3837db901106c32598686bdf56b06bd60d4ffa58cd10cd7d85b3"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/ProjectParameters.json",
+      "bytes": 3883,
+      "raw_sha256": "dc05f0ec3bc9680ca503fa9932f8fb5dc371c9252737c9a1adf8ea54f19a9fe2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "88d9a8161d16ed5fbdf904e4cedc27c5c0a7361e3a5fa10352c95c059f976c69"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "250d3be41decaead0d47794d13ad31d1e3cf75713892da7e0b43081d955f0ba5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "250d3be41decaead0d47794d13ad31d1e3cf75713892da7e0b43081d955f0ba5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/run.log",
+      "bytes": 9534,
+      "raw_sha256": "a3099a65ba74a118fb62fd6b0530d661aa5ba76374cc577cb4dfb31fcc2fde6b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a3099a65ba74a118fb62fd6b0530d661aa5ba76374cc577cb4dfb31fcc2fde6b"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "dedea9e577dac98b1836fb9eef25f1c2053e083f177f2de04a2eac1446353e72",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dedea9e577dac98b1836fb9eef25f1c2053e083f177f2de04a2eac1446353e72"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/ProjectParameters.json",
+      "bytes": 3888,
+      "raw_sha256": "11d06b417a673891fd18fa46f5992fd3c39e6490ceb8879bd6014fd53eb85803",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3be288b6005c83812e88f5cc92f6b5cc3d1e1c192de31112b9a78badc8bae244"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "e2dc473d3860e719cee1145e655675c92566e9ef650c47eede721cebd39a026a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e2dc473d3860e719cee1145e655675c92566e9ef650c47eede721cebd39a026a"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/run.log",
+      "bytes": 9524,
+      "raw_sha256": "bd4bc2044b19e4b4b65f54115c75335faab7876b4ecdb40cd2f7a54108728b72",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bd4bc2044b19e4b4b65f54115c75335faab7876b4ecdb40cd2f7a54108728b72"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "eb275c7394784e323fdf7234a701d350d0b1dc0fafb90237620d2b00e7fa55d1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb275c7394784e323fdf7234a701d350d0b1dc0fafb90237620d2b00e7fa55d1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/ProjectParameters.json",
+      "bytes": 4845,
+      "raw_sha256": "9c716dbbb55655fd3d49c7af30cb3a291e05e2ad4c9e1b660238c96d13ade2bc",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a21a98b07aff5a9ac9dbd50a42f040b55cf9a08c0653ed7b931db2da3a59faa3"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "65f209e0a75ca9acf82025151b7962a7b1708f3210ab8e5695cc8307f1843c57",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "65f209e0a75ca9acf82025151b7962a7b1708f3210ab8e5695cc8307f1843c57"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/run.log",
+      "bytes": 10026,
+      "raw_sha256": "e4e41a5f1891f3e403c1895def759ee1308a42e06cc03455f3f448efa3f65934",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e4e41a5f1891f3e403c1895def759ee1308a42e06cc03455f3f448efa3f65934"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "797dbaf8eb70c02f14e3ede2b938909b87949d6e49183113919529fbb833319a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "797dbaf8eb70c02f14e3ede2b938909b87949d6e49183113919529fbb833319a"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/ProjectParameters.json",
+      "bytes": 3763,
+      "raw_sha256": "0f14a67606b11d64dc802565847fd13ead37ed5388901ec0a43cf0cfaa4fe12e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "123414d7c8f2faeead47b7e9aeb3cbf9fb6dd4b7a005627ccc48d9fb20849ac1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "60fa2192490334c1565163ebc98ed704f95482d1b328c165dc5290c3828a24c6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "60fa2192490334c1565163ebc98ed704f95482d1b328c165dc5290c3828a24c6"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/run.log",
+      "bytes": 10018,
+      "raw_sha256": "5894f2739ae86720b33e4e2e884d58da3100d20294a90e8305dc79cde035b483",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5894f2739ae86720b33e4e2e884d58da3100d20294a90e8305dc79cde035b483"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "3c041f6b968a139ce65a8f6360d001428c1cf66824bac19232e27fa25cf92eae",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3c041f6b968a139ce65a8f6360d001428c1cf66824bac19232e27fa25cf92eae"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/ProjectParameters.json",
+      "bytes": 3819,
+      "raw_sha256": "8293bba01cb01ed21fb27d497d811953bf21fd429a9a797f23b2a24a7a09fdd7",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70aba860e3d6373ee6c7583545e607041b7eac5a03028212aec0f7b31de2f713"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "b2449196af5cc9fcdb3e9b6112f5301bce32a9a2c0d73526dfba46b4a13081c0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b2449196af5cc9fcdb3e9b6112f5301bce32a9a2c0d73526dfba46b4a13081c0"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/run.log",
+      "bytes": 10023,
+      "raw_sha256": "24b99754ffbb2d550e30eb4eee34dbf84097fa90a1da6b919c4f894a1c60dc68",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "24b99754ffbb2d550e30eb4eee34dbf84097fa90a1da6b919c4f894a1c60dc68"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "5eb6b35605184f7784f9552765861a0a7985a74f3ad2490810f942e932a21fcc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5eb6b35605184f7784f9552765861a0a7985a74f3ad2490810f942e932a21fcc"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/ProjectParameters.json",
+      "bytes": 3884,
+      "raw_sha256": "7eaea43c13323e89207d8e536ccd8fb5da5eb596be041b09d4c1d2a0135de5e6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "ba4ada1e8c80cd99227a0cdb6d12f41bc6bfa2bdadd2fdf112c555d2e71c4013"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "5e0797f2a7dd395f9bba01907745a454a472c0ac4859588d70c9816023e6af33",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5e0797f2a7dd395f9bba01907745a454a472c0ac4859588d70c9816023e6af33"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/run.log",
+      "bytes": 9520,
+      "raw_sha256": "6a57a38b1f5b898c14d7c1fe2618ac69f7a5ce068e2ecfbc8c16062a1ace92f7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6a57a38b1f5b898c14d7c1fe2618ac69f7a5ce068e2ecfbc8c16062a1ace92f7"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "936e3871c7aa2386024c121b3235a1f16c9159e3733ea7ac92420a2af1d54080",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "936e3871c7aa2386024c121b3235a1f16c9159e3733ea7ac92420a2af1d54080"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/ProjectParameters.json",
+      "bytes": 3886,
+      "raw_sha256": "d3cabd86fde7e5ff7174d738b2ea7744318a30e198f1bc191ba681a6a3e1699c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "f3a3d997bee662aa491e538be8dc14fe7284b931e88cccbd45b0e18fb4d14869"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "1eb8ef584986014172ac6c9ced982590b05d9febe9a576ea2d82fe1f3556b0d5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1eb8ef584986014172ac6c9ced982590b05d9febe9a576ea2d82fe1f3556b0d5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/run.log",
+      "bytes": 9525,
+      "raw_sha256": "a5c55e25733bffe539edefeb1467cd10743cc08842db2de3125cef4035edbe3b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a5c55e25733bffe539edefeb1467cd10743cc08842db2de3125cef4035edbe3b"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "ca7083087ca4ee02f631535fe763e9b41df28b8845bd0f7d8a75c99c8a4a86ab",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ca7083087ca4ee02f631535fe763e9b41df28b8845bd0f7d8a75c99c8a4a86ab"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/ProjectParameters.json",
+      "bytes": 3882,
+      "raw_sha256": "dfc53f44bd79fbb953274a87e3c8d1bd5abbfd470fe490547bbcef1d3600b1a4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "32cee6bdc3768378f607f76a7b6d48ae2112188d594bacd3b3583ae62c6db314"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "f89d62485bc7ebd18327a25abf5b8beab7e47e43f5af53cd6b5b1b65f10a8c72",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f89d62485bc7ebd18327a25abf5b8beab7e47e43f5af53cd6b5b1b65f10a8c72"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/run.log",
+      "bytes": 9524,
+      "raw_sha256": "067dee0fa13e096df6b8a67a9230e4a0c04f6a2174d5f856bf8759d03d1c41c0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "067dee0fa13e096df6b8a67a9230e4a0c04f6a2174d5f856bf8759d03d1c41c0"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "446426243e4e1803b1f3a64d3d7d8af2479e9016d222d334d074deef8e429a84",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "446426243e4e1803b1f3a64d3d7d8af2479e9016d222d334d074deef8e429a84"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/fused_contracts.log",
+      "bytes": 3260,
+      "raw_sha256": "48f9b274c5f44e85a0690f59810895b99bdd090182017eb4a02de957e7945802",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "48f9b274c5f44e85a0690f59810895b99bdd090182017eb4a02de957e7945802"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/interface_audit.json",
+      "bytes": 3380,
+      "raw_sha256": "e84ad8ea2ef74770398ec40fb82ce073a45aef70a6ea39880fefae92702bae1f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e84ad8ea2ef74770398ec40fb82ce073a45aef70a6ea39880fefae92702bae1f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/native_constitutive.log",
+      "bytes": 36012,
+      "raw_sha256": "000b2a27fc62514afbe9d1f1152ef12609c7a83fd65a3684307e3956f139a0f5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "000b2a27fc62514afbe9d1f1152ef12609c7a83fd65a3684307e3956f139a0f5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/native_install.log",
+      "bytes": 4945,
+      "raw_sha256": "49db7435e9f189457bbcae72511eadc2a7c4dbc64f596424dc92a97280fe6a1e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "49db7435e9f189457bbcae72511eadc2a7c4dbc64f596424dc92a97280fe6a1e"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/processes.tsv",
+      "bytes": 1337,
+      "raw_sha256": "57e146f489af2cf862c496f9780c0745de3b50892e99c01223d6065aada942c5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "57e146f489af2cf862c496f9780c0745de3b50892e99c01223d6065aada942c5"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/qualification.log",
+      "bytes": 8556,
+      "raw_sha256": "7c95a69e9210de94aa30b228dab58876d40385752bb6947013ab8a7bcaaba7aa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7c95a69e9210de94aa30b228dab58876d40385752bb6947013ab8a7bcaaba7aa"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/section_elastic_comparison.csv",
+      "bytes": 4615,
+      "raw_sha256": "12348b03ee012d08b8238152d5f782da170b6539e1664b9f6efa472ff4ee6d32",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "bbace5e6c9436a7586d3df381a2567a0f8fa28381edc5cde865148416ac7a493"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/section_history_checks.csv",
+      "bytes": 2272,
+      "raw_sha256": "0bd9086a500bce6c1fef2deb1a376eaa0006b93c19bafd29e4d2353f9ad00788",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3263d26bbd1163d66fbc408bea6bb66106af50c1034bb26281f70c6606eba461"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/section_plastic_comparison.csv",
+      "bytes": 25657,
+      "raw_sha256": "5cb676909cbb486c386b53a31ebdef23d290659715abd2e4e59307b6471d9962",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "f16dc473f09dee93eb22f5f61b7425093660018f119d52c5e624bdb123a0e92b"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/section_quadrature_refinement.csv",
+      "bytes": 854,
+      "raw_sha256": "5374cadac965e36d3fbcc5b1578a0d73b9dd4ba7eab908cf68c84f7fa34f895c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "372712250990d51982b2d6f3bc9adbac55f9a3966eebf711add2b08e67c11060"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/section_tangent_comparison.csv",
+      "bytes": 2558,
+      "raw_sha256": "190f2f0d3e36d148003fd8ee8896911b59fae37ac36807672759efd480b18c6d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "4a1116d274bbac224709ce4e18cdfced0c1739b9e56178fcaac5d71a105ac8ba"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/shell_bending_comparison.csv",
+      "bytes": 3136,
+      "raw_sha256": "aeb90b4cbaf6c4fdd96a8935a35e178bb22eb5ef4b998f812cf3c641193629d6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "e54265bf8f3aaa761ab76441576dec12d073be2a66c8d655c4f8ba3b3e8b1a25"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/shell_patch_comparison.csv",
+      "bytes": 6142,
+      "raw_sha256": "2d56673375213c7bff478d35fd0ce73a7f31d8c15a9f0f8e2a1e7d9dee7f0fab",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8e17b48eea6a4a69608c9f632ce44080401273746c6581f98ea3857ad28c27aa"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/shell_reaction_comparison.csv",
+      "bytes": 21223,
+      "raw_sha256": "ff212480c217fe0ea40e273858dad3c1e758db678632acd1e57a3904221c22cb",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "37c87f9dc024c8cfa5cbd8d05f6730cf3f0e5ec9dcba888db877dc16d2441e69"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/task06a_element.log",
+      "bytes": 1410,
+      "raw_sha256": "dc520d2e4a3c838adabbde78495cdc618d30a802b86ad3b28ec666e522cc8e3d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dc520d2e4a3c838adabbde78495cdc618d30a802b86ad3b28ec666e522cc8e3d"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/task06a_examples.log",
+      "bytes": 1865,
+      "raw_sha256": "08d809df2c850cceaa80bd9137abc623b44db9e8b224f530fd4c57d27a1239a7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "08d809df2c850cceaa80bd9137abc623b44db9e8b224f530fd4c57d27a1239a7"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/regression/task06a_section.log",
+      "bytes": 1546,
+      "raw_sha256": "c35291ec0aa7eeb837fb165cda73cc64f383d657a138b51e8ad7638a848c915a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c35291ec0aa7eeb837fb165cda73cc64f383d657a138b51e8ad7638a848c915a"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/reproduction_commands.txt",
+      "bytes": 3080,
+      "raw_sha256": "e92e7fb360c694949438373c8e827e464023c7f5a21d5d47865cf114cd10b79c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e92e7fb360c694949438373c8e827e464023c7f5a21d5d47865cf114cd10b79c"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/rigid_motion_checks.csv",
+      "bytes": 4376152,
+      "raw_sha256": "a3f7214e7041e218016c474b62616aa845eb7ad342bffc3a0170df45e82ed764",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a3f7214e7041e218016c474b62616aa845eb7ad342bffc3a0170df45e82ed764"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/rotation_covariance.csv",
+      "bytes": 46628,
+      "raw_sha256": "bdc45977223cf14e72347f602164a7cedd5a4befbe1bef7652d9b68b910d46c2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bdc45977223cf14e72347f602164a7cedd5a4befbe1bef7652d9b68b910d46c2"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/rotation_kinematics_audit.json",
+      "bytes": 5707,
+      "raw_sha256": "3aa37d5e974712eb02752e4b572d19ec22aacc4e1e460b9dbdbbabb62f2cb84e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3aa37d5e974712eb02752e4b572d19ec22aacc4e1e460b9dbdbbabb62f2cb84e"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/rotation_refinement.csv",
+      "bytes": 13456,
+      "raw_sha256": "f1859e8f87d5aa5152f43c7661b2a648ce2ee3b464ed830ac6ec32cccf6b6005",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f1859e8f87d5aa5152f43c7661b2a648ce2ee3b464ed830ac6ec32cccf6b6005"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_elastic_comparison.csv",
+      "bytes": 45005,
+      "raw_sha256": "4383da0dc450711a782c1eb155dd43d84afb9620242eeb153858ca5c7df99be9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4383da0dc450711a782c1eb155dd43d84afb9620242eeb153858ca5c7df99be9"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_resultant_acceptance.csv",
+      "bytes": 13684,
+      "raw_sha256": "d61c48bcc29c030bea87af1610f89d38cf0d21687e03604475113760e70e7c18",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d61c48bcc29c030bea87af1610f89d38cf0d21687e03604475113760e70e7c18"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_tangent.log",
+      "bytes": 1863,
+      "raw_sha256": "4ffcde9a9707dbd45b003874058bc3ca69070473782905c705d7bb94dc0e513f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4ffcde9a9707dbd45b003874058bc3ca69070473782905c705d7bb94dc0e513f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_tangent_branch_coverage.csv",
+      "bytes": 267794,
+      "raw_sha256": "45ef5fd4071941c3b4332b0a04be60d0606866dfb3c4bf14a6729caed9ef1ef7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "45ef5fd4071941c3b4332b0a04be60d0606866dfb3c4bf14a6729caed9ef1ef7"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_tangent_comparison.csv",
+      "bytes": 49149,
+      "raw_sha256": "98cca2ba59794f4556fe36225eb3d89bef4ebde59bf9807d311a750bfa82254f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "98cca2ba59794f4556fe36225eb3d89bef4ebde59bf9807d311a750bfa82254f"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_tangent_matrices.csv",
+      "bytes": 16861,
+      "raw_sha256": "c0ca71b33d85dba2b386f90cfa167cbcb26f3a5cd671be7d7704f7cd200c3acd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c0ca71b33d85dba2b386f90cfa167cbcb26f3a5cd671be7d7704f7cd200c3acd"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/section_tangent_transition_checks.csv",
+      "bytes": 1067,
+      "raw_sha256": "cc441b2db64c7551287d32fc5109aa74ed917a16cb31d541ff12e179ed909c0a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cc441b2db64c7551287d32fc5109aa74ed917a16cb31d541ff12e179ed909c0a"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/shared_properties_history_checks.csv",
+      "bytes": 28724,
+      "raw_sha256": "6a5c7491a2010c032a69bb85dd02565e25fa69542e490a3b6260720449f5174d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6a5c7491a2010c032a69bb85dd02565e25fa69542e490a3b6260720449f5174d"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/shared_properties_layer_checks.csv",
+      "bytes": 13668,
+      "raw_sha256": "8a882fbd06270c4c158a32d33b1022d85fcf1e9ced6e7b9764d93695f0d123f1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8a882fbd06270c4c158a32d33b1022d85fcf1e9ced6e7b9764d93695f0d123f1"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/surface_gp_history_checks.csv",
+      "bytes": 40375,
+      "raw_sha256": "dfa8c109e327f1fbb530ba64b005f07284e9712f89cd34341ec10e28fc7bd1bc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dfa8c109e327f1fbb530ba64b005f07284e9712f89cd34341ec10e28fc7bd1bc"
+    },
+    {
+      "path": "results/modern_shell_integration/coverage_closure/test.log",
+      "bytes": 6583,
+      "raw_sha256": "dacc54bc06bb56a82d0c15b4342db6653f9a2b3110e67c2812d8fa44222f012f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dacc54bc06bb56a82d0c15b4342db6653f9a2b3110e67c2812d8fa44222f012f"
+    },
+    {
+      "path": "results/modern_shell_integration/metadata.json",
+      "bytes": 2394,
+      "raw_sha256": "9e2c5fcb1fb8e98768eff88e8e5e0ca3b5d8641df177788100262e5e4e0f0abf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9e2c5fcb1fb8e98768eff88e8e5e0ca3b5d8641df177788100262e5e4e0f0abf"
+    },
+    {
+      "path": "results/stock_s235/metadata.json",
+      "bytes": 5116,
+      "raw_sha256": "f19278ac5c8f57d0de39d1349fdb37c8db692f51b1882d0940122f950899c866",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d9427322b612672034a07ee9915186274f238dbb75014eb171ec9d884e6e8753"
+    },
+    {
+      "path": "results/stock_s235/stresses.csv",
+      "bytes": 145487,
+      "raw_sha256": "1f2b0ac5025aecc01ba59a447def44410f7911c4a48ecaca079a963cddebcb2e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1f2b0ac5025aecc01ba59a447def44410f7911c4a48ecaca079a963cddebcb2e"
+    },
+    {
+      "path": "scripts/check_native_install.py",
+      "bytes": 1133,
+      "raw_sha256": "9d8b820cc517c227f2139273141d30bcea29d8bfda0513ea749c0d02f7c817ed",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9d8b820cc517c227f2139273141d30bcea29d8bfda0513ea749c0d02f7c817ed"
+    },
+    {
+      "path": "scripts/task06a/element_harness.py",
+      "bytes": 4901,
+      "raw_sha256": "70c49e99a8f2754406b0a7746d67df14cbcefb133f915fe21ce93c61806a77f0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "70c49e99a8f2754406b0a7746d67df14cbcefb133f915fe21ce93c61806a77f0"
+    },
+    {
+      "path": "scripts/task06a/element_verify.py",
+      "bytes": 16666,
+      "raw_sha256": "8e8e1ea28218ad915e22fcacd068dc757deb271a7b97df8571aa5d7bd8012f1a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8e8e1ea28218ad915e22fcacd068dc757deb271a7b97df8571aa5d7bd8012f1a"
+    },
+    {
+      "path": "scripts/task06a/kratos_section.py",
+      "bytes": 15372,
+      "raw_sha256": "0d9bfa385a1454d51602990f8adac2edc26ee81c8c7682bef4df07b428e08fe5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0d9bfa385a1454d51602990f8adac2edc26ee81c8c7682bef4df07b428e08fe5"
+    },
+    {
+      "path": "scripts/task06a/run_examples.py",
+      "bytes": 11198,
+      "raw_sha256": "ce3d62e352157f9111dd9f8bce58f4c5297ba416cb733b0f8130003946b43888",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ce3d62e352157f9111dd9f8bce58f4c5297ba416cb733b0f8130003946b43888"
+    },
+    {
+      "path": "scripts/task06a/section_verify.py",
+      "bytes": 31096,
+      "raw_sha256": "4083085c799b7b6e41ba4db7e1df1ed5cded2568562bc25d1186bb1062f40b8a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4083085c799b7b6e41ba4db7e1df1ed5cded2568562bc25d1186bb1062f40b8a"
+    },
+    {
+      "path": "scripts/task06a1/build_trace.sh",
+      "bytes": 623,
+      "raw_sha256": "b9487557a4fa1ffd3c8bbec34864e78a8c93d961df9e4fd88f544425f48d37cb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b9487557a4fa1ffd3c8bbec34864e78a8c93d961df9e4fd88f544425f48d37cb"
+    },
+    {
+      "path": "scripts/task06a1/elastic.py",
+      "bytes": 4825,
+      "raw_sha256": "d6ef110644a54b8d9fadc8411c4eb5609f813d51da97ef82a93a49008c214ff4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d6ef110644a54b8d9fadc8411c4eb5609f813d51da97ef82a93a49008c214ff4"
+    },
+    {
+      "path": "scripts/task06a1/environment.sh",
+      "bytes": 602,
+      "raw_sha256": "7f1de4317fd5985d2f38cf3c04b3ffa691364cc7fd37b4fb8451e4b860fca603",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7f1de4317fd5985d2f38cf3c04b3ffa691364cc7fd37b4fb8451e4b860fca603"
+    },
+    {
+      "path": "scripts/task06a1/history.py",
+      "bytes": 7975,
+      "raw_sha256": "5da467a9f7f55cf069b788bfff67df40bc500a250b50916549a59c9bbfc5b7fe",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5da467a9f7f55cf069b788bfff67df40bc500a250b50916549a59c9bbfc5b7fe"
+    },
+    {
+      "path": "scripts/task06a1/metadata.py",
+      "bytes": 2508,
+      "raw_sha256": "2a9646c2d80f64c67abe73428576c000d420e7990111f6b92045c6bbf866c8c8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2a9646c2d80f64c67abe73428576c000d420e7990111f6b92045c6bbf866c8c8"
+    },
+    {
+      "path": "scripts/task06a1/package.py",
+      "bytes": 18695,
+      "raw_sha256": "a47578d207221066843495e8eeed269f86900cb8d906ceb3bbe34f7cb29c19cf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a47578d207221066843495e8eeed269f86900cb8d906ceb3bbe34f7cb29c19cf"
+    },
+    {
+      "path": "scripts/task06a1/regression.sh",
+      "bytes": 1289,
+      "raw_sha256": "dce804891db77e95d07a3dc151a91d75e20ad5f1cfdf1aa3af1baff1febfba68",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dce804891db77e95d07a3dc151a91d75e20ad5f1cfdf1aa3af1baff1febfba68"
+    },
+    {
+      "path": "scripts/task06a1/resultants.py",
+      "bytes": 2582,
+      "raw_sha256": "8266382479a57c1fe15f9f469fde204ff7320558e350198a1f90e9653b06d758",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8266382479a57c1fe15f9f469fde204ff7320558e350198a1f90e9653b06d758"
+    },
+    {
+      "path": "scripts/task06a1/rotation.py",
+      "bytes": 16492,
+      "raw_sha256": "c6b064fb81f0c000da983b6c791da452d2596113e3679b27a907779217b54e05",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c6b064fb81f0c000da983b6c791da452d2596113e3679b27a907779217b54e05"
+    },
+    {
+      "path": "scripts/task06a1/run_python.sh",
+      "bytes": 99,
+      "raw_sha256": "a2de34e0fa9c5c0a893bd3c344c6b3918441243d1bff8ca3849e7233ae414a37",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a2de34e0fa9c5c0a893bd3c344c6b3918441243d1bff8ca3849e7233ae414a37"
+    },
+    {
+      "path": "scripts/task06a1/section.py",
+      "bytes": 11860,
+      "raw_sha256": "cca5d354b77da634a6f51709652c076dc664db1f74278f10b72085e4214a255d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cca5d354b77da634a6f51709652c076dc664db1f74278f10b72085e4214a255d"
+    },
+    {
+      "path": "scripts/task06a1/shell.py",
+      "bytes": 8484,
+      "raw_sha256": "e8502006f6780d217bbb91122380a0dd4956bd5e2de5d7c85ea3943a38a42007",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e8502006f6780d217bbb91122380a0dd4956bd5e2de5d7c85ea3943a38a42007"
+    },
+    {
+      "path": "scripts/task06a1/supplement.sh",
+      "bytes": 1859,
+      "raw_sha256": "ce84fb2c1e9194b8181c42f3fc759908210faea3978be6f3ad57e060a4183ee7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ce84fb2c1e9194b8181c42f3fc759908210faea3978be6f3ad57e060a4183ee7"
+    },
+    {
+      "path": "scripts/task06a1/trace.cpp",
+      "bytes": 2551,
+      "raw_sha256": "fe5787fd02b296a675af7f333a7489da53fc3e5342cf2a6a6ba226b668cbd094",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fe5787fd02b296a675af7f333a7489da53fc3e5342cf2a6a6ba226b668cbd094"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "encoding": "UTF-8",
+      "line_endings": "none",
+      "canonical_lf_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/common.py",
+      "bytes": 3408,
+      "raw_sha256": "b1c935e73fe25e1ccef1ff855d032f6206f32cfe48a651576122e344a47b6989",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b1c935e73fe25e1ccef1ff855d032f6206f32cfe48a651576122e344a47b6989"
+    },
+    {
+      "path": "tests/reference.py",
+      "bytes": 896,
+      "raw_sha256": "dffb5443e6bad1fc0e1f64a220eb5b5648c2e8b6100e87c7d2cb8bd8c3b28bd8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dffb5443e6bad1fc0e1f64a220eb5b5648c2e8b6100e87c7d2cb8bd8c3b28bd8"
+    },
+    {
+      "path": "tests/shell_patch.py",
+      "bytes": 4580,
+      "raw_sha256": "c73b52774aee41924416cd7812e5faca98e48a0405016b17cdf3d88909fb75b0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c73b52774aee41924416cd7812e5faca98e48a0405016b17cdf3d88909fb75b0"
+    },
+    {
+      "path": "tests/test_canonical_inputs.py",
+      "bytes": 3287,
+      "raw_sha256": "61969d49f1d52e4ae0e34f54a65546630baf9419c20a91f9c2d5c045e1c0f6e7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "61969d49f1d52e4ae0e34f54a65546630baf9419c20a91f9c2d5c045e1c0f6e7"
+    },
+    {
+      "path": "tests/test_canonical_native.py",
+      "bytes": 2872,
+      "raw_sha256": "4c6a95208642c64d86c81e09507e28e979c5fe74f661d0fafd45d5f8b51429a1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4c6a95208642c64d86c81e09507e28e979c5fe74f661d0fafd45d5f8b51429a1"
+    },
+    {
+      "path": "tests/test_native.py",
+      "bytes": 4484,
+      "raw_sha256": "94ca8619a30373da524285ad1c6cd646ee267012b0562c13d8d4ff15cad4a7e6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "94ca8619a30373da524285ad1c6cd646ee267012b0562c13d8d4ff15cad4a7e6"
+    },
+    {
+      "path": "tests/test_projected_combined_response.py",
+      "bytes": 4228,
+      "raw_sha256": "0995fb1739aafe541275f513f4467ef139e04545719f9523a6a3002fa4dda8de",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0995fb1739aafe541275f513f4467ef139e04545719f9523a6a3002fa4dda8de"
+    },
+    {
+      "path": "tests/test_projected_coverage_closure.py",
+      "bytes": 25659,
+      "raw_sha256": "a1f975eebc1005592c712ce3f822508484ccc79db341185545a64a3c29438be9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a1f975eebc1005592c712ce3f822508484ccc79db341185545a64a3c29438be9"
+    },
+    {
+      "path": "tests/test_projected_qualification.py",
+      "bytes": 36698,
+      "raw_sha256": "c8074ef8dd79158bfe94c3d1098d7ef357060242574b12f0c9ac7408a253186c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c8074ef8dd79158bfe94c3d1098d7ef357060242574b12f0c9ac7408a253186c"
+    },
+    {
+      "path": "tests/test_projected_task05b_contracts.py",
+      "bytes": 13326,
+      "raw_sha256": "d2841f71eec39839335b927fc0e09c9f2ce750a16a3f6ea9c22caa939dbf1542",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d2841f71eec39839335b927fc0e09c9f2ce750a16a3f6ea9c22caa939dbf1542"
+    },
+    {
+      "path": "tests/test_reference.py",
+      "bytes": 983,
+      "raw_sha256": "5f5c052822e64f8be94a7b562c054c6b3f94a8fd5994ecd592ac8849faff8008",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5f5c052822e64f8be94a7b562c054c6b3f94a8fd5994ecd592ac8849faff8008"
+    },
+    {
+      "path": "tests/test_scientific_qualification.py",
+      "bytes": 49878,
+      "raw_sha256": "31fb43d4be3990c7ed7b0740b4e2d8693427f16cff83de622288db9fc05db4d4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "31fb43d4be3990c7ed7b0740b4e2d8693427f16cff83de622288db9fc05db4d4"
+    },
+    {
+      "path": "verification/scientific_reference.py",
+      "bytes": 16478,
+      "raw_sha256": "5522ea8643e5bebf95f6e02263231579ae4b94a887789683ccea24f28aa82680",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5522ea8643e5bebf95f6e02263231579ae4b94a887789683ccea24f28aa82680"
+    },
+    {
+      "path": "verification/stock_replay.py",
+      "bytes": 19660,
+      "raw_sha256": "28d863e5815b4588a5d7296e4bb64861cab69b6062f18268c6464a584bd72ddf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "28d863e5815b4588a5d7296e4bb64861cab69b6062f18268c6464a584bd72ddf"
+    }
+  ]
+}

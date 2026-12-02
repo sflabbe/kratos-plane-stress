@@ -1,0 +1,8 @@
+case	exit	cwd	argv
+native_install	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install 
+task06a_section	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a/section_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression 
+task06a_element	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a/element_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression 
+task06a_examples	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a/run_examples.py /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression 
+native_constitutive	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u -m unittest -v tests.test_native tests.test_reference tests.test_canonical_native tests.test_canonical_inputs 
+qualification	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u -m unittest -v tests.test_projected_qualification tests.test_projected_coverage_closure tests.test_scientific_qualification 
+fused_contracts	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts 

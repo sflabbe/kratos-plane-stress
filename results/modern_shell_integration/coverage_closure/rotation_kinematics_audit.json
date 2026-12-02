@@ -1,0 +1,36 @@
+{
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "elements": {
+    "CSDSG3ThickShellCorotationalElement3D3N": {
+      "source": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/cs_dsg3_thick_shell_element_3D3N.cpp",
+      "transformation": "applications/StructuralMechanicsApplication/custom_utilities/shellt3_corotational_coordinate_transformation.hpp",
+      "lifecycle": "Initialize, InitializeSolutionStep, FinalizeNonLinearIteration and FinalizeSolutionStep call the T3 transformation. CalculateLocalSystem uses native GetNodalValuesVector and the reference-frame B matrices. The three surface GPs are the edge midpoints with area/3 weights.",
+      "drilling": "CalculateBmTriangle includes nodal drilling in the CST and ANDES membrane terms. The observer repeats the native B multiplication with the copied local drilling entries zeroed and records the membrane-strain difference. There is no separate MITC-like drilling penalty to subtract."
+    },
+    "MITCThickShellCorotationalElement3D4N": {
+      "source": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+      "transformation": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+      "lifecycle": "BaseShellElement calls the Q4 transformation. MITC4 FinalizeNonLinearIteration then obtains the updated local displacements and advances EAS storage. FinalizeSolutionStep commits the active wrapper at each of the four 2-by-2 Gauss points and then commits coordinate and EAS histories.",
+      "drilling": "CalculateAll forms Bdrill*u_local and applies Ddrill*Bdrill*u_local in the RHS. Ddrill is 0.2*(D00-2*D01+D11+D22) times dA and STABILIZATION_FACTOR, default 0.1. The supplement computes the scalar GP contribution for the elastic branch. The zero-coefficient sensitivity case retains the incompatible zero nodal orientations.",
+      "surface_output": "MITCThickShellElement3D4N::CalculateOnConstitutiveLaw in mitc_thick_shell_element_3D4N.hpp leaves USE_ELEMENT_PROVIDED_STRAIN unset on the output parameters. The wrapper supplies F = I + small strain, so LinearPlaneStress and PlaneStressJ2ProjectedLaw use its Green–Lagrange strain for public surface Mises queries. The assembly and step finalization explicitly set the flag and use the provided section strain. The covariance CSV compares the public diagnostic separately. The exact accepted projected material stress is read from the active wrapper's layer restart state."
+    }
+  },
+  "common_transformation": {
+    "initialization": "mQ0 is the quaternion of the reference global-to-local frame and mC0 its center. mRV is the current nodal ROTATION vector and mQN is Quaternion::FromRotationVector(mRV), initialized from zero in these controls.",
+    "step_and_iteration": "InitializeSolutionStep restores mRV and mQN from converged storage. FinalizeNonLinearIteration takes delta = ROTATION(nodal) - mRV, stores the current ROTATION in mRV and left-multiplies mQN = quat(delta)*mQN. FinalizeSolutionStep commits both. A noncommuting history requires a running sum of log(R_next R_prev^T) vectors. A fixed-axis angle vector gives the same differences.",
+    "coordinates": "CreateLocalCoordinateSystem reads current geometry coordinates; CreateReferenceCoordinateSystem and the reference center use initial positions. T3 (COROT_POLAR_DECOMPOSITION) and Q4 use an in-plane polar frame correction. Local translations are T(x-C)-T0(X-C0), and nodal deformational rotations are obtained from Q*mQN*Q0.conjugate().",
+    "residual": "FinalizeCalculations projects local forces and moments and rotates them to global coordinates. The evidence records each nodal force and moment, checks the independent per-element RHS against the assembled reactions and also records first-assembly residuals with the previous nonlinear-iterate orientation."
+  },
+  "scheme": {
+    "source": "applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+    "selection": "The original Static solver selects StructuralMechanicsStaticScheme. The supplement explicitly uses that scheme with no projection variables.",
+    "dof_update": "The inherited ResidualBasedIncrementalUpdateStaticScheme::Update uses DofUpdater for additive free-DOF increments. Fixed DOFs carry the prescribed values, and no free rotational update is applied in these controls.",
+    "strategy": "kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h builds the system, updates the DOF database, moves the mesh and calls scheme FinalizeNonLinIteration. Scheme::FinalizeNonLinIteration dispatches element iteration finalization. With compute_reactions enabled, the builder assembles reactions after this callback. The first assembly can still see prior quaternions even with updated node positions. The optional refinement run calls the same scheme iteration callback once before SolveSolutionStep to isolate that timing effect.",
+    "observation": "The supported Python static strategy drives all accepted steps. The small read-only native extension increases restart trace precision to max_digits10 and reads QN_conv and the active committed material records; it never deserializes or sets orientation history."
+  },
+  "classification": {
+    "original_identifier": "FINDING_ROTATION_SPURIOUS",
+    "supplemental_status": "ROTATION_CONSTRAINED_DIAGNOSTIC",
+    "reason": "The prescribed positions followed Rz while nodal ROTATION was held at zero. The archived nonzero reactions characterize that incompatible constraint. Both elements pass the matched compatible controls."
+  }
+}

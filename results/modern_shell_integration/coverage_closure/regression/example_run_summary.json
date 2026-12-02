@@ -1,0 +1,100 @@
+[
+  {
+    "example": "csdsg3_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_elastic_patch",
+    "log": "a21cbc41acea11006a699141ff6a70fc46d474752fc7b943cd143e55ff970ec0"
+  },
+  {
+    "example": "csdsg3_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_projected_patch",
+    "log": "f191d3d6298dd8bb20ac768110c01de8c59d2633af75e58dcf5164a1ca1b06cc"
+  },
+  {
+    "example": "csdsg3_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_constrained_patch",
+    "log": "5c875ac8fbdd109320b4832bf0a4fb68bea266942384ffc35633455977b848a5"
+  },
+  {
+    "example": "csdsg3_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_stock_patch",
+    "log": "a3099a65ba74a118fb62fd6b0530d661aa5ba76374cc577cb4dfb31fcc2fde6b"
+  },
+  {
+    "example": "mitc4_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_elastic_patch",
+    "log": "6a57a38b1f5b898c14d7c1fe2618ac69f7a5ce068e2ecfbc8c16062a1ace92f7"
+  },
+  {
+    "example": "mitc4_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_projected_patch",
+    "log": "a5c55e25733bffe539edefeb1467cd10743cc08842db2de3125cef4035edbe3b"
+  },
+  {
+    "example": "mitc4_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_constrained_patch",
+    "log": "bd4bc2044b19e4b4b65f54115c75335faab7876b4ecdb40cd2f7a54108728b72"
+  },
+  {
+    "example": "mitc4_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_stock_patch",
+    "log": "067dee0fa13e096df6b8a67a9230e4a0c04f6a2174d5f856bf8759d03d1c41c0"
+  },
+  {
+    "example": "csdsg3_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rigid",
+    "log": "8cb63cd335e1d5816107da86e80968a286e24714cb077c2a2823a6c0eaba4e80"
+  },
+  {
+    "example": "mitc4_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rigid",
+    "log": "5894f2739ae86720b33e4e2e884d58da3100d20294a90e8305dc79cde035b483"
+  },
+  {
+    "example": "csdsg3_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_deformation",
+    "log": "1f96b3b0401829580250b8cb6c9c9ad5481a9a69c879abb6bf30a1b007c2872d"
+  },
+  {
+    "example": "mitc4_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_deformation",
+    "log": "e4e41a5f1891f3e403c1895def759ee1308a42e06cc03455f3f448efa3f65934"
+  },
+  {
+    "example": "csdsg3_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/csdsg3_corotational_rotation",
+    "log": "662079d5c36213eb7d5fd2c268ad02ab1102df7a6101417e02f983a97498b66f"
+  },
+  {
+    "example": "mitc4_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_integration/coverage_closure/regression/examples/mitc4_corotational_rotation",
+    "log": "24b99754ffbb2d550e30eb4eee34dbf84097fa90a1da6b919c4f894a1c60dc68"
+  }
+]

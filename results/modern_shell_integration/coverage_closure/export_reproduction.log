@@ -1,0 +1,19 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=python3 scripts/task06a1/package.py compare results/modern_shell_integration/coverage_closure --rerun .build/task06a1-export-check/reproduction 
+native_install: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+task06a_section: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+task06a_element: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+task06a_examples: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+native_constitutive: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+qualification: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+fused_contracts: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+provenance: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+native_observer_build: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+section_tangent: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+elastic: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+dimensional_resultants: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+history: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+CSDSG3_rigid_motion: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+MITC4_rigid_motion: exit=0 cwd=/mnt/c/Users/sflab/kratos-plane-stress/.build/task06a1-export-check
+Export-only rerun matched 112 VTK files by raw bytes and 13 supplemental CSVs by canonical LF hash.
+exit=0
