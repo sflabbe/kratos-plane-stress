@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="505" viewBox="0 0 570 505">
+<rect width="570" height="505" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="285" y="33" text-anchor="middle" font-size="18" font-weight="600">E02 contact pressure at 150 N</text>
+<rect x="62" y="62" width="360.0" height="360.0" fill="#f8fbfd" stroke="#60717d"/>
+<path d="M62.0 62v360.0M62 422.0h360.0" stroke="#dce5eb"/>
+<text x="62.0" y="441" text-anchor="middle">0</text>
+<text x="54" y="426.0" text-anchor="end">0</text>
+<path d="M152.0 62v360.0M62 332.0h360.0" stroke="#dce5eb"/>
+<text x="152.0" y="441" text-anchor="middle">5</text>
+<text x="54" y="336.0" text-anchor="end">5</text>
+<path d="M242.0 62v360.0M62 242.0h360.0" stroke="#dce5eb"/>
+<text x="242.0" y="441" text-anchor="middle">10</text>
+<text x="54" y="246.0" text-anchor="end">10</text>
+<path d="M332.0 62v360.0M62 152.0h360.0" stroke="#dce5eb"/>
+<text x="332.0" y="441" text-anchor="middle">15</text>
+<text x="54" y="156.0" text-anchor="end">15</text>
+<path d="M422.0 62v360.0M62 62.0h360.0" stroke="#dce5eb"/>
+<text x="422.0" y="441" text-anchor="middle">20</text>
+<text x="54" y="66.0" text-anchor="end">20</text>
+<circle cx="78.484" cy="389.033" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="78.484" cy="258.484" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="209.033" cy="258.484" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="142.271" cy="261.459" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="142.271" cy="322.271" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="81.459" cy="322.271" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="94.967" cy="405.516" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="225.516" cy="274.967" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="225.516" cy="405.516" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="222.541" cy="341.729" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="161.729" cy="402.541" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="161.729" cy="341.729" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="258.484" cy="389.033" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="258.484" cy="258.484" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="389.033" cy="258.484" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="322.271" cy="261.459" r="5" fill="#2876ac" stroke="#526778" stroke-width=".4"/>
+<circle cx="322.271" cy="322.271" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="261.459" cy="322.271" r="5" fill="#2876ac" stroke="#526778" stroke-width=".4"/>
+<circle cx="274.967" cy="405.516" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="405.516" cy="274.967" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="405.516" cy="405.516" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="402.541" cy="341.729" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="341.729" cy="402.541" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="341.729" cy="341.729" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="78.484" cy="209.033" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="78.484" cy="78.484" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="209.033" cy="78.484" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="142.271" cy="81.459" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="142.271" cy="142.271" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="81.459" cy="142.271" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="94.967" cy="225.516" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="225.516" cy="94.967" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="225.516" cy="225.516" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="222.541" cy="161.729" r="5" fill="#2876ac" stroke="#526778" stroke-width=".4"/>
+<circle cx="161.729" cy="222.541" r="5" fill="#2876ac" stroke="#526778" stroke-width=".4"/>
+<circle cx="161.729" cy="161.729" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="258.484" cy="209.033" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="258.484" cy="78.484" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="389.033" cy="78.484" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="322.271" cy="81.459" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="322.271" cy="142.271" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<circle cx="261.459" cy="142.271" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="274.967" cy="225.516" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<circle cx="405.516" cy="94.967" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="405.516" cy="225.516" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="402.541" cy="161.729" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<circle cx="341.729" cy="222.541" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<circle cx="341.729" cy="161.729" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<text x="242" y="463" text-anchor="middle">x [mm]</text>
+<text x="24" y="242" text-anchor="middle" transform="rotate(-90 24 242)">y [mm]</text>
+<text x="440" y="105" font-weight="600">Pressure [MPa]</text>
+<circle cx="447" cy="124" r="5" fill="#e0e9f1" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="128">0 (open)</text>
+<circle cx="447" cy="151" r="5" fill="#a9c7e0" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="155">0.00–0.50</text>
+<circle cx="447" cy="178" r="5" fill="#6a9ec5" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="182">0.50–0.99</text>
+<circle cx="447" cy="205" r="5" fill="#2876ac" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="209">0.99–1.49</text>
+<circle cx="447" cy="232" r="5" fill="#17517c" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="236">1.49–1.98</text>
+<circle cx="447" cy="259" r="5" fill="#08354f" stroke="#526778" stroke-width=".4"/>
+<text x="461" y="263">1.98–2.48</text>
+<text x="242" y="485" text-anchor="middle">Fixed segmentation quadrature samples</text>
+</g>
+</svg>

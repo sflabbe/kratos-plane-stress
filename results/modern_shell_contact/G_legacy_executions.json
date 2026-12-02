@@ -1,0 +1,138 @@
+[
+  {
+    "environment": "G",
+    "case": "legacy_inputs",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m unittest -v tests.test_contact_canonical_inputs",
+    "exit_status": 0,
+    "log": "logs/G_legacy_inputs.log"
+  },
+  {
+    "environment": "G",
+    "case": "kernel_build",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "g++-13 -std=c++17 -O2 -UNDEBUG -Iapplications/ShellContactApplication/custom_utilities applications/ShellContactApplication/tests/cpp_tests/test_fixed_face_penalty.cpp -o /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/fixed_face_penalty",
+    "exit_status": 0,
+    "log": "logs/G_kernel_build.log"
+  },
+  {
+    "environment": "G",
+    "case": "kernel",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/fixed_face_penalty",
+    "exit_status": 0,
+    "log": "logs/G_kernel.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 0,
+    "log": "logs/G_g01d_membership.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_native",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m unittest -v tests.test_contact_canonical_native",
+    "exit_status": 0,
+    "log": "logs/G_legacy_native.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_control",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u /home/sebastian/task03a-kratos-v10.4.3/g01d/AB2/kratos/tests/test_exact_integration.py TestExactIntegration.test_projected_quadrilateral_membership -v",
+    "exit_status": 0,
+    "log": "logs/G_g01d_control.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_captured",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.mortar_segmentation.curved_quad_probe results/mortar_segmentation_fixed/curved_quad_pair.json",
+    "exit_status": 0,
+    "log": "logs/G_g01d_captured.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_launch_normal_full_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_full_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_legacy_launch_normal_full_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_observe_normal_full_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_full_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_legacy_observe_normal_full_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_launch_normal_partial_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_partial_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_legacy_launch_normal_partial_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_observe_normal_partial_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_partial_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_legacy_observe_normal_partial_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_launch_normal_no_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_no_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_legacy_launch_normal_no_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_observe_normal_no_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_no_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_legacy_observe_normal_no_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_launch_friction_cycle",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_friction_cycle",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_legacy_launch_friction_cycle.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_observe_friction_cycle",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_friction_cycle",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_legacy_observe_friction_cycle.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_launch_normal_free_dofs",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_free_dofs",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_legacy_launch_normal_free_dofs.log"
+  },
+  {
+    "environment": "G",
+    "case": "legacy_observe_normal_free_dofs",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/legacy_normal_free_dofs",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_legacy_observe_normal_free_dofs.log"
+  }
+]

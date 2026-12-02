@@ -1,0 +1,19 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -X faulthandler -u -m tests.mortar_segmentation.curved_quad_probe results/mortar_segmentation_fixed/curved_quad_pair.json
+CONTACT_ENV=S
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/g01b/stock:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+slave 1520, master 565: cell area = 1.9661930199193489, projected reference = 1.9627824929200113
+Deregistering KratosMultiphysics
+Exit status: 0

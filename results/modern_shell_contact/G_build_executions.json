@@ -1,0 +1,10 @@
+[
+  {
+    "environment": "G",
+    "case": "observer_build",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "bash scripts/taskc01b/build_native.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer",
+    "exit_status": 0,
+    "log": "logs/G_observer_build.log"
+  }
+]

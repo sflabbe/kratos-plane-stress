@@ -1,0 +1,2032 @@
+{
+  "commands": "REPRODUCE.md",
+  "included_in_portable_evidence": false,
+  "files_relative_to_work_directory": {
+    "fixed_face_penalty": {
+      "bytes": 27072,
+      "raw_sha256": "b73703d7d3293e76b0c15af9182a6684aab951af1d31df44e0a7a8b6eadb3add",
+      "encoding": "binary"
+    },
+    "G/e01_free_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/e01_free_quad/Mesh.mdpa": {
+      "bytes": 2603,
+      "raw_sha256": "8a150b9a287f3e2ae1cc1304ed56f55ce5a3339b985e51b4dd0bbbb2d985e9df",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8a150b9a287f3e2ae1cc1304ed56f55ce5a3339b985e51b4dd0bbbb2d985e9df"
+    },
+    "G/e01_free_quad/ProjectParameters.json": {
+      "bytes": 16905,
+      "raw_sha256": "35263d2d18d8a04aa6f112cd72bac104f60e5d4df70cf9eb5a768b421d56e58e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5cb288f9306389d90b499b58e9037ebe8e9feb81a09ce5b15e494a7189efbfe5"
+    },
+    "G/e01_free_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/e01_free_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/e01_free_tri/Mesh.mdpa": {
+      "bytes": 2675,
+      "raw_sha256": "677f234a8837ae79e0bef491fbb016d2ed9a30f3bcab356b2dfc9e9e20a9879b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "677f234a8837ae79e0bef491fbb016d2ed9a30f3bcab356b2dfc9e9e20a9879b"
+    },
+    "G/e01_free_tri/ProjectParameters.json": {
+      "bytes": 17268,
+      "raw_sha256": "01bb383d223e9c30e8484fa65e6fcc51ce5d09acd94e4c14cff1855269f7b50f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "82f3bb60c456778b238cac3e5d9752051c714b3b62c74fd113f18b1300ed431a"
+    },
+    "G/e01_free_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/e02_flexible/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/e02_flexible/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "G/e02_flexible/ProjectParameters.json": {
+      "bytes": 20950,
+      "raw_sha256": "16d8538e5612b54f4687e71cb4922f3b98c48f8360b205d1bdb53e59c6cdf5fa",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "97320781b127663a1a78f04128a5c8c8c60ba1e1f7b9430f56c7ea163b87d281"
+    },
+    "G/e02_flexible/StructuralMaterials.json": {
+      "bytes": 1818,
+      "raw_sha256": "3931c74056d5ed149e0c71b8a425938e777c8ff187d2482468663930fc9b65f5",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "be5afcbf405dff84977b24ba1355d0c2dfac85f9f0a8f4ed7bda43646ffbae78"
+    },
+    "G/e03_constrained/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/e03_constrained/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "G/e03_constrained/ProjectParameters.json": {
+      "bytes": 30162,
+      "raw_sha256": "78062b5faaa79b002d256a3b3f5c0014005a01ccb6a08fc2840cc5b4281a71c9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2a086af844271dd1f1fa9b8b3d5aff7cb1186c3baa05a187fd12cbfcd3398e18"
+    },
+    "G/e03_constrained/StructuralMaterials.json": {
+      "bytes": 1917,
+      "raw_sha256": "4f8def458fc4baec3f56b19a84e9fcd4d1bab1804912e93260139e20c33bb9bf",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2ca977288ef44dafb3483b6b9e71b32d0d33297f71d748eb8d415216c877e38a"
+    },
+    "G/e03_projected/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/e03_projected/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "G/e03_projected/ProjectParameters.json": {
+      "bytes": 30160,
+      "raw_sha256": "4653fa62aba7a9eb66f58f84722eeaefa8f0c8114c22019616aacc29562371ac",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d29f9b6e6a6b1d6a77db99925cecb2995d78791ed68ba73049373610667caf81"
+    },
+    "G/e03_projected/StructuralMaterials.json": {
+      "bytes": 1913,
+      "raw_sha256": "484f5489531eaf344be8679ffdd2b74c5c4fdf25ce428e0b55ee3e1e082164ee",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7d27b41d85c9ccc587a37b419ad3716d32acdf78f381d9cd7911dd538e322373"
+    },
+    "G/f01_cycle_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/f01_cycle_quad/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "G/f01_cycle_quad/ProjectParameters.json": {
+      "bytes": 22386,
+      "raw_sha256": "792cb3fba9426feb88595bb6e426079985438d03acacb874b96b0d54ebd15482",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "567b96df31734256cdce7302faef0a3b45ef491ce5845ff9d0b1117dd6a5f382"
+    },
+    "G/f01_cycle_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "4520ac0b47d372f021059a79e389245d42fd8e36fe68b55626e53a1e8f83759e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "G/f01_cycle_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/f01_cycle_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7"
+    },
+    "G/f01_cycle_tri/ProjectParameters.json": {
+      "bytes": 22583,
+      "raw_sha256": "30b74cce007ac23c79fc5479624df11875505eea7e9e30109e7990120197f663",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3cc7dada1606e029d29a981fb820abe5807690f121c2f69df600c472897482e9"
+    },
+    "G/f01_cycle_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "4520ac0b47d372f021059a79e389245d42fd8e36fe68b55626e53a1e8f83759e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "G/legacy_friction_cycle/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "G/legacy_friction_cycle/Mesh.mdpa": {
+      "bytes": 1116,
+      "raw_sha256": "02e9b5468c8ca026645b06767f5ebb7a2c9ab2e3211361e4b8dc56e39ec76611",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "85edf2867b02ebb6229cb99509d6b7b5f96d3ce6d9dcd80f5e89fe6405b63c3c"
+    },
+    "G/legacy_friction_cycle/ProjectParameters.json": {
+      "bytes": 9336,
+      "raw_sha256": "2c1204c4bb1b7ef9b2b9fcbf235f3f9476d3fa34b1e6c11a29d187e353da838e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "b97129c97bd70e27d3f6dd4a48b45ecee688abcf7a3f7f92626d640cea1eb1c7"
+    },
+    "G/legacy_friction_cycle/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "0dee2cb4040f02a5fd487d57bc87121672cb1a5ba11c401056ff053cccfa57bd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "4a59f81b58aec874ae7fbd437dc7aa5d1fa4e978bede07252fab93fa509bc2c8"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "d3ddac3bf0fa2674af47e914d6c6a347c2969c9d78fe04ae8bcaa15648218e19",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d3ddac3bf0fa2674af47e914d6c6a347c2969c9d78fe04ae8bcaa15648218e19"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_10.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "ed468d689b20648f0d5d601fa294ecea9d9f8088d3983cd9d266e4479317414c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ed468d689b20648f0d5d601fa294ecea9d9f8088d3983cd9d266e4479317414c"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_11.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "c605ded02dc60800f0689fdb84a2c044600b0585ff773ec749b880396050713b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c605ded02dc60800f0689fdb84a2c044600b0585ff773ec749b880396050713b"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_12.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "bfc75cd71018d805ae2a60b55d7f8a6dc9d8a4037c97b91f51aca53d633c8486",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bfc75cd71018d805ae2a60b55d7f8a6dc9d8a4037c97b91f51aca53d633c8486"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_13.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "3df06e3653547c09e7f17bd63969bd97828eb565b2c50ea556fbeb0be8019da7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3df06e3653547c09e7f17bd63969bd97828eb565b2c50ea556fbeb0be8019da7"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_14.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "8b276758270d5aa8dc37371008b598fdefb29c3e925759fe059aa39d5cc2c4cd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8b276758270d5aa8dc37371008b598fdefb29c3e925759fe059aa39d5cc2c4cd"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_15.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "cbe0207d76ce085767d8c394a00c2f3cf951fc39236a608f945c81a4857f163a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cbe0207d76ce085767d8c394a00c2f3cf951fc39236a608f945c81a4857f163a"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_16.vtk": {
+      "bytes": 2042,
+      "raw_sha256": "4d3a9673ba691c161adb062fde9ee83201d67935bb075671046cb7c4ded699fa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4d3a9673ba691c161adb062fde9ee83201d67935bb075671046cb7c4ded699fa"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_17.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "f3381f1435b47dad032892cef13949b03c64c571cf8a8223a87cfcd4daa7af49",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f3381f1435b47dad032892cef13949b03c64c571cf8a8223a87cfcd4daa7af49"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_18.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "94fb79b45966a2ba78186013dc8f3c7ddfda12b35c2bf130b49704f8d9c1bf31",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "94fb79b45966a2ba78186013dc8f3c7ddfda12b35c2bf130b49704f8d9c1bf31"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_19.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "ef4923bac98f4854ea958c3465966739fe4f155f41a81254675b49499020aa79",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ef4923bac98f4854ea958c3465966739fe4f155f41a81254675b49499020aa79"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "46883dbcd6f4a2a0477a9bad7abdd84520f4d7ef1a252f002f707bd37d367bbf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "46883dbcd6f4a2a0477a9bad7abdd84520f4d7ef1a252f002f707bd37d367bbf"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_20.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "a4165214b6af57bef928abfefa3e32f8197d9dd8ad436ea5ce4b9e9343f3c068",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a4165214b6af57bef928abfefa3e32f8197d9dd8ad436ea5ce4b9e9343f3c068"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_21.vtk": {
+      "bytes": 2042,
+      "raw_sha256": "eb1f20e2a59b9d4584e07e81a56372af60d567527ff279148de6ef225cacf564",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb1f20e2a59b9d4584e07e81a56372af60d567527ff279148de6ef225cacf564"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_22.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "d042f11ea19e80ffb8f9e7e1b4a1552e8282eb77eb238c3b91071eddd3d38a54",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d042f11ea19e80ffb8f9e7e1b4a1552e8282eb77eb238c3b91071eddd3d38a54"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_23.vtk": {
+      "bytes": 2050,
+      "raw_sha256": "91a9882bed43fe4a1eec189af26b6ea90181af1c5366d04813e528a122d0b8f9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "91a9882bed43fe4a1eec189af26b6ea90181af1c5366d04813e528a122d0b8f9"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_24.vtk": {
+      "bytes": 2049,
+      "raw_sha256": "d3a104e0da50ba0c671ac2468eb01850bf256678225ef70f480071d40185cb64",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d3a104e0da50ba0c671ac2468eb01850bf256678225ef70f480071d40185cb64"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "282038df6003998112f7d3a53c801dd6e1cdee6c36a619e532f93c4457491649",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "282038df6003998112f7d3a53c801dd6e1cdee6c36a619e532f93c4457491649"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "343df7b38a5e1e5c9e0df53ab0f2b38cfd7d73a46ac31ac106959f648a35fa8d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "343df7b38a5e1e5c9e0df53ab0f2b38cfd7d73a46ac31ac106959f648a35fa8d"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_5.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "ac95a6466777b8936d1f92f514ea9436d5dfcdafe6c4df7338919fbe4d0f55d4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ac95a6466777b8936d1f92f514ea9436d5dfcdafe6c4df7338919fbe4d0f55d4"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_6.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "c5471c230df1859624c34fb0e516030c72e767d20b684247108f33b482a8391c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c5471c230df1859624c34fb0e516030c72e767d20b684247108f33b482a8391c"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_7.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "65367ef3545add04017252c4667940a189b101a5b055e127fe1f348b42ddb53e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "65367ef3545add04017252c4667940a189b101a5b055e127fe1f348b42ddb53e"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_8.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "93d12cd4666f29492097e416f79dc7f2c4143e11aaad49d71b70ac20d5148fb7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "93d12cd4666f29492097e416f79dc7f2c4143e11aaad49d71b70ac20d5148fb7"
+    },
+    "G/legacy_friction_cycle/vtk_output/Shells_0_9.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "bd9c66cfdc499d99545b0bf21799de2947b85c7aea4064f2acd47be91cb5dfdc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bd9c66cfdc499d99545b0bf21799de2947b85c7aea4064f2acd47be91cb5dfdc"
+    },
+    "G/legacy_normal_free_dofs/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "G/legacy_normal_free_dofs/Mesh.mdpa": {
+      "bytes": 1474,
+      "raw_sha256": "11374ee2fc489d15cef47d3152aa18e7f53f22b5a725a2c47d823eebb2c074c6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a61bd4ec7c07a5b5974d467df4f38e2ce5caf7580f99060114cf78cadc0f0eb4"
+    },
+    "G/legacy_normal_free_dofs/ProjectParameters.json": {
+      "bytes": 5965,
+      "raw_sha256": "4e5f53b88d2cdcae41cd0bc94baa5d047a988d1a7cb78cacbf9b7ed35ef64e30",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "03677c210bc0d769e738fe2f70fa3ff505e14618b4d9c973b0e74de3ae86463b"
+    },
+    "G/legacy_normal_free_dofs/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "69d74827f87fbcf43ee0f325ea8501009316bacef01d98b5334eff2d7feb061f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "55216ad6aea815545025676776eacba73ceb5b3c07bec1672316cc081bd10958"
+    },
+    "G/legacy_normal_free_dofs/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2044,
+      "raw_sha256": "29f72dbad2b1d6bad2ed96e474ad3dd4a69aac888b2c916ff5f15c7a95ddda5e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "29f72dbad2b1d6bad2ed96e474ad3dd4a69aac888b2c916ff5f15c7a95ddda5e"
+    },
+    "G/legacy_normal_free_dofs/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2050,
+      "raw_sha256": "cab21f2cc73a64b9b0d253a1537a01aa2d7a6913331ec338a4aa15352c1a8454",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cab21f2cc73a64b9b0d253a1537a01aa2d7a6913331ec338a4aa15352c1a8454"
+    },
+    "G/legacy_normal_free_dofs/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "9392e86d2610f6498b8b94ee7b9b2ff2959232ac4b9b51de9490581983504d8a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9392e86d2610f6498b8b94ee7b9b2ff2959232ac4b9b51de9490581983504d8a"
+    },
+    "G/legacy_normal_free_dofs/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "4b7cbeae7601927b9a512c9d9938d4fbe86b446e9ec740e904b04b131db26e94",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4b7cbeae7601927b9a512c9d9938d4fbe86b446e9ec740e904b04b131db26e94"
+    },
+    "G/legacy_normal_full_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "G/legacy_normal_full_overlap/Mesh.mdpa": {
+      "bytes": 1128,
+      "raw_sha256": "461584ad446bf5a99283d8b74cc9c0bab3b986703d4eb456d34727cc6fb4d701",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "00dc1d6377a77dfc5260592481d2e75adbffe722cffbe0b2ff4626a8e6d3214d"
+    },
+    "G/legacy_normal_full_overlap/ProjectParameters.json": {
+      "bytes": 5281,
+      "raw_sha256": "65a8cd7fd3b93253f6a42d24cbc93aa6e1cd68c4febf84a6aad07a33e86929f2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8f99e1b272a1b980802d7dc6bd48d878774204fa3b514dc59c6bee93f3dcaa11"
+    },
+    "G/legacy_normal_full_overlap/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "69d74827f87fbcf43ee0f325ea8501009316bacef01d98b5334eff2d7feb061f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "55216ad6aea815545025676776eacba73ceb5b3c07bec1672316cc081bd10958"
+    },
+    "G/legacy_normal_full_overlap/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2055,
+      "raw_sha256": "fd790d5bb62a987b1812e457c3db8170c20c17511aabf4daebd97e1e9b76244b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fd790d5bb62a987b1812e457c3db8170c20c17511aabf4daebd97e1e9b76244b"
+    },
+    "G/legacy_normal_full_overlap/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "3653ddafabb6740bc0f79249054473956f77e7359cf028b09fc328bc18e8eba1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3653ddafabb6740bc0f79249054473956f77e7359cf028b09fc328bc18e8eba1"
+    },
+    "G/legacy_normal_full_overlap/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "f78d60b831f4467e3d6c71e672388586d1bd2234dfa1a88656a13aba64b8ad95",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f78d60b831f4467e3d6c71e672388586d1bd2234dfa1a88656a13aba64b8ad95"
+    },
+    "G/legacy_normal_full_overlap/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "2ca3e057f587595ac73c1f346ccac3fb49a72f250a4f1f252031864c1bba2fb1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2ca3e057f587595ac73c1f346ccac3fb49a72f250a4f1f252031864c1bba2fb1"
+    },
+    "G/legacy_normal_no_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "G/legacy_normal_no_overlap/Mesh.mdpa": {
+      "bytes": 1159,
+      "raw_sha256": "761d4b3a8eca3c7e0980d14aaef0e4494f50ee6906941bcb04cf5b9a309ce981",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7f4a9b77eed0500eda96fee731efac605ab6869911ec21906f8a8ddc880251b6"
+    },
+    "G/legacy_normal_no_overlap/ProjectParameters.json": {
+      "bytes": 5633,
+      "raw_sha256": "bc79cc584e8e7133538f55e3cb1182420ae5e8b3a69045133dc9578742fe362b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "65c93b91cf935082cac68fe80ce565776e364ba4179a7cb6ab2cd671b5f0c1c2"
+    },
+    "G/legacy_normal_no_overlap/StructuralMaterials.json": {
+      "bytes": 1467,
+      "raw_sha256": "33256f693f27ec5b699342cd4b50f77e9cc1ae72da32afb59bca6ef64555600f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0c0769ea622427ca43f2c8a0d28298c7abf5facbad3d28679b3623ad4bc0ffab"
+    },
+    "G/legacy_normal_no_overlap/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "6feaf9beb748f445d3f56f56cd1f2292d553947f463dad10111ffd11ffe9a70d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6feaf9beb748f445d3f56f56cd1f2292d553947f463dad10111ffd11ffe9a70d"
+    },
+    "G/legacy_normal_no_overlap/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "6cf143b1172bb7b4cfb02aab31539ed544f7a7a07f56148e604118acd811bf5e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6cf143b1172bb7b4cfb02aab31539ed544f7a7a07f56148e604118acd811bf5e"
+    },
+    "G/legacy_normal_no_overlap/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2066,
+      "raw_sha256": "cda01abbe4451c7aecf3590cb64d2caefd5a270b4df89ec665c760937cd7867d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cda01abbe4451c7aecf3590cb64d2caefd5a270b4df89ec665c760937cd7867d"
+    },
+    "G/legacy_normal_no_overlap/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "8bb867a94933f0a5a1b2cddfb534d1d8a1019cb2029bfcbe2635993fd7625e06",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8bb867a94933f0a5a1b2cddfb534d1d8a1019cb2029bfcbe2635993fd7625e06"
+    },
+    "G/legacy_normal_partial_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "G/legacy_normal_partial_overlap/Mesh.mdpa": {
+      "bytes": 1157,
+      "raw_sha256": "535bb18929a0c2b433e10cf246bab10def5d150ef4ef95971565cc580a10eb6a",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5d920c445797041f638f54f5ae4c6c6221f38fa45f81918bcf4778913cd22485"
+    },
+    "G/legacy_normal_partial_overlap/ProjectParameters.json": {
+      "bytes": 5638,
+      "raw_sha256": "93208222abf44049a1d3c52db67ae58a80b100df25e58d4c199ea742b1b8a3a3",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "cc917f7adfabdcb11f8839c523b16bcaf619ae8958f6f5d782763a975e4edccf"
+    },
+    "G/legacy_normal_partial_overlap/StructuralMaterials.json": {
+      "bytes": 1467,
+      "raw_sha256": "33256f693f27ec5b699342cd4b50f77e9cc1ae72da32afb59bca6ef64555600f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0c0769ea622427ca43f2c8a0d28298c7abf5facbad3d28679b3623ad4bc0ffab"
+    },
+    "G/legacy_normal_partial_overlap/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "401b1632a16dc9b00fd297b7fdc2f2d9ac114062bfbe3ccdbeb0d00ef866f7e4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "401b1632a16dc9b00fd297b7fdc2f2d9ac114062bfbe3ccdbeb0d00ef866f7e4"
+    },
+    "G/legacy_normal_partial_overlap/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "9b3f72f6fc06e94cdae189474290bb3ecc0c4681a473e59d3d413983ae43aac2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9b3f72f6fc06e94cdae189474290bb3ecc0c4681a473e59d3d413983ae43aac2"
+    },
+    "G/legacy_normal_partial_overlap/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2064,
+      "raw_sha256": "63fe6921c412a17f08cb168fd1fd2d271c30c044c39f24c9610cdeab2e922531",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "63fe6921c412a17f08cb168fd1fd2d271c30c044c39f24c9610cdeab2e922531"
+    },
+    "G/legacy_normal_partial_overlap/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "85715d9a13b736d4015c7b9d5ee3c628f33ac4af7374e3f1c9fe864298e93ccf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "85715d9a13b736d4015c7b9d5ee3c628f33ac4af7374e3f1c9fe864298e93ccf"
+    },
+    "G/n01_full_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n01_full_quad/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "G/n01_full_quad/ProjectParameters.json": {
+      "bytes": 9961,
+      "raw_sha256": "4f3af2250fd4b2d320ea19585dbf4a5e33053dacd19fa77a2359a74e2b208ac5",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "ace22d9fad0f32ac6d1e18d186c87295d4a99486653e96d475e03ca31df729ea"
+    },
+    "G/n01_full_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n01_full_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n01_full_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7"
+    },
+    "G/n01_full_tri/ProjectParameters.json": {
+      "bytes": 10158,
+      "raw_sha256": "9ab2b80a71bf338b1d76c9690d7cd5738dd7ea3d5f001daa55baa1ebfede2fb9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "02d98a80b03656d8944be4c91199dd9c87b888236353c189f298d514ce3377fe"
+    },
+    "G/n01_full_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_disjoint_quad_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_disjoint_quad_quad/Mesh.mdpa": {
+      "bytes": 1545,
+      "raw_sha256": "05c421097d8edcf2c7290cc399e03fa0b07cab334ad27aa771fb086b6860ddfb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "05c421097d8edcf2c7290cc399e03fa0b07cab334ad27aa771fb086b6860ddfb"
+    },
+    "G/n02_disjoint_quad_quad/ProjectParameters.json": {
+      "bytes": 5834,
+      "raw_sha256": "44a79c3ff3a0e1aa39954de0cc8cfe912fd9f681e2eee3b7aa32b8c030311ee4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "086429bf2b2bf167ebe3996efef2a420c9dd9e6926ac4b0d37bc23133ef1dc07"
+    },
+    "G/n02_disjoint_quad_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_disjoint_quad_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_disjoint_quad_tri/Mesh.mdpa": {
+      "bytes": 1640,
+      "raw_sha256": "20449ac29b591c842f158dc3217232c621594f3a3f716ef49bd3e5d2fd4b1131",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "20449ac29b591c842f158dc3217232c621594f3a3f716ef49bd3e5d2fd4b1131"
+    },
+    "G/n02_disjoint_quad_tri/ProjectParameters.json": {
+      "bytes": 5899,
+      "raw_sha256": "89b38617c07d91bc9c3faa1649ba6791ed739a4e4bca6e42f5a81732636bb262",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "eb540a6b7ef84e017c27b6912e6e1fb810535659a35ea75efa487a1a0592ed9b"
+    },
+    "G/n02_disjoint_quad_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_disjoint_tri_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_disjoint_tri_quad/Mesh.mdpa": {
+      "bytes": 1640,
+      "raw_sha256": "b3714ea52b89d921d353dbe6d9066301f413c1e04ef7b616b656167505619b9e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b3714ea52b89d921d353dbe6d9066301f413c1e04ef7b616b656167505619b9e"
+    },
+    "G/n02_disjoint_tri_quad/ProjectParameters.json": {
+      "bytes": 5899,
+      "raw_sha256": "f19ed5d7891d0e2cce3d8e72b58363177c63e1daa1775e7a232c82bb6faa9174",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "164fe51552c2c8175df33b615008bb71b9afad102b178ac9ea21858e25d71928"
+    },
+    "G/n02_disjoint_tri_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_disjoint_tri_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_disjoint_tri_tri/Mesh.mdpa": {
+      "bytes": 1617,
+      "raw_sha256": "a765bc1da3a22a3e6e5441b9b162f9ad366d3253a7c9c4bb1ba8bb5abbe1d534",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a765bc1da3a22a3e6e5441b9b162f9ad366d3253a7c9c4bb1ba8bb5abbe1d534"
+    },
+    "G/n02_disjoint_tri_tri/ProjectParameters.json": {
+      "bytes": 6030,
+      "raw_sha256": "bf2d693825f91337ec8d866a7bf98e822d5fc860bbf9e6d2184f93ef6f9f5c7e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "b6c1969bd084bf38f17b15276d404e64f2fe69f491889009ab477cede6423508"
+    },
+    "G/n02_disjoint_tri_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_nonmatching_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_nonmatching_quad/Mesh.mdpa": {
+      "bytes": 1784,
+      "raw_sha256": "53a40d1a280c4faa1fd167c482f2f041b7c34954c36a16eccbf72cd47809392b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "53a40d1a280c4faa1fd167c482f2f041b7c34954c36a16eccbf72cd47809392b"
+    },
+    "G/n02_nonmatching_quad/ProjectParameters.json": {
+      "bytes": 6030,
+      "raw_sha256": "d2553bccd3ffebdd42f835312c719140c715d8bd20e9935136fb604a81c799f4",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "bc50e49b6a5ecd4c20f05c98d8d9c7fe01deffc8b28e000751f50e7b019ea56b"
+    },
+    "G/n02_nonmatching_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_nonmatching_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_nonmatching_tri/Mesh.mdpa": {
+      "bytes": 1922,
+      "raw_sha256": "972da8b652d561a22e6380c79170b4fe91d97b7370f4ce75782b3782e3919299",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "972da8b652d561a22e6380c79170b4fe91d97b7370f4ce75782b3782e3919299"
+    },
+    "G/n02_nonmatching_tri/ProjectParameters.json": {
+      "bytes": 6821,
+      "raw_sha256": "f6cd079b85109d8c1058b11af274c9255012d6ed3977b8726b44038c7133b556",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "32464302fedc162832be9371df9c344b957da8b18408de7f83dc8a3c1f28943d"
+    },
+    "G/n02_nonmatching_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_opposed_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_opposed_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d"
+    },
+    "G/n02_opposed_tri/ProjectParameters.json": {
+      "bytes": 6025,
+      "raw_sha256": "af41855355382570ab6717ea04bcd02a227da46d4cf96bae7c8e3a06a070249d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "04d0aa95d09ef2363329e527783a35d196e53a239628a995713ab72bd8f76d34"
+    },
+    "G/n02_opposed_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_quad_slave_swapped/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_quad_slave_swapped/Mesh.mdpa": {
+      "bytes": 1755,
+      "raw_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d"
+    },
+    "G/n02_quad_slave_swapped/ProjectParameters.json": {
+      "bytes": 6032,
+      "raw_sha256": "08fc8f468492116bdc9f6e690dc7bc95289e594f774a78a1e2359ba6692ec3d0",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "095707a4df6b0347c9b391804a0d9e8b38d34f699326373e80786dcbf6defbc1"
+    },
+    "G/n02_quad_slave_swapped/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n02_tri_slave/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n02_tri_slave/Mesh.mdpa": {
+      "bytes": 1755,
+      "raw_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d"
+    },
+    "G/n02_tri_slave/ProjectParameters.json": {
+      "bytes": 6023,
+      "raw_sha256": "b17a0247636a325e6e0ea423611a42dfa55687980a79cdc051d8f25d7efbb369",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7b4a6bf8de42ed3e5f4f9359828484c68e0ea1fea8cefd85429d054c93a142ba"
+    },
+    "G/n02_tri_slave/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G/n03_equal/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n03_equal/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "G/n03_equal/ProjectParameters.json": {
+      "bytes": 9960,
+      "raw_sha256": "91864cecb686f9e409c91c2cda9904f15a6d41e1fe418f6daee373acc5cca0fd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "85fc192a968b0f0930ee3935315e0c3757306b8ab665f28d8709e7dd553c96d2"
+    },
+    "G/n03_equal/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "90eac156c0d0bfd19393e4fd0d61e5f1447dc4a3eaf0a198258a177427e59fa8",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "fc50ff4e992490cbc8ccae3ffe52f4ebfebae9774bf42721afc860e234051efb"
+    },
+    "G/n03_unequal_touching/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/n03_unequal_touching/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "G/n03_unequal_touching/ProjectParameters.json": {
+      "bytes": 9971,
+      "raw_sha256": "d4d83ae5bb4034ed296a9281e38cccfe61c13c2d5eff3733fd81ab34a80b9e37",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "aa519c93886cde04041f9081b1d69c78f3a1462ee1167eb431177fa07b80de3b"
+    },
+    "G/n03_unequal_touching/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "2c3e442890786a883bd53c1ec4235f5f6113c4c48587eb2caa315af80830d313",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "abecb9252828c81a127bfdd8bf65ecd5b331b011757ed212309290ff4bb65998"
+    },
+    "G/r01_coincident/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/r01_coincident/Mesh.mdpa": {
+      "bytes": 1539,
+      "raw_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648"
+    },
+    "G/r01_coincident/ProjectParameters.json": {
+      "bytes": 18784,
+      "raw_sha256": "bc42715898a172f0290c01d05849a7d49eb1aba997c6390d8dca55e2710f5ccf",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "57f76104303e7eda96b6ea981f0bf75acf9f36243f7e0dc6963215f992f227f4"
+    },
+    "G/r01_coincident/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "36417adbdb0272b7dda10f7d601ba65bc2a364934b7564a9a1e9057562d14b94",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1"
+    },
+    "G/r01_separated/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/r01_separated/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "f5e08a6f3619cf55f885077385f0a340a2d8f50c63e82165d1b778f0bb11fa92",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f5e08a6f3619cf55f885077385f0a340a2d8f50c63e82165d1b778f0bb11fa92"
+    },
+    "G/r01_separated/ProjectParameters.json": {
+      "bytes": 18783,
+      "raw_sha256": "032d700f8be65eab087e93055d0081922f5e852e0590bbede7a28bbd63fbe959",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "07018b75e64b75bd70f562bceebda32fe47ce877429f5164d44ed3bed00e86dd"
+    },
+    "G/r01_separated/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "36417adbdb0272b7dda10f7d601ba65bc2a364934b7564a9a1e9057562d14b94",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1"
+    },
+    "G/stock_match_friction/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/stock_match_friction/Mesh.mdpa": {
+      "bytes": 1539,
+      "raw_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648"
+    },
+    "G/stock_match_friction/ProjectParameters.json": {
+      "bytes": 18271,
+      "raw_sha256": "8047163ccc5be92c02b2cca23c53f3e142565bc9dd63473e471bef9380dc0881",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "452ea7bbd3b00d3e9df6340d955b5668c74ec393a7e0ce32515da11273df6b46"
+    },
+    "G/stock_match_friction/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "4520ac0b47d372f021059a79e389245d42fd8e36fe68b55626e53a1e8f83759e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "G/stock_match_gap/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "G/stock_match_gap/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "G/stock_match_gap/ProjectParameters.json": {
+      "bytes": 9981,
+      "raw_sha256": "db3b87f964febabc878a5041cf9248c2aafbdd5d5a5598d2b9a8bfbac294f94e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7ada1c39c0ff4b826ba58733f9caf96a3548f0ea60452dd2d71c15fe123c9359"
+    },
+    "G/stock_match_gap/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "G_e01_free_quad.json": {
+      "bytes": 30101,
+      "raw_sha256": "8c24b2ea54ffda3cd4cf6c86c9d18f01735ce14e4a8d7bf9bacc1a13b6217f57",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8c24b2ea54ffda3cd4cf6c86c9d18f01735ce14e4a8d7bf9bacc1a13b6217f57"
+    },
+    "G_e01_free_tri.json": {
+      "bytes": 31439,
+      "raw_sha256": "23eadcde2303b0f2a422abb2ddefe1e75154bb3a9a51cc03c081cfbbb109c180",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "23eadcde2303b0f2a422abb2ddefe1e75154bb3a9a51cc03c081cfbbb109c180"
+    },
+    "G_e02_flexible.json": {
+      "bytes": 165564,
+      "raw_sha256": "eb272a9f39e7991a559bc5d7c8fbf4526a710f0c3e26d2e5bea3b27e6a7eb3a6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb272a9f39e7991a559bc5d7c8fbf4526a710f0c3e26d2e5bea3b27e6a7eb3a6"
+    },
+    "G_e03_constrained.json": {
+      "bytes": 557796,
+      "raw_sha256": "2f73296b2937098aa7ef166ebf69428f6956088d68b62800f68e7bf3726ff5d7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2f73296b2937098aa7ef166ebf69428f6956088d68b62800f68e7bf3726ff5d7"
+    },
+    "G_e03_projected.json": {
+      "bytes": 557257,
+      "raw_sha256": "70f662aa7b70de4832f7716d711314767172228505bcd17b19c8cdadbc4d1b5f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "70f662aa7b70de4832f7716d711314767172228505bcd17b19c8cdadbc4d1b5f"
+    },
+    "G_f01_cycle_quad.json": {
+      "bytes": 72036,
+      "raw_sha256": "60331ff279351bca0cfac47404637319e6fe486ae4ea08a619fb179b823693c9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "60331ff279351bca0cfac47404637319e6fe486ae4ea08a619fb179b823693c9"
+    },
+    "G_f01_cycle_tri.json": {
+      "bytes": 75186,
+      "raw_sha256": "ab92f408e1f813571e091efc653a8ead1b678c1ba14bbdf2078d7af6968f2086",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ab92f408e1f813571e091efc653a8ead1b678c1ba14bbdf2078d7af6968f2086"
+    },
+    "G_legacy.json": {
+      "bytes": 40922,
+      "raw_sha256": "415b43f6258c27f20b27de220e621ff41664d12ecefa930c068b11c00c32f1c5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "415b43f6258c27f20b27de220e621ff41664d12ecefa930c068b11c00c32f1c5"
+    },
+    "G_n01_full_quad.json": {
+      "bytes": 27252,
+      "raw_sha256": "cb32231d2e361ee498ed99c8c28ab942033b9d5f77eb7c4a539e9a64d135cead",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cb32231d2e361ee498ed99c8c28ab942033b9d5f77eb7c4a539e9a64d135cead"
+    },
+    "G_n01_full_tri.json": {
+      "bytes": 28766,
+      "raw_sha256": "db5c7be2b743e3ebd46827fac4f701b1f4b17d9c7e22435c9f354f9be88182a8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "db5c7be2b743e3ebd46827fac4f701b1f4b17d9c7e22435c9f354f9be88182a8"
+    },
+    "G_n02_disjoint_quad_quad.json": {
+      "bytes": 17331,
+      "raw_sha256": "80bec1ea7070a7537a5cf02c7fedbbe7b2a96250b5019a6dcf031c03c313bbe0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "80bec1ea7070a7537a5cf02c7fedbbe7b2a96250b5019a6dcf031c03c313bbe0"
+    },
+    "G_n02_disjoint_quad_tri.json": {
+      "bytes": 22249,
+      "raw_sha256": "c9ac5d725411b27a041d1b5e68aa92b4955113f6fbd29eb14eb6e26d249b476a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c9ac5d725411b27a041d1b5e68aa92b4955113f6fbd29eb14eb6e26d249b476a"
+    },
+    "G_n02_disjoint_tri_quad.json": {
+      "bytes": 22132,
+      "raw_sha256": "686f6a5fa18275845afe8a6fea00d7d0280847958ffd1c2c8cf6b8f6334e0d9e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "686f6a5fa18275845afe8a6fea00d7d0280847958ffd1c2c8cf6b8f6334e0d9e"
+    },
+    "G_n02_disjoint_tri_tri.json": {
+      "bytes": 30957,
+      "raw_sha256": "7079aa7b009b646257b8857ee820cdd2f9525eb673591a5d682edd481d022fca",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7079aa7b009b646257b8857ee820cdd2f9525eb673591a5d682edd481d022fca"
+    },
+    "G_n02_nonmatching_quad.json": {
+      "bytes": 40384,
+      "raw_sha256": "9c3e9075cb210ee9064554a08d04fe4bbdec6d30ebe1b976d6e6f54abd838631",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9c3e9075cb210ee9064554a08d04fe4bbdec6d30ebe1b976d6e6f54abd838631"
+    },
+    "G_n02_nonmatching_tri.json": {
+      "bytes": 95901,
+      "raw_sha256": "88b0c6859aa5dd383bb4650af8b566e48c36d4e6a453c32ae5bca56cfccdfc28",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "88b0c6859aa5dd383bb4650af8b566e48c36d4e6a453c32ae5bca56cfccdfc28"
+    },
+    "G_n02_opposed_tri.json": {
+      "bytes": 34261,
+      "raw_sha256": "1d30ee1648011e20c2bb27c10582e926a8bb221f9b8f7f81a708f4f2aa1e8ebc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1d30ee1648011e20c2bb27c10582e926a8bb221f9b8f7f81a708f4f2aa1e8ebc"
+    },
+    "G_n02_quad_slave_swapped.json": {
+      "bytes": 37461,
+      "raw_sha256": "e5a3f757813fd7fef6d199b566e4cde55701c550e5eadb0fadd36e7713928444",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e5a3f757813fd7fef6d199b566e4cde55701c550e5eadb0fadd36e7713928444"
+    },
+    "G_n02_tri_slave.json": {
+      "bytes": 37426,
+      "raw_sha256": "197bcd0226477e78c7bc28b36dae4a46cc74edb0c68884905946959a68a85e0c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "197bcd0226477e78c7bc28b36dae4a46cc74edb0c68884905946959a68a85e0c"
+    },
+    "G_n03_equal.json": {
+      "bytes": 26456,
+      "raw_sha256": "3630bd81ff4f93f94c9985391d4d3e2a671c6ed773e1f57390859b4ba76ed7b8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3630bd81ff4f93f94c9985391d4d3e2a671c6ed773e1f57390859b4ba76ed7b8"
+    },
+    "G_n03_unequal_touching.json": {
+      "bytes": 27963,
+      "raw_sha256": "6762b21832a46e02988abbc3452fd3342aac3159419bff168e94cfc98993401f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6762b21832a46e02988abbc3452fd3342aac3159419bff168e94cfc98993401f"
+    },
+    "G_provenance.json": {
+      "bytes": 10560,
+      "raw_sha256": "649b322a1cfee7cce5b9f32dc6b5bb8d39d8b0b9de72559ab0f6aae77031e4cd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "649b322a1cfee7cce5b9f32dc6b5bb8d39d8b0b9de72559ab0f6aae77031e4cd"
+    },
+    "G_r01_coincident.json": {
+      "bytes": 69109,
+      "raw_sha256": "b0219768607bfc2d2ca06a8e9d321b06107680ba7f2fcbd2ea95aec63399290e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b0219768607bfc2d2ca06a8e9d321b06107680ba7f2fcbd2ea95aec63399290e"
+    },
+    "G_r01_separated.json": {
+      "bytes": 66025,
+      "raw_sha256": "2ddec994c70caad57379e0fff52f747c7123a80b3d3e893eb6aed35584714c90",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2ddec994c70caad57379e0fff52f747c7123a80b3d3e893eb6aed35584714c90"
+    },
+    "G_stock_match_friction.json": {
+      "bytes": 59250,
+      "raw_sha256": "db522cc9fbf5c2808dac45d1e9ef7f701f048bde71402d633ffe3b2f2bdf5dfc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "db522cc9fbf5c2808dac45d1e9ef7f701f048bde71402d633ffe3b2f2bdf5dfc"
+    },
+    "G_stock_match_gap.json": {
+      "bytes": 28011,
+      "raw_sha256": "89dae1d0e739a1e6167c2b619088d2d6116964b45a3ecb21422ab3ab3c2f888c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "89dae1d0e739a1e6167c2b619088d2d6116964b45a3ecb21422ab3ab3c2f888c"
+    },
+    "native.json": {
+      "bytes": 41830,
+      "raw_sha256": "15f89dbee272d12be27442a32267b5057eb28b914b50b1e9f7f3b05764041e5b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "15f89dbee272d12be27442a32267b5057eb28b914b50b1e9f7f3b05764041e5b"
+    },
+    "observer/taskc01b_native.cpython-313-x86_64-linux-gnu.so": {
+      "bytes": 499752,
+      "raw_sha256": "4f6d11bdb58d15ff5f4114e543689101286f6a6dc181a9005e69d6683a92cd7f",
+      "encoding": "binary"
+    },
+    "rejected_lifecycle.json": {
+      "bytes": 1724,
+      "raw_sha256": "82520e611d9cea97a61f95249ff45c28ae913764211cb4be3e733480154a2394",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "82520e611d9cea97a61f95249ff45c28ae913764211cb4be3e733480154a2394"
+    },
+    "S/control_b02_csdsg3/MainKratos.py": {
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    "S/control_b02_csdsg3/Mesh.mdpa": {
+      "bytes": 626,
+      "raw_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc"
+    },
+    "S/control_b02_csdsg3/ProjectParameters.json": {
+      "bytes": 1010,
+      "raw_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be"
+    },
+    "S/control_b02_csdsg3/StructuralMaterials.json": {
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    "S/control_b02_mitc4/MainKratos.py": {
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    "S/control_b02_mitc4/Mesh.mdpa": {
+      "bytes": 577,
+      "raw_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf"
+    },
+    "S/control_b02_mitc4/ProjectParameters.json": {
+      "bytes": 1010,
+      "raw_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be"
+    },
+    "S/control_b02_mitc4/StructuralMaterials.json": {
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    "S/control_p01_csdsg3/MainKratos.py": {
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    "S/control_p01_csdsg3/Mesh.mdpa": {
+      "bytes": 4397,
+      "raw_sha256": "ba836e53a40996c32f173843b5524046be5b2f95f7434d732add429da3724afd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ba836e53a40996c32f173843b5524046be5b2f95f7434d732add429da3724afd"
+    },
+    "S/control_p01_csdsg3/ProjectParameters.json": {
+      "bytes": 1010,
+      "raw_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559"
+    },
+    "S/control_p01_csdsg3/StructuralMaterials.json": {
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    "S/control_p01_mitc4/MainKratos.py": {
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    "S/control_p01_mitc4/Mesh.mdpa": {
+      "bytes": 3443,
+      "raw_sha256": "ba8119234ff1ac2e4e84125182eff17d23f812e8d94f837661146bf836f2f956",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ba8119234ff1ac2e4e84125182eff17d23f812e8d94f837661146bf836f2f956"
+    },
+    "S/control_p01_mitc4/ProjectParameters.json": {
+      "bytes": 1010,
+      "raw_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559"
+    },
+    "S/control_p01_mitc4/StructuralMaterials.json": {
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    "S/legacy_friction_cycle/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "S/legacy_friction_cycle/Mesh.mdpa": {
+      "bytes": 1116,
+      "raw_sha256": "02e9b5468c8ca026645b06767f5ebb7a2c9ab2e3211361e4b8dc56e39ec76611",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "85edf2867b02ebb6229cb99509d6b7b5f96d3ce6d9dcd80f5e89fe6405b63c3c"
+    },
+    "S/legacy_friction_cycle/ProjectParameters.json": {
+      "bytes": 9336,
+      "raw_sha256": "2c1204c4bb1b7ef9b2b9fcbf235f3f9476d3fa34b1e6c11a29d187e353da838e",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "b97129c97bd70e27d3f6dd4a48b45ecee688abcf7a3f7f92626d640cea1eb1c7"
+    },
+    "S/legacy_friction_cycle/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "0dee2cb4040f02a5fd487d57bc87121672cb1a5ba11c401056ff053cccfa57bd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "4a59f81b58aec874ae7fbd437dc7aa5d1fa4e978bede07252fab93fa509bc2c8"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "d3ddac3bf0fa2674af47e914d6c6a347c2969c9d78fe04ae8bcaa15648218e19",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d3ddac3bf0fa2674af47e914d6c6a347c2969c9d78fe04ae8bcaa15648218e19"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_10.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "ed468d689b20648f0d5d601fa294ecea9d9f8088d3983cd9d266e4479317414c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ed468d689b20648f0d5d601fa294ecea9d9f8088d3983cd9d266e4479317414c"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_11.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "c605ded02dc60800f0689fdb84a2c044600b0585ff773ec749b880396050713b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c605ded02dc60800f0689fdb84a2c044600b0585ff773ec749b880396050713b"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_12.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "bfc75cd71018d805ae2a60b55d7f8a6dc9d8a4037c97b91f51aca53d633c8486",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bfc75cd71018d805ae2a60b55d7f8a6dc9d8a4037c97b91f51aca53d633c8486"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_13.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "3df06e3653547c09e7f17bd63969bd97828eb565b2c50ea556fbeb0be8019da7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3df06e3653547c09e7f17bd63969bd97828eb565b2c50ea556fbeb0be8019da7"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_14.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "8b276758270d5aa8dc37371008b598fdefb29c3e925759fe059aa39d5cc2c4cd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8b276758270d5aa8dc37371008b598fdefb29c3e925759fe059aa39d5cc2c4cd"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_15.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "cbe0207d76ce085767d8c394a00c2f3cf951fc39236a608f945c81a4857f163a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cbe0207d76ce085767d8c394a00c2f3cf951fc39236a608f945c81a4857f163a"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_16.vtk": {
+      "bytes": 2042,
+      "raw_sha256": "4d3a9673ba691c161adb062fde9ee83201d67935bb075671046cb7c4ded699fa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4d3a9673ba691c161adb062fde9ee83201d67935bb075671046cb7c4ded699fa"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_17.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "f3381f1435b47dad032892cef13949b03c64c571cf8a8223a87cfcd4daa7af49",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f3381f1435b47dad032892cef13949b03c64c571cf8a8223a87cfcd4daa7af49"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_18.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "94fb79b45966a2ba78186013dc8f3c7ddfda12b35c2bf130b49704f8d9c1bf31",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "94fb79b45966a2ba78186013dc8f3c7ddfda12b35c2bf130b49704f8d9c1bf31"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_19.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "ef4923bac98f4854ea958c3465966739fe4f155f41a81254675b49499020aa79",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ef4923bac98f4854ea958c3465966739fe4f155f41a81254675b49499020aa79"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "46883dbcd6f4a2a0477a9bad7abdd84520f4d7ef1a252f002f707bd37d367bbf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "46883dbcd6f4a2a0477a9bad7abdd84520f4d7ef1a252f002f707bd37d367bbf"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_20.vtk": {
+      "bytes": 2043,
+      "raw_sha256": "a4165214b6af57bef928abfefa3e32f8197d9dd8ad436ea5ce4b9e9343f3c068",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a4165214b6af57bef928abfefa3e32f8197d9dd8ad436ea5ce4b9e9343f3c068"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_21.vtk": {
+      "bytes": 2042,
+      "raw_sha256": "eb1f20e2a59b9d4584e07e81a56372af60d567527ff279148de6ef225cacf564",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb1f20e2a59b9d4584e07e81a56372af60d567527ff279148de6ef225cacf564"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_22.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "d042f11ea19e80ffb8f9e7e1b4a1552e8282eb77eb238c3b91071eddd3d38a54",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d042f11ea19e80ffb8f9e7e1b4a1552e8282eb77eb238c3b91071eddd3d38a54"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_23.vtk": {
+      "bytes": 2050,
+      "raw_sha256": "91a9882bed43fe4a1eec189af26b6ea90181af1c5366d04813e528a122d0b8f9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "91a9882bed43fe4a1eec189af26b6ea90181af1c5366d04813e528a122d0b8f9"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_24.vtk": {
+      "bytes": 2049,
+      "raw_sha256": "d3a104e0da50ba0c671ac2468eb01850bf256678225ef70f480071d40185cb64",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d3a104e0da50ba0c671ac2468eb01850bf256678225ef70f480071d40185cb64"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "282038df6003998112f7d3a53c801dd6e1cdee6c36a619e532f93c4457491649",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "282038df6003998112f7d3a53c801dd6e1cdee6c36a619e532f93c4457491649"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "343df7b38a5e1e5c9e0df53ab0f2b38cfd7d73a46ac31ac106959f648a35fa8d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "343df7b38a5e1e5c9e0df53ab0f2b38cfd7d73a46ac31ac106959f648a35fa8d"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_5.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "ac95a6466777b8936d1f92f514ea9436d5dfcdafe6c4df7338919fbe4d0f55d4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ac95a6466777b8936d1f92f514ea9436d5dfcdafe6c4df7338919fbe4d0f55d4"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_6.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "c5471c230df1859624c34fb0e516030c72e767d20b684247108f33b482a8391c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c5471c230df1859624c34fb0e516030c72e767d20b684247108f33b482a8391c"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_7.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "65367ef3545add04017252c4667940a189b101a5b055e127fe1f348b42ddb53e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "65367ef3545add04017252c4667940a189b101a5b055e127fe1f348b42ddb53e"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_8.vtk": {
+      "bytes": 2047,
+      "raw_sha256": "93d12cd4666f29492097e416f79dc7f2c4143e11aaad49d71b70ac20d5148fb7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "93d12cd4666f29492097e416f79dc7f2c4143e11aaad49d71b70ac20d5148fb7"
+    },
+    "S/legacy_friction_cycle/vtk_output/Shells_0_9.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "bd9c66cfdc499d99545b0bf21799de2947b85c7aea4064f2acd47be91cb5dfdc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bd9c66cfdc499d99545b0bf21799de2947b85c7aea4064f2acd47be91cb5dfdc"
+    },
+    "S/legacy_normal_free_dofs/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "S/legacy_normal_free_dofs/Mesh.mdpa": {
+      "bytes": 1474,
+      "raw_sha256": "11374ee2fc489d15cef47d3152aa18e7f53f22b5a725a2c47d823eebb2c074c6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a61bd4ec7c07a5b5974d467df4f38e2ce5caf7580f99060114cf78cadc0f0eb4"
+    },
+    "S/legacy_normal_free_dofs/ProjectParameters.json": {
+      "bytes": 5965,
+      "raw_sha256": "4e5f53b88d2cdcae41cd0bc94baa5d047a988d1a7cb78cacbf9b7ed35ef64e30",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "03677c210bc0d769e738fe2f70fa3ff505e14618b4d9c973b0e74de3ae86463b"
+    },
+    "S/legacy_normal_free_dofs/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "69d74827f87fbcf43ee0f325ea8501009316bacef01d98b5334eff2d7feb061f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "55216ad6aea815545025676776eacba73ceb5b3c07bec1672316cc081bd10958"
+    },
+    "S/legacy_normal_free_dofs/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2044,
+      "raw_sha256": "29f72dbad2b1d6bad2ed96e474ad3dd4a69aac888b2c916ff5f15c7a95ddda5e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "29f72dbad2b1d6bad2ed96e474ad3dd4a69aac888b2c916ff5f15c7a95ddda5e"
+    },
+    "S/legacy_normal_free_dofs/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2050,
+      "raw_sha256": "cab21f2cc73a64b9b0d253a1537a01aa2d7a6913331ec338a4aa15352c1a8454",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cab21f2cc73a64b9b0d253a1537a01aa2d7a6913331ec338a4aa15352c1a8454"
+    },
+    "S/legacy_normal_free_dofs/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2048,
+      "raw_sha256": "9392e86d2610f6498b8b94ee7b9b2ff2959232ac4b9b51de9490581983504d8a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9392e86d2610f6498b8b94ee7b9b2ff2959232ac4b9b51de9490581983504d8a"
+    },
+    "S/legacy_normal_free_dofs/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "4b7cbeae7601927b9a512c9d9938d4fbe86b446e9ec740e904b04b131db26e94",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4b7cbeae7601927b9a512c9d9938d4fbe86b446e9ec740e904b04b131db26e94"
+    },
+    "S/legacy_normal_full_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "S/legacy_normal_full_overlap/Mesh.mdpa": {
+      "bytes": 1128,
+      "raw_sha256": "461584ad446bf5a99283d8b74cc9c0bab3b986703d4eb456d34727cc6fb4d701",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "00dc1d6377a77dfc5260592481d2e75adbffe722cffbe0b2ff4626a8e6d3214d"
+    },
+    "S/legacy_normal_full_overlap/ProjectParameters.json": {
+      "bytes": 5281,
+      "raw_sha256": "65a8cd7fd3b93253f6a42d24cbc93aa6e1cd68c4febf84a6aad07a33e86929f2",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8f99e1b272a1b980802d7dc6bd48d878774204fa3b514dc59c6bee93f3dcaa11"
+    },
+    "S/legacy_normal_full_overlap/StructuralMaterials.json": {
+      "bytes": 2489,
+      "raw_sha256": "69d74827f87fbcf43ee0f325ea8501009316bacef01d98b5334eff2d7feb061f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "55216ad6aea815545025676776eacba73ceb5b3c07bec1672316cc081bd10958"
+    },
+    "S/legacy_normal_full_overlap/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2055,
+      "raw_sha256": "fd790d5bb62a987b1812e457c3db8170c20c17511aabf4daebd97e1e9b76244b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fd790d5bb62a987b1812e457c3db8170c20c17511aabf4daebd97e1e9b76244b"
+    },
+    "S/legacy_normal_full_overlap/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "3653ddafabb6740bc0f79249054473956f77e7359cf028b09fc328bc18e8eba1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3653ddafabb6740bc0f79249054473956f77e7359cf028b09fc328bc18e8eba1"
+    },
+    "S/legacy_normal_full_overlap/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2051,
+      "raw_sha256": "f78d60b831f4467e3d6c71e672388586d1bd2234dfa1a88656a13aba64b8ad95",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f78d60b831f4467e3d6c71e672388586d1bd2234dfa1a88656a13aba64b8ad95"
+    },
+    "S/legacy_normal_full_overlap/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2053,
+      "raw_sha256": "2ca3e057f587595ac73c1f346ccac3fb49a72f250a4f1f252031864c1bba2fb1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2ca3e057f587595ac73c1f346ccac3fb49a72f250a4f1f252031864c1bba2fb1"
+    },
+    "S/legacy_normal_no_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "S/legacy_normal_no_overlap/Mesh.mdpa": {
+      "bytes": 1159,
+      "raw_sha256": "761d4b3a8eca3c7e0980d14aaef0e4494f50ee6906941bcb04cf5b9a309ce981",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "7f4a9b77eed0500eda96fee731efac605ab6869911ec21906f8a8ddc880251b6"
+    },
+    "S/legacy_normal_no_overlap/ProjectParameters.json": {
+      "bytes": 5633,
+      "raw_sha256": "bc79cc584e8e7133538f55e3cb1182420ae5e8b3a69045133dc9578742fe362b",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "65c93b91cf935082cac68fe80ce565776e364ba4179a7cb6ab2cd671b5f0c1c2"
+    },
+    "S/legacy_normal_no_overlap/StructuralMaterials.json": {
+      "bytes": 1467,
+      "raw_sha256": "33256f693f27ec5b699342cd4b50f77e9cc1ae72da32afb59bca6ef64555600f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0c0769ea622427ca43f2c8a0d28298c7abf5facbad3d28679b3623ad4bc0ffab"
+    },
+    "S/legacy_normal_no_overlap/vtk_output/Shells_0_1.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "6feaf9beb748f445d3f56f56cd1f2292d553947f463dad10111ffd11ffe9a70d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6feaf9beb748f445d3f56f56cd1f2292d553947f463dad10111ffd11ffe9a70d"
+    },
+    "S/legacy_normal_no_overlap/vtk_output/Shells_0_2.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "6cf143b1172bb7b4cfb02aab31539ed544f7a7a07f56148e604118acd811bf5e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6cf143b1172bb7b4cfb02aab31539ed544f7a7a07f56148e604118acd811bf5e"
+    },
+    "S/legacy_normal_no_overlap/vtk_output/Shells_0_3.vtk": {
+      "bytes": 2066,
+      "raw_sha256": "cda01abbe4451c7aecf3590cb64d2caefd5a270b4df89ec665c760937cd7867d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cda01abbe4451c7aecf3590cb64d2caefd5a270b4df89ec665c760937cd7867d"
+    },
+    "S/legacy_normal_no_overlap/vtk_output/Shells_0_4.vtk": {
+      "bytes": 2061,
+      "raw_sha256": "8bb867a94933f0a5a1b2cddfb534d1d8a1019cb2029bfcbe2635993fd7625e06",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8bb867a94933f0a5a1b2cddfb534d1d8a1019cb2029bfcbe2635993fd7625e06"
+    },
+    "S/legacy_normal_partial_overlap/MainKratos.py": {
+      "bytes": 477,
+      "raw_sha256": "394dab068a5022d40cf56fdab98d79081de02fe7d2e435ea2433d6ce001bb117",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a98bfe405c7d75b8d0a2ede4081faaeed63bb27f50c82136b31d65ff73bd404b"
+    },
+    "S/legacy_normal_partial_overlap/Mesh.mdpa": {
+      "bytes": 1157,
+      "raw_sha256": "535bb18929a0c2b433e10cf246bab10def5d150ef4ef95971565cc580a10eb6a",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5d920c445797041f638f54f5ae4c6c6221f38fa45f81918bcf4778913cd22485"
+    },
+    "S/legacy_normal_partial_overlap/ProjectParameters.json": {
+      "bytes": 5638,
+      "raw_sha256": "93208222abf44049a1d3c52db67ae58a80b100df25e58d4c199ea742b1b8a3a3",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "cc917f7adfabdcb11f8839c523b16bcaf619ae8958f6f5d782763a975e4edccf"
+    },
+    "S/legacy_normal_partial_overlap/StructuralMaterials.json": {
+      "bytes": 1467,
+      "raw_sha256": "33256f693f27ec5b699342cd4b50f77e9cc1ae72da32afb59bca6ef64555600f",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0c0769ea622427ca43f2c8a0d28298c7abf5facbad3d28679b3623ad4bc0ffab"
+    },
+    "S/n01_full_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "S/n01_full_quad/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "S/n01_full_quad/ProjectParameters.json": {
+      "bytes": 9961,
+      "raw_sha256": "4f3af2250fd4b2d320ea19585dbf4a5e33053dacd19fa77a2359a74e2b208ac5",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "ace22d9fad0f32ac6d1e18d186c87295d4a99486653e96d475e03ca31df729ea"
+    },
+    "S/n01_full_quad/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "S/n01_full_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "S/n01_full_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7"
+    },
+    "S/n01_full_tri/ProjectParameters.json": {
+      "bytes": 10158,
+      "raw_sha256": "9ab2b80a71bf338b1d76c9690d7cd5738dd7ea3d5f001daa55baa1ebfede2fb9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "02d98a80b03656d8944be4c91199dd9c87b888236353c189f298d514ce3377fe"
+    },
+    "S/n01_full_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "S/n02_opposed_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "S/n02_opposed_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d"
+    },
+    "S/n02_opposed_tri/ProjectParameters.json": {
+      "bytes": 6025,
+      "raw_sha256": "af41855355382570ab6717ea04bcd02a227da46d4cf96bae7c8e3a06a070249d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "04d0aa95d09ef2363329e527783a35d196e53a239628a995713ab72bd8f76d34"
+    },
+    "S/n02_opposed_tri/StructuralMaterials.json": {
+      "bytes": 1816,
+      "raw_sha256": "363532ca7b47ed6c60e08272b7ae3ac23b3bd7c526d162b3a9bfa9a6132b6c15",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "S/stock_a_physical_gap/MainKratos.py": {
+      "bytes": 484,
+      "raw_sha256": "46ec6a74054ac46eb5bcbde04acaaf1edca6a9e69353b29d345545a3a0e211fd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0ca9f25e1af6acc29ed29aa5d040e64440a54887982404469503645c3746c034"
+    },
+    "S/stock_a_physical_gap/Mesh.mdpa": {
+      "bytes": 1315,
+      "raw_sha256": "334578ab39419ee6edc80250617dfcdb478de391cd54938bc406428668f77507",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "b1b46e007cb631cc4a3357180a66c8e5b0f4fa55af1cccd563127e87d3b5ce07"
+    },
+    "S/stock_a_physical_gap/ProjectParameters.json": {
+      "bytes": 4814,
+      "raw_sha256": "4fb42e45c972b6ee20ade4a4727fd1fb7fab8e42d37cedec1f706bddfa90ca7c",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "eca2928736bec12b6af835239d1668e0468425ec1428bd837d0e0edf65c4009d"
+    },
+    "S/stock_a_physical_gap/StructuralMaterials.json": {
+      "bytes": 2379,
+      "raw_sha256": "be6d007f28cc19438dca48ecdcc64a6b552745567a0280a5aff6a402bfcf17e9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c3e4bd98547759f51b8d10eb90605db933b64aad5f146af8d66668f919c0c50a"
+    },
+    "S/stock_b_midsurface_control/MainKratos.py": {
+      "bytes": 484,
+      "raw_sha256": "46ec6a74054ac46eb5bcbde04acaaf1edca6a9e69353b29d345545a3a0e211fd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0ca9f25e1af6acc29ed29aa5d040e64440a54887982404469503645c3746c034"
+    },
+    "S/stock_b_midsurface_control/Mesh.mdpa": {
+      "bytes": 1315,
+      "raw_sha256": "7458dc38467302471116ae7aa1e1c497072e3ab8058c96d37bd149f4948412aa",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "33a5e534e0cff88ef9843b134d17f256f673e2ada46576f53ac6ae248386026c"
+    },
+    "S/stock_b_midsurface_control/ProjectParameters.json": {
+      "bytes": 5519,
+      "raw_sha256": "f7dd15509139303dd1361b53b41c8466eccb782c4e2f9794b2e97ad3858da54a",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "9bd8bf051d7c615c0fed51795532a941be47f65bb9be75aa25ea07a22eeef9de"
+    },
+    "S/stock_b_midsurface_control/StructuralMaterials.json": {
+      "bytes": 2379,
+      "raw_sha256": "be6d007f28cc19438dca48ecdcc64a6b552745567a0280a5aff6a402bfcf17e9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c3e4bd98547759f51b8d10eb90605db933b64aad5f146af8d66668f919c0c50a"
+    },
+    "S/stock_b_physical_friction/MainKratos.py": {
+      "bytes": 484,
+      "raw_sha256": "46ec6a74054ac46eb5bcbde04acaaf1edca6a9e69353b29d345545a3a0e211fd",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "0ca9f25e1af6acc29ed29aa5d040e64440a54887982404469503645c3746c034"
+    },
+    "S/stock_b_physical_friction/Mesh.mdpa": {
+      "bytes": 1303,
+      "raw_sha256": "48203b0a9791366c3e331216ec3c3fb993934731b034d423ed70df86fa3a620a",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "a66f9690ca1544ae55022753a8c0b2fe5f452fa31560f64f74245a437f75f1f2"
+    },
+    "S/stock_b_physical_friction/ProjectParameters.json": {
+      "bytes": 5516,
+      "raw_sha256": "513899e64f00bfa9b8f1bc7e84e796f5667bdda0997e39072281465eb1e0b823",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8cfb764a400880357a6a6764784790b7ad00afda61e9650050956895a831f366"
+    },
+    "S/stock_b_physical_friction/StructuralMaterials.json": {
+      "bytes": 2379,
+      "raw_sha256": "be6d007f28cc19438dca48ecdcc64a6b552745567a0280a5aff6a402bfcf17e9",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "c3e4bd98547759f51b8d10eb90605db933b64aad5f146af8d66668f919c0c50a"
+    },
+    "S_legacy.json": {
+      "bytes": 36573,
+      "raw_sha256": "6ecf4ae0e6e77399ca16d75da1dbb22d480a6ead769f32f2eee7c459fb5e5af6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6ecf4ae0e6e77399ca16d75da1dbb22d480a6ead769f32f2eee7c459fb5e5af6"
+    },
+    "S_n01_full_quad.json": {
+      "bytes": 27249,
+      "raw_sha256": "5c3383205148b8ce7307a175dea5c3f66b95636cf1c33081d5520c5a7fe763f4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5c3383205148b8ce7307a175dea5c3f66b95636cf1c33081d5520c5a7fe763f4"
+    },
+    "S_n01_full_tri.json": {
+      "bytes": 2216,
+      "raw_sha256": "13577913a3fd38ce7adeb2e10f29a20330800126ade9dd9c7ea40dd725ff1a01",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "13577913a3fd38ce7adeb2e10f29a20330800126ade9dd9c7ea40dd725ff1a01"
+    },
+    "S_n02_opposed_tri.json": {
+      "bytes": 2219,
+      "raw_sha256": "470b358f7b886a8094de73639fbadc046ebd667fdc4f29a555381414e2f6b69d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "470b358f7b886a8094de73639fbadc046ebd667fdc4f29a555381414e2f6b69d"
+    },
+    "S_provenance.json": {
+      "bytes": 9640,
+      "raw_sha256": "67485e684bc10f7daf24b550272289c058ab00ef0fef113f65111ba63584811d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "67485e684bc10f7daf24b550272289c058ab00ef0fef113f65111ba63584811d"
+    },
+    "S_stock_a_physical_gap.json": {
+      "bytes": 2702,
+      "raw_sha256": "5ebcfc065a9112965392b6a1580ec306b07df1ae2116029e6ffff00f6259d175",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5ebcfc065a9112965392b6a1580ec306b07df1ae2116029e6ffff00f6259d175"
+    },
+    "S_stock_b_midsurface_control.json": {
+      "bytes": 5687,
+      "raw_sha256": "953a395ad80b665540e17f31d4efe99823a0097be6efb45d3eedc9ad82dbc597",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "953a395ad80b665540e17f31d4efe99823a0097be6efb45d3eedc9ad82dbc597"
+    },
+    "S_stock_b_physical_friction.json": {
+      "bytes": 5416,
+      "raw_sha256": "ef1a5a405ad29e149b615557fd0ee92753d84d5ce491043c7b2dad42bbd13888",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ef1a5a405ad29e149b615557fd0ee92753d84d5ce491043c7b2dad42bbd13888"
+    }
+  }
+}

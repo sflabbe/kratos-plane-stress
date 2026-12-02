@@ -1,0 +1,144 @@
+Begin ModelPartData
+End ModelPartData
+
+Begin Properties 1
+End Properties
+
+Begin Properties 2
+End Properties
+
+Begin Properties 3
+End Properties
+
+Begin Properties 4
+End Properties
+
+Begin Nodes
+    1 0.0 0.0 0.0
+    2 10.0 0.0 0.0
+    3 0.0 10.0 0.0
+    4 10.0 10.0 0.0
+    5 0.0 0.0 2.95
+    6 10.0 0.0 2.95
+    7 0.0 10.0 2.95
+    8 10.0 10.0 2.95
+End Nodes
+
+Begin Elements CSDSG3ThickShellLinearElement3D3N
+    1 1 1 2 4
+    2 1 1 4 3
+    3 2 5 8 6
+    4 2 5 7 8
+End Elements
+
+Begin SubModelPart Master
+    Begin SubModelPartNodes
+        1
+        2
+        3
+        4
+    End SubModelPartNodes
+    Begin SubModelPartElements
+        1
+        2
+    End SubModelPartElements
+    Begin SubModelPartConditions
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart Slave
+    Begin SubModelPartNodes
+        5
+        6
+        7
+        8
+    End SubModelPartNodes
+    Begin SubModelPartElements
+        3
+        4
+    End SubModelPartElements
+    Begin SubModelPartConditions
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart Shells
+    Begin SubModelPartNodes
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+    End SubModelPartNodes
+    Begin SubModelPartElements
+        1
+        2
+        3
+        4
+    End SubModelPartElements
+    Begin SubModelPartConditions
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart ContactProperties
+    Begin SubModelPartNodes
+    End SubModelPartNodes
+    Begin SubModelPartElements
+    End SubModelPartElements
+    Begin SubModelPartConditions
+    End SubModelPartConditions
+End SubModelPart
+
+Begin Conditions PointLoadCondition3D1N
+    1 4 5
+    2 4 6
+    3 4 7
+    4 4 8
+End Conditions
+
+Begin SubModelPart Load1
+    Begin SubModelPartNodes
+        5
+    End SubModelPartNodes
+    Begin SubModelPartElements
+    End SubModelPartElements
+    Begin SubModelPartConditions
+        1
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart Load2
+    Begin SubModelPartNodes
+        6
+    End SubModelPartNodes
+    Begin SubModelPartElements
+    End SubModelPartElements
+    Begin SubModelPartConditions
+        2
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart Load3
+    Begin SubModelPartNodes
+        7
+    End SubModelPartNodes
+    Begin SubModelPartElements
+    End SubModelPartElements
+    Begin SubModelPartConditions
+        3
+    End SubModelPartConditions
+End SubModelPart
+
+Begin SubModelPart Load4
+    Begin SubModelPartNodes
+        8
+    End SubModelPartNodes
+    Begin SubModelPartElements
+    End SubModelPartElements
+    Begin SubModelPartConditions
+        4
+    End SubModelPartConditions
+End SubModelPart
+

@@ -1,0 +1,10 @@
+[
+  {
+    "environment": "G",
+    "case": "g01d_membership_fresh",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 1,
+    "log": "logs/G_g01d_membership_fresh.log"
+  }
+]

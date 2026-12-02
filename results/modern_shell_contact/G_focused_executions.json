@@ -1,0 +1,50 @@
+[
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_1",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 0,
+    "log": "logs/G_g01d_membership_replay_1.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_2",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 1,
+    "log": "logs/G_g01d_membership_replay_2.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_3",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 0,
+    "log": "logs/G_g01d_membership_replay_3.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_4",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 0,
+    "log": "logs/G_g01d_membership_replay_4.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_5",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 1,
+    "log": "logs/G_g01d_membership_replay_5.log"
+  },
+  {
+    "environment": "G",
+    "case": "g01d_membership_replay_6",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/home/sebastian/task03a-kratos-v10.4.3/g01d/membership-AB2 --require-direct",
+    "exit_status": 1,
+    "log": "logs/G_g01d_membership_replay_6.log"
+  }
+]

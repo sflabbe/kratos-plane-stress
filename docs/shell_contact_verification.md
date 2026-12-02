@@ -47,6 +47,20 @@ G01b/c A+B corrected the raw partial-overlap geometry without changing the origi
 
 After modern-shell constitutive coupling is qualified in P4.0 of [the technical annex](VERIFICATION_PLAN.md), add minimal contact variants on `CSDSG3ThickShellLinearElement3D3N` and `MITCThickShellElement3D4N`, keeping the old decks untouched. Inspect node/DOF ordering, normals, physical-face offsets, parent thickness ownership, reaction moments and any director convention rather than assuming equivalent behavior from registration. Retain independent prescribed pressure/gap/force/moment references, include mixed/nonmatching meshes, and repeat the free-DOF equilibrium and local fixed-history FD checks. Compare stock and candidate separately; use the selected Core explicitly and record its SHA. No finite-rotation contact is qualified by this exercise.
 
+### C01b modern linear-shell qualification
+
+Both modern linear shell families use the existing V1 condition for
+prescribed patches, friction and genuine free-DOF equilibrium on G01d.
+The gallery covers the four local templates, mixed role exchange and
+bounded elastic and three-component J2 flexible contact. Native trials
+preserve committed friction history. The standard analysis loop finalizes
+after a failed solve in the one-iteration reproduction. The established
+G01d standalone translated-edge probe shows an intermittent classification
+on repetition. C2 retains the
+broader orientation, history, tangent and solver lifecycle gates.
+[Findings](modern_shell_contact_findings.md)
+[Evidence](../results/modern_shell_contact/)
+
 ## C2 — Qualification before any upstream proposal
 
 - Reproduce the pinned segmentation geometry independently for 100/75/50/25/0 percent overlap, including rotated in-plane meshes and mixed TRI3/QUAD4 pairs. Assert area and constant-pressure resultants; preserve raw quadrature evidence. Any discrepancy belongs in a standalone stock reproduction, not a corrective weight hack.

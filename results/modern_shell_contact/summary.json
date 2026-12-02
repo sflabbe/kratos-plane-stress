@@ -1,0 +1,367 @@
+{
+  "task": "C01b",
+  "status": "qualified_bounded_v1_with_g01d_probe_limitation",
+  "legacy": {
+    "corrected_steps": 40,
+    "corrected_all_pass": true,
+    "stock_partial": {
+      "environment": "S",
+      "case": "normal_partial_overlap",
+      "status": "initialization_failed",
+      "expected_area_mm2": 50.0,
+      "raw_cell_areas_mm2": [
+        31.24999999999999,
+        6.2500000000000036,
+        6.250000000000001,
+        3.1249999999999987
+      ],
+      "raw_pair_areas_mm2": [
+        31.249999999999957,
+        6.249999999999997,
+        6.249999999999995,
+        3.1249999999999956
+      ],
+      "pair_samples": [
+        18,
+        6,
+        6,
+        12
+      ],
+      "reason": "logs/S_legacy_observe_normal_partial_overlap.log"
+    }
+  },
+  "modern_cases": [
+    {
+      "case": "n01_full_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N01",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_n01_full_tri_launch.log",
+      "observation_log": "logs/G_n01_full_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n01_full_tri",
+      "environment": "S",
+      "status": "STOCK_SEGMENTATION_REPRODUCED",
+      "group": "N01",
+      "expected_steps": 4,
+      "observed_steps": 0,
+      "case_log": "logs/S_n01_full_tri_launch.log",
+      "observation_log": "logs/S_n01_full_tri_observe.log",
+      "error": "Error: The following errors occured in a parallel region!\nThread #0 caught exception: Error: Invalid mortar weight.\nin applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:126: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 3; long unsigned int NM = 3]\n\n\n\n\n\nin kratos/utilities/parallel_utilities.h:195: void BlockPartition<TIterator, MaxThreads>::for_each(TUnaryFunction&&) [with TUnaryFunction = EntitiesUtilities::InitializeEntities<Condition>(ModelPart&)::<lambda(Condition&)>; TIterator = boost::iterators::indirect_iterator<__gnu_cxx::__normal_iterator<intrusive_ptr<Condition>*, vector<intrusive_ptr<Condition>, allocator<intrusive_ptr<Condition> > > >,...>; int MaxThreads = 128]\n   kratos/utilities/entities_utilities.h:272: void EntitiesUtilities::InitializeEntities(ModelPart&) [with TEntityType = Condition]\n   kratos/solving_strategies/schemes/scheme.h:256: void Scheme<TSparseSpace, TDenseSpace>::InitializeConditions(ModelPart&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >]\n   kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h:701: void ResidualBasedNewtonRaphsonStrategy<TSparseSpace, TDenseSpace, TLinearSolver>::Initialize() [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >]\n"
+    },
+    {
+      "case": "f01_cycle_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "F01",
+      "expected_steps": 10,
+      "observed_steps": 10,
+      "case_log": "logs/G_f01_cycle_tri_launch.log",
+      "observation_log": "logs/G_f01_cycle_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "e01_free_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "E01",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_e01_free_tri_launch.log",
+      "observation_log": "logs/G_e01_free_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n01_full_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N01",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_n01_full_quad_launch.log",
+      "observation_log": "logs/G_n01_full_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "n01_full_quad",
+      "environment": "S",
+      "status": "PASS",
+      "group": "N01",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/S_n01_full_quad_launch.log",
+      "observation_log": "logs/S_n01_full_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "f01_cycle_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "F01",
+      "expected_steps": 10,
+      "observed_steps": 10,
+      "case_log": "logs/G_f01_cycle_quad_launch.log",
+      "observation_log": "logs/G_f01_cycle_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "e01_free_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "E01",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_e01_free_quad_launch.log",
+      "observation_log": "logs/G_e01_free_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_opposed_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_opposed_tri_launch.log",
+      "observation_log": "logs/G_n02_opposed_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_opposed_tri",
+      "environment": "S",
+      "status": "STOCK_SEGMENTATION_REPRODUCED",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 0,
+      "case_log": "logs/S_n02_opposed_tri_launch.log",
+      "observation_log": "logs/S_n02_opposed_tri_observe.log",
+      "error": "Error: The following errors occured in a parallel region!\nThread #0 caught exception: Error: Invalid mortar weight.\nin applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:126: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 3; long unsigned int NM = 3]\n\n\n\n\n\nin kratos/utilities/parallel_utilities.h:195: void BlockPartition<TIterator, MaxThreads>::for_each(TUnaryFunction&&) [with TUnaryFunction = EntitiesUtilities::InitializeEntities<Condition>(ModelPart&)::<lambda(Condition&)>; TIterator = boost::iterators::indirect_iterator<__gnu_cxx::__normal_iterator<intrusive_ptr<Condition>*, vector<intrusive_ptr<Condition>, allocator<intrusive_ptr<Condition> > > >,...>; int MaxThreads = 128]\n   kratos/utilities/entities_utilities.h:272: void EntitiesUtilities::InitializeEntities(ModelPart&) [with TEntityType = Condition]\n   kratos/solving_strategies/schemes/scheme.h:256: void Scheme<TSparseSpace, TDenseSpace>::InitializeConditions(ModelPart&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >]\n   kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h:701: void ResidualBasedNewtonRaphsonStrategy<TSparseSpace, TDenseSpace, TLinearSolver>::Initialize() [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >]\n"
+    },
+    {
+      "case": "n02_nonmatching_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_nonmatching_tri_launch.log",
+      "observation_log": "logs/G_n02_nonmatching_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_nonmatching_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_nonmatching_quad_launch.log",
+      "observation_log": "logs/G_n02_nonmatching_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_tri_slave",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_tri_slave_launch.log",
+      "observation_log": "logs/G_n02_tri_slave_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_quad_slave_swapped",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_quad_slave_swapped_launch.log",
+      "observation_log": "logs/G_n02_quad_slave_swapped_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_disjoint_tri_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_disjoint_tri_tri_launch.log",
+      "observation_log": "logs/G_n02_disjoint_tri_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_disjoint_tri_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_disjoint_tri_quad_launch.log",
+      "observation_log": "logs/G_n02_disjoint_tri_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_disjoint_quad_tri",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_disjoint_quad_tri_launch.log",
+      "observation_log": "logs/G_n02_disjoint_quad_tri_observe.log",
+      "error": null
+    },
+    {
+      "case": "n02_disjoint_quad_quad",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N02",
+      "expected_steps": 2,
+      "observed_steps": 2,
+      "case_log": "logs/G_n02_disjoint_quad_quad_launch.log",
+      "observation_log": "logs/G_n02_disjoint_quad_quad_observe.log",
+      "error": null
+    },
+    {
+      "case": "n03_equal",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N03",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_n03_equal_launch.log",
+      "observation_log": "logs/G_n03_equal_observe.log",
+      "error": null
+    },
+    {
+      "case": "n03_unequal_touching",
+      "environment": "G",
+      "status": "PASS",
+      "group": "N03",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_n03_unequal_touching_launch.log",
+      "observation_log": "logs/G_n03_unequal_touching_observe.log",
+      "error": null
+    },
+    {
+      "case": "r01_coincident",
+      "environment": "G",
+      "status": "PASS",
+      "group": "R01",
+      "expected_steps": 8,
+      "observed_steps": 8,
+      "case_log": "logs/G_r01_coincident_launch.log",
+      "observation_log": "logs/G_r01_coincident_observe.log",
+      "error": null
+    },
+    {
+      "case": "r01_separated",
+      "environment": "G",
+      "status": "PASS",
+      "group": "R01",
+      "expected_steps": 8,
+      "observed_steps": 8,
+      "case_log": "logs/G_r01_separated_launch.log",
+      "observation_log": "logs/G_r01_separated_observe.log",
+      "error": null
+    },
+    {
+      "case": "e02_flexible",
+      "environment": "G",
+      "status": "PASS",
+      "group": "E02",
+      "expected_steps": 6,
+      "observed_steps": 6,
+      "case_log": "logs/G_e02_flexible_launch.log",
+      "observation_log": "logs/G_e02_flexible_observe.log",
+      "error": null
+    },
+    {
+      "case": "e03_projected",
+      "environment": "G",
+      "status": "PASS",
+      "group": "E03",
+      "expected_steps": 9,
+      "observed_steps": 9,
+      "case_log": "logs/G_e03_projected_launch.log",
+      "observation_log": "logs/G_e03_projected_observe.log",
+      "error": null
+    },
+    {
+      "case": "e03_constrained",
+      "environment": "G",
+      "status": "PASS",
+      "group": "E03",
+      "expected_steps": 9,
+      "observed_steps": 9,
+      "case_log": "logs/G_e03_constrained_launch.log",
+      "observation_log": "logs/G_e03_constrained_observe.log",
+      "error": null
+    },
+    {
+      "case": "stock_match_gap",
+      "environment": "G",
+      "status": "PASS",
+      "group": "STOCK",
+      "expected_steps": 4,
+      "observed_steps": 4,
+      "case_log": "logs/G_stock_match_gap_launch.log",
+      "observation_log": "logs/G_stock_match_gap_observe.log",
+      "error": null
+    },
+    {
+      "case": "stock_match_friction",
+      "environment": "G",
+      "status": "PASS",
+      "group": "STOCK",
+      "expected_steps": 8,
+      "observed_steps": 8,
+      "case_log": "logs/G_stock_match_friction_launch.log",
+      "observation_log": "logs/G_stock_match_friction_observe.log",
+      "error": null
+    }
+  ],
+  "prescribed_not_global_convergence": true,
+  "native_rows": {
+    "native_local_system_checks": 4,
+    "contact_tangent_checks": 16,
+    "contact_history_checks": 12,
+    "input_validation_checks": 14
+  },
+  "max_tangent_scaled_relative": 5.339968467268775e-11,
+  "accepted_free_dof_increments": {
+    "e01_free_tri": 4,
+    "e01_free_quad": 4,
+    "e02_flexible": 6,
+    "e03_projected": 9,
+    "e03_constrained": 9
+  },
+  "lifecycle_forced_rejections_finalized": 5,
+  "canonical_subprocesses": 103,
+  "expected_stock_failures": [
+    "S legacy_launch_normal_partial_overlap",
+    "S legacy_native",
+    "S legacy_observe_normal_partial_overlap",
+    "S n01_full_tri_launch",
+    "S n01_full_tri_observe",
+    "S n02_opposed_tri_launch",
+    "S n02_opposed_tri_observe"
+  ],
+  "intermittent_g01d_diagnostic_failures": [
+    "G g01d_membership_replay_2",
+    "G g01d_membership_replay_5",
+    "G g01d_membership_replay_6",
+    "G g01d_membership_fresh"
+  ],
+  "unexpected_failures": [],
+  "reproduction": "REPRODUCE.md",
+  "execution_log_index": "test.log"
+}

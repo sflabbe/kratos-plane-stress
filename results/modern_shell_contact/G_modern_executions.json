@@ -1,0 +1,410 @@
+[
+  {
+    "environment": "G",
+    "case": "provenance",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.modern",
+    "exit_status": 0,
+    "log": "logs/G_provenance.log"
+  },
+  {
+    "environment": "G",
+    "case": "n01_full_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n01_full_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n01_full_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n01_full_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n01_full_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n01_full_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n01_full_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_n01_full_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "f01_cycle_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/f01_cycle_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_f01_cycle_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "f01_cycle_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/f01_cycle_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json f01_cycle_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_f01_cycle_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_f01_cycle_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "e01_free_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e01_free_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_e01_free_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "e01_free_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e01_free_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e01_free_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_e01_free_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_e01_free_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n01_full_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n01_full_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n01_full_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n01_full_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n01_full_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n01_full_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n01_full_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_n01_full_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "f01_cycle_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/f01_cycle_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_f01_cycle_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "f01_cycle_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/f01_cycle_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json f01_cycle_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_f01_cycle_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_f01_cycle_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "e01_free_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e01_free_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_e01_free_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "e01_free_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e01_free_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e01_free_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_e01_free_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_e01_free_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_opposed_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_opposed_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_opposed_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_opposed_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_opposed_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_opposed_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_opposed_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_opposed_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_nonmatching_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_nonmatching_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_nonmatching_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_nonmatching_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_nonmatching_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_nonmatching_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_nonmatching_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_nonmatching_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_nonmatching_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_nonmatching_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_nonmatching_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_nonmatching_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_nonmatching_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_nonmatching_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_nonmatching_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_nonmatching_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_tri_slave_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_tri_slave",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_tri_slave_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_tri_slave_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_tri_slave",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_tri_slave /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_tri_slave.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_tri_slave_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_quad_slave_swapped_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_quad_slave_swapped",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_quad_slave_swapped_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_quad_slave_swapped_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_quad_slave_swapped",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_quad_slave_swapped /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_quad_slave_swapped.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_quad_slave_swapped_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_tri_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_tri_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_tri_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_tri_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_tri_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_disjoint_tri_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_disjoint_tri_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_tri_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_tri_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_tri_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_tri_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_tri_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_tri_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_disjoint_tri_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_disjoint_tri_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_tri_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_quad_tri_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_quad_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_quad_tri_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_quad_tri_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_quad_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_disjoint_quad_tri /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_disjoint_quad_tri.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_quad_tri_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_quad_quad_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_quad_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_quad_quad_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n02_disjoint_quad_quad_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n02_disjoint_quad_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n02_disjoint_quad_quad /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n02_disjoint_quad_quad.json",
+    "exit_status": 0,
+    "log": "logs/G_n02_disjoint_quad_quad_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n03_equal_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n03_equal",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n03_equal_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n03_equal_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n03_equal",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n03_equal /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n03_equal.json",
+    "exit_status": 0,
+    "log": "logs/G_n03_equal_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "n03_unequal_touching_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n03_unequal_touching",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_n03_unequal_touching_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "n03_unequal_touching_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n03_unequal_touching",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json n03_unequal_touching /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_n03_unequal_touching.json",
+    "exit_status": 0,
+    "log": "logs/G_n03_unequal_touching_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "r01_coincident_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/r01_coincident",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_r01_coincident_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "r01_coincident_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/r01_coincident",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json r01_coincident /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_r01_coincident.json",
+    "exit_status": 0,
+    "log": "logs/G_r01_coincident_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "r01_separated_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/r01_separated",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_r01_separated_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "r01_separated_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/r01_separated",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json r01_separated /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_r01_separated.json",
+    "exit_status": 0,
+    "log": "logs/G_r01_separated_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "e02_flexible_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e02_flexible",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_e02_flexible_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "e02_flexible_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e02_flexible",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e02_flexible /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_e02_flexible.json",
+    "exit_status": 0,
+    "log": "logs/G_e02_flexible_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "e03_projected_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e03_projected",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_e03_projected_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "e03_projected_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e03_projected",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e03_projected /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_e03_projected.json",
+    "exit_status": 0,
+    "log": "logs/G_e03_projected_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "e03_constrained_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e03_constrained",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_e03_constrained_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "e03_constrained_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e03_constrained",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e03_constrained /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_e03_constrained.json",
+    "exit_status": 0,
+    "log": "logs/G_e03_constrained_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "stock_match_gap_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/stock_match_gap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_stock_match_gap_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "stock_match_gap_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/stock_match_gap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json stock_match_gap /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_stock_match_gap.json",
+    "exit_status": 0,
+    "log": "logs/G_stock_match_gap_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "stock_match_friction_launch",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/stock_match_friction",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_stock_match_friction_launch.log"
+  },
+  {
+    "environment": "G",
+    "case": "stock_match_friction_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/stock_match_friction",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json stock_match_friction /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G_stock_match_friction.json",
+    "exit_status": 0,
+    "log": "logs/G_stock_match_friction_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "native_interfaces",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/n01_full_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.probes /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/native.json",
+    "exit_status": 0,
+    "log": "logs/G_native_interfaces.log"
+  },
+  {
+    "environment": "G",
+    "case": "rejected_lifecycle",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/G/e02_flexible",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.lifecycle /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/rejected_lifecycle.json",
+    "exit_status": 0,
+    "log": "logs/G_rejected_lifecycle.log"
+  }
+]

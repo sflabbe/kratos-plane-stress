@@ -1,0 +1,171 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/S/legacy_normal_partial_overlap && /usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline
+CONTACT_ENV=S
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/g01b/stock:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/S/legacy_normal_partial_overlap/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 8 nodes read]
+ModelPartIO:   [Reading Elements : 4 elements read] [Type: ShellThinElement3D3N]
+ModelPartIO:   [Total Lines Read : 79]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 4
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 8
+        Number of Properties  : 3
+        Number of Elements    : 4
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -ContactProperties- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 0
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Master- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shells- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 8
+            Number of Properties  : 0
+            Number of Elements    : 4
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Slave- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Master. This will overwrite the existing values
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 2 is already defined in model part Structure.Slave. This will overwrite the existing values
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 3 is already defined in model part Structure.ContactProperties. This will overwrite the existing values
+Read materials: No constitutive law defined for material ID: 3
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+BASELINE_OBSERVATION {"phase": "raw_pair", "id": 1, "slave_element": 3, "master_element": 1, "slave_face": [[5.0, 0.0, 1.0], [5.0, 10.0, 1.0], [15.0, 0.0, 1.0]], "master_face": [[0.0, 0.0, 1.0], [10.0, 0.0, 1.0], [10.0, 10.0, 1.0]], "reference_gap_mm": 0.0, "condition_dof_count": 36, "intersects": true, "reference_mm2": 31.25, "cell_area_mm2": 31.24999999999999, "weight_sum_mm2": 31.249999999999957, "samples_xy_weight": [[9.084237864902292, 0.45788106754885494, 1.3743967956915244], [5.457881067548849, 0.45788106754885494, 1.3743967956915244], [5.4578810675488505, 4.0842378649022955, 1.3743967956915244], [5.540515090840351, 2.2297424545798252, 2.792269870975136], [7.229742454579824, 2.2297424545798252, 2.792269870975136], [7.229742454579826, 0.5405150908403504, 2.792269870975136], [9.313178398676719, 1.1447026688721378, 1.3743967956915248], [5.6868216013232775, 4.771059466225577, 1.3743967956915248], [7.499999999999998, 6.584237864902298, 1.3743967956915248], [6.655386318130262, 5.574356136449563, 2.792269870975137], [8.344613681869738, 3.885128772710087, 2.792269870975137], [7.500000000000001, 3.0405150908403504, 2.792269870975137], [9.771059466225573, 1.1447026688721378, 0.6871983978457622], [7.957881067548852, 6.584237864902298, 0.6871983978457622], [9.771059466225573, 4.771059466225577, 0.6871983978457622], [8.885128772710088, 5.574356136449563, 1.396134935487568], [9.729742454579828, 3.0405150908403504, 1.396134935487568], [8.885128772710088, 3.885128772710087, 1.396134935487568]]}
+BASELINE_OBSERVATION {"phase": "raw_pair", "id": 2, "slave_element": 3, "master_element": 2, "slave_face": [[5.0, 0.0, 1.0], [5.0, 10.0, 1.0], [15.0, 0.0, 1.0]], "master_face": [[0.0, 0.0, 1.0], [10.0, 10.0, 1.0], [0.0, 10.0, 1.0]], "reference_gap_mm": 0.0, "condition_dof_count": 36, "intersects": true, "reference_mm2": 6.25, "cell_area_mm2": 6.2500000000000036, "weight_sum_mm2": 6.249999999999997, "samples_xy_weight": [[5.228940533774427, 9.313178398676719, 0.6871983978457629], [7.042118932451148, 7.4999999999999964, 0.6871983978457629], [5.228940533774427, 5.686821601323278, 0.6871983978457629], [6.114871227289912, 6.6553863181302635, 1.3961349354875696], [5.270257545420176, 7.500000000000001, 1.3961349354875696], [6.114871227289912, 8.344613681869738, 1.3961349354875696]]}
+BASELINE_OBSERVATION {"phase": "raw_pair", "id": 3, "slave_element": 4, "master_element": 1, "slave_face": [[15.0, 0.0, 1.0], [5.0, 10.0, 1.0], [15.0, 10.0, 1.0]], "master_face": [[0.0, 0.0, 1.0], [10.0, 0.0, 1.0], [10.0, 10.0, 1.0]], "reference_gap_mm": 0.0, "condition_dof_count": 36, "intersects": true, "reference_mm2": 6.25, "cell_area_mm2": 6.250000000000001, "weight_sum_mm2": 6.249999999999995, "samples_xy_weight": [[9.77105946622557, 9.313178398676715, 0.6871983978457625], [9.771059466225573, 5.686821601323275, 0.6871983978457625], [7.957881067548853, 7.499999999999996, 0.6871983978457625], [8.88512877271009, 6.655386318130259, 1.396134935487569], [8.885128772710086, 8.344613681869735, 1.396134935487569], [9.729742454579826, 7.499999999999998, 1.396134935487569]]}
+BASELINE_OBSERVATION {"phase": "raw_pair", "id": 4, "slave_element": 4, "master_element": 2, "slave_face": [[15.0, 0.0, 1.0], [5.0, 10.0, 1.0], [15.0, 10.0, 1.0]], "master_face": [[0.0, 0.0, 1.0], [10.0, 10.0, 1.0], [0.0, 10.0, 1.0]], "reference_gap_mm": 0.0, "condition_dof_count": 36, "intersects": true, "reference_mm2": 6.25, "cell_area_mm2": 3.1249999999999987, "weight_sum_mm2": 3.1249999999999956, "samples_xy_weight": [[9.542118932451146, 9.77105946622557, 0.3435991989228811], [7.728940533774425, 7.957881067548849, 0.3435991989228811], [7.728940533774425, 9.771059466225568, 0.3435991989228811], [7.770257545420174, 8.885128772710084, 0.698067467743784], [8.61487122728991, 9.729742454579823, 0.698067467743784], [8.614871227289914, 8.885128772710084, 0.698067467743784], [9.313178398676712, 9.999999999999998, 0.0], [7.499999999999995, 9.999999999999998, 0.0], [5.6868216013232775, 9.999999999999998, 0.0], [6.655386318130259, 9.999999999999998, 0.0], [7.5, 10.0, 0.0], [8.344613681869735, 9.999999999999993, 0.0]]}
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/observe_contact_baseline.py", line 133, in <module>
+    runpy.run_path(str(Path("MainKratos.py")), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "MainKratos.py", line 9, in <module>
+    StructuralMechanicsAnalysis(KM.Model(), parameters).Run()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 49, in Run
+    self.Initialize()
+    ~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/structural_mechanics_analysis.py", line 42, in Initialize
+    super().Initialize()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 92, in Initialize
+    self._InitializeInternals()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/tests/observe_contact_baseline.py", line 90, in _InitializeInternals
+    super()._InitializeInternals()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/analysis_stage.py", line 312, in _InitializeInternals
+    self._GetSolver().Initialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/structural_mechanics_solver.py", line 261, in Initialize
+    mechanical_solution_strategy.Initialize()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: Error: The following errors occured in a parallel region!
+Thread #0 caught exception: Error: Invalid mortar weight.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:126: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 3; long unsigned int NM = 3]
+
+
+
+
+
+in kratos/utilities/parallel_utilities.h:195: void BlockPartition<TIterator, MaxThreads>::for_each(TUnaryFunction&&) [with TUnaryFunction = EntitiesUtilities::InitializeEntities<Condition>(ModelPart&)::<lambda(Condition&)>; TIterator = boost::iterators::indirect_iterator<__gnu_cxx::__normal_iterator<intrusive_ptr<Condition>*, vector<intrusive_ptr<Condition>, allocator<intrusive_ptr<Condition> > > >,...>; int MaxThreads = 128]
+   kratos/utilities/entities_utilities.h:272: void EntitiesUtilities::InitializeEntities(ModelPart&) [with TEntityType = Condition]
+   kratos/solving_strategies/schemes/scheme.h:256: void Scheme<TSparseSpace, TDenseSpace>::InitializeConditions(ModelPart&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >]
+   kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h:701: void ResidualBasedNewtonRaphsonStrategy<TSparseSpace, TDenseSpace, TLinearSolver>::Initialize() [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >]
+
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+Deregistering ContactStructuralMechanicsApplication
+Deregistering ShellContactApplication
+Exit status: 1

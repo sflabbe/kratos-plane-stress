@@ -1,0 +1,138 @@
+environment,case,group,observation_log,condition,slave,master,template,dofs,sample_count,area_mm2,raw_weight_sum_mm2,raw_cell_area_mm2,reference_mm2,error_mm2,reference_face_gap_mm,reference_mid_gap_mm,slave_thickness_mm,master_thickness_mm,status,reason
+G,n01_full_tri,N01,logs/G_n01_full_tri_observe.log,100,3,1,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n01_full_tri,N01,logs/G_n01_full_tri_observe.log,101,3,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n01_full_tri,N01,logs/G_n01_full_tri_observe.log,102,4,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n01_full_tri,N01,logs/G_n01_full_tri_observe.log,103,4,2,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,0.04999999999999982,3.05,4.0,2.0,,
+S,n01_full_tri,N01,logs/S_n01_full_tri_observe.log,,,,,,,,,,,,,,,,STOCK_SEGMENTATION_REPRODUCED,"Error: The following errors occured in a parallel region!
+Thread #0 caught exception: Error: Invalid mortar weight.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:126: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 3; long unsigned int NM = 3]
+
+
+
+
+
+in kratos/utilities/parallel_utilities.h:195: void BlockPartition<TIterator, MaxThreads>::for_each(TUnaryFunction&&) [with TUnaryFunction = EntitiesUtilities::InitializeEntities<Condition>(ModelPart&)::<lambda(Condition&)>; TIterator = boost::iterators::indirect_iterator<__gnu_cxx::__normal_iterator<intrusive_ptr<Condition>*, vector<intrusive_ptr<Condition>, allocator<intrusive_ptr<Condition> > > >,...>; int MaxThreads = 128]
+   kratos/utilities/entities_utilities.h:272: void EntitiesUtilities::InitializeEntities(ModelPart&) [with TEntityType = Condition]
+   kratos/solving_strategies/schemes/scheme.h:256: void Scheme<TSparseSpace, TDenseSpace>::InitializeConditions(ModelPart&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >]
+   kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h:701: void ResidualBasedNewtonRaphsonStrategy<TSparseSpace, TDenseSpace, TLinearSolver>::Initialize() [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >]
+"
+G,f01_cycle_tri,F01,logs/G_f01_cycle_tri_observe.log,100,3,1,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,f01_cycle_tri,F01,logs/G_f01_cycle_tri_observe.log,101,3,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,f01_cycle_tri,F01,logs/G_f01_cycle_tri_observe.log,102,4,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,f01_cycle_tri,F01,logs/G_f01_cycle_tri_observe.log,103,4,2,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,e01_free_tri,E01,logs/G_e01_free_tri_observe.log,100,3,1,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,-0.04999999999999982,2.95,4.0,2.0,,
+G,e01_free_tri,E01,logs/G_e01_free_tri_observe.log,101,3,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,-0.04999999999999982,2.95,4.0,2.0,,
+G,e01_free_tri,E01,logs/G_e01_free_tri_observe.log,102,4,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,-0.04999999999999982,2.95,4.0,2.0,,
+G,e01_free_tri,E01,logs/G_e01_free_tri_observe.log,103,4,2,FixedPairShellContactCondition3D3N,36,6,49.99999999999994,49.99999999999994,50.0,50.0,-5.684341886080802e-14,-0.04999999999999982,2.95,4.0,2.0,,
+G,n01_full_quad,N01,logs/G_n01_full_quad_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.04999999999999982,3.05,4.0,2.0,,
+S,n01_full_quad,N01,logs/S_n01_full_quad_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,f01_cycle_quad,F01,logs/G_f01_cycle_quad_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,e01_free_quad,E01,logs/G_e01_free_quad_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,-0.04999999999999982,2.95,4.0,2.0,,
+G,n02_opposed_tri,N02,logs/G_n02_opposed_tri_observe.log,100,3,1,FixedPairShellContactCondition3D3N,36,18,31.24999999999998,31.24999999999998,31.250000000000014,31.25,-2.1316282072803006e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_opposed_tri,N02,logs/G_n02_opposed_tri_observe.log,101,3,2,FixedPairShellContactCondition3D3N,36,6,6.249999999999991,6.249999999999991,6.249999999999997,6.25,-8.881784197001252e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_opposed_tri,N02,logs/G_n02_opposed_tri_observe.log,102,4,1,FixedPairShellContactCondition3D3N,36,6,6.249999999999988,6.249999999999988,6.249999999999995,6.25,-1.2434497875801753e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_opposed_tri,N02,logs/G_n02_opposed_tri_observe.log,103,4,2,FixedPairShellContactCondition3D3N,36,6,6.249999999999998,6.249999999999998,6.2500000000000036,6.25,-1.7763568394002505e-15,0.04999999999999982,3.05,4.0,2.0,,
+S,n02_opposed_tri,N02,logs/S_n02_opposed_tri_observe.log,,,,,,,,,,,,,,,,STOCK_SEGMENTATION_REPRODUCED,"Error: The following errors occured in a parallel region!
+Thread #0 caught exception: Error: Invalid mortar weight.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:126: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 3; long unsigned int NM = 3]
+
+
+
+
+
+in kratos/utilities/parallel_utilities.h:195: void BlockPartition<TIterator, MaxThreads>::for_each(TUnaryFunction&&) [with TUnaryFunction = EntitiesUtilities::InitializeEntities<Condition>(ModelPart&)::<lambda(Condition&)>; TIterator = boost::iterators::indirect_iterator<__gnu_cxx::__normal_iterator<intrusive_ptr<Condition>*, vector<intrusive_ptr<Condition>, allocator<intrusive_ptr<Condition> > > >,...>; int MaxThreads = 128]
+   kratos/utilities/entities_utilities.h:272: void EntitiesUtilities::InitializeEntities(ModelPart&) [with TEntityType = Condition]
+   kratos/solving_strategies/schemes/scheme.h:256: void Scheme<TSparseSpace, TDenseSpace>::InitializeConditions(ModelPart&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >]
+   kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h:701: void ResidualBasedNewtonRaphsonStrategy<TSparseSpace, TDenseSpace, TLinearSolver>::Initialize() [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >]
+"
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,100,5,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,101,5,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,102,5,3,FixedPairShellContactCondition3D3N,36,18,13.68279569892471,13.682795698924712,13.682795698924727,13.682795698924732,-2.1316282072803006e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,103,5,4,FixedPairShellContactCondition3D3N,36,6,1.3172043010752674,1.3172043010752674,1.3172043010752688,1.3172043010752688,-1.3322676295501878e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,104,6,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,105,6,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,106,6,3,FixedPairShellContactCondition3D3N,36,12,4.683870967741928,4.683870967741928,4.683870967741933,4.683870967741935,-7.105427357601002e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,107,6,4,FixedPairShellContactCondition3D3N,36,6,0.3161290322580635,0.3161290322580635,0.31612903225806377,0.3161290322580645,-9.992007221626409e-16,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,108,7,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,109,7,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,110,7,3,FixedPairShellContactCondition3D3N,36,12,8.814705882352934,8.814705882352934,8.814705882352943,8.814705882352941,-7.105427357601002e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,111,7,4,FixedPairShellContactCondition3D3N,36,12,13.685294117647045,13.685294117647043,13.685294117647056,13.685294117647059,-1.4210854715202004e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,112,8,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,113,8,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,114,8,3,FixedPairShellContactCondition3D3N,36,6,1.9852941176470549,1.9852941176470549,1.9852941176470569,1.9852941176470589,-3.9968028886505635e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_tri,N02,logs/G_n02_nonmatching_tri_observe.log,115,8,4,FixedPairShellContactCondition3D3N,36,6,5.514705882352937,5.514705882352937,5.514705882352942,5.514705882352941,-4.440892098500626e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_quad,N02,logs/G_n02_nonmatching_quad_observe.log,100,3,1,FixedPairShellContactCondition3D4N,48,12,4.000000000000007,4.000000000000007,4.000000000000011,4.0,7.105427357601002e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_quad,N02,logs/G_n02_nonmatching_quad_observe.log,101,3,2,FixedPairShellContactCondition3D4N,48,12,15.999999999999984,15.999999999999984,16.000000000000004,16.0,-1.5987211554602254e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_quad,N02,logs/G_n02_nonmatching_quad_observe.log,102,4,1,FixedPairShellContactCondition3D4N,48,12,5.999999999999989,5.99999999999999,5.999999999999997,6.0,-1.0658141036401503e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_nonmatching_quad,N02,logs/G_n02_nonmatching_quad_observe.log,103,4,2,FixedPairShellContactCondition3D4N,48,12,23.999999999999975,23.99999999999997,24.0,24.0,-2.4868995751603507e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_tri_slave,N02,logs/G_n02_tri_slave_observe.log,100,3,1,FixedPairShellContactCondition3D3N4N,42,12,9.499999999999996,9.499999999999996,9.500000000000007,9.5,-3.552713678800501e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_tri_slave,N02,logs/G_n02_tri_slave_observe.log,101,3,2,FixedPairShellContactCondition3D3N4N,42,12,27.999999999999975,27.999999999999975,27.999999999999996,28.0,-2.4868995751603507e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_tri_slave,N02,logs/G_n02_tri_slave_observe.log,102,4,1,FixedPairShellContactCondition3D3N4N,42,6,0.5000000000000026,0.5000000000000026,0.5000000000000031,0.5,2.55351295663786e-15,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_tri_slave,N02,logs/G_n02_tri_slave_observe.log,103,4,2,FixedPairShellContactCondition3D3N4N,42,12,11.99999999999998,11.999999999999982,11.999999999999995,12.0,-1.9539925233402755e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_quad_slave_swapped,N02,logs/G_n02_quad_slave_swapped_observe.log,100,1,3,FixedPairShellContactCondition3D4N3N,42,12,9.499999999999996,9.499999999999996,9.500000000000007,9.5,-3.552713678800501e-15,0.04999999999999982,3.05,2.0,4.0,,
+G,n02_quad_slave_swapped,N02,logs/G_n02_quad_slave_swapped_observe.log,101,1,4,FixedPairShellContactCondition3D4N3N,42,6,0.499999999999998,0.499999999999998,0.4999999999999985,0.5,-1.9984014443252818e-15,0.04999999999999982,3.05,2.0,4.0,,
+G,n02_quad_slave_swapped,N02,logs/G_n02_quad_slave_swapped_observe.log,102,2,3,FixedPairShellContactCondition3D4N3N,42,12,27.99999999999997,27.99999999999997,28.0,28.0,-2.842170943040401e-14,0.04999999999999982,3.05,2.0,4.0,,
+G,n02_quad_slave_swapped,N02,logs/G_n02_quad_slave_swapped_observe.log,103,2,4,FixedPairShellContactCondition3D4N3N,42,12,11.999999999999986,11.999999999999986,11.999999999999996,12.0,-1.4210854715202004e-14,0.04999999999999982,3.05,2.0,4.0,,
+G,n02_disjoint_tri_tri,N02,logs/G_n02_disjoint_tri_tri_observe.log,100,3,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_tri_tri,N02,logs/G_n02_disjoint_tri_tri_observe.log,101,3,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_tri_tri,N02,logs/G_n02_disjoint_tri_tri_observe.log,102,4,1,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_tri_tri,N02,logs/G_n02_disjoint_tri_tri_observe.log,103,4,2,FixedPairShellContactCondition3D3N,36,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_tri_quad,N02,logs/G_n02_disjoint_tri_quad_observe.log,100,3,1,FixedPairShellContactCondition3D4N3N,42,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_tri_quad,N02,logs/G_n02_disjoint_tri_quad_observe.log,101,3,2,FixedPairShellContactCondition3D4N3N,42,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_quad_tri,N02,logs/G_n02_disjoint_quad_tri_observe.log,100,2,1,FixedPairShellContactCondition3D3N4N,42,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_quad_tri,N02,logs/G_n02_disjoint_quad_tri_observe.log,101,3,1,FixedPairShellContactCondition3D3N4N,42,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n02_disjoint_quad_quad,N02,logs/G_n02_disjoint_quad_quad_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.04999999999999982,3.05,4.0,2.0,,
+G,n03_equal,N03,logs/G_n03_equal_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.04999999999999982,3.05,3.0,3.0,,
+G,n03_unequal_touching,N03,logs/G_n03_unequal_touching_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,-2.220446049250313e-16,3.05,4.0,2.1,,
+G,r01_coincident,R01,logs/G_r01_coincident_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0,3.0,4.0,2.0,,
+G,r01_separated,R01,logs/G_r01_separated_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.029999999999999805,3.03,4.0,2.0,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,100,5,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,101,5,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,102,5,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,103,5,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,104,6,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,105,6,2,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,106,6,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,107,6,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,108,7,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,109,7,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,110,7,3,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,111,7,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,112,8,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,113,8,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,114,8,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e02_flexible,E02,logs/G_e02_flexible_observe.log,115,8,4,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,100,5,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,101,5,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,102,5,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,103,5,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,104,6,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,105,6,2,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,106,6,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,107,6,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,108,7,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,109,7,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,110,7,3,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,111,7,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,112,8,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,113,8,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,114,8,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_projected,E03,logs/G_e03_projected_observe.log,115,8,4,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,100,5,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,101,5,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,102,5,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,103,5,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,104,6,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,105,6,2,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,106,6,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,107,6,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,108,7,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,109,7,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,110,7,3,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,111,7,4,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,112,8,1,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,113,8,2,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,114,8,3,FixedPairShellContactCondition3D4N,48,0,0.0,0.0,0.0,0.0,0.0,0.0030000000000000027,0.653,0.5,0.8,,
+G,e03_constrained,E03,logs/G_e03_constrained_observe.log,115,8,4,FixedPairShellContactCondition3D4N,48,12,99.99999999999996,99.99999999999996,100.00000000000004,100.0,-4.263256414560601e-14,0.0030000000000000027,0.653,0.5,0.8,,
+G,stock_match_gap,STOCK,logs/G_stock_match_gap_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.04999999999999982,3.05,4.0,2.0,,
+G,stock_match_friction,STOCK,logs/G_stock_match_friction_observe.log,100,2,1,FixedPairShellContactCondition3D4N,48,12,99.99999999999991,99.99999999999991,100.0,100.0,-8.526512829121202e-14,0.0,3.0,4.0,2.0,,

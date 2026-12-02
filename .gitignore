@@ -31,3 +31,5 @@ vtk_output/
 !results/modern_shell_integration/coverage_closure/**/*.csv
 # Task 06b portable structural benchmark evidence.
 !results/structural_benchmarks/**/*.csv
+# Task C01b portable contact verification evidence.
+!results/modern_shell_contact/**/*.csv

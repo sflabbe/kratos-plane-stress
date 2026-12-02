@@ -1,0 +1,2106 @@
+{
+  "evidence": {
+    "acceptance_metrics.json": {
+      "bytes": 1449,
+      "raw_sha256": "6153fe350f021fd67eb0e00a4a66128b17312ed109c3006a33089cfa81269a2b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6153fe350f021fd67eb0e00a4a66128b17312ed109c3006a33089cfa81269a2b"
+    },
+    "benchmark_definitions.json": {
+      "bytes": 68570,
+      "raw_sha256": "0871ed366afbff254fd6d0aa569c1553abcd6c8e2279daebb7b7f2f8fc2985df",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "676402b88dd9d5d3b3823a51076f296e58f19b576bc1a870e90e135684e2cc02"
+    },
+    "case_observer_timing.csv": {
+      "bytes": 3348,
+      "raw_sha256": "023f03a793382b3e8c8d8db02599223b5f6cc2f985a0e7a9e3be25e8585856c9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "023f03a793382b3e8c8d8db02599223b5f6cc2f985a0e7a9e3be25e8585856c9"
+    },
+    "contact_history_checks.csv": {
+      "bytes": 3949,
+      "raw_sha256": "e279bb0376f5cf7b6cae3f088e704b8091961c5a699cfd585ddf11d103039a8e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e279bb0376f5cf7b6cae3f088e704b8091961c5a699cfd585ddf11d103039a8e"
+    },
+    "contact_material_layers.csv": {
+      "bytes": 330499,
+      "raw_sha256": "70c563ba405715adedd8c61948efa31289e682ff4a07ea8cb0d1f3f7d7528676",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "70c563ba405715adedd8c61948efa31289e682ff4a07ea8cb0d1f3f7d7528676"
+    },
+    "contact_pressure_samples.csv": {
+      "bytes": 195152,
+      "raw_sha256": "4699b9b4765483d7b18046d3b66d5aa3fc1bc179ea3d41b977e75f5dc4d725ed",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4699b9b4765483d7b18046d3b66d5aa3fc1bc179ea3d41b977e75f5dc4d725ed"
+    },
+    "contact_tangent_checks.csv": {
+      "bytes": 4298,
+      "raw_sha256": "6840020da10bed49a0121e4588838acbb94c7c666d733118b19c79d058aa0273",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6840020da10bed49a0121e4588838acbb94c7c666d733118b19c79d058aa0273"
+    },
+    "eccentric_moment_checks.csv": {
+      "bytes": 11919,
+      "raw_sha256": "ead748aa80b578d28acefbdcafe3311425a5f200bbd434a5be682055421763ac",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ead748aa80b578d28acefbdcafe3311425a5f200bbd434a5be682055421763ac"
+    },
+    "elastoplastic_contact_comparison.csv": {
+      "bytes": 112312,
+      "raw_sha256": "d8ae69c7a59e28e8bd69db5fc73d4cb1727d3955ca01e6d3c357946523429567",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d8ae69c7a59e28e8bd69db5fc73d4cb1727d3955ca01e6d3c357946523429567"
+    },
+    "figures/eccentric_moments.svg": {
+      "bytes": 3580,
+      "raw_sha256": "cce5c19fada231f7c73b4e9e1a4336b20bd0cfe13c786c77de904a101a817c03",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cce5c19fada231f7c73b4e9e1a4336b20bd0cfe13c786c77de904a101a817c03"
+    },
+    "figures/flexible_load_displacement.svg": {
+      "bytes": 3681,
+      "raw_sha256": "f6ea901e4603e8734a5803d6c9558ac3e7ae8e4f8ecf81ddfa20dfe90adc3084",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f6ea901e4603e8734a5803d6c9558ac3e7ae8e4f8ecf81ddfa20dfe90adc3084"
+    },
+    "figures/flexible_pressure_samples.svg": {
+      "bytes": 6663,
+      "raw_sha256": "3523289688e0c4edbfda08d18ccf92ead54f38069900f8961ef7afada09048db",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3523289688e0c4edbfda08d18ccf92ead54f38069900f8961ef7afada09048db"
+    },
+    "figures/friction_reversal_recontact.svg": {
+      "bytes": 3545,
+      "raw_sha256": "83b9938c53e616b5363ae1ce5b16ceedf09cd770fda39b97ee0c22d1687f176b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "83b9938c53e616b5363ae1ce5b16ceedf09cd770fda39b97ee0c22d1687f176b"
+    },
+    "figures/normal_force_gap.svg": {
+      "bytes": 2725,
+      "raw_sha256": "921c06515532857d155505ceda3df5257cbf2c041c571a1914ce9696835744eb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "921c06515532857d155505ceda3df5257cbf2c041c571a1914ce9696835744eb"
+    },
+    "figures/tangential_force_motion.svg": {
+      "bytes": 3607,
+      "raw_sha256": "3468d2d574b180233ea0f9538db0f9c8beca42cd2f0a40e7c7a4252fdae49c2e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3468d2d574b180233ea0f9538db0f9c8beca42cd2f0a40e7c7a4252fdae49c2e"
+    },
+    "flexible_shell_contact.csv": {
+      "bytes": 21395,
+      "raw_sha256": "4e3851d02a2c07ebf9288a4d961115b2ff11ebd009f5dd19046712860d106fb6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4e3851d02a2c07ebf9288a4d961115b2ff11ebd009f5dd19046712860d106fb6"
+    },
+    "free_dof_equilibrium.csv": {
+      "bytes": 19366,
+      "raw_sha256": "76540fbca45de41acba125dff6b9a6871a65c14e51a6bc71eba489ab46d421e8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "76540fbca45de41acba125dff6b9a6871a65c14e51a6bc71eba489ab46d421e8"
+    },
+    "friction_cycle_comparison.csv": {
+      "bytes": 47300,
+      "raw_sha256": "fc8bfd202a0419848507f9e49a122d3d9a033944accc9518aca67becb1453ff9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fc8bfd202a0419848507f9e49a122d3d9a033944accc9518aca67becb1453ff9"
+    },
+    "G_build_executions.json": {
+      "bytes": 300,
+      "raw_sha256": "c506bc0e6bcea1d857b485609fdccdeec9097142b16a3bc988610fa9733efd75",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c506bc0e6bcea1d857b485609fdccdeec9097142b16a3bc988610fa9733efd75"
+    },
+    "G_focused_executions.json": {
+      "bytes": 1749,
+      "raw_sha256": "d0a8c44cb120dcace186f63f9edd8c14e0002946bac22dcb5f4f5970fff71348",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d0a8c44cb120dcace186f63f9edd8c14e0002946bac22dcb5f4f5970fff71348"
+    },
+    "G_fresh_executions.json": {
+      "bytes": 288,
+      "raw_sha256": "cb13f768332169d1df283507b9d52f5c8ff2dc63334964cc12af411c76a9bf72",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cb13f768332169d1df283507b9d52f5c8ff2dc63334964cc12af411c76a9bf72"
+    },
+    "G_legacy_executions.json": {
+      "bytes": 5583,
+      "raw_sha256": "ae854d5df31c0e2be5a4256a55d0e32439bc6b4a38ffa0c0891fc8e7426e8ab3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ae854d5df31c0e2be5a4256a55d0e32439bc6b4a38ffa0c0891fc8e7426e8ab3"
+    },
+    "G_modern_executions.json": {
+      "bytes": 20243,
+      "raw_sha256": "768e7538a2c9213ec743891f17e91f81d5bcbf5323610d0671a6c0be7c4ad40a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "768e7538a2c9213ec743891f17e91f81d5bcbf5323610d0671a6c0be7c4ad40a"
+    },
+    "global_newton_history.csv": {
+      "bytes": 11419,
+      "raw_sha256": "75c1bf2026b14421aae17d57e5194cf71b603f5239efe8723460040582616575",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "75c1bf2026b14421aae17d57e5194cf71b603f5239efe8723460040582616575"
+    },
+    "input_validation_checks.csv": {
+      "bytes": 5111,
+      "raw_sha256": "115b7bf041b8dae5c46828d32fbc1178c0a5a6aa2476829c09396f1e119a89c3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "115b7bf041b8dae5c46828d32fbc1178c0a5a6aa2476829c09396f1e119a89c3"
+    },
+    "interface_audit.json": {
+      "bytes": 19250,
+      "raw_sha256": "f8c07d50d8aec053b9103591a13d810490d51fd3b64a6f800865a55f196741a7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f8c07d50d8aec053b9103591a13d810490d51fd3b64a6f800865a55f196741a7"
+    },
+    "legacy_contact_regression.csv": {
+      "bytes": 26611,
+      "raw_sha256": "299b86eff4b1618e4476c1da7aae2e04f6b78f69633354cf0acd60e150bed44e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "299b86eff4b1618e4476c1da7aae2e04f6b78f69633354cf0acd60e150bed44e"
+    },
+    "logs/diagnostic_e01_free_quad_load_observer.log": {
+      "bytes": 9932,
+      "raw_sha256": "db973ecfebb43a3fff2a403cfcbd2e8a7e7f128ce28381b48d5de7f0c3fbdcdb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "db973ecfebb43a3fff2a403cfcbd2e8a7e7f128ce28381b48d5de7f0c3fbdcdb"
+    },
+    "logs/diagnostic_e01_free_tri_load_observer.log": {
+      "bytes": 9937,
+      "raw_sha256": "322307afc52d7f3bee6e54df1f8230774a23ba9521f25c0287650e8f538509b5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "322307afc52d7f3bee6e54df1f8230774a23ba9521f25c0287650e8f538509b5"
+    },
+    "logs/diagnostic_e02_flexible_load_observer.log": {
+      "bytes": 9249,
+      "raw_sha256": "e0f34e52a80b06162588f5020657c4eba884a706c5a9c0b1f125e83870045a2c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e0f34e52a80b06162588f5020657c4eba884a706c5a9c0b1f125e83870045a2c"
+    },
+    "logs/diagnostic_e03_constrained_load_observer.log": {
+      "bytes": 9261,
+      "raw_sha256": "a72d0b6781e9945a0685e2478bd32e11ac6b629709b046ba88e26276e2d5332c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a72d0b6781e9945a0685e2478bd32e11ac6b629709b046ba88e26276e2d5332c"
+    },
+    "logs/diagnostic_e03_projected_load_observer.log": {
+      "bytes": 9252,
+      "raw_sha256": "1e492fc85c647015830edf2be42fc388e7560d82ae84f27f2158eb170e498e14",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1e492fc85c647015830edf2be42fc388e7560d82ae84f27f2158eb170e498e14"
+    },
+    "logs/diagnostic_native_dof_binding.log": {
+      "bytes": 3514,
+      "raw_sha256": "a8657ec10c02dcc96f2bf584576b6eaffc1aab82f99ca1b8177c2d6269ed9fbf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a8657ec10c02dcc96f2bf584576b6eaffc1aab82f99ca1b8177c2d6269ed9fbf"
+    },
+    "logs/diagnostic_native_finalize_binding.log": {
+      "bytes": 3308,
+      "raw_sha256": "efe3132538d273c6456d59e10406c07dc7396e178767689ba49cba51d1c4795d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "efe3132538d273c6456d59e10406c07dc7396e178767689ba49cba51d1c4795d"
+    },
+    "logs/diagnostic_native_registry_binding.log": {
+      "bytes": 3362,
+      "raw_sha256": "ceb57305058e2014588129bff8a4904fabe9ce4bee58fdaf9251d47ec6e9bbe1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ceb57305058e2014588129bff8a4904fabe9ce4bee58fdaf9251d47ec6e9bbe1"
+    },
+    "logs/diagnostic_observer_compile.log": {
+      "bytes": 2651,
+      "raw_sha256": "61ea7491f9280cc175b42c85b52b431b046c691c1d484117180398505b5cbbc2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "61ea7491f9280cc175b42c85b52b431b046c691c1d484117180398505b5cbbc2"
+    },
+    "logs/G_e01_free_quad_launch.log": {
+      "bytes": 10672,
+      "raw_sha256": "5fcb86cbce49e1544bb862273991d11394cfefca8c429d891051e1dfc44dbb09",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5fcb86cbce49e1544bb862273991d11394cfefca8c429d891051e1dfc44dbb09"
+    },
+    "logs/G_e01_free_quad_observe.log": {
+      "bytes": 10730,
+      "raw_sha256": "b6bedb8969d9d3269f1b57b2d67a53e004d43eb11509d18eb2facf1249958e63",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b6bedb8969d9d3269f1b57b2d67a53e004d43eb11509d18eb2facf1249958e63"
+    },
+    "logs/G_e01_free_tri_launch.log": {
+      "bytes": 10679,
+      "raw_sha256": "2d8e4b2445afe5e8e4e90bbe6d74109849fa5eda625b6700c46ef195612fa5da",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2d8e4b2445afe5e8e4e90bbe6d74109849fa5eda625b6700c46ef195612fa5da"
+    },
+    "logs/G_e01_free_tri_observe.log": {
+      "bytes": 10733,
+      "raw_sha256": "10489f14f2fcf4fb543e82056dc034dcd5e68d39700dd6180e1e9cb55e4d1ff2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "10489f14f2fcf4fb543e82056dc034dcd5e68d39700dd6180e1e9cb55e4d1ff2"
+    },
+    "logs/G_e02_flexible_launch.log": {
+      "bytes": 13378,
+      "raw_sha256": "90d403255e1b66f6d2016b848b7550db8b47495bb22622c309b5a124ad1c5751",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "90d403255e1b66f6d2016b848b7550db8b47495bb22622c309b5a124ad1c5751"
+    },
+    "logs/G_e02_flexible_observe.log": {
+      "bytes": 13428,
+      "raw_sha256": "b0a425168d9824fe9bbe6701bad0ded1c6c3dccc5a62de50d6eb9799268de3d8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b0a425168d9824fe9bbe6701bad0ded1c6c3dccc5a62de50d6eb9799268de3d8"
+    },
+    "logs/G_e03_constrained_launch.log": {
+      "bytes": 15714,
+      "raw_sha256": "721b52e2481d704d792c01b3bf8ad9a96bad527e3bab220fb501cd399b2ed20a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "721b52e2481d704d792c01b3bf8ad9a96bad527e3bab220fb501cd399b2ed20a"
+    },
+    "logs/G_e03_constrained_observe.log": {
+      "bytes": 15777,
+      "raw_sha256": "c35b60cc4c0eecb3b11031601b4981b5edb65b5370c97eb79ac1219717946b63",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c35b60cc4c0eecb3b11031601b4981b5edb65b5370c97eb79ac1219717946b63"
+    },
+    "logs/G_e03_projected_launch.log": {
+      "bytes": 15714,
+      "raw_sha256": "65f86b41618d5cdcbfe09b7b79e68c0a91f69a91e588dd81a2bcc60c40459c84",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "65f86b41618d5cdcbfe09b7b79e68c0a91f69a91e588dd81a2bcc60c40459c84"
+    },
+    "logs/G_e03_projected_observe.log": {
+      "bytes": 15767,
+      "raw_sha256": "00c99a34c7ed08acea8cba72fae0150c5059c3db696b4d04c21c27119f27cea0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "00c99a34c7ed08acea8cba72fae0150c5059c3db696b4d04c21c27119f27cea0"
+    },
+    "logs/G_f01_cycle_quad_launch.log": {
+      "bytes": 13703,
+      "raw_sha256": "fae0cacaafcb2ccc4520502b3a099b494c4887b170eac6f9f7243c85373d685b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fae0cacaafcb2ccc4520502b3a099b494c4887b170eac6f9f7243c85373d685b"
+    },
+    "logs/G_f01_cycle_quad_observe.log": {
+      "bytes": 13763,
+      "raw_sha256": "2511b301cf2881cd47399b016634d057724a568d3d9d405006fc4d7e5b4d4a42",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2511b301cf2881cd47399b016634d057724a568d3d9d405006fc4d7e5b4d4a42"
+    },
+    "logs/G_f01_cycle_tri_launch.log": {
+      "bytes": 13713,
+      "raw_sha256": "079c8756a657237fbe0587af84e29276229ebac56bf2e26ead5b19c33ed812f9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "079c8756a657237fbe0587af84e29276229ebac56bf2e26ead5b19c33ed812f9"
+    },
+    "logs/G_f01_cycle_tri_observe.log": {
+      "bytes": 13766,
+      "raw_sha256": "9a912e1908837675cde86cc9be9cad633a471c24c4ddc339be4b649cf829cccd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9a912e1908837675cde86cc9be9cad633a471c24c4ddc339be4b649cf829cccd"
+    },
+    "logs/G_g01d_captured.log": {
+      "bytes": 1170,
+      "raw_sha256": "eb79ba6ad5b8616b911ba67310dd08510bcaec60ca72322318431766a7f104e0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb79ba6ad5b8616b911ba67310dd08510bcaec60ca72322318431766a7f104e0"
+    },
+    "logs/G_g01d_control.log": {
+      "bytes": 1337,
+      "raw_sha256": "b31125027aee9b87317d470827bfdf333ff7fef68340573a74db91470607d416",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b31125027aee9b87317d470827bfdf333ff7fef68340573a74db91470607d416"
+    },
+    "logs/G_g01d_membership.log": {
+      "bytes": 8241,
+      "raw_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74"
+    },
+    "logs/G_g01d_membership_fresh.log": {
+      "bytes": 8233,
+      "raw_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220"
+    },
+    "logs/G_g01d_membership_replay_1.log": {
+      "bytes": 8241,
+      "raw_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74"
+    },
+    "logs/G_g01d_membership_replay_2.log": {
+      "bytes": 8233,
+      "raw_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220"
+    },
+    "logs/G_g01d_membership_replay_3.log": {
+      "bytes": 8241,
+      "raw_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74"
+    },
+    "logs/G_g01d_membership_replay_4.log": {
+      "bytes": 8241,
+      "raw_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cdd1130c088f50a6ad077f5f67343ea473c651d216ef3ded26a40d78b34f1f74"
+    },
+    "logs/G_g01d_membership_replay_5.log": {
+      "bytes": 8233,
+      "raw_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220"
+    },
+    "logs/G_g01d_membership_replay_6.log": {
+      "bytes": 8233,
+      "raw_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8017c304cd7fe1d72a0b69973fcd7f47af96bde54dfd94b937e3682c6087d220"
+    },
+    "logs/G_kernel.log": {
+      "bytes": 783,
+      "raw_sha256": "f3bfe1c27159d8372e9cf807168e1a0447cc1f437c6512bdf2d0f3fc84812046",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f3bfe1c27159d8372e9cf807168e1a0447cc1f437c6512bdf2d0f3fc84812046"
+    },
+    "logs/G_kernel_build.log": {
+      "bytes": 795,
+      "raw_sha256": "f0003f6e097c76bab300c2eb9b4c3613ce6a23b87602c9b30dbb9540453e6a48",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f0003f6e097c76bab300c2eb9b4c3613ce6a23b87602c9b30dbb9540453e6a48"
+    },
+    "logs/G_legacy_inputs.log": {
+      "bytes": 832,
+      "raw_sha256": "069531de0855501024866223b1f447124d12bd20a7eda7dd6b037492ad4d708f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "069531de0855501024866223b1f447124d12bd20a7eda7dd6b037492ad4d708f"
+    },
+    "logs/G_legacy_launch_friction_cycle.log": {
+      "bytes": 23060,
+      "raw_sha256": "710f5925c5121020bf2ffffb53ca5d4859fe057e33be26a2209b376726866da4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "710f5925c5121020bf2ffffb53ca5d4859fe057e33be26a2209b376726866da4"
+    },
+    "logs/G_legacy_launch_normal_free_dofs.log": {
+      "bytes": 9212,
+      "raw_sha256": "cc87b1bb528747576005445bc6b38d147b75d66bb22049ac062e272c74991d83",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cc87b1bb528747576005445bc6b38d147b75d66bb22049ac062e272c74991d83"
+    },
+    "logs/G_legacy_launch_normal_full_overlap.log": {
+      "bytes": 9051,
+      "raw_sha256": "2b9eb5898ffd491a6519e69e5f9af2c580401e8db7a75d747f788b59b52d95aa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2b9eb5898ffd491a6519e69e5f9af2c580401e8db7a75d747f788b59b52d95aa"
+    },
+    "logs/G_legacy_launch_normal_no_overlap.log": {
+      "bytes": 9043,
+      "raw_sha256": "f1daabe1738feaf81fe2a16df24c96db17de3ee85d7f2d2e7cc557c8eda4656e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f1daabe1738feaf81fe2a16df24c96db17de3ee85d7f2d2e7cc557c8eda4656e"
+    },
+    "logs/G_legacy_launch_normal_partial_overlap.log": {
+      "bytes": 9055,
+      "raw_sha256": "2f864777c09d82b897288df705bd7c86b07d92bdc044472e84b59b0ee003ff95",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2f864777c09d82b897288df705bd7c86b07d92bdc044472e84b59b0ee003ff95"
+    },
+    "logs/G_legacy_native.log": {
+      "bytes": 49950,
+      "raw_sha256": "cbe9a3bbb805294c65e3d477846a0161f26d72facc880ec5df9ecb7577a2846f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cbe9a3bbb805294c65e3d477846a0161f26d72facc880ec5df9ecb7577a2846f"
+    },
+    "logs/G_legacy_observe_friction_cycle.log": {
+      "bytes": 44643,
+      "raw_sha256": "9302aa1cdbc685beba169e64d035e18bc0091f97c261bd7a22f10db45e674268",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9302aa1cdbc685beba169e64d035e18bc0091f97c261bd7a22f10db45e674268"
+    },
+    "logs/G_legacy_observe_normal_free_dofs.log": {
+      "bytes": 14369,
+      "raw_sha256": "70923c011e847bac3d6eb69c5035b1b03cc41058e70c45039b863a9b9cea8745",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "70923c011e847bac3d6eb69c5035b1b03cc41058e70c45039b863a9b9cea8745"
+    },
+    "logs/G_legacy_observe_normal_full_overlap.log": {
+      "bytes": 13727,
+      "raw_sha256": "44109ef8a9d17d741b066fab6ced3910622395671a8d6a3d93d204a0dd38ffb1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "44109ef8a9d17d741b066fab6ced3910622395671a8d6a3d93d204a0dd38ffb1"
+    },
+    "logs/G_legacy_observe_normal_no_overlap.log": {
+      "bytes": 17885,
+      "raw_sha256": "99e83de8051e17adb11d946771b54db97bb88a18fe7d98a0c69f071171937005",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "99e83de8051e17adb11d946771b54db97bb88a18fe7d98a0c69f071171937005"
+    },
+    "logs/G_legacy_observe_normal_partial_overlap.log": {
+      "bytes": 20997,
+      "raw_sha256": "fa078810fc4ccd6770a7adbf83be255bb01f8e49bab0d0700253a93e579bbb90",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fa078810fc4ccd6770a7adbf83be255bb01f8e49bab0d0700253a93e579bbb90"
+    },
+    "logs/G_n01_full_quad_launch.log": {
+      "bytes": 9508,
+      "raw_sha256": "30b0f14375e18616fd71727f1e117d470303508c772722152f9b044b11dd1def",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "30b0f14375e18616fd71727f1e117d470303508c772722152f9b044b11dd1def"
+    },
+    "logs/G_n01_full_quad_observe.log": {
+      "bytes": 9564,
+      "raw_sha256": "7f907b7c0b77907fb4cc27282554f04915829693a52b56c6e35e169f601c3728",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7f907b7c0b77907fb4cc27282554f04915829693a52b56c6e35e169f601c3728"
+    },
+    "logs/G_n01_full_tri_launch.log": {
+      "bytes": 9511,
+      "raw_sha256": "2b407ef12e78b97b0dea2f036972e73d8d46f0d5335728bd8e1fb4e5902d0842",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2b407ef12e78b97b0dea2f036972e73d8d46f0d5335728bd8e1fb4e5902d0842"
+    },
+    "logs/G_n01_full_tri_observe.log": {
+      "bytes": 9564,
+      "raw_sha256": "4be40dcfd8741c6e14a62a5faa66d1855a8b1dd4d4380bec7a7e4698ffeb0c26",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4be40dcfd8741c6e14a62a5faa66d1855a8b1dd4d4380bec7a7e4698ffeb0c26"
+    },
+    "logs/G_n02_disjoint_quad_quad_launch.log": {
+      "bytes": 8126,
+      "raw_sha256": "ce16c02c9278b5bd987a22a492581e6ec2df895fe564e640894605b953446371",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ce16c02c9278b5bd987a22a492581e6ec2df895fe564e640894605b953446371"
+    },
+    "logs/G_n02_disjoint_quad_quad_observe.log": {
+      "bytes": 8201,
+      "raw_sha256": "440d8f6b5fb7e70e0107db362c8114cf0f8a5182cab42f7a3d9843dc4fac6c20",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "440d8f6b5fb7e70e0107db362c8114cf0f8a5182cab42f7a3d9843dc4fac6c20"
+    },
+    "logs/G_n02_disjoint_quad_tri_launch.log": {
+      "bytes": 8221,
+      "raw_sha256": "457734787690e19cc61aa75ecd84057fa1b1fbdda0816341f3b7c5eca10b61aa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "457734787690e19cc61aa75ecd84057fa1b1fbdda0816341f3b7c5eca10b61aa"
+    },
+    "logs/G_n02_disjoint_quad_tri_observe.log": {
+      "bytes": 8290,
+      "raw_sha256": "e21827fd061cd156eaf5245f6f2c716d5917c07aa32736b6473d2463e197cfb4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e21827fd061cd156eaf5245f6f2c716d5917c07aa32736b6473d2463e197cfb4"
+    },
+    "logs/G_n02_disjoint_tri_quad_launch.log": {
+      "bytes": 8221,
+      "raw_sha256": "95c543eb68deb66770665931b409624e998cc5b269a50293b3bc70a0a8e94ba0",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "95c543eb68deb66770665931b409624e998cc5b269a50293b3bc70a0a8e94ba0"
+    },
+    "logs/G_n02_disjoint_tri_quad_observe.log": {
+      "bytes": 8289,
+      "raw_sha256": "e8f38382a6ff54e84f8d1c5cbde6bc1cff45ed578474674515327fed42b3c04d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e8f38382a6ff54e84f8d1c5cbde6bc1cff45ed578474674515327fed42b3c04d"
+    },
+    "logs/G_n02_disjoint_tri_tri_launch.log": {
+      "bytes": 8133,
+      "raw_sha256": "24106396cc019a475f24c2b92fb708333c337ad315a1f7a0d6c57fb5232edec9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "24106396cc019a475f24c2b92fb708333c337ad315a1f7a0d6c57fb5232edec9"
+    },
+    "logs/G_n02_disjoint_tri_tri_observe.log": {
+      "bytes": 8200,
+      "raw_sha256": "a93ab97c5d33a0e739d8d11bcef1bee5ab49a8583c898f4d46c3dd36dae3a3cf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a93ab97c5d33a0e739d8d11bcef1bee5ab49a8583c898f4d46c3dd36dae3a3cf"
+    },
+    "logs/G_n02_nonmatching_quad_launch.log": {
+      "bytes": 8129,
+      "raw_sha256": "bcb2dac42b67692d96b2f4ab9068bc2a8bb85940b169345268d18362a3327d63",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bcb2dac42b67692d96b2f4ab9068bc2a8bb85940b169345268d18362a3327d63"
+    },
+    "logs/G_n02_nonmatching_quad_observe.log": {
+      "bytes": 8199,
+      "raw_sha256": "32bc68a6fa8c1ec21dff51ade44b36478bd756997b508f318da2275027bcf080",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "32bc68a6fa8c1ec21dff51ade44b36478bd756997b508f318da2275027bcf080"
+    },
+    "logs/G_n02_nonmatching_tri_launch.log": {
+      "bytes": 8136,
+      "raw_sha256": "434dfae0dc9931c57c5f65ecf3625e4e76b09e52388d7e6662cda92ec84cf700",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "434dfae0dc9931c57c5f65ecf3625e4e76b09e52388d7e6662cda92ec84cf700"
+    },
+    "logs/G_n02_nonmatching_tri_observe.log": {
+      "bytes": 8203,
+      "raw_sha256": "fff75a0a7903baddd99b08c5a6801d41777759f56ab868d2c61e4caf95cf5c9a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fff75a0a7903baddd99b08c5a6801d41777759f56ab868d2c61e4caf95cf5c9a"
+    },
+    "logs/G_n02_opposed_tri_launch.log": {
+      "bytes": 8125,
+      "raw_sha256": "b3beb2f2de3d0f74a90a609966122757d518dd0691789a320288dda8da904344",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b3beb2f2de3d0f74a90a609966122757d518dd0691789a320288dda8da904344"
+    },
+    "logs/G_n02_opposed_tri_observe.log": {
+      "bytes": 8181,
+      "raw_sha256": "04e025bf94c440267eadf2cc0991a7657afeb298b0004afb932d5911712a221d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "04e025bf94c440267eadf2cc0991a7657afeb298b0004afb932d5911712a221d"
+    },
+    "logs/G_n02_quad_slave_swapped_launch.log": {
+      "bytes": 8228,
+      "raw_sha256": "16be997860bc2b355e162588eda4bebaf37de7a7c8f2dcdc544c7379d9957d2d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "16be997860bc2b355e162588eda4bebaf37de7a7c8f2dcdc544c7379d9957d2d"
+    },
+    "logs/G_n02_quad_slave_swapped_observe.log": {
+      "bytes": 8300,
+      "raw_sha256": "8bf3c169ed054214bd45566fa49c6b8c69a469adf155ea7459082190d3c41272",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8bf3c169ed054214bd45566fa49c6b8c69a469adf155ea7459082190d3c41272"
+    },
+    "logs/G_n02_tri_slave_launch.log": {
+      "bytes": 8211,
+      "raw_sha256": "e167fbebbc4391c14637528c790bfcff2254edb5a3db26babc5e4c26ded69001",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e167fbebbc4391c14637528c790bfcff2254edb5a3db26babc5e4c26ded69001"
+    },
+    "logs/G_n02_tri_slave_observe.log": {
+      "bytes": 8265,
+      "raw_sha256": "4cf5466c6894754f74a84cb8fdea5da992e734b71db504c200833dd155e8a471",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "4cf5466c6894754f74a84cb8fdea5da992e734b71db504c200833dd155e8a471"
+    },
+    "logs/G_n03_equal_launch.log": {
+      "bytes": 9501,
+      "raw_sha256": "198914968db740710fd0d6aa632c85b684299eca90848c0d1f11543eb83d93d8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "198914968db740710fd0d6aa632c85b684299eca90848c0d1f11543eb83d93d8"
+    },
+    "logs/G_n03_equal_observe.log": {
+      "bytes": 9545,
+      "raw_sha256": "954b526331c3fe3acc008f816ad76e8e8a0b8e4cba4ff555e48ad821cde642a1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "954b526331c3fe3acc008f816ad76e8e8a0b8e4cba4ff555e48ad821cde642a1"
+    },
+    "logs/G_n03_unequal_touching_launch.log": {
+      "bytes": 9522,
+      "raw_sha256": "e147f93e1621aedf3ed4cac07aa57022802ee03d0145008b17c974503d1e927d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e147f93e1621aedf3ed4cac07aa57022802ee03d0145008b17c974503d1e927d"
+    },
+    "logs/G_n03_unequal_touching_observe.log": {
+      "bytes": 9587,
+      "raw_sha256": "a5e9818afc5afd84e845d1ba11b5b9985acdf7b93081523b8c45dd3ce599abed",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a5e9818afc5afd84e845d1ba11b5b9985acdf7b93081523b8c45dd3ce599abed"
+    },
+    "logs/G_native_interfaces.log": {
+      "bytes": 2791,
+      "raw_sha256": "cd635081c99e7ad767971e2fae2aea105167d290b992e9da9a1936407b9184fa",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cd635081c99e7ad767971e2fae2aea105167d290b992e9da9a1936407b9184fa"
+    },
+    "logs/G_observer_build.log": {
+      "bytes": 1365,
+      "raw_sha256": "74c68680f01f07760f5f41a8d0f24d51711406470ec2034b9a8f9b6ef916dd43",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "74c68680f01f07760f5f41a8d0f24d51711406470ec2034b9a8f9b6ef916dd43"
+    },
+    "logs/G_provenance.log": {
+      "bytes": 12697,
+      "raw_sha256": "72fdd3798eb00f187af29a17e30774a3b4f0567814570748887a86692cfcc6c4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "72fdd3798eb00f187af29a17e30774a3b4f0567814570748887a86692cfcc6c4"
+    },
+    "logs/G_r01_coincident_launch.log": {
+      "bytes": 12303,
+      "raw_sha256": "63f8d7f03ad7d1ea2c091d6af174b1da76a198b65d50ba9d59bd3bbcda58af03",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "63f8d7f03ad7d1ea2c091d6af174b1da76a198b65d50ba9d59bd3bbcda58af03"
+    },
+    "logs/G_r01_coincident_observe.log": {
+      "bytes": 12361,
+      "raw_sha256": "b508dff759bdfa98048511bb1712bea11a2778165bca9fca4a9a5377247dd990",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b508dff759bdfa98048511bb1712bea11a2778165bca9fca4a9a5377247dd990"
+    },
+    "logs/G_r01_separated_launch.log": {
+      "bytes": 12303,
+      "raw_sha256": "57636e66e82185a375775c87f3418f7f34ff5707ce19adf3a2190e88fbc16046",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "57636e66e82185a375775c87f3418f7f34ff5707ce19adf3a2190e88fbc16046"
+    },
+    "logs/G_r01_separated_observe.log": {
+      "bytes": 12359,
+      "raw_sha256": "332e7f0f04d045757354dae7d4c4dd77e7027980bc67b50a70d68eb5f5502457",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "332e7f0f04d045757354dae7d4c4dd77e7027980bc67b50a70d68eb5f5502457"
+    },
+    "logs/G_rejected_lifecycle.log": {
+      "bytes": 11256,
+      "raw_sha256": "bcfb3b144b24c66918049094b184ab2e84c016c51bf888e029c093d1e25c5428",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bcfb3b144b24c66918049094b184ab2e84c016c51bf888e029c093d1e25c5428"
+    },
+    "logs/G_stock_match_friction_launch.log": {
+      "bytes": 12317,
+      "raw_sha256": "8cb23241174b5fe9f254e6ac6eed9102eb927cd226c8a9554ae20f9093d623ff",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8cb23241174b5fe9f254e6ac6eed9102eb927cd226c8a9554ae20f9093d623ff"
+    },
+    "logs/G_stock_match_friction_observe.log": {
+      "bytes": 12386,
+      "raw_sha256": "9b319c6bc5e1bac810e628a7aa5c7283c9b4d70eb34c9f5977f89eb8286d2112",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9b319c6bc5e1bac810e628a7aa5c7283c9b4d70eb34c9f5977f89eb8286d2112"
+    },
+    "logs/G_stock_match_gap_launch.log": {
+      "bytes": 9509,
+      "raw_sha256": "49a59fb11d00975ac87e08b37330b75b8a2e9e7ce0575441c9bbacd4041f042c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "49a59fb11d00975ac87e08b37330b75b8a2e9e7ce0575441c9bbacd4041f042c"
+    },
+    "logs/G_stock_match_gap_observe.log": {
+      "bytes": 9568,
+      "raw_sha256": "cf85da14003f28dac30ba59a7c50b8d903e86f1af0d6ac09c450801435da82e4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "cf85da14003f28dac30ba59a7c50b8d903e86f1af0d6ac09c450801435da82e4"
+    },
+    "logs/S_control_b02_csdsg3.log": {
+      "bytes": 6242,
+      "raw_sha256": "957e07f9450a29c8785b06820ceed50ada460fe54cb3b3b5c9e71e2b5ea0fdf5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "957e07f9450a29c8785b06820ceed50ada460fe54cb3b3b5c9e71e2b5ea0fdf5"
+    },
+    "logs/S_control_b02_mitc4.log": {
+      "bytes": 6232,
+      "raw_sha256": "1646961b86e9dea3c07e54e97edd709b286ff04199ced686a77643b1ca9b0b7c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1646961b86e9dea3c07e54e97edd709b286ff04199ced686a77643b1ca9b0b7c"
+    },
+    "logs/S_control_p01_csdsg3.log": {
+      "bytes": 6809,
+      "raw_sha256": "261d23f0598a55a282cce0c5b7f0719cd34186a7256373d0ee69ae70546f542a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "261d23f0598a55a282cce0c5b7f0719cd34186a7256373d0ee69ae70546f542a"
+    },
+    "logs/S_control_p01_mitc4.log": {
+      "bytes": 6796,
+      "raw_sha256": "36cc7bf75effc025cc39c1c45beee54310203367bebed77263ed2e91b6976d0c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "36cc7bf75effc025cc39c1c45beee54310203367bebed77263ed2e91b6976d0c"
+    },
+    "logs/S_g01d_captured.log": {
+      "bytes": 1170,
+      "raw_sha256": "797ba2fc548db5cf7ab19476f1742cebeb89872714015b3998a904b6ebb67865",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "797ba2fc548db5cf7ab19476f1742cebeb89872714015b3998a904b6ebb67865"
+    },
+    "logs/S_g01d_control.log": {
+      "bytes": 1337,
+      "raw_sha256": "e769a8d34ad9236b499d5329986bffc4fd2c8fb5ecf88a007b558f9a863889cd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e769a8d34ad9236b499d5329986bffc4fd2c8fb5ecf88a007b558f9a863889cd"
+    },
+    "logs/S_legacy_launch_friction_cycle.log": {
+      "bytes": 23043,
+      "raw_sha256": "1c51e7bf48b7a4a88776ce68efd479a3f9945d2edbad1fca15f4bf814b26bd63",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1c51e7bf48b7a4a88776ce68efd479a3f9945d2edbad1fca15f4bf814b26bd63"
+    },
+    "logs/S_legacy_launch_normal_free_dofs.log": {
+      "bytes": 9208,
+      "raw_sha256": "a3bc00571efc5107fc5de71c0ddf595f8bb7962817f5bec91bad7285dd016d94",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a3bc00571efc5107fc5de71c0ddf595f8bb7962817f5bec91bad7285dd016d94"
+    },
+    "logs/S_legacy_launch_normal_full_overlap.log": {
+      "bytes": 9050,
+      "raw_sha256": "e6ab7cf81e9a1faa55219df5f1b70829eb5c727bb5afee13b08191f19d23096d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e6ab7cf81e9a1faa55219df5f1b70829eb5c727bb5afee13b08191f19d23096d"
+    },
+    "logs/S_legacy_launch_normal_no_overlap.log": {
+      "bytes": 9042,
+      "raw_sha256": "095001d08aab5caed71045a45ba3e8662f32b796bbfe273971a4e9471047d936",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "095001d08aab5caed71045a45ba3e8662f32b796bbfe273971a4e9471047d936"
+    },
+    "logs/S_legacy_launch_normal_partial_overlap.log": {
+      "bytes": 9149,
+      "raw_sha256": "a329dde72dc28c7a8eca0a5c6519af166f7c55a7999b9d42ae638442470844fc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a329dde72dc28c7a8eca0a5c6519af166f7c55a7999b9d42ae638442470844fc"
+    },
+    "logs/S_legacy_native.log": {
+      "bytes": 50356,
+      "raw_sha256": "2dc8c5d3d0d01a4752cd08a12850eba15793ea2121b640282dc7b6c3cc235a0a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2dc8c5d3d0d01a4752cd08a12850eba15793ea2121b640282dc7b6c3cc235a0a"
+    },
+    "logs/S_legacy_observe_friction_cycle.log": {
+      "bytes": 44623,
+      "raw_sha256": "6c6c4cf1d62c77b9e8156a2981de65f92a3dfbb1e5cbde9a620b7bddcd4458b3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6c6c4cf1d62c77b9e8156a2981de65f92a3dfbb1e5cbde9a620b7bddcd4458b3"
+    },
+    "logs/S_legacy_observe_normal_free_dofs.log": {
+      "bytes": 14364,
+      "raw_sha256": "02795fc2f738c7fd1db9bffac7356936268b18e3fec6229585b900c37dfbabaf",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "02795fc2f738c7fd1db9bffac7356936268b18e3fec6229585b900c37dfbabaf"
+    },
+    "logs/S_legacy_observe_normal_full_overlap.log": {
+      "bytes": 13727,
+      "raw_sha256": "bc610f9759effa7206757698f00692f17aa72aabc6bcf938442ac003d1da928b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bc610f9759effa7206757698f00692f17aa72aabc6bcf938442ac003d1da928b"
+    },
+    "logs/S_legacy_observe_normal_no_overlap.log": {
+      "bytes": 17883,
+      "raw_sha256": "c6a8d47038a7f2500e3a44985df7306e16bcac13f0a8c291a75683955a9860ad",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c6a8d47038a7f2500e3a44985df7306e16bcac13f0a8c291a75683955a9860ad"
+    },
+    "logs/S_legacy_observe_normal_partial_overlap.log": {
+      "bytes": 13868,
+      "raw_sha256": "268deff708d7777ee046bff55be55e3883b7492195b45e7a16455dae511e8cbc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "268deff708d7777ee046bff55be55e3883b7492195b45e7a16455dae511e8cbc"
+    },
+    "logs/S_n01_full_quad_launch.log": {
+      "bytes": 9509,
+      "raw_sha256": "ff409f28183c59c90ff8c41dbbb2543f390364c20e229b3963538bf46d776d80",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ff409f28183c59c90ff8c41dbbb2543f390364c20e229b3963538bf46d776d80"
+    },
+    "logs/S_n01_full_quad_observe.log": {
+      "bytes": 9561,
+      "raw_sha256": "0037a6737622242af2c7ede2230b1e52c2535029eed649c06537745f77bd0d49",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0037a6737622242af2c7ede2230b1e52c2535029eed649c06537745f77bd0d49"
+    },
+    "logs/S_n01_full_tri_launch.log": {
+      "bytes": 9598,
+      "raw_sha256": "44256c3eeb1ef41c5709f1e786c755b43c55f607fffd0f17faa866dafabac29a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "44256c3eeb1ef41c5709f1e786c755b43c55f607fffd0f17faa866dafabac29a"
+    },
+    "logs/S_n01_full_tri_observe.log": {
+      "bytes": 9921,
+      "raw_sha256": "8166b51396161356035dc9a19b6e46e4cf3432946c25ecfd4d879b2cc3a59500",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8166b51396161356035dc9a19b6e46e4cf3432946c25ecfd4d879b2cc3a59500"
+    },
+    "logs/S_n02_opposed_tri_launch.log": {
+      "bytes": 9607,
+      "raw_sha256": "c277d21c266656eaa673dd0cb644a4ec51b43d43b6e80d0b2f4d031fa236e8e8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c277d21c266656eaa673dd0cb644a4ec51b43d43b6e80d0b2f4d031fa236e8e8"
+    },
+    "logs/S_n02_opposed_tri_observe.log": {
+      "bytes": 9933,
+      "raw_sha256": "bce1611711e9fd57364de92ac641fe8ce5a5fb4d647f5171e5087c26a84034f4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bce1611711e9fd57364de92ac641fe8ce5a5fb4d647f5171e5087c26a84034f4"
+    },
+    "logs/S_provenance.log": {
+      "bytes": 11799,
+      "raw_sha256": "930674cc55786194764f68b0ce20b36e3106993ceca7034f3d65a664806428b8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "930674cc55786194764f68b0ce20b36e3106993ceca7034f3d65a664806428b8"
+    },
+    "logs/S_stock_a_physical_gap.log": {
+      "bytes": 10345,
+      "raw_sha256": "80165190504255160b75ccf78c40dae73e9e2ea6ac672f5de14b3c5b17c4e7cd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "80165190504255160b75ccf78c40dae73e9e2ea6ac672f5de14b3c5b17c4e7cd"
+    },
+    "logs/S_stock_b_midsurface_control.log": {
+      "bytes": 16687,
+      "raw_sha256": "804ace17f7f37872189c2f786fcfdc2799aa9cef6f0eabe1a7fda72bd9b4ce29",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "804ace17f7f37872189c2f786fcfdc2799aa9cef6f0eabe1a7fda72bd9b4ce29"
+    },
+    "logs/S_stock_b_physical_friction.log": {
+      "bytes": 14476,
+      "raw_sha256": "9d4291bfc950239f57c386687223ddc6bdcad163134503128d793a66259a3e0f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9d4291bfc950239f57c386687223ddc6bdcad163134503128d793a66259a3e0f"
+    },
+    "metadata.json": {
+      "bytes": 21165,
+      "raw_sha256": "e6af7fc17273698efe06680470d1ecabeda4a25f509bb6eb7a618bc92d8980df",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e6af7fc17273698efe06680470d1ecabeda4a25f509bb6eb7a618bc92d8980df"
+    },
+    "mixed_pair_comparison.csv": {
+      "bytes": 31675,
+      "raw_sha256": "8d30194d9226401586c5a53fcd91c70092f74362c0c00c60fedd179e30723b7a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8d30194d9226401586c5a53fcd91c70092f74362c0c00c60fedd179e30723b7a"
+    },
+    "mixed_pair_nodal_results.csv": {
+      "bytes": 57307,
+      "raw_sha256": "a12b28e2e2547a9b75c154ffc5e75237b34bcdf06c261eb25de0ecc33dada643",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a12b28e2e2547a9b75c154ffc5e75237b34bcdf06c261eb25de0ecc33dada643"
+    },
+    "native_local_system_checks.csv": {
+      "bytes": 9214,
+      "raw_sha256": "bf2732f60f7c74ea0223c806895a161ba75e68086dbf95c93255525a5b87d495",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bf2732f60f7c74ea0223c806895a161ba75e68086dbf95c93255525a5b87d495"
+    },
+    "normal_contact_comparison.csv": {
+      "bytes": 23930,
+      "raw_sha256": "b4c0de961deb3200b8dc586edb4b023205c7015a08e772b1920c9a37972c35cb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b4c0de961deb3200b8dc586edb4b023205c7015a08e772b1920c9a37972c35cb"
+    },
+    "overlap_area_comparison.csv": {
+      "bytes": 25462,
+      "raw_sha256": "860077de930b236ffdc8c53f7aa433b6403a6e4b4a35c79246d2f2da4633e8b8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "860077de930b236ffdc8c53f7aa433b6403a6e4b4a35c79246d2f2da4633e8b8"
+    },
+    "physical_gap_checks.csv": {
+      "bytes": 14899,
+      "raw_sha256": "fb38918022a85ab4442b57a68195b8b4d4444fa684267c7385f094376ffe2321",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fb38918022a85ab4442b57a68195b8b4d4444fa684267c7385f094376ffe2321"
+    },
+    "regenerable_output_manifest.json": {
+      "bytes": 91898,
+      "raw_sha256": "9cf62b8588773f72b8c3516f76d5c509348cca1a4fbbd940bea5b6636016e7a6",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9cf62b8588773f72b8c3516f76d5c509348cca1a4fbbd940bea5b6636016e7a6"
+    },
+    "REPRODUCE.md": {
+      "bytes": 3792,
+      "raw_sha256": "009db0e5d3f81f658435f362c3ca3242c3d13a4b2279f978ffbfec30cdc0903a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "009db0e5d3f81f658435f362c3ca3242c3d13a4b2279f978ffbfec30cdc0903a"
+    },
+    "reproduction_comparison.json": {
+      "bytes": 1062,
+      "raw_sha256": "ac7ebe1c417bde8cc3c03700f500869e7421da3a73b29a4cc7f95a23f9e03abb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ac7ebe1c417bde8cc3c03700f500869e7421da3a73b29a4cc7f95a23f9e03abb"
+    },
+    "rotation_kinematics_checks.csv": {
+      "bytes": 56500,
+      "raw_sha256": "49255f9c703a7409308bde2626526e48cad806e4946db981ab59a36fba82b458",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "49255f9c703a7409308bde2626526e48cad806e4946db981ab59a36fba82b458"
+    },
+    "S_legacy_executions.json": {
+      "bytes": 4341,
+      "raw_sha256": "1a39bdce97f1b1e9cbaf266d5f652f919c621196f3f8a4106a6a4f0db01fd2d8",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1a39bdce97f1b1e9cbaf266d5f652f919c621196f3f8a4106a6a4f0db01fd2d8"
+    },
+    "S_modern_executions.json": {
+      "bytes": 4969,
+      "raw_sha256": "0c86dc6166e012fc5a6ccc491987add97901679733088513a5945d1b31e3894b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0c86dc6166e012fc5a6ccc491987add97901679733088513a5945d1b31e3894b"
+    },
+    "segmentation_environment_checks.csv": {
+      "bytes": 1689,
+      "raw_sha256": "7158f294066957c89707b1dab957247e54850782f573198c90ea5b19e7464641",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7158f294066957c89707b1dab957247e54850782f573198c90ea5b19e7464641"
+    },
+    "stock_candidate_comparison.csv": {
+      "bytes": 9938,
+      "raw_sha256": "e59be0c7b0c3672b65486ab158314714510669016295ea053834903470fc3f28",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e59be0c7b0c3672b65486ab158314714510669016295ea053834903470fc3f28"
+    },
+    "summary.json": {
+      "bytes": 14234,
+      "raw_sha256": "331188670617d4ed2a0d1bd877185ea8ac4d7273b857f021191863fba636a4db",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "331188670617d4ed2a0d1bd877185ea8ac4d7273b857f021191863fba636a4db"
+    },
+    "test.log": {
+      "bytes": 7141,
+      "raw_sha256": "6957643c137d142957119068e5510483514e37a0026973a23b2e8e9a4a9280e4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6957643c137d142957119068e5510483514e37a0026973a23b2e8e9a4a9280e4"
+    },
+    "workspace_status_final.txt": {
+      "bytes": 422,
+      "raw_sha256": "d53c461523f9b90f74c8d07508720a4e7b5461d03b9df04ef975c5a56c0f889d",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "8563383733604303c69ba7fc46dc2868bfef4c81c1126e9d94e12eec022a5ddd"
+    },
+    "workspace_status_initial.txt": {
+      "bytes": 23,
+      "raw_sha256": "cc0e3ee75e7686ebcfd886b4de1ec508c1b4af8f1ff2c6ae3a7f5e900c0e0776",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "5fbcb2990ad25e368c12219bf3ddca36e464d044e7acac16696fa8cd54159185"
+    }
+  },
+  "repository_inputs": {
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_quad/Mesh.mdpa": {
+      "bytes": 2603,
+      "raw_sha256": "8a150b9a287f3e2ae1cc1304ed56f55ce5a3339b985e51b4dd0bbbb2d985e9df",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8a150b9a287f3e2ae1cc1304ed56f55ce5a3339b985e51b4dd0bbbb2d985e9df"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_quad/ProjectParameters.json": {
+      "bytes": 16216,
+      "raw_sha256": "5cb288f9306389d90b499b58e9037ebe8e9feb81a09ce5b15e494a7189efbfe5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5cb288f9306389d90b499b58e9037ebe8e9feb81a09ce5b15e494a7189efbfe5"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_quad/README.md": {
+      "bytes": 671,
+      "raw_sha256": "f23a50488cc123869982f45668d2de7fc408b279ed71103b294388685fce7247",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f23a50488cc123869982f45668d2de7fc408b279ed71103b294388685fce7247"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_tri/Mesh.mdpa": {
+      "bytes": 2675,
+      "raw_sha256": "677f234a8837ae79e0bef491fbb016d2ed9a30f3bcab356b2dfc9e9e20a9879b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "677f234a8837ae79e0bef491fbb016d2ed9a30f3bcab356b2dfc9e9e20a9879b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_tri/ProjectParameters.json": {
+      "bytes": 16567,
+      "raw_sha256": "82f3bb60c456778b238cac3e5d9752051c714b3b62c74fd113f18b1300ed431a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "82f3bb60c456778b238cac3e5d9752051c714b3b62c74fd113f18b1300ed431a"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_tri/README.md": {
+      "bytes": 686,
+      "raw_sha256": "fb7f3603501d8ee822cb68eed4f91fb285d49d6fde1d26617459e95d3f3c3adb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fb7f3603501d8ee822cb68eed4f91fb285d49d6fde1d26617459e95d3f3c3adb"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e01_free_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e02_flexible/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e02_flexible/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e02_flexible/ProjectParameters.json": {
+      "bytes": 20063,
+      "raw_sha256": "97320781b127663a1a78f04128a5c8c8c60ba1e1f7b9430f56c7ea163b87d281",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "97320781b127663a1a78f04128a5c8c8c60ba1e1f7b9430f56c7ea163b87d281"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e02_flexible/README.md": {
+      "bytes": 684,
+      "raw_sha256": "c6447ddae3f564932f8c4b4c838b082a7850747ed05e63b5e37a715cfc4cefff",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c6447ddae3f564932f8c4b4c838b082a7850747ed05e63b5e37a715cfc4cefff"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e02_flexible/StructuralMaterials.json": {
+      "bytes": 1745,
+      "raw_sha256": "be5afcbf405dff84977b24ba1355d0c2dfac85f9f0a8f4ed7bda43646ffbae78",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "be5afcbf405dff84977b24ba1355d0c2dfac85f9f0a8f4ed7bda43646ffbae78"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_constrained/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_constrained/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_constrained/ProjectParameters.json": {
+      "bytes": 28894,
+      "raw_sha256": "2a086af844271dd1f1fa9b8b3d5aff7cb1186c3baa05a187fd12cbfcd3398e18",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2a086af844271dd1f1fa9b8b3d5aff7cb1186c3baa05a187fd12cbfcd3398e18"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_constrained/README.md": {
+      "bytes": 697,
+      "raw_sha256": "dbfd70a630e8965bdde758387eb1a8e2a98f44c9e2806d2208bb6c8121d15c1b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "dbfd70a630e8965bdde758387eb1a8e2a98f44c9e2806d2208bb6c8121d15c1b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_constrained/StructuralMaterials.json": {
+      "bytes": 1842,
+      "raw_sha256": "2ca977288ef44dafb3483b6b9e71b32d0d33297f71d748eb8d415216c877e38a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2ca977288ef44dafb3483b6b9e71b32d0d33297f71d748eb8d415216c877e38a"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_projected/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_projected/Mesh.mdpa": {
+      "bytes": 2838,
+      "raw_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "86b71b5707b526602a6b2e7455782576ceac3b848a2ee95faae4bf80edf589e3"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_projected/ProjectParameters.json": {
+      "bytes": 28892,
+      "raw_sha256": "d29f9b6e6a6b1d6a77db99925cecb2995d78791ed68ba73049373610667caf81",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d29f9b6e6a6b1d6a77db99925cecb2995d78791ed68ba73049373610667caf81"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_projected/README.md": {
+      "bytes": 691,
+      "raw_sha256": "c163da7bdcff351103873b40dba64210f99455289c2beab2b341f005ef86ba8e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c163da7bdcff351103873b40dba64210f99455289c2beab2b341f005ef86ba8e"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/e03_projected/StructuralMaterials.json": {
+      "bytes": 1838,
+      "raw_sha256": "7d27b41d85c9ccc587a37b419ad3716d32acdf78f381d9cd7911dd538e322373",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7d27b41d85c9ccc587a37b419ad3716d32acdf78f381d9cd7911dd538e322373"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_quad/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_quad/ProjectParameters.json": {
+      "bytes": 21442,
+      "raw_sha256": "567b96df31734256cdce7302faef0a3b45ef491ce5845ff9d0b1117dd6a5f382",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "567b96df31734256cdce7302faef0a3b45ef491ce5845ff9d0b1117dd6a5f382"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_quad/README.md": {
+      "bytes": 686,
+      "raw_sha256": "89444cf30823a1264d54e2185f454ea2f5bde68f18f3d8854ac493e81a37a06c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "89444cf30823a1264d54e2185f454ea2f5bde68f18f3d8854ac493e81a37a06c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_tri/ProjectParameters.json": {
+      "bytes": 21627,
+      "raw_sha256": "3cc7dada1606e029d29a981fb820abe5807690f121c2f69df600c472897482e9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3cc7dada1606e029d29a981fb820abe5807690f121c2f69df600c472897482e9"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_tri/README.md": {
+      "bytes": 701,
+      "raw_sha256": "56fccdedd230ef64632f3120f47b61cf8bf4f8fb1c31906f6e6bbd18dc73c74e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "56fccdedd230ef64632f3120f47b61cf8bf4f8fb1c31906f6e6bbd18dc73c74e"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/f01_cycle_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_quad/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_quad/ProjectParameters.json": {
+      "bytes": 9545,
+      "raw_sha256": "ace22d9fad0f32ac6d1e18d186c87295d4a99486653e96d475e03ca31df729ea",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ace22d9fad0f32ac6d1e18d186c87295d4a99486653e96d475e03ca31df729ea"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_quad/README.md": {
+      "bytes": 627,
+      "raw_sha256": "67709e0cc60198784f2aa8caa704add495fd94b5e83d0fb38f374060ecd8b12d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "67709e0cc60198784f2aa8caa704add495fd94b5e83d0fb38f374060ecd8b12d"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "127dcef3be2b3e002579314516182a926d22df90763d2348faabb25628e8c5b7"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_tri/ProjectParameters.json": {
+      "bytes": 9730,
+      "raw_sha256": "02d98a80b03656d8944be4c91199dd9c87b888236353c189f298d514ce3377fe",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "02d98a80b03656d8944be4c91199dd9c87b888236353c189f298d514ce3377fe"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_tri/README.md": {
+      "bytes": 642,
+      "raw_sha256": "3f1349ad31e7dc736ca3fd88a4499c73ec712740aad8bc1fdae940aa5f8637ed",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3f1349ad31e7dc736ca3fd88a4499c73ec712740aad8bc1fdae940aa5f8637ed"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n01_full_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_quad/Mesh.mdpa": {
+      "bytes": 1545,
+      "raw_sha256": "05c421097d8edcf2c7290cc399e03fa0b07cab334ad27aa771fb086b6860ddfb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "05c421097d8edcf2c7290cc399e03fa0b07cab334ad27aa771fb086b6860ddfb"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_quad/ProjectParameters.json": {
+      "bytes": 5594,
+      "raw_sha256": "086429bf2b2bf167ebe3996efef2a420c9dd9e6926ac4b0d37bc23133ef1dc07",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "086429bf2b2bf167ebe3996efef2a420c9dd9e6926ac4b0d37bc23133ef1dc07"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_quad/README.md": {
+      "bytes": 617,
+      "raw_sha256": "a06c516bdd7300f744f1ccc9b26df7bbcff13610da8d96421152845e3a8eeacb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a06c516bdd7300f744f1ccc9b26df7bbcff13610da8d96421152845e3a8eeacb"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_tri/Mesh.mdpa": {
+      "bytes": 1640,
+      "raw_sha256": "20449ac29b591c842f158dc3217232c621594f3a3f716ef49bd3e5d2fd4b1131",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "20449ac29b591c842f158dc3217232c621594f3a3f716ef49bd3e5d2fd4b1131"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_tri/ProjectParameters.json": {
+      "bytes": 5655,
+      "raw_sha256": "eb540a6b7ef84e017c27b6912e6e1fb810535659a35ea75efa487a1a0592ed9b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "eb540a6b7ef84e017c27b6912e6e1fb810535659a35ea75efa487a1a0592ed9b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_tri/README.md": {
+      "bytes": 624,
+      "raw_sha256": "e51880730c904603467a0a5374b614ec6cac7b47a16ca02c611ebede2cf5332a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e51880730c904603467a0a5374b614ec6cac7b47a16ca02c611ebede2cf5332a"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_quad_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_quad/Mesh.mdpa": {
+      "bytes": 1640,
+      "raw_sha256": "b3714ea52b89d921d353dbe6d9066301f413c1e04ef7b616b656167505619b9e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b3714ea52b89d921d353dbe6d9066301f413c1e04ef7b616b656167505619b9e"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_quad/ProjectParameters.json": {
+      "bytes": 5655,
+      "raw_sha256": "164fe51552c2c8175df33b615008bb71b9afad102b178ac9ea21858e25d71928",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "164fe51552c2c8175df33b615008bb71b9afad102b178ac9ea21858e25d71928"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_quad/README.md": {
+      "bytes": 624,
+      "raw_sha256": "776287b164ebb5fe78291234650a2a4b87ca8466f73b550a14d70cbd921242d4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "776287b164ebb5fe78291234650a2a4b87ca8466f73b550a14d70cbd921242d4"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_tri/Mesh.mdpa": {
+      "bytes": 1617,
+      "raw_sha256": "a765bc1da3a22a3e6e5441b9b162f9ad366d3253a7c9c4bb1ba8bb5abbe1d534",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a765bc1da3a22a3e6e5441b9b162f9ad366d3253a7c9c4bb1ba8bb5abbe1d534"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_tri/ProjectParameters.json": {
+      "bytes": 5778,
+      "raw_sha256": "b6c1969bd084bf38f17b15276d404e64f2fe69f491889009ab477cede6423508",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b6c1969bd084bf38f17b15276d404e64f2fe69f491889009ab477cede6423508"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_tri/README.md": {
+      "bytes": 631,
+      "raw_sha256": "171f2eb4467641d32e9887e2c34b628c93553e73d46043ee5d5093758221374e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "171f2eb4467641d32e9887e2c34b628c93553e73d46043ee5d5093758221374e"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_disjoint_tri_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_quad/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_quad/Mesh.mdpa": {
+      "bytes": 1784,
+      "raw_sha256": "53a40d1a280c4faa1fd167c482f2f041b7c34954c36a16eccbf72cd47809392b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "53a40d1a280c4faa1fd167c482f2f041b7c34954c36a16eccbf72cd47809392b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_quad/ProjectParameters.json": {
+      "bytes": 5778,
+      "raw_sha256": "bc50e49b6a5ecd4c20f05c98d8d9c7fe01deffc8b28e000751f50e7b019ea56b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "bc50e49b6a5ecd4c20f05c98d8d9c7fe01deffc8b28e000751f50e7b019ea56b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_quad/README.md": {
+      "bytes": 699,
+      "raw_sha256": "5d78f94dbe180bae22f5ae2be424c7b0e3dce51535f95c557071ee8e0843146e",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5d78f94dbe180bae22f5ae2be424c7b0e3dce51535f95c557071ee8e0843146e"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_quad/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_tri/Mesh.mdpa": {
+      "bytes": 1922,
+      "raw_sha256": "972da8b652d561a22e6380c79170b4fe91d97b7370f4ce75782b3782e3919299",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "972da8b652d561a22e6380c79170b4fe91d97b7370f4ce75782b3782e3919299"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_tri/ProjectParameters.json": {
+      "bytes": 6521,
+      "raw_sha256": "32464302fedc162832be9371df9c344b957da8b18408de7f83dc8a3c1f28943d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "32464302fedc162832be9371df9c344b957da8b18408de7f83dc8a3c1f28943d"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_tri/README.md": {
+      "bytes": 714,
+      "raw_sha256": "07a4e84553d1e8f408a262e17e4a4cce307b852b74912c6b6236396e28417f62",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "07a4e84553d1e8f408a262e17e4a4cce307b852b74912c6b6236396e28417f62"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_nonmatching_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_opposed_tri/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_opposed_tri/Mesh.mdpa": {
+      "bytes": 1615,
+      "raw_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d1eb1ccb577e6b543b3873e5f3b9534ff0975d11715cad21a3e1c166e641974d"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_opposed_tri/ProjectParameters.json": {
+      "bytes": 5773,
+      "raw_sha256": "04d0aa95d09ef2363329e527783a35d196e53a239628a995713ab72bd8f76d34",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "04d0aa95d09ef2363329e527783a35d196e53a239628a995713ab72bd8f76d34"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_opposed_tri/README.md": {
+      "bytes": 710,
+      "raw_sha256": "f5d520145205ecba54eb7a4b9e0e0f77e19be856ba0b01a12bc08b1ce87b6012",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f5d520145205ecba54eb7a4b9e0e0f77e19be856ba0b01a12bc08b1ce87b6012"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_opposed_tri/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_quad_slave_swapped/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_quad_slave_swapped/Mesh.mdpa": {
+      "bytes": 1755,
+      "raw_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_quad_slave_swapped/ProjectParameters.json": {
+      "bytes": 5780,
+      "raw_sha256": "095707a4df6b0347c9b391804a0d9e8b38d34f699326373e80786dcbf6defbc1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "095707a4df6b0347c9b391804a0d9e8b38d34f699326373e80786dcbf6defbc1"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_quad_slave_swapped/README.md": {
+      "bytes": 706,
+      "raw_sha256": "e0f93f86036aada62fb641a08202731ad0997a608443bf5336cd132c5637ebd9",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e0f93f86036aada62fb641a08202731ad0997a608443bf5336cd132c5637ebd9"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_quad_slave_swapped/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_tri_slave/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_tri_slave/Mesh.mdpa": {
+      "bytes": 1755,
+      "raw_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b4c689ac46451be48a121aa67aac1776dcf10b2ebfa9135f19a3152163ee2f4d"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_tri_slave/ProjectParameters.json": {
+      "bytes": 5771,
+      "raw_sha256": "7b4a6bf8de42ed3e5f4f9359828484c68e0ea1fea8cefd85429d054c93a142ba",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7b4a6bf8de42ed3e5f4f9359828484c68e0ea1fea8cefd85429d054c93a142ba"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_tri_slave/README.md": {
+      "bytes": 700,
+      "raw_sha256": "d3359873c80bc1b27fce4a992f9b889b0a1ef972b9806d32435f4e40f30fdf6a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d3359873c80bc1b27fce4a992f9b889b0a1ef972b9806d32435f4e40f30fdf6a"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n02_tri_slave/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_equal/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_equal/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_equal/ProjectParameters.json": {
+      "bytes": 9544,
+      "raw_sha256": "85fc192a968b0f0930ee3935315e0c3757306b8ab665f28d8709e7dd553c96d2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "85fc192a968b0f0930ee3935315e0c3757306b8ab665f28d8709e7dd553c96d2"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_equal/README.md": {
+      "bytes": 669,
+      "raw_sha256": "e15babcc110fad134250bee0ae71b5e0b7c7758ba4d41ba879f14940001edfef",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e15babcc110fad134250bee0ae71b5e0b7c7758ba4d41ba879f14940001edfef"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_equal/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "fc50ff4e992490cbc8ccae3ffe52f4ebfebae9774bf42721afc860e234051efb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "fc50ff4e992490cbc8ccae3ffe52f4ebfebae9774bf42721afc860e234051efb"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_unequal_touching/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_unequal_touching/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_unequal_touching/ProjectParameters.json": {
+      "bytes": 9555,
+      "raw_sha256": "aa519c93886cde04041f9081b1d69c78f3a1462ee1167eb431177fa07b80de3b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "aa519c93886cde04041f9081b1d69c78f3a1462ee1167eb431177fa07b80de3b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_unequal_touching/README.md": {
+      "bytes": 682,
+      "raw_sha256": "c9b7f443a97ea26c3f5e0f5ee17792853cc7e6328797bf848cf9c514f373c9a1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c9b7f443a97ea26c3f5e0f5ee17792853cc7e6328797bf848cf9c514f373c9a1"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/n03_unequal_touching/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "abecb9252828c81a127bfdd8bf65ecd5b331b011757ed212309290ff4bb65998",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "abecb9252828c81a127bfdd8bf65ecd5b331b011757ed212309290ff4bb65998"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_coincident/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_coincident/Mesh.mdpa": {
+      "bytes": 1539,
+      "raw_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_coincident/ProjectParameters.json": {
+      "bytes": 18016,
+      "raw_sha256": "57f76104303e7eda96b6ea981f0bf75acf9f36243f7e0dc6963215f992f227f4",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "57f76104303e7eda96b6ea981f0bf75acf9f36243f7e0dc6963215f992f227f4"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_coincident/README.md": {
+      "bytes": 752,
+      "raw_sha256": "e99b32659086d20732b2d912dcc0b0c9dd7a473a18fb27c7046cb2e6005f5192",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "e99b32659086d20732b2d912dcc0b0c9dd7a473a18fb27c7046cb2e6005f5192"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_coincident/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_separated/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_separated/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "f5e08a6f3619cf55f885077385f0a340a2d8f50c63e82165d1b778f0bb11fa92",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f5e08a6f3619cf55f885077385f0a340a2d8f50c63e82165d1b778f0bb11fa92"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_separated/ProjectParameters.json": {
+      "bytes": 18015,
+      "raw_sha256": "07018b75e64b75bd70f562bceebda32fe47ce877429f5164d44ed3bed00e86dd",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "07018b75e64b75bd70f562bceebda32fe47ce877429f5164d44ed3bed00e86dd"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_separated/README.md": {
+      "bytes": 754,
+      "raw_sha256": "89059cfc238e33fb7fe298ce37a9fde33cf5e48594ae37dc6331b84d7c8c7880",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "89059cfc238e33fb7fe298ce37a9fde33cf5e48594ae37dc6331b84d7c8c7880"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/r01_separated/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "585c788e24ac7683282594408d87099af30bf43905473afcd8da9940938ff6b1"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/README.md": {
+      "bytes": 1102,
+      "raw_sha256": "9e01efe6d4b62c57198f19055dc426266b396cad75c282814fba81d0b9da7da5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9e01efe6d4b62c57198f19055dc426266b396cad75c282814fba81d0b9da7da5"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_friction/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_friction/Mesh.mdpa": {
+      "bytes": 1539,
+      "raw_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "66f903d8c4c915b4d3e77d0023b70561d5e92dff133e8cfd2e5368e5306ed648"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_friction/ProjectParameters.json": {
+      "bytes": 17503,
+      "raw_sha256": "452ea7bbd3b00d3e9df6340d955b5668c74ec393a7e0ce32515da11273df6b46",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "452ea7bbd3b00d3e9df6340d955b5668c74ec393a7e0ce32515da11273df6b46"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_friction/README.md": {
+      "bytes": 690,
+      "raw_sha256": "caf903533ac9fb2c62cd19790b67c754d6af506b232f00930c9f40772043ccc5",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "caf903533ac9fb2c62cd19790b67c754d6af506b232f00930c9f40772043ccc5"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_friction/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3b1a502b21d562efc20ba70de8cd990fab3f1ca293f406ac0c38331704a0dd4b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_gap/MainKratos.py": {
+      "bytes": 527,
+      "raw_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7e9aa861e3c05f26d6071edbcf4e46b5e83e0b7e5c34e92a648679817353002c"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_gap/Mesh.mdpa": {
+      "bytes": 1543,
+      "raw_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "c50ee25387b322a867e873937d3e2681e90c654dbaa3f7ff21972b6188a6fc70"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_gap/ProjectParameters.json": {
+      "bytes": 9565,
+      "raw_sha256": "7ada1c39c0ff4b826ba58733f9caf96a3548f0ea60452dd2d71c15fe123c9359",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "7ada1c39c0ff4b826ba58733f9caf96a3548f0ea60452dd2d71c15fe123c9359"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_gap/README.md": {
+      "bytes": 673,
+      "raw_sha256": "0c2a8959c8dab252573b94466c2910bf491dd0cc5967531ea506a617749baf0b",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0c2a8959c8dab252573b94466c2910bf491dd0cc5967531ea506a617749baf0b"
+    },
+    "examples/contact_structural_mechanics/modern_shell_validation/stock_match_gap/StructuralMaterials.json": {
+      "bytes": 1743,
+      "raw_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "2c6783f6285b7f00f6f2b1437faf8a1e05efe5a5af2cbea9fd21aebd0c893608"
+    },
+    "scripts/taskc01b/build_native.sh": {
+      "bytes": 646,
+      "raw_sha256": "0bc292e2320b1b8a31e898e19953c11b37fd5adf8ae3bc7921685c0157358f35",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "0bc292e2320b1b8a31e898e19953c11b37fd5adf8ae3bc7921685c0157358f35"
+    },
+    "scripts/taskc01b/campaign.py": {
+      "bytes": 9550,
+      "raw_sha256": "617b6ae187207da24e0f4b93be6f5f1dd2f7cc86db1b89f2f2fdaf0e6d268a95",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "617b6ae187207da24e0f4b93be6f5f1dd2f7cc86db1b89f2f2fdaf0e6d268a95"
+    },
+    "scripts/taskc01b/environment.sh": {
+      "bytes": 628,
+      "raw_sha256": "f5ba1f5960467aef6bcd72459a95ede5ad72feefb8a1aeeadcfee3291cb9a470",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "f5ba1f5960467aef6bcd72459a95ede5ad72feefb8a1aeeadcfee3291cb9a470"
+    },
+    "scripts/taskc01b/generate.py": {
+      "bytes": 17024,
+      "raw_sha256": "a0641435871241627cc7ce86f38656a815cdc5cfaa73efa16331033c22b7ff77",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a0641435871241627cc7ce86f38656a815cdc5cfaa73efa16331033c22b7ff77"
+    },
+    "scripts/taskc01b/lifecycle.py": {
+      "bytes": 2472,
+      "raw_sha256": "ea714efee1c03ad11ab83654c6f7bd43a9f3cb7c542f9782e152bf66a678ac47",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "ea714efee1c03ad11ab83654c6f7bd43a9f3cb7c542f9782e152bf66a678ac47"
+    },
+    "scripts/taskc01b/modern.py": {
+      "bytes": 5865,
+      "raw_sha256": "a4ba31699101eff4893b015bd6de46c73a1ed7ba3616101e24cbdef49f6aab7f",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "a4ba31699101eff4893b015bd6de46c73a1ed7ba3616101e24cbdef49f6aab7f"
+    },
+    "scripts/taskc01b/native_observer.cpp": {
+      "bytes": 5403,
+      "raw_sha256": "1fbb74d40f6254784d355b18c61f71f4ad4efa945c2f268d3f5482977ecb460a",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "1fbb74d40f6254784d355b18c61f71f4ad4efa945c2f268d3f5482977ecb460a"
+    },
+    "scripts/taskc01b/observe.py": {
+      "bytes": 24805,
+      "raw_sha256": "9b0c3478a44f3c808906c276935466df78bc3781bd402513b06dc4e61d8d43bb",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "9b0c3478a44f3c808906c276935466df78bc3781bd402513b06dc4e61d8d43bb"
+    },
+    "scripts/taskc01b/package.py": {
+      "bytes": 24457,
+      "raw_sha256": "b817105cd12386a1f354e91dd5d516bd69539298364ff831dc32f55597084b72",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "b817105cd12386a1f354e91dd5d516bd69539298364ff831dc32f55597084b72"
+    },
+    "scripts/taskc01b/plot.py": {
+      "bytes": 4792,
+      "raw_sha256": "5a50d4f6c125cf8ab5417af4b40e10f0cdf9c6761416bc7a89e13b0e718571f2",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5a50d4f6c125cf8ab5417af4b40e10f0cdf9c6761416bc7a89e13b0e718571f2"
+    },
+    "scripts/taskc01b/probes.py": {
+      "bytes": 14383,
+      "raw_sha256": "d47117f4139105be80eb973415cbc1f2f3d1ad36bac4e80ac861073cb413d412",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "d47117f4139105be80eb973415cbc1f2f3d1ad36bac4e80ac861073cb413d412"
+    },
+    "scripts/taskc01b/reference.py": {
+      "bytes": 5205,
+      "raw_sha256": "3b28716686b8a821df0bd3399ee91adc99f3d7ace0a6bdb58a1ba332764151b3",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "3b28716686b8a821df0bd3399ee91adc99f3d7ace0a6bdb58a1ba332764151b3"
+    },
+    "scripts/taskc01b/stock.py": {
+      "bytes": 2575,
+      "raw_sha256": "6d4ac7c2a59c432e6474a35a5335016cc8e0103e61b0e109ea4ad1b99710155c",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "6d4ac7c2a59c432e6474a35a5335016cc8e0103e61b0e109ea4ad1b99710155c"
+    },
+    "docs/modern_shell_contact_findings.md": {
+      "bytes": 16978,
+      "raw_sha256": "5c5a28ba53fd86e38666b6c01e6c2207444073d18caa11cb58482a812ba6d886",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "5c5a28ba53fd86e38666b6c01e6c2207444073d18caa11cb58482a812ba6d886"
+    },
+    "docs/shell_contact_verification.md": {
+      "bytes": 10957,
+      "raw_sha256": "8fc98691696769b2f146d050abba6641e448754085f65cc6c11668ad0e6362dc",
+      "encoding": "UTF-8",
+      "line_endings": "LF",
+      "canonical_lf_sha256": "8fc98691696769b2f146d050abba6641e448754085f65cc6c11668ad0e6362dc"
+    },
+    "docs/VERIFICATION_PLAN.md": {
+      "bytes": 70763,
+      "raw_sha256": "f76f45ab456641c0e2e41e91bf707f9bd3ab068d1c23d69ff0974a56c5b8d7c6",
+      "encoding": "UTF-8",
+      "line_endings": "CRLF",
+      "canonical_lf_sha256": "d31014f8299f83ef4551007d86cd1322d375cee3998b09f93c43777609f50596"
+    }
+  },
+  "required": [
+    "REPRODUCE.md",
+    "acceptance_metrics.json",
+    "benchmark_definitions.json",
+    "case_observer_timing.csv",
+    "contact_history_checks.csv",
+    "contact_material_layers.csv",
+    "contact_pressure_samples.csv",
+    "contact_tangent_checks.csv",
+    "eccentric_moment_checks.csv",
+    "elastoplastic_contact_comparison.csv",
+    "flexible_shell_contact.csv",
+    "free_dof_equilibrium.csv",
+    "friction_cycle_comparison.csv",
+    "global_newton_history.csv",
+    "input_validation_checks.csv",
+    "interface_audit.json",
+    "legacy_contact_regression.csv",
+    "metadata.json",
+    "mixed_pair_comparison.csv",
+    "mixed_pair_nodal_results.csv",
+    "native_local_system_checks.csv",
+    "normal_contact_comparison.csv",
+    "overlap_area_comparison.csv",
+    "physical_gap_checks.csv",
+    "regenerable_output_manifest.json",
+    "rotation_kinematics_checks.csv",
+    "segmentation_environment_checks.csv",
+    "stock_candidate_comparison.csv",
+    "summary.json",
+    "test.log",
+    "workspace_status_final.txt",
+    "workspace_status_initial.txt"
+  ],
+  "text_fallback": "canonical LF SHA-256"
+}

@@ -1,0 +1,14 @@
+## main...origin/main
+ M .gitignore
+ M docs/VERIFICATION_PLAN.md
+ M docs/shell_contact_verification.md
+?? docs/modern_shell_contact_findings.md
+?? examples/contact_structural_mechanics/modern_shell_validation/
+?? results/modern_shell_contact/
+?? scripts/taskc01b/
+
+HEAD d38facc546a1c8414ba5e95f0d6d324a7e97913f
+Staged paths
+
+Local file covered by existing ignore rule
+.gitignore:23:WORK_PLAN.md	WORK_PLAN.md

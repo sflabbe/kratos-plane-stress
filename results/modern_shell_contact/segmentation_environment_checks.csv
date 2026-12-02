@@ -1,0 +1,9 @@
+case,query_count,mismatch_count,mismatching_queries,exit_status,status,execution_log
+g01d_membership_replay_1,224,0,[],0,PASS,logs/G_g01d_membership_replay_1.log
+g01d_membership_replay_2,224,8,"[""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge""]",1,INTERMITTENT_EDGE_CLASSIFICATION,logs/G_g01d_membership_replay_2.log
+g01d_membership_replay_3,224,0,[],0,PASS,logs/G_g01d_membership_replay_3.log
+g01d_membership_replay_4,224,0,[],0,PASS,logs/G_g01d_membership_replay_4.log
+g01d_membership_replay_5,224,8,"[""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge""]",1,INTERMITTENT_EDGE_CLASSIFICATION,logs/G_g01d_membership_replay_5.log
+g01d_membership_replay_6,224,8,"[""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge""]",1,INTERMITTENT_EDGE_CLASSIFICATION,logs/G_g01d_membership_replay_6.log
+g01d_membership_fresh,224,8,"[""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge"",""scaled-down-offset-edge""]",1,INTERMITTENT_EDGE_CLASSIFICATION,logs/G_g01d_membership_fresh.log
+g01d_membership,224,0,[],0,PASS,logs/G_g01d_membership.log

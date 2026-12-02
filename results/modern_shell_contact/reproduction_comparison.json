@@ -1,0 +1,32 @@
+{
+  "command": "python -m scripts.taskc01b.package compare results\\modern_shell_contact .build\\taskc01b-reproduction\\evidence",
+  "identical_rows_by_table": {
+    "contact_history_checks": 18,
+    "contact_material_layers": 1440,
+    "contact_pressure_samples": 1152,
+    "contact_tangent_checks": 16,
+    "eccentric_moment_checks": 20,
+    "elastoplastic_contact_comparison": 27,
+    "flexible_shell_contact": 6,
+    "free_dof_equilibrium": 8,
+    "friction_cycle_comparison": 20,
+    "global_newton_history": 58,
+    "input_validation_checks": 14,
+    "legacy_contact_regression": 77,
+    "mixed_pair_comparison": 21,
+    "mixed_pair_nodal_results": 82,
+    "native_local_system_checks": 4,
+    "normal_contact_comparison": 13,
+    "overlap_area_comparison": 113,
+    "physical_gap_checks": 8,
+    "rotation_kinematics_checks": 16,
+    "stock_candidate_comparison": 20
+  },
+  "compared_rows": 3133,
+  "excluded_tables": [
+    "case_observer_timing",
+    "segmentation_environment_checks"
+  ],
+  "excluded_column": "evaluation_seconds",
+  "exit_status": 0
+}

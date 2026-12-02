@@ -1,0 +1,20 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && bash scripts/taskc01b/build_native.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+++ python3-config --includes
++ g++-13 -std=c++20 -O2 -DNDEBUG -shared -fPIC -fopenmp -I/usr/include/python3.13 -I/usr/include/python3.13 -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries/pybind11/include -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication scripts/taskc01b/native_observer.cpp -L/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs -lKratosStructuralMechanicsCore -lKratosCore -o /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer/taskc01b_native.cpython-313-x86_64-linux-gnu.so
+In file included from scripts/taskc01b/native_observer.cpp:12:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h: In static member function ‘static void Kratos::UblasSpace<TDataType, TMatrixType, TVectorType>::ParallelProductNoAdd(const MatrixType&, const VectorType&, VectorType&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h:1029:42: error: there are no arguments to ‘omp_get_max_threads’ that depend on a template parameter, so a declaration of ‘omp_get_max_threads’ must be available [-fpermissive]
+ 1029 |         unsigned int number_of_threads = omp_get_max_threads();
+      |                                          ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h:1029:42: note: (if you use ‘-fpermissive’, G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h:1035:29: error: there are no arguments to ‘omp_get_thread_num’ that depend on a template parameter, so a declaration of ‘omp_get_thread_num’ must be available [-fpermissive]
+ 1035 |             int thread_id = omp_get_thread_num();
+      |                             ^~~~~~~~~~~~~~~~~~
+Exit status: 1

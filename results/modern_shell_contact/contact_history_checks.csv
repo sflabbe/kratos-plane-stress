@@ -1,0 +1,19 @@
+observation_log,case,condition,x_mm,z_mm,finalized,contact_properties_id,slave_force_N,reference_slave_force_N,max_nodal_error,status,reason,step,native_solve_flag,free_dofs,iterations,residual_translation_l2_N,residual_rotation_l2_Nmm,residual_solver_l2,linear_solver_calls
+logs/G_native_interfaces.log,initial_stick,100,0.02,-0.15,False,3,"[-1.9999999999999978,0.0,20.000000000000014]","[-1.9999999999999996,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,repeated_identical_trial,100,0.02,-0.15,False,3,"[-1.9999999999999978,0.0,20.000000000000014]","[-1.9999999999999996,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,rejected_sliding_trial_A,100,0.17,-0.15,False,3,"[-6.0000000000000036,0.0,20.000000000000014]","[-6.000000000000009,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,trial_B_after_A,100,0.02,-0.15,False,3,"[-1.9999999999999978,0.0,20.000000000000014]","[-1.9999999999999996,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,rejected_opening,100,0.15,0.02,False,3,"[0.0,0.0,0.0]","[0.0,0.0,0.0]",0.0,PASS,,,,,,,,,
+logs/G_native_interfaces.log,trial_after_opening,100,0.02,-0.15,False,3,"[-1.9999999999999978,0.0,20.000000000000014]","[-1.9999999999999996,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,commit_sliding,100,0.17,-0.15,True,3,"[-6.0000000000000036,0.0,20.000000000000014]","[-6.000000000000009,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,trial_after_sliding_commit,100,0.145,-0.15,False,3,"[-3.500000000000004,0.0,20.000000000000014]","[-3.500000000000008,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,independent_condition_shared_properties,101,0.145,-0.15,False,3,"[-6.0000000000000036,0.0,20.000000000000014]","[-6.000000000000009,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,commit_open,100,0.25,0.02,True,3,"[0.0,0.0,0.0]","[0.0,0.0,0.0]",0.0,PASS,,,,,,,,,
+logs/G_native_interfaces.log,recontact_at_reset_position,100,0.25,-0.15,True,3,"[0.0,0.0,20.000000000000014]","[0.0,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_native_interfaces.log,renewed_loading_after_recontact,100,0.27,-0.15,False,3,"[-1.9999999999999987,0.0,20.000000000000014]","[-2.0000000000000013,0.0,20.000000000000032]",1.0658141036401503e-14,PASS,,,,,,,,,
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,1,True,4,1,0.0,0.0,0.0,1
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,2,False,4,1,0.029237935972502942,0.0,0.029237935972502942,1
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,3,False,4,1,15.993508460714388,1.7763568394002505e-15,15.993508460714388,1
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,4,False,4,1,0.1870452504657827,0.0,0.1870452504657827,1
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,5,False,4,1,1.0950738291161706,5.0242958677880805e-15,1.0950738291161706,1
+logs/G_rejected_lifecycle.log,standard_stage_forced_newton_rejection,,,,True,,,,,REJECTION_FINALIZED,A false solve flag was followed by scheme and contact FinalizeSolutionStep.,6,False,4,1,0.7299446623488315,0.0,0.7299446623488315,1

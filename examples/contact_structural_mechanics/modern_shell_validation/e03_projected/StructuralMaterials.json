@@ -1,0 +1,75 @@
+{
+  "properties": [
+    {
+      "properties_id": 1,
+      "model_part_name": "Structure.Master",
+      "Material": {
+        "constitutive_law": {
+          "name": "ThicknessIntegratedIsotropicConstitutiveLaw",
+          "thickness_integration_points": 5
+        },
+        "Variables": {
+          "THICKNESS": 0.8,
+          "DENSITY": 0.0
+        }
+      },
+      "sub_properties": [
+        {
+          "properties_id": 11,
+          "Material": {
+            "constitutive_law": {
+              "name": "LinearElasticPlaneStress2DLaw"
+            },
+            "Variables": {
+              "YOUNG_MODULUS": 210000.0,
+              "POISSON_RATIO": 0.3,
+              "DENSITY": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "properties_id": 2,
+      "model_part_name": "Structure.Slave",
+      "Material": {
+        "constitutive_law": {
+          "name": "ThicknessIntegratedIsotropicConstitutiveLaw",
+          "thickness_integration_points": 5
+        },
+        "Variables": {
+          "THICKNESS": 0.5,
+          "DENSITY": 0.0
+        }
+      },
+      "sub_properties": [
+        {
+          "properties_id": 12,
+          "Material": {
+            "constitutive_law": {
+              "name": "PlaneStressJ2ProjectedLaw"
+            },
+            "Variables": {
+              "YOUNG_MODULUS": 210000.0,
+              "POISSON_RATIO": 0.3,
+              "DENSITY": 0.0,
+              "YIELD_STRESS": 235.0,
+              "SHELL_CL_ISOTROPIC_HARDENING_MODULUS": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "properties_id": 3,
+      "model_part_name": "Structure.ContactProperties",
+      "Material": {
+        "Variables": {
+          "INITIAL_PENALTY": 200.0,
+          "SHELL_CONTACT_TANGENTIAL_PENALTY": 30.0,
+          "FRICTION_COEFFICIENT": 0.3
+        }
+      }
+    }
+  ]
+}

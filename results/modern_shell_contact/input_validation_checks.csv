@@ -1,0 +1,35 @@
+observation_log,case,expected_message,observed_message,status
+logs/G_native_interfaces.log,orientation,Reference face normals must be opposed,"Error: Reference face normals must be opposed. Use facing shell orientations.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:95: void FixedPairShellContactCondition<NS, NM>::Initialize(const ProcessInfo&) [with long unsigned int NS = 4; long unsigned int NM = 4]
+",PASS
+logs/G_native_interfaces.log,missing_dof,Missing shell DOF ROTATION_Z,"Error: Missing shell DOF ROTATION_Z
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:80: int FixedPairShellContactCondition<NS, NM>::Check(const ProcessInfo&) const [with long unsigned int NS = 4; long unsigned int NM = 4]
+",PASS
+logs/G_native_interfaces.log,negative_penalty,Invalid penalty or friction coefficient,Invalid penalty or friction coefficient,PASS
+logs/G_native_interfaces.log,nonplanar,Nonplanar face,"Error: Nonplanar face.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:208: static void FixedPairShellContactCondition<NS, NM>::CheckPlanar(const GeometryType&, const ShellContact::Vec&) [with long unsigned int NS = 4; long unsigned int NM = 4; GeometryType = Geometry<Node>; ShellContact::Vec = array<double, 3>]
+",PASS
+logs/G_native_interfaces.log,nonaffine,V1 requires parallelogram QUAD4 faces,"Error: V1 requires parallelogram QUAD4 faces.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:212: static void FixedPairShellContactCondition<NS, NM>::CheckPlanar(const GeometryType&, const ShellContact::Vec&) [with long unsigned int NS = 4; long unsigned int NM = 4; GeometryType = Geometry<Node>; ShellContact::Vec = array<double, 3>]
+",PASS
+logs/G_native_interfaces.log,shared_nodes,Contact pair must have distinct physical nodes,"Error: Contact pair must have distinct physical nodes.
+in applications/ShellContactApplication/custom_python/shell_contact_python_application.cpp:28: Condition::Pointer Python::{anonymous}::AddFixedPair(ModelPart&, IndexType, IndexType, IndexType, IndexType)
+",PASS
+logs/G_native_interfaces.log,friction_with_zero_tangential_penalty,Invalid penalty or friction coefficient,Invalid penalty or friction coefficient,PASS
+logs/G_native_interfaces.log,self_pair,Duplicate or self contact pair,Duplicate or self contact pair,PASS
+logs/G_native_interfaces.log,duplicate_reversed_pair,Duplicate or self contact pair,Duplicate or self contact pair,PASS
+logs/G_native_interfaces.log,duplicate_native_condition_id,Duplicate condition ID or self-pair,"Error: Duplicate condition ID or self-pair.
+in applications/ShellContactApplication/custom_python/shell_contact_python_application.cpp:21: Condition::Pointer Python::{anonymous}::AddFixedPair(ModelPart&, IndexType, IndexType, IndexType, IndexType)
+",PASS
+logs/G_native_interfaces.log,single_geometry_construction,requires two geometries via the pairing process,"Error: FixedPairShellContactCondition requires two geometries via the pairing process.
+
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:43: Condition::Pointer FixedPairShellContactCondition<NS, NM>::Create(PairedCondition::IndexType, const PairedCondition::NodesArrayType&, PropertiesPointerType) const [with long unsigned int NS = 4; long unsigned int NM = 4; Condition::Pointer = intrusive_ptr<Condition>; PairedCondition::IndexType = long unsigned int; PairedCondition::NodesArrayType = PointerVector<Node, intrusive_ptr<Node>, vector<intrusive_ptr<Node>, allocator<intrusive_ptr<Node> > > >; PropertiesPointerType = shared_ptr<Properties>]
+   kratos/sources/model_part.cpp:1469: Condition::Pointer ModelPart::CreateNewCondition(string, IndexType, Geometry<Node>::PointsArrayType, Properties::Pointer, IndexType)
+",PASS
+logs/G_native_interfaces.log,clone,Fixed-pair contact cannot be cloned,"Error: Fixed-pair contact cannot be cloned with a single node array.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:54: Condition::Pointer FixedPairShellContactCondition<NS, NM>::Clone(PairedCondition::IndexType, const PairedCondition::NodesArrayType&) const [with long unsigned int NS = 4; long unsigned int NM = 4; Condition::Pointer = intrusive_ptr<Condition>; PairedCondition::IndexType = long unsigned int; PairedCondition::NodesArrayType = PointerVector<Node, intrusive_ptr<Node>, vector<intrusive_ptr<Node>, allocator<intrusive_ptr<Node> > > >]
+",PASS
+logs/G_native_interfaces.log,condition_serialization,Fixed-pair contact restart is not supported,"Error: Fixed-pair contact restart is not supported in V1.
+in applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h:245: void FixedPairShellContactCondition<NS, NM>::save(Serializer&) const [with long unsigned int NS = 4; long unsigned int NM = 4]
+",PASS
+logs/G_native_interfaces.log,pair_process_restart,Fixed-pair contact V1 does not support restart,Fixed-pair contact V1 does not support restart,PASS

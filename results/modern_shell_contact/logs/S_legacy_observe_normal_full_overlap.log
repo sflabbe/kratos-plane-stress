@@ -1,0 +1,176 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/S/legacy_normal_full_overlap && /usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline
+CONTACT_ENV=S
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/g01b/stock:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/S/legacy_normal_full_overlap/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 8 nodes read]
+ModelPartIO:   [Reading Elements : 2 elements read] [Type: MITCThickShellElement3D4N]
+ModelPartIO:   [Total Lines Read : 73]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 4
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 8
+        Number of Properties  : 3
+        Number of Elements    : 2
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -ContactProperties- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 0
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Master- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 1
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shells- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 8
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Slave- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 1
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Master. This will overwrite the existing values
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 2 is already defined in model part Structure.Slave. This will overwrite the existing values
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 3 is already defined in model part Structure.ContactProperties. This will overwrite the existing values
+Read materials: No constitutive law defined for material ID: 3
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+BASELINE_OBSERVATION {"phase": "raw_pair", "id": 1, "slave_element": 2, "master_element": 1, "slave_face": [[0.0, 0.0, 1.0499999999999998], [0.0, 10.0, 1.0499999999999998], [10.0, 10.0, 1.0499999999999998], [10.0, 0.0, 1.0499999999999998]], "master_face": [[0.0, 0.0, 1.0], [10.0, 0.0, 1.0], [10.0, 10.0, 1.0], [0.0, 10.0, 1.0]], "reference_gap_mm": 0.04999999999999982, "condition_dof_count": 48, "intersects": true, "reference_mm2": 100.0, "cell_area_mm2": 100.0, "weight_sum_mm2": 99.9999999999999, "samples_xy_weight": [[0.9157621350977113, 1.8315242701954213, 5.497587182766097], [0.9157621350977112, 9.084237864902299, 5.497587182766097], [8.168475729804587, 9.084237864902299, 5.497587182766097], [4.459484909159651, 8.918969818319301, 11.169079483900545], [4.459484909159652, 5.540515090840351, 11.169079483900545], [1.081030181680701, 5.540515090840351, 11.169079483900545], [1.8315242701954213, 0.9157621350977113, 5.497587182766102], [9.084237864902299, 8.168475729804587, 5.497587182766102], [9.084237864902299, 0.9157621350977103, 5.497587182766102], [8.918969818319301, 4.459484909159651, 11.169079483900555], [5.540515090840351, 1.0810301816807004, 11.169079483900555], [5.540515090840351, 4.459484909159652, 11.169079483900555]]}
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  0.25 
+ResidualBasedNewtonRaphsonStrategy: Setup Dofs Time: 5.3551e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: Setup System Time: 7.404e-06 [s]
+ResidualBasedNewtonRaphsonStrategy: System Matrix Resize Time: 9.9769e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 0.00136469 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 8.5672e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 0.000502931 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+BASELINE_OBSERVATION {"phase": "step", "step": 1, "time": 0.25, "converged": true, "iterations": 1, "global_equation_count": 48, "free_dof_count": 0, "reaction_N": {"master": [0.0, 0.0, 0.0], "slave": [0.0, 0.0, 3.1554436208840472e-30]}, "reaction_moment_Nmm": {"master": [0.0, 0.0, 0.0], "slave": [-5.499617184107019e-29, -8.981556458459801e-13, 0.0]}, "free_z_displacements_mm": {}, "pairs": [{"id": 1, "reference_overlap_mm2": 99.99999999999991, "physical_gap_range_mm": [0.024999999999999818, 0.02499999999999982], "condition_equation_ids": [27, 28, 29, 24, 25, 26, 45, 46, 47, 42, 43, 44, 39, 40, 41, 36, 37, 38, 33, 34, 35, 30, 31, 32, 3, 4, 5, 0, 1, 2, 9, 10, 11, 6, 7, 8, 15, 16, 17, 12, 13, 14, 21, 22, 23, 18, 19, 20], "slave_contact_force_N": [0.0, 0.0, 0.0], "master_contact_force_N": [0.0, 0.0, 0.0]}]}
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  0.5 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.184e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 7.6836e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 0.000550186 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+BASELINE_OBSERVATION {"phase": "step", "step": 2, "time": 0.5, "converged": true, "iterations": 1, "global_equation_count": 48, "free_dof_count": 0, "reaction_N": {"master": [0.0, 0.0, 3.638983911215851e-14], "slave": [0.0, 0.0, -3.6389839112158515e-14]}, "reaction_moment_Nmm": {"master": [0.0, 0.0, 0.0], "slave": [-1.0999234368214037e-28, -1.7963112916919603e-12, 0.0]}, "free_z_displacements_mm": {}, "pairs": [{"id": 1, "reference_overlap_mm2": 99.99999999999991, "physical_gap_range_mm": [-1.8735013540549517e-16, -1.8041124150158794e-16], "condition_equation_ids": [27, 28, 29, 24, 25, 26, 45, 46, 47, 42, 43, 44, 39, 40, 41, 36, 37, 38, 33, 34, 35, 30, 31, 32, 3, 4, 5, 0, 1, 2, 9, 10, 11, 6, 7, 8, 15, 16, 17, 12, 13, 14, 21, 22, 23, 18, 19, 20], "slave_contact_force_N": [0.0, 0.0, 3.6389839112158515e-14], "master_contact_force_N": [0.0, 0.0, -3.638983911215851e-14]}]}
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  0.75 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.903e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 7.6855e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 0.000532582 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+BASELINE_OBSERVATION {"phase": "step", "step": 3, "time": 0.75, "converged": true, "iterations": 1, "global_equation_count": 48, "free_dof_count": 0, "reaction_N": {"master": [0.0, 0.0, 5.000000000000033], "slave": [0.0, 0.0, -5.000000000000033]}, "reaction_moment_Nmm": {"master": [0.0, 0.0, 0.0], "slave": [5.499617184107016e-29, 8.981556458459799e-13, 0.0]}, "free_z_displacements_mm": {}, "pairs": [{"id": 1, "reference_overlap_mm2": 99.99999999999991, "physical_gap_range_mm": [-0.02500000000000019, -0.02500000000000019], "condition_equation_ids": [27, 28, 29, 24, 25, 26, 45, 46, 47, 42, 43, 44, 39, 40, 41, 36, 37, 38, 33, 34, 35, 30, 31, 32, 3, 4, 5, 0, 1, 2, 9, 10, 11, 6, 7, 8, 15, 16, 17, 12, 13, 14, 21, 22, 23, 18, 19, 20], "slave_contact_force_N": [0.0, 0.0, 5.000000000000033], "master_contact_force_N": [0.0, 0.0, -5.000000000000033]}]}
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  1.0 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.863e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 7.6755e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 0.000595446 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+BASELINE_OBSERVATION {"phase": "step", "step": 4, "time": 1.0, "converged": true, "iterations": 1, "global_equation_count": 48, "free_dof_count": 0, "reaction_N": {"master": [0.0, 0.0, 10.000000000000027], "slave": [0.0, 0.0, -10.000000000000027]}, "reaction_moment_Nmm": {"master": [0.0, 0.0, 0.0], "slave": [-2.1998468736428074e-28, -3.5926225833839206e-12, 0.0]}, "free_z_displacements_mm": {}, "pairs": [{"id": 1, "reference_overlap_mm2": 99.99999999999991, "physical_gap_range_mm": [-0.0500000000000002, -0.05000000000000018], "condition_equation_ids": [27, 28, 29, 24, 25, 26, 45, 46, 47, 42, 43, 44, 39, 40, 41, 36, 37, 38, 33, 34, 35, 30, 31, 32, 3, 4, 5, 0, 1, 2, 9, 10, 11, 6, 7, 8, 15, 16, 17, 12, 13, 14, 21, 22, 23, 18, 19, 20], "slave_contact_force_N": [0.0, 0.0, 10.000000000000027], "master_contact_force_N": [0.0, 0.0, -10.000000000000027]}]}
+::[KSM Simulation]:: : Analysis -END-  
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+Deregistering ContactStructuralMechanicsApplication
+Deregistering ShellContactApplication
+Exit status: 0

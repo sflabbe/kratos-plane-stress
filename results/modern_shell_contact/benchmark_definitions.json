@@ -1,0 +1,4788 @@
+[
+  {
+    "name": "n01_full_tri",
+    "group": "N01",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.04
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.05
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "100 mm\u00b2. The final physical gap is \u22120.05 mm, pressure 0.1 MPa, force 10 N.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "4": [
+        2,
+        [
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "f01_cycle_tri",
+    "group": "F01",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      1.0,
+      0.3
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.01,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.1,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.15,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          -0.04,
+          0.0,
+          0.02
+        ]
+      },
+      {
+        "slave_u": [
+          -0.04,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          -0.125
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "20 N at full compression, 1 N in first stick and 6 N at the first slip cap. The signed force at each face acts at offsets 1 and 2 mm.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "4": [
+        2,
+        [
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "e01_free_tri",
+    "group": "E01",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 2.95,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "load": 5.0
+      },
+      {
+        "load": 10.0
+      },
+      {
+        "load": 15.0
+      },
+      {
+        "load": 20.0
+      }
+    ],
+    "swap": false,
+    "structure": "free_patch",
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Four free slave vertical translations. The uniform solution is w = 0.05 \u2212 F/200 mm. The final support reaction is 20 N.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "6": [
+        10.0,
+        0.0,
+        2.95
+      ],
+      "7": [
+        0.0,
+        10.0,
+        2.95
+      ],
+      "8": [
+        10.0,
+        10.0,
+        2.95
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "4": [
+        2,
+        [
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {
+      "5": 0.3333333333333333,
+      "6": 0.16666666666666666,
+      "7": 0.16666666666666666,
+      "8": 0.3333333333333333
+    },
+    "center": null
+  },
+  {
+    "name": "n01_full_quad",
+    "group": "N01",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.04
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.05
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "100 mm\u00b2. The final physical gap is \u22120.05 mm, pressure 0.1 MPa, force 10 N.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "f01_cycle_quad",
+    "group": "F01",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      1.0,
+      0.3
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.01,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.1,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          0.15,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          -0.04,
+          0.0,
+          0.02
+        ]
+      },
+      {
+        "slave_u": [
+          -0.04,
+          0.0,
+          -0.15
+        ]
+      },
+      {
+        "slave_u": [
+          -0.02,
+          0.0,
+          -0.125
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "20 N at full compression, 1 N in first stick and 6 N at the first slip cap. The signed force at each face acts at offsets 1 and 2 mm.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "e01_free_quad",
+    "group": "E01",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 2.95,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "load": 5.0
+      },
+      {
+        "load": 10.0
+      },
+      {
+        "load": 15.0
+      },
+      {
+        "load": 20.0
+      }
+    ],
+    "swap": false,
+    "structure": "free_patch",
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Four free slave vertical translations. The uniform solution is w = 0.05 \u2212 F/200 mm. The final support reaction is 20 N.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "6": [
+        10.0,
+        0.0,
+        2.95
+      ],
+      "7": [
+        0.0,
+        10.0,
+        2.95
+      ],
+      "8": [
+        10.0,
+        10.0,
+        2.95
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {
+      "5": 0.25,
+      "6": 0.25,
+      "7": 0.25,
+      "8": 0.25
+    },
+    "center": null
+  },
+  {
+    "name": "n02_opposed_tri",
+    "group": "N02",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        5.0,
+        15.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 1
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "The rectangle intersection is 50 mm\u00b2. The final force is 5 N at pressure 0.1 MPa. Pair overlap and nodal forces are integrated independently.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        5.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        15.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        5.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        15.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          7,
+          6
+        ]
+      ],
+      "4": [
+        2,
+        [
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_nonmatching_tri",
+    "group": "N02",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        4.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        5.0,
+        15.0
+      ],
+      "ys": [
+        0.0,
+        4.0,
+        10.0
+      ],
+      "diagonal": 1
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "The rectangle intersection is 50 mm\u00b2. The final force is 5 N at pressure 0.1 MPa. Pair overlap and nodal forces are integrated independently.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        4.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        4.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        5.0,
+        0.0,
+        3.05
+      ],
+      "8": [
+        15.0,
+        0.0,
+        3.05
+      ],
+      "9": [
+        5.0,
+        4.0,
+        3.05
+      ],
+      "10": [
+        15.0,
+        4.0,
+        3.05
+      ],
+      "11": [
+        5.0,
+        10.0,
+        3.05
+      ],
+      "12": [
+        15.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          5,
+          4
+        ]
+      ],
+      "3": [
+        1,
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "4": [
+        1,
+        [
+          2,
+          6,
+          5
+        ]
+      ],
+      "5": [
+        2,
+        [
+          7,
+          9,
+          8
+        ]
+      ],
+      "6": [
+        2,
+        [
+          8,
+          9,
+          10
+        ]
+      ],
+      "7": [
+        2,
+        [
+          9,
+          11,
+          10
+        ]
+      ],
+      "8": [
+        2,
+        [
+          10,
+          11,
+          12
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "upper_nodes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_nonmatching_quad",
+    "group": "N02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        6.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        5.0,
+        15.0
+      ],
+      "ys": [
+        0.0,
+        4.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "The rectangle intersection is 50 mm\u00b2. The final force is 5 N at pressure 0.1 MPa. Pair overlap and nodal forces are integrated independently.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        6.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        5.0,
+        0.0,
+        3.05
+      ],
+      "8": [
+        15.0,
+        0.0,
+        3.05
+      ],
+      "9": [
+        5.0,
+        4.0,
+        3.05
+      ],
+      "10": [
+        15.0,
+        4.0,
+        3.05
+      ],
+      "11": [
+        5.0,
+        10.0,
+        3.05
+      ],
+      "12": [
+        15.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        2,
+        [
+          7,
+          9,
+          10,
+          8
+        ]
+      ],
+      "4": [
+        2,
+        [
+          9,
+          11,
+          12,
+          10
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "upper_nodes": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_tri_slave",
+    "group": "N02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        6.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        5.0,
+        15.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 1
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "The rectangle intersection is 50 mm\u00b2. The final force is 5 N at pressure 0.1 MPa. Pair overlap and nodal forces are integrated independently.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        6.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        5.0,
+        0.0,
+        3.05
+      ],
+      "8": [
+        15.0,
+        0.0,
+        3.05
+      ],
+      "9": [
+        5.0,
+        10.0,
+        3.05
+      ],
+      "10": [
+        15.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        2,
+        [
+          7,
+          9,
+          8
+        ]
+      ],
+      "4": [
+        2,
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "upper_nodes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_quad_slave_swapped",
+    "group": "N02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        6.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        5.0,
+        15.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 1
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": true,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Same two physical bodies and loading as the TRI3-slave case, with master and slave exchanged. The normal is \u2212z and the area is 50 mm\u00b2.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        6.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        5.0,
+        0.0,
+        3.05
+      ],
+      "8": [
+        15.0,
+        0.0,
+        3.05
+      ],
+      "9": [
+        5.0,
+        10.0,
+        3.05
+      ],
+      "10": [
+        15.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        2,
+        [
+          7,
+          9,
+          8
+        ]
+      ],
+      "4": [
+        2,
+        [
+          8,
+          9,
+          10
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "upper_nodes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_disjoint_tri_tri",
+    "group": "N02",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        11.0,
+        21.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A 1 mm in-plane clearance leaves zero area and zero force.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        11.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        21.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        11.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        21.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "4": [
+        2,
+        [
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_disjoint_tri_quad",
+    "group": "N02",
+    "lower": {
+      "kind": "tri",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        11.0,
+        21.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A 1 mm in-plane clearance leaves zero area and zero force.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        11.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        21.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        11.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        21.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          1,
+          4,
+          3
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_disjoint_quad_tri",
+    "group": "N02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "tri",
+      "xs": [
+        11.0,
+        21.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A 1 mm in-plane clearance leaves zero area and zero force.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        11.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        21.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        11.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        21.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "3": [
+        2,
+        [
+          5,
+          7,
+          8
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n02_disjoint_quad_quad",
+    "group": "N02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        11.0,
+        21.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A 1 mm in-plane clearance leaves zero area and zero force.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        11.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        21.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        11.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        21.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n03_equal",
+    "group": "N03",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      3.0,
+      3.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.025
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.075
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.025
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Both reference midsurfaces remain 3.05 mm apart. Changing parent thickness moves the initial face gap from 0.05 mm to zero.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "n03_unequal_touching",
+    "group": "N03",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.1,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.025
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.075
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.025
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Both reference midsurfaces remain 3.05 mm apart. Changing parent thickness moves the initial face gap from 0.05 mm to zero.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "r01_coincident",
+    "group": "R01",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.0,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      1.0,
+      0.4
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.001,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "master_r": [
+          0.0,
+          0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.002,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.001,
+          0.002,
+          0.003
+        ],
+        "master_r": [
+          -0.001,
+          0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.0,
+          0.0,
+          0.004
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_rigid": [
+          0.001,
+          -0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.04
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A common infinitesimal motion gives zero relative face motion on coincident reference faces. At nonzero separation the relative term is omega \u00d7 (gap n). Rotation about n contributes zero to theta \u00d7 r.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.0
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.0
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.0
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "r01_separated",
+    "group": "R01",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.03,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      1.0,
+      0.4
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.001,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "master_r": [
+          0.0,
+          0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.002,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.001,
+          0.002,
+          0.003
+        ],
+        "master_r": [
+          -0.001,
+          0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_r": [
+          0.0,
+          0.0,
+          0.004
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.09
+        ],
+        "slave_rigid": [
+          0.001,
+          -0.002,
+          0.0
+        ]
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          0.04
+        ],
+        "rigid": [
+          0.001,
+          -0.002,
+          0.003
+        ]
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "A common infinitesimal motion gives zero relative face motion on coincident reference faces. At nonzero separation the relative term is omega \u00d7 (gap n). Rotation about n contributes zero to theta \u00d7 r.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.03
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.03
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.03
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.03
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "e02_flexible",
+    "group": "E02",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 0.653,
+    "thickness": [
+      0.8,
+      0.5
+    ],
+    "penalty": [
+      200.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "load": 2.0
+      },
+      {
+        "load": 8.0
+      },
+      {
+        "load": 25.0
+      },
+      {
+        "load": 60.0
+      },
+      {
+        "load": 100.0
+      },
+      {
+        "load": 150.0
+      }
+    ],
+    "swap": false,
+    "structure": "plate",
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "The clamped 20 \u00d7 20 mm plate has a loaded free center. The 0.003 mm gap produces onset followed by a nonuniform pressure field.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        20.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "8": [
+        10.0,
+        20.0,
+        0.0
+      ],
+      "9": [
+        20.0,
+        20.0,
+        0.0
+      ],
+      "10": [
+        0.0,
+        0.0,
+        0.653
+      ],
+      "11": [
+        10.0,
+        0.0,
+        0.653
+      ],
+      "12": [
+        20.0,
+        0.0,
+        0.653
+      ],
+      "13": [
+        0.0,
+        10.0,
+        0.653
+      ],
+      "14": [
+        10.0,
+        10.0,
+        0.653
+      ],
+      "15": [
+        20.0,
+        10.0,
+        0.653
+      ],
+      "16": [
+        0.0,
+        20.0,
+        0.653
+      ],
+      "17": [
+        10.0,
+        20.0,
+        0.653
+      ],
+      "18": [
+        20.0,
+        20.0,
+        0.653
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        1,
+        [
+          4,
+          5,
+          8,
+          7
+        ]
+      ],
+      "4": [
+        1,
+        [
+          5,
+          6,
+          9,
+          8
+        ]
+      ],
+      "5": [
+        2,
+        [
+          10,
+          13,
+          14,
+          11
+        ]
+      ],
+      "6": [
+        2,
+        [
+          11,
+          14,
+          15,
+          12
+        ]
+      ],
+      "7": [
+        2,
+        [
+          13,
+          16,
+          17,
+          14
+        ]
+      ],
+      "8": [
+        2,
+        [
+          14,
+          17,
+          18,
+          15
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "upper_nodes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "load_weights": {
+      "14": 1.0
+    },
+    "center": 14
+  },
+  {
+    "name": "e03_projected",
+    "group": "E03",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 0.653,
+    "thickness": [
+      0.8,
+      0.5
+    ],
+    "penalty": [
+      200.0,
+      30.0,
+      0.3
+    ],
+    "steps": [
+      {
+        "load": 2.0,
+        "extension": 0.0
+      },
+      {
+        "load": 25.0,
+        "extension": 0.003
+      },
+      {
+        "load": 60.0,
+        "extension": 0.009
+      },
+      {
+        "load": 90.0,
+        "extension": 0.017
+      },
+      {
+        "load": 110.0,
+        "extension": 0.024
+      },
+      {
+        "load": 120.0,
+        "extension": 0.03
+      },
+      {
+        "load": 130.0,
+        "extension": 0.0375
+      },
+      {
+        "load": 140.0,
+        "extension": 0.045
+      },
+      {
+        "load": 120.0,
+        "extension": 0.02
+      }
+    ],
+    "swap": false,
+    "structure": "plate",
+    "law": "PlaneStressJ2ProjectedLaw",
+    "expectation": "The transverse load acts on a free center with a prescribed affine axial extension. Expect simultaneous contact, friction and yielding.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        20.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "8": [
+        10.0,
+        20.0,
+        0.0
+      ],
+      "9": [
+        20.0,
+        20.0,
+        0.0
+      ],
+      "10": [
+        0.0,
+        0.0,
+        0.653
+      ],
+      "11": [
+        10.0,
+        0.0,
+        0.653
+      ],
+      "12": [
+        20.0,
+        0.0,
+        0.653
+      ],
+      "13": [
+        0.0,
+        10.0,
+        0.653
+      ],
+      "14": [
+        10.0,
+        10.0,
+        0.653
+      ],
+      "15": [
+        20.0,
+        10.0,
+        0.653
+      ],
+      "16": [
+        0.0,
+        20.0,
+        0.653
+      ],
+      "17": [
+        10.0,
+        20.0,
+        0.653
+      ],
+      "18": [
+        20.0,
+        20.0,
+        0.653
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        1,
+        [
+          4,
+          5,
+          8,
+          7
+        ]
+      ],
+      "4": [
+        1,
+        [
+          5,
+          6,
+          9,
+          8
+        ]
+      ],
+      "5": [
+        2,
+        [
+          10,
+          13,
+          14,
+          11
+        ]
+      ],
+      "6": [
+        2,
+        [
+          11,
+          14,
+          15,
+          12
+        ]
+      ],
+      "7": [
+        2,
+        [
+          13,
+          16,
+          17,
+          14
+        ]
+      ],
+      "8": [
+        2,
+        [
+          14,
+          17,
+          18,
+          15
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "upper_nodes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "load_weights": {
+      "14": 1.0
+    },
+    "center": 14
+  },
+  {
+    "name": "e03_constrained",
+    "group": "E03",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "ys": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 0.653,
+    "thickness": [
+      0.8,
+      0.5
+    ],
+    "penalty": [
+      200.0,
+      30.0,
+      0.3
+    ],
+    "steps": [
+      {
+        "load": 2.0,
+        "extension": 0.0
+      },
+      {
+        "load": 25.0,
+        "extension": 0.003
+      },
+      {
+        "load": 60.0,
+        "extension": 0.009
+      },
+      {
+        "load": 90.0,
+        "extension": 0.017
+      },
+      {
+        "load": 110.0,
+        "extension": 0.024
+      },
+      {
+        "load": 120.0,
+        "extension": 0.03
+      },
+      {
+        "load": 130.0,
+        "extension": 0.0375
+      },
+      {
+        "load": 140.0,
+        "extension": 0.045
+      },
+      {
+        "load": 120.0,
+        "extension": 0.02
+      }
+    ],
+    "swap": false,
+    "structure": "plate",
+    "law": "PlaneStressJ2ElastoPlasticLaw",
+    "expectation": "The transverse load acts on a free center with a prescribed affine axial extension. Expect simultaneous contact, friction and yielding.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "6": [
+        20.0,
+        10.0,
+        0.0
+      ],
+      "7": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "8": [
+        10.0,
+        20.0,
+        0.0
+      ],
+      "9": [
+        20.0,
+        20.0,
+        0.0
+      ],
+      "10": [
+        0.0,
+        0.0,
+        0.653
+      ],
+      "11": [
+        10.0,
+        0.0,
+        0.653
+      ],
+      "12": [
+        20.0,
+        0.0,
+        0.653
+      ],
+      "13": [
+        0.0,
+        10.0,
+        0.653
+      ],
+      "14": [
+        10.0,
+        10.0,
+        0.653
+      ],
+      "15": [
+        20.0,
+        10.0,
+        0.653
+      ],
+      "16": [
+        0.0,
+        20.0,
+        0.653
+      ],
+      "17": [
+        10.0,
+        20.0,
+        0.653
+      ],
+      "18": [
+        20.0,
+        20.0,
+        0.653
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          5,
+          4
+        ]
+      ],
+      "2": [
+        1,
+        [
+          2,
+          3,
+          6,
+          5
+        ]
+      ],
+      "3": [
+        1,
+        [
+          4,
+          5,
+          8,
+          7
+        ]
+      ],
+      "4": [
+        1,
+        [
+          5,
+          6,
+          9,
+          8
+        ]
+      ],
+      "5": [
+        2,
+        [
+          10,
+          13,
+          14,
+          11
+        ]
+      ],
+      "6": [
+        2,
+        [
+          11,
+          14,
+          15,
+          12
+        ]
+      ],
+      "7": [
+        2,
+        [
+          13,
+          16,
+          17,
+          14
+        ]
+      ],
+      "8": [
+        2,
+        [
+          14,
+          17,
+          18,
+          15
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "upper_nodes": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "load_weights": {
+      "14": 1.0
+    },
+    "center": 14
+  },
+  {
+    "name": "stock_match_gap",
+    "group": "STOCK",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.05,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      0.0,
+      0.0
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.025
+        ],
+        "stock_time": 0.25
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.05
+        ],
+        "stock_time": 0.5
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.07500000000000001
+        ],
+        "stock_time": 0.75
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 1.0
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Use the original stock A geometry and displacement commands. Final physical gap is \u22120.05 mm with a 10 N normal force.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.05
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.05
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.05
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.05
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  },
+  {
+    "name": "stock_match_friction",
+    "group": "STOCK",
+    "lower": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "upper": {
+      "kind": "quad",
+      "xs": [
+        0.0,
+        10.0
+      ],
+      "ys": [
+        0.0,
+        10.0
+      ],
+      "diagonal": 0
+    },
+    "separation": 3.0,
+    "thickness": [
+      2.0,
+      4.0
+    ],
+    "penalty": [
+      2.0,
+      1.0,
+      0.3
+    ],
+    "steps": [
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.025
+        ],
+        "stock_time": 0.25
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.05
+        ],
+        "stock_time": 0.5
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.07500000000000001
+        ],
+        "stock_time": 0.75
+      },
+      {
+        "slave_u": [
+          0.0,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 1.0
+      },
+      {
+        "slave_u": [
+          0.05,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 1.25
+      },
+      {
+        "slave_u": [
+          0.1,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 1.5
+      },
+      {
+        "slave_u": [
+          0.15000000000000002,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 1.75
+      },
+      {
+        "slave_u": [
+          0.2,
+          0.0,
+          -0.1
+        ],
+        "stock_time": 2.0
+      }
+    ],
+    "swap": false,
+    "structure": null,
+    "law": "LinearElasticPlaneStress2DLaw",
+    "expectation": "Use the original stock B physical geometry and displacement commands. Final normal and tangential force magnitudes are 20 N and 6 N.",
+    "nodes": {
+      "1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "2": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "4": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0,
+        3.0
+      ],
+      "6": [
+        10.0,
+        0.0,
+        3.0
+      ],
+      "7": [
+        0.0,
+        10.0,
+        3.0
+      ],
+      "8": [
+        10.0,
+        10.0,
+        3.0
+      ]
+    },
+    "elements": {
+      "1": [
+        1,
+        [
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "2": [
+        2,
+        [
+          5,
+          7,
+          8,
+          6
+        ]
+      ]
+    },
+    "pairs": [
+      [
+        2,
+        1
+      ]
+    ],
+    "lower_nodes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "upper_nodes": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "load_weights": {},
+    "center": null
+  }
+]

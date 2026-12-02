@@ -1,0 +1,11 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && bash scripts/taskc01b/build_native.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+++ python3-config --includes
++ g++-13 -std=c++20 -O2 -DNDEBUG -shared -fPIC -fopenmp -I/usr/include/python3.13 -I/usr/include/python3.13 -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries/pybind11/include -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication scripts/taskc01b/native_observer.cpp -L/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs -lKratosStructuralMechanicsCore -lKratosCore -o /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer/taskc01b_native.cpython-313-x86_64-linux-gnu.so
+Exit status: 0
