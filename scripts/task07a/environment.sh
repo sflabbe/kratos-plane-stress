@@ -1,0 +1,11 @@
+# Source in Debian WSL before building or running Task 07a.
+TASK07A_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+KRATOS_SOURCE="${KRATOS_SOURCE:-/home/sebastian/task03a-kratos-v10.4.3/Kratos}"
+KRATOS_INSTALL="${KRATOS_INSTALL:-/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install}"
+TASK07A_STAGE="${TASK07A_STAGE:-/tmp/kratos-task07a-stage}"
+export TASK07A_REPO KRATOS_SOURCE KRATOS_INSTALL TASK07A_STAGE
+export PYTHONPATH="$TASK07A_STAGE:$KRATOS_INSTALL:$KRATOS_INSTALL/libs:$TASK07A_REPO:$TASK07A_REPO/scripts/task06a"
+export LD_LIBRARY_PATH="$TASK07A_STAGE:$KRATOS_INSTALL/libs"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+unset LD_PRELOAD
+cd "$TASK07A_REPO"

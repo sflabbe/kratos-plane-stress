@@ -1,0 +1,41 @@
+{
+  "figures": {
+    "figures/combined_yield_locus.svg": {
+      "bytes": 3147,
+      "raw_sha256": "e557b4b4f43ef839af95fe56a9694bebac85de6c7dc837af5b58dc7378fe183a",
+      "canonical_lf_sha256": "e557b4b4f43ef839af95fe56a9694bebac85de6c7dc837af5b58dc7378fe183a"
+    },
+    "figures/native_response_cost.svg": {
+      "bytes": 4153,
+      "raw_sha256": "2575a1df9ecaacd4ad43e609a9129d67201a539a667514580b572484478fcb5c",
+      "canonical_lf_sha256": "2575a1df9ecaacd4ad43e609a9129d67201a539a667514580b572484478fcb5c"
+    },
+    "figures/nonproportional_history.svg": {
+      "bytes": 5969,
+      "raw_sha256": "87256e367d8e377353ceb08a739993b15ad66ff17445f22ddf04f763875e38da",
+      "canonical_lf_sha256": "87256e367d8e377353ceb08a739993b15ad66ff17445f22ddf04f763875e38da"
+    },
+    "figures/normal_shear_interaction.svg": {
+      "bytes": 4837,
+      "raw_sha256": "09a49c3f6d04b6d4c4853ed9e558cc787497908316a26bd465ee6680503ccc47",
+      "canonical_lf_sha256": "09a49c3f6d04b6d4c4853ed9e558cc787497908316a26bd465ee6680503ccc47"
+    },
+    "figures/pure_transverse_shear.svg": {
+      "bytes": 4134,
+      "raw_sha256": "ea88e7f2c625bb918da82f496a21aa83b66ca1cd82ddba1d664ab64e20a543ca",
+      "canonical_lf_sha256": "ea88e7f2c625bb918da82f496a21aa83b66ca1cd82ddba1d664ab64e20a543ca"
+    },
+    "figures/root_iterations.svg": {
+      "bytes": 2415,
+      "raw_sha256": "a9ab5df22f13af7705f79619e414d47e34a26ebbff4dd6c77e75f1e286acf054",
+      "canonical_lf_sha256": "a9ab5df22f13af7705f79619e414d47e34a26ebbff4dd6c77e75f1e286acf054"
+    },
+    "figures/tangent_coupling.svg": {
+      "bytes": 4346,
+      "raw_sha256": "f146a0ed9b51a885456166e097693df1418c61ea5afbb1ec013d841783504475",
+      "canonical_lf_sha256": "f146a0ed9b51a885456166e097693df1418c61ea5afbb1ec013d841783504475"
+    }
+  },
+  "commands": "python3 -m scripts.task07a.plot OUT",
+  "build_outputs": "Staged ELF objects and temporary regression deck output follow REPRODUCE.md."
+}

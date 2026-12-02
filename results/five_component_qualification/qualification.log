@@ -1,0 +1,40 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+{
+  "campaign": {
+    "nvirgin": 20000,
+    "npaths": 50,
+    "nsteps": 200,
+    "nroots": 50000,
+    "maximum_corrections": 6,
+    "histogram": {
+      "0": 500,
+      "1": 56,
+      "2": 1887,
+      "3": 9293,
+      "4": 16152,
+      "5": 17921,
+      "6": 4191
+    }
+  },
+  "failures": {}
+}
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics

@@ -4,6 +4,7 @@
 
 #include "custom_constitutive/plane_stress_j2_elastoplastic_law.h"
 #include "custom_constitutive/plane_stress_j2_projected_law.h"
+#include "custom_constitutive/plane_stress_j2_projected_5d_law.h"
 #include "shell_constitutive_laws_application.h"
 #include "shell_constitutive_laws_application_variables.h"
 #include "includes/constitutive_law.h"
@@ -36,6 +37,9 @@ PYBIND11_MODULE(KratosShellConstitutiveLawsApplication, m)
     py::class_<NormalElasticNoTensionPlaneStressLaw,
         NormalElasticNoTensionPlaneStressLaw::Pointer, ConstitutiveLaw>(
         m, "NormalElasticNoTensionPlaneStressLaw").def(py::init<>());
+
+    py::class_<PlaneStressJ2Projected5DLaw, PlaneStressJ2Projected5DLaw::Pointer, ConstitutiveLaw>(
+        m, "PlaneStressJ2Projected5DLaw").def(py::init<>());
 
     KRATOS_REGISTER_IN_PYTHON_VARIABLE(m, SHELL_CL_ISOTROPIC_HARDENING_MODULUS)
     KRATOS_REGISTER_IN_PYTHON_VARIABLE(m, SHELL_CL_EQUIVALENT_PLASTIC_STRAIN)

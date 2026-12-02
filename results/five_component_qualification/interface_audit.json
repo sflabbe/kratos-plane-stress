@@ -1,0 +1,31 @@
+{
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "architecture": "Separate staging law deriving directly from ConstitutiveLaw",
+  "stock_interface": {
+    "source": "kratos/includes/constitutive_law.h",
+    "five_component_specialization": "No suitable size-five constitutive interface found in Core, StructuralMechanicsApplication or ConstitutiveLawsApplication. Generic Parameters accepts caller-owned Vector and Matrix by reference.",
+    "strain_size": 5,
+    "working_space_dimension": 3,
+    "flags": ["PLANE_STRESS_LAW", "INFINITESIMAL_STRAINS", "ISOTROPIC"],
+    "strain_measure": "StrainMeasure_Infinitesimal",
+    "primary_stress_measure": "StressMeasure_Cauchy",
+    "stress_dispatch_source": "kratos/sources/constitutive_law.cpp",
+    "stress_dispatch": "Cauchy, PK1, PK2 and Kirchhoff dispatch to the same infinitesimal response and finalization. No deformation gradient transformation occurs.",
+    "strain": ["epsilon_xx", "epsilon_yy", "gamma_xy", "gamma_yz", "gamma_xz"],
+    "stress": ["sigma_xx", "sigma_yy", "tau_xy", "tau_yz", "tau_xz"],
+    "initial_state": "The base helpers subtract initial strain in place and add initial stress. This staging law rejects every external InitialState, including otherwise dimensionally compatible five-component data.",
+    "provided_strain": "USE_ELEMENT_PROVIDED_STRAIN is required for stress, tangent, trial diagnostics and finalization. A response without output flags takes no action.",
+    "initialization": "InitializeMaterial validates and resets committed state. RequiresInitializeMaterialResponse is false.",
+    "finalization": "RequiresFinalizeMaterialResponse is true. Finalize integrates the supplied accepted target once and commits its result.",
+    "serialization": "Base and complete committed state are serialized. The registry macro registers the prototype with the serializer. The native probe loads a base pointer using a separate StreamSerializer reader.",
+    "python_binding_source": "kratos/python/add_constitutive_law_to_python.cpp",
+    "python_exposure": "Native registered factory plus a direct pybind constructor. InitialState and lifecycle predicates are tested through the native probe."
+  },
+  "section_audit": {
+    "source": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+    "elements": ["modern CSDSG3 3D3N", "modern MITC4 3D4N"],
+    "generalized_order": ["exx", "eyy", "gxy", "kxx", "kyy", "kxy", "gyz", "gxz"],
+    "observed_inner_contract": "The existing section sends three membrane-plus-bending strains to each layer, then builds a separate elastic transverse-shear block with stabilization. Dynamic buffer resizing by inner strain size does not define a five-component layer mapping or the cross derivatives.",
+    "compatibility": "Material-point staging only. Implement and qualify a dedicated layer map and 8x8 integration in Task 07b."
+  }
+}

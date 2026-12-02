@@ -1,4 +1,5 @@
 #include "shell_constitutive_laws_application.h"
+#include "custom_constitutive/plane_stress_j2_projected_5d_law.h"
 
 namespace Kratos
 {
@@ -44,6 +45,11 @@ void KratosShellConstitutiveLawsApplication::Register()
     KRATOS_REGISTER_CONSTITUTIVE_LAW(
         "PlaneStressJ2ProjectedLaw",
         mPlaneStressJ2ProjectedLaw)
+    // Keep the staging prototype alive without changing the application object layout.
+    static const PlaneStressJ2Projected5DLaw projected_5d;
+    KRATOS_REGISTER_CONSTITUTIVE_LAW(
+        "PlaneStressJ2Projected5DLaw",
+        projected_5d)
 }
 
 } // namespace Kratos

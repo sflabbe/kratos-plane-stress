@@ -1,0 +1,13 @@
+## main...origin/main
+ M .gitignore
+ M applications/ShellConstitutiveLawsApplication/CMakeLists.txt
+ M applications/ShellConstitutiveLawsApplication/custom_python/shell_constitutive_laws_python_application.cpp
+ M applications/ShellConstitutiveLawsApplication/shell_constitutive_laws_application.cpp
+ M docs/VERIFICATION_PLAN.md
+?? applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.cpp
+?? applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.h
+?? bench/task07a_native_probe.cpp
+?? docs/five_component_qualification_findings.md
+?? results/five_component_qualification/
+?? scripts/task07a/
+?? verification/five_component_reference.py

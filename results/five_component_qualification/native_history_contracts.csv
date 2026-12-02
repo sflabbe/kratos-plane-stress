@@ -1,0 +1,16 @@
+case,status
+initial_finalize_measure_3,PASS
+initial_finalize_measure_0,PASS
+initial_finalize_measure_1,PASS
+initial_finalize_measure_2,PASS
+trial_A_after_B_exact,PASS
+repeated_trial_A_exact,PASS
+trial_and_committed_observables,PASS
+commit_new_target_after_rejected_trials,PASS
+clone_state,PASS
+clone_independence_and_shared_properties,PASS
+new_instance_shared_properties,PASS
+serializer_polymorphic_full_history,PASS
+serializer_continuation,PASS
+material_reinitialization,PASS
+failed_finalize_preserves_commit,PASS

@@ -1,0 +1,13 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/task05b_probe_optimized --out /mnt/c/Users/sflab/kratos-plane-stress/results/five_component_qualification/regression/stock/replayed_05b_initial_state.csv
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Undefined with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+Exit status: 0, expected: 0

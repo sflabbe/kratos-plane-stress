@@ -1,0 +1,201 @@
+
+/tmp/kratos-task07a-stage/libKratosShellConstitutiveLawsCore.so:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+00000000001bc530 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)>:
+  1bc530:	push   %r15
+  1bc532:	push   %r14
+  1bc534:	push   %r13
+  1bc536:	push   %r12
+  1bc538:	push   %rbp
+  1bc539:	mov    %rdi,%rbp
+  1bc53c:	push   %rbx
+  1bc53d:	mov    %rsi,%rbx
+  1bc540:	sub    $0x1c8,%rsp
+  1bc547:	mov    0x10(%rsi),%r13
+  1bc54b:	mov    0x10(%rsi),%rdi
+  1bc54f:	mov    0x586a2(%rip),%rax        # 214bf8 <Kratos::ConstitutiveLaw::COMPUTE_STRESS@Base>
+  1bc556:	mov    0x585eb(%rip),%rcx        # 214b48 <Kratos::ConstitutiveLaw::COMPUTE_CONSTITUTIVE_TENSOR@Base>
+  1bc55d:	mov    0x8(%rax),%r12
+  1bc561:	mov    0x8(%rcx),%rdx
+  1bc565:	and    %r12,%r13
+  1bc568:	xor    0x10(%rax),%r12
+  1bc56c:	and    %rdx,%rdi
+  1bc56f:	xor    0x10(%rcx),%rdx
+  1bc573:	cmp    %r13,%r12
+  1bc576:	jne    1bc590 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x60>
+  1bc578:	cmp    %rdi,%rdx
+  1bc57b:	jne    1bc590 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x60>
+  1bc57d:	add    $0x1c8,%rsp
+  1bc584:	pop    %rbx
+  1bc585:	pop    %rbp
+  1bc586:	pop    %r12
+  1bc588:	pop    %r13
+  1bc58a:	pop    %r14
+  1bc58c:	pop    %r15
+  1bc58e:	ret
+  1bc58f:	nop
+  1bc590:	mov    0x58(%rbx),%rsi
+  1bc594:	cmp    %rdi,%rdx
+  1bc597:	je     1bc7e0 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x2b0>
+  1bc59d:	lea    0x10(%rsp),%r14
+  1bc5a2:	lea    0x50(%rsp),%r15
+  1bc5a7:	mov    %r14,%rdi
+  1bc5aa:	call   6a3b0 <Kratos::PlaneStressJ2Projected5DLaw::Material::Material(Kratos::Properties const&)@plt>
+  1bc5af:	mov    %r14,%rcx
+  1bc5b2:	mov    %rbx,%rdx
+  1bc5b5:	mov    %rbp,%rsi
+  1bc5b8:	lea    0xf0(%rsp),%r8
+  1bc5c0:	mov    %r15,%rdi
+  1bc5c3:	call   6b960 <Kratos::PlaneStressJ2Projected5DLaw::Integrate(Kratos::ConstitutiveLaw::Parameters&, Kratos::PlaneStressJ2Projected5DLaw::Material const&, std::array<std::array<double, 5ul>, 5ul>*) const@plt>
+  1bc5c8:	cmp    %r13,%r12
+  1bc5cb:	je     1bc5e0 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0xb0>
+  1bc5cd:	mov    0x28(%rbx),%rsi
+  1bc5d1:	mov    0x57d10(%rip),%rdi        # 2142e8 <Kratos::CAUCHY_STRESS_VECTOR@@Base+0xa48>
+  1bc5d8:	mov    %r15,%rdx
+  1bc5db:	call   6a850 <Kratos::PlaneStressJ2Projected5DLaw::VectorValue(Kratos::Variable<boost::numeric::ublas::vector<double, boost::numeric::ublas::unbounded_array<double, std::allocator<double> > > > const&, boost::numeric::ublas::vector<double, boost::numeric::ublas::unbounded_array<double, std::allocator<double> > >&, Kratos::PlaneStressJ2Projected5DLaw::State const&)@plt>
+  1bc5e0:	mov    0x0(%rbp),%rsi
+  1bc5e4:	mov    0x48(%rbx),%rbx
+  1bc5e8:	mov    0x58629(%rip),%r12        # 214c18 <Kratos::PlaneStressJ2Projected5DLaw::GetStrainSize() const@@Base+0x54e58>
+  1bc5ef:	mov    0x58(%rsi),%r8
+  1bc5f3:	mov    (%rbx),%r13
+  1bc5f6:	cmp    %r12,%r8
+  1bc5f9:	jne    1bc827 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x2f7>
+  1bc5ff:	cmp    $0x5,%r13
+  1bc603:	je     1bc83a <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x30a>
+  1bc609:	mov    $0x5,%edx
+  1bc60e:	mov    $0x5,%esi
+  1bc613:	mov    %rbx,%rdi
+  1bc616:	call   1b5600 <boost::numeric::ublas::matrix<double, boost::numeric::ublas::basic_row_major<unsigned long, long>, boost::numeric::ublas::unbounded_array<double, std::allocator<double> > >::resize(unsigned long, unsigned long, bool) [clone .constprop.2]>
+  1bc61b:	mov    0x20(%rbx),%rdx
+  1bc61f:	mov    0x8(%rbx),%rbp
+  1bc623:	movsd  0xf0(%rsp),%xmm0
+  1bc62c:	lea    0x0(,%rbp,8),%r15
+  1bc634:	mov    %rbp,%rbx
+  1bc637:	lea    0x1(%rbp),%rdi
+  1bc63b:	movsd  %xmm0,(%rdx)
+  1bc63f:	lea    (%rdx,%r15,1),%rcx
+  1bc643:	shl    $0x4,%rbx
+  1bc647:	mov    %rdi,%r13
+  1bc64a:	shl    $0x4,%r13
+  1bc64e:	lea    0x0(%rbp,%rbp,2),%rsi
+  1bc653:	lea    (%rdi,%rdi,2),%r8
+  1bc657:	movsd  0xf8(%rsp),%xmm1
+  1bc660:	shl    $0x3,%rsi
+  1bc664:	shl    $0x5,%rdi
+  1bc668:	movsd  %xmm1,0x8(%rdx)
+  1bc66d:	movsd  0x100(%rsp),%xmm2
+  1bc676:	movsd  %xmm2,0x10(%rdx)
+  1bc67b:	movsd  0x108(%rsp),%xmm3
+  1bc684:	movsd  %xmm3,0x18(%rdx)
+  1bc689:	movsd  0x110(%rsp),%xmm4
+  1bc692:	movsd  %xmm4,0x20(%rdx)
+  1bc697:	movsd  0x118(%rsp),%xmm5
+  1bc6a0:	movsd  %xmm5,(%rcx)
+  1bc6a4:	add    %r15,%rcx
+  1bc6a7:	movsd  0x120(%rsp),%xmm6
+  1bc6b0:	movsd  %xmm6,0x8(%rdx,%r15,1)
+  1bc6b7:	movsd  0x128(%rsp),%xmm7
+  1bc6c0:	movsd  %xmm7,0x10(%rdx,%r15,1)
+  1bc6c7:	movsd  0x130(%rsp),%xmm8
+  1bc6d1:	movsd  %xmm8,0x18(%rdx,%r15,1)
+  1bc6d8:	movsd  0x138(%rsp),%xmm9
+  1bc6e2:	movsd  %xmm9,0x20(%rdx,%r15,1)
+  1bc6e9:	movsd  0x140(%rsp),%xmm10
+  1bc6f3:	movsd  %xmm10,(%rcx)
+  1bc6f8:	add    %r15,%rcx
+  1bc6fb:	movsd  0x148(%rsp),%xmm11
+  1bc705:	movsd  %xmm11,0x8(%rdx,%rbx,1)
+  1bc70c:	movsd  0x150(%rsp),%xmm12
+  1bc716:	movsd  %xmm12,(%rdx,%r13,1)
+  1bc71c:	movsd  0x158(%rsp),%xmm13
+  1bc726:	movsd  %xmm13,0x18(%rdx,%rbx,1)
+  1bc72d:	movsd  0x160(%rsp),%xmm14
+  1bc737:	movsd  %xmm14,0x10(%rdx,%r13,1)
+  1bc73e:	movsd  0x168(%rsp),%xmm15
+  1bc748:	movsd  %xmm15,(%rcx)
+  1bc74d:	movsd  0x170(%rsp),%xmm0
+  1bc756:	movsd  %xmm0,0x8(%rdx,%rsi,1)
+  1bc75c:	movsd  0x178(%rsp),%xmm1
+  1bc765:	movsd  %xmm1,0x10(%rdx,%rsi,1)
+  1bc76b:	movsd  0x180(%rsp),%xmm2
+  1bc774:	movsd  %xmm2,(%rdx,%r8,8)
+  1bc77a:	movsd  0x188(%rsp),%xmm3
+  1bc783:	movsd  %xmm3,0x20(%rdx,%rsi,1)
+  1bc789:	movsd  0x190(%rsp),%xmm4
+  1bc792:	movsd  %xmm4,(%rcx,%rbp,8)
+  1bc797:	shl    $0x5,%rbp
+  1bc79b:	movsd  0x198(%rsp),%xmm5
+  1bc7a4:	movsd  %xmm5,0x8(%rdx,%rbp,1)
+  1bc7aa:	movsd  0x1a0(%rsp),%xmm6
+  1bc7b3:	movsd  %xmm6,0x10(%rdx,%rbp,1)
+  1bc7b9:	movsd  0x1a8(%rsp),%xmm7
+  1bc7c2:	movsd  %xmm7,0x18(%rdx,%rbp,1)
+  1bc7c8:	movsd  0x1b0(%rsp),%xmm8
+  1bc7d2:	movsd  %xmm8,(%rdx,%rdi,1)
+  1bc7d8:	jmp    1bc57d <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x4d>
+  1bc7dd:	nopl   (%rax)
+  1bc7e0:	lea    0x10(%rsp),%r14
+  1bc7e5:	lea    0x50(%rsp),%r15
+  1bc7ea:	mov    %r14,%rdi
+  1bc7ed:	call   6a3b0 <Kratos::PlaneStressJ2Projected5DLaw::Material::Material(Kratos::Properties const&)@plt>
+  1bc7f2:	xor    %r8d,%r8d
+  1bc7f5:	mov    %r14,%rcx
+  1bc7f8:	mov    %rbx,%rdx
+  1bc7fb:	mov    %rbp,%rsi
+  1bc7fe:	mov    %r15,%rdi
+  1bc801:	call   6b960 <Kratos::PlaneStressJ2Projected5DLaw::Integrate(Kratos::ConstitutiveLaw::Parameters&, Kratos::PlaneStressJ2Projected5DLaw::Material const&, std::array<std::array<double, 5ul>, 5ul>*) const@plt>
+  1bc806:	cmp    %r13,%r12
+  1bc809:	je     1bc57d <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x4d>
+  1bc80f:	mov    0x28(%rbx),%rsi
+  1bc813:	mov    0x57ace(%rip),%rdi        # 2142e8 <Kratos::CAUCHY_STRESS_VECTOR@@Base+0xa48>
+  1bc81a:	mov    %r15,%rdx
+  1bc81d:	call   6a850 <Kratos::PlaneStressJ2Projected5DLaw::VectorValue(Kratos::Variable<boost::numeric::ublas::vector<double, boost::numeric::ublas::unbounded_array<double, std::allocator<double> > > > const&, boost::numeric::ublas::vector<double, boost::numeric::ublas::unbounded_array<double, std::allocator<double> > >&, Kratos::PlaneStressJ2Projected5DLaw::State const&)@plt>
+  1bc822:	jmp    1bc57d <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x4d>
+  1bc827:	mov    %rbp,%rdi
+  1bc82a:	call   *%r8
+  1bc82d:	mov    0x0(%rbp),%r9
+  1bc831:	mov    0x58(%r9),%r8
+  1bc835:	cmp    %rax,%r13
+  1bc838:	jne    1bc859 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x329>
+  1bc83a:	mov    0x8(%rbx),%r14
+  1bc83e:	mov    $0x5,%eax
+  1bc843:	cmp    %r12,%r8
+  1bc846:	jne    1bc88f <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x35f>
+  1bc848:	cmp    %r14,%rax
+  1bc84b:	je     1bc61b <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0xeb>
+  1bc851:	mov    0x0(%rbp),%r10
+  1bc855:	mov    0x58(%r10),%r8
+  1bc859:	cmp    %r12,%r8
+  1bc85c:	je     1bc609 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0xd9>
+  1bc862:	mov    %rbp,%rdi
+  1bc865:	call   *%r8
+  1bc868:	mov    0x0(%rbp),%r11
+  1bc86c:	mov    %rax,%rdx
+  1bc86f:	mov    0x58(%r11),%rax
+  1bc873:	cmp    %r12,%rax
+  1bc876:	je     1bc897 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x367>
+  1bc878:	mov    %rdx,0x8(%rsp)
+  1bc87d:	mov    %rbp,%rdi
+  1bc880:	call   *%rax
+  1bc882:	mov    0x8(%rsp),%rdx
+  1bc887:	mov    %rax,%rsi
+  1bc88a:	jmp    1bc613 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0xe3>
+  1bc88f:	mov    %rbp,%rdi
+  1bc892:	call   *%r8
+  1bc895:	jmp    1bc848 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0x318>
+  1bc897:	mov    $0x5,%esi
+  1bc89c:	jmp    1bc613 <Kratos::PlaneStressJ2Projected5DLaw::CalculateMaterialResponseCauchy(Kratos::ConstitutiveLaw::Parameters&)+0xe3>
+
+Disassembly of section .fini:
+
+Call locations: ['0x1bc5c3', '0x1bc801']
+Maximum integration calls along a compiled response path: 1

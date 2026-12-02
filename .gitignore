@@ -35,3 +35,5 @@ vtk_output/
 !results/modern_shell_contact/**/*.csv
 # Task C02 portable contact qualification tables.
 !results/contact_qualification/**/*.csv
+# Task 07a portable material-point qualification tables and inputs.
+!results/five_component_qualification/**/*.csv

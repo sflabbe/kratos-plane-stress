@@ -1,0 +1,58 @@
+# Task 07a native five-component projected J2 qualification
+
+`PlaneStressJ2Projected5DLaw` is a registered C++ material-point law for compressible isotropic elasticity and associated perfect J2 plasticity at infinitesimal strain. It enforces `sigma_zz = 0` while retaining all three shear stresses. The pinned Kratos v10.4.3 Release integration uses the generic constitutive interface, reports five retained components in a three-dimensional working space and exposes a Python constructor. The application was compiled and linked incrementally with GCC 13.3. Qualification verified the registered factory, the loaded ELF paths and their hashes, and the five-vector and 5×5 outputs on stock Core. [Build and provenance](../results/five_component_qualification/metadata.json)
+
+## Conventions and integration
+
+The retained order is `xx, yy, xy, yz, xz` for both stress and engineering strain. The stress vector uses true shear stress and the strain vector uses `gamma_ij = 2 epsilon_ij`. The full plastic tensor retains `xx, yy, zz, xy, yz, xz` with true shear components. Mandel tensors use √2 times each true shear entry. Direct basis conversions and work-conjugacy checks cover the engineering, full tensor and Mandel conventions, with separate YZ and XZ controls. [Interface audit](../results/five_component_qualification/interface_audit.json)
+
+The predictor uses committed stress and the retained total strain increment. It agrees with the reduced elastic matrix applied to the target strain minus committed engineering plastic strain. The projected return uses `m = (sigma_xx + sigma_yy)/2`, `d = (sigma_xx - sigma_yy)/2` and the three shear stresses. The yield condition is `m² + 3(d² + tau_xy² + tau_yz² + tau_xz²) = fy²`. A single multiplier `kappa` corrects the mean mode by `1/(1+a*kappa)` and the other four modes by `1/(1+b*kappa)`. The residual decreases strictly and is convex. Its analytical interval is `[(q_trial/fy - 1)/b, (q_trial/fy - 1)/a]`. Newton starts at the lower end with finite-precision endpoint and monotonicity checks and a cap of 16 corrections. [Formulation and numerical safeguards](../results/five_component_qualification/implementation_design.md)
+
+The full plastic increment is `kappa dev(sigma)`. Its Mandel norm gives `delta_alpha = 2 fy kappa/3`, and the work of the returned stress on the increment gives plastic dissipation `fy delta_alpha` per unit volume. Retained total strain, intrinsic stress, the full plastic tensor, equivalent plastic strain and dissipation are committed together. The reconstructed total thickness strain is `epsilon_p,zz − nu (sigma_xx + sigma_yy)/E`. The verification reconstructs full elastic strain and applies the three-dimensional stiffness. Recoverable strain energy includes all shear modes and is evaluated per unit volume.
+
+The consistent engineering tangent is `T^-1 [R - h (n^T R)/(n^T h)] T De5`. It includes every cross derivative. The full 3D independent reference uses a Mandel radial return, a bracketed solve for thickness strain and the Schur complement of its own 3D algorithmic tangent with only the thickness-normal component eliminated. The independent finite differences hold the committed history fixed and test both signs of each coordinate perturbation and two mixed directions at four step sizes. Crossing first yield is observed and reported as a transition. The tangent tests measure symmetry and scaled eigenvalues directly.
+
+## Numerical qualification
+
+The companion archive `radial_return_J2_v1.1(1).zip` was unavailable in the local workspace, attachment directory and WSL search. The implementation uses the equations supplied in Task 07a. The reproducible native campaign uses S235, seed 20260903 and independent NumPy PCG64 streams. Its cases and input hashes identify the new workload separately from the historical manuscript campaign. [Input provenance](../results/five_component_qualification/metadata.json)
+
+| Verification | Observed result |
+|---|---:|
+| 20,000 virgin states, 19,992 plastic | Max retained stress error 1.32×10⁻¹⁰ MPa |
+| 10,000 accepted increments on 50 paths, 3,602 plastic | Max retained stress error 1.26×10⁻¹⁰ MPa |
+| 50,000 plastic scalar-root trials | No bracket or convergence failures. Max six corrections. Max stress error 1.30×10⁻¹⁰ MPa |
+| Complete history and thickness | Max thickness strain error 4.32×10⁻¹⁶, plastic Mandel entry error 7.55×10⁻¹⁶, equivalent plastic strain error 7.82×10⁻¹⁵ |
+| Energy and flow | Max dissipation error 1.84×10⁻¹² MPa, energy error 1.79×10⁻¹³ MPa, plastic trace 2.78×10⁻¹⁷ |
+| 256 smooth tangent targets | Worst best-step full-matrix FD relative error 1.73×10⁻¹⁰, mixed directions 2.96×10⁻¹⁰, Schur relative error 2.32×10⁻⁹ |
+| Tangent structure | Max relative symmetry error 3.06×10⁻¹⁶. Rank four in active plastic tests and rank five in elastic tests |
+| 36 rotated history comparisons | Max scaled stress, tangent, tensor and scalar invariant difference 6.76×10⁻¹⁵ |
+| Three-component subspace, nine increments | Max stress error 1.71×10⁻¹³ MPa. Max retained tangent entry error 5.83×10⁻¹¹ MPa |
+
+The five-component pure shear tests in YZ and XZ independently match `fy/√3` at yield, followed by a stress plateau, plastic shear accumulation, elastic unloading and reverse yielding. Unintended components stay zero. Thirty-three proportional directions trace the transverse shear circle, while nonproportional shear and mixed normal/shear histories exercise the shared yield surface. A nonproportional increment differed from radial scaling of the complete trial vector by up to 42.43 MPa. The largest measured change between successive active plastic flow directions was 145.18°. The mixed tangent observes normal/shear and shear/shear entries as large as 15,717 and 4,490 MPa in magnitude, respectively. Within the zero-transverse-shear subspace, active in-plane plasticity reduces both transverse tangent diagonals below `G`. [Mixed-history and tangent data](../results/five_component_qualification/)
+
+The material sweep includes changes in `E` and `fy`, negative and zero Poisson ratios and near-incompressible materials. The largest scaled Schur difference occurred at `nu = 0.4999999`. The nearest representable `nu < 0.5` is qualified against the exact pure-shear control. The full 3D oracle is ill-conditioned arbitrarily close to 0.5. Every accepted smooth target has all five FD columns and both mixed directions. In-plane rotation transforms the full tensor and committed path. The stress and engineering-strain rotations are dual, giving `C' = R_s C R_s^T`. This covariance is for rotations preserving the thickness-normal direction. [Worst-case deterministic inputs](../results/five_component_qualification/worst_case_reproducers.json)
+
+## Response, regression and cost
+
+`GetValue` returns committed stress, plastic strain, equivalent plastic strain, dissipation, von Mises stress and the most recent committed correction count. `CalculateValue` takes a target and returns its trial observables, including recoverable energy when requested. A trial requires element-provided strain. Each of the Cauchy, PK1, PK2 and Kirchhoff entry points uses the same infinitesimal response and finalization. One integration computes the combined response, and output buffers are written according to the flags. The material-point tests cover repeated and rejected trials, finalization at another target, independent clones and shared Properties, reset, invalid configuration and a polymorphic serialization round trip with continued loading. The fixture retains ownership of every object passed to the native Parameters contract. InitialState, deformation-gradient strain generation, hardening, exact `nu = 0.5` and finite strains are outside the staging scope. [Native response checks](../results/five_component_qualification/response_contract_checks.csv)
+
+The existing three-component law sources were checked byte for byte against the initial working-tree hashes. Controls cover the prior native tests and Tasks 03b, 03b.1, 04 and 05b, the 06a.1 section tangent and ownership histories, and B02/P01 for both modern element families. C01b controls replay the full-overlap quad and flexible projected J2 case. C02 replays the projected-material failure with both standard and guarded lifecycle handling, with the archived local commitment and global acceptance outcomes. The A+B2 geometry library is used only for the contact comparisons. These material-point tests qualify trial and accepted-point behavior. Global model restoration remains a separate problem. [Stock regression](../results/five_component_qualification/regression/stock/summary.json) [Contact regression](../results/five_component_qualification/regression/contact/summary.json)
+
+Native timings cover the stress, tangent, combined, finalize and complete accepted-history boundaries. The same probe measures both laws on the subspace and the new law on general loading. The archive reports medians and median absolute deviations from three single-core process runs with rotated order, warm-up, poisoned outputs and verified binary paths. The disassembly verifies a maximum of one integration call along any response path. [Native timing table](../results/five_component_qualification/native_timing_summary.csv) [Reproduction and evidence](../results/five_component_qualification/REPRODUCE.md)
+
+| Native operation | Three-component subspace | Five-component subspace | Five-component mixed |
+|---|---:|---:|---:|
+| Elastic combined | 26.0 ± 0.9 | 75.3 ± 0.8 | 81.3 ± 2.1 |
+| Plastic combined | 131.0 ± 1.4 | 200.7 ± 0.7 | 207.7 ± 2.5 |
+| Plastic finalization | 128.9 ± 1.7 | 170.4 ± 1.8 | 179.3 ± 4.9 |
+| Complete accepted increment | 186.2 ± 1.5 | 294.6 ± 2.2 | 314.4 ± 5.8 |
+
+Values are median ± median absolute deviation in ns per operation or increment.
+
+## Task 07b section interface proposal
+
+The modern CSDSG3 and MITC4 elements send eight generalized strains in the order `exx, eyy, gxy, kxx, kyy, kxy, gyz, gxz`. The current thickness integrator sends three membrane-plus-bending strains to a layer and adds a separately integrated elastic shear block. A future wrapper must build a layer map `B(z)` with three rows for `e_m + z k` in the section sign convention and two rows for the YZ and XZ shear strains. Derive and verify `B(z)` from each element's local basis, curvature signs and shear interpolation.
+
+At each layer use the same `B(z)` for the layer strain and virtual work. Integrating `B^T sigma dz` gives the generalized resultants and integrating `B^T C B dz` gives the full 8×8 section tangent for a fixed map. The matrix includes membrane/shear and bending/shear blocks and the cross derivatives between the two shears. Recover the elastic limit and resulting shear force with both families before qualifying plastic coupling.
+
+Treat shear correction and stabilization as work-conjugate parts of the mapping. For an elastic target shear stiffness scaled by a factor, applying its square root in both dual maps is one candidate for linear verification. In plastic flow, justify the assumed through-thickness shear profile and its normalization because that profile changes where yielding starts and how the layers dissipate energy. Qualify through-thickness resolution, pure and combined shear, asymmetric partial yield under bending, and generalized virtual work. Give each surface integration point and layer its own law instance and commit from the accepted generalized target. The analysis retains the existing CSDSG3 and MITC4 element interface at eight components while requiring a new section-level compatibility check and layer mapping.
