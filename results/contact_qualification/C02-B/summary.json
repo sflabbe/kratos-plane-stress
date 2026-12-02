@@ -1,0 +1,24 @@
+{
+  "gate": "C02-B",
+  "status": "PASS WITH DOCUMENTED LIMITATIONS",
+  "rows": {
+    "analytical_active_region_checks": 6,
+    "active_boundary_sweep": 152,
+    "pressure_moment_comparison": 152,
+    "quadrature_refinement": 557,
+    "frictional_quadrature_checks": 140
+  },
+  "failed_rows": {
+    "analytical_active_region_checks": 0,
+    "active_boundary_sweep": 0,
+    "pressure_moment_comparison": 0,
+    "quadrature_refinement": 0,
+    "frictional_quadrature_checks": 0
+  },
+  "max_affine_force_error_N": 0.14457919196622182,
+  "max_affine_pressure_first_moment_error_Nmm": 0.8582456322360024,
+  "flexible_steps": 6,
+  "mesh_rows": 12,
+  "final_fixed_configuration_error_N": -2.8834662359317633,
+  "final_refined_equilibrium_force_error_N": -2.125369423338526
+}

@@ -1,0 +1,10 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/fixed_face_penalty
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a:/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer:/mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06b
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+PASS: open, stick, slip, reversal, recontact, yield cap, local and 48-DOF FD, action-reaction, offset moments, area scaling, covariance, clearance, empty pair
+Exit status: 0

@@ -1,0 +1,3 @@
+case,same_trial,friction_committed,plasticity_committed,status
+combined_projected,True,True,True,PASS
+combined_constrained,True,True,True,PASS

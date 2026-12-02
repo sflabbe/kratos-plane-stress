@@ -1,0 +1,27 @@
+{
+  "task": "C02",
+  "status": "qualified_within_V1",
+  "gate_status": {
+    "A": "PASS",
+    "B": "PASS WITH DOCUMENTED LIMITATIONS",
+    "C": "PASS"
+  },
+  "baseline_runs": 43,
+  "final_regression_runs": 21,
+  "baseline_status": "PASS",
+  "final_regression_status": "PASS",
+  "same_loaded_libraries": true,
+  "g01d_dependency": "C01b standalone translated-edge intermittence retained. C02 full and partial controls reproduced.",
+  "execution_count": 94,
+  "expected_verification_failfast_exits": [
+    "gate_C_combined_constrained_guarded",
+    "gate_C_combined_projected_guarded",
+    "gate_C_friction_guarded",
+    "gate_C_material_constrained_guarded",
+    "gate_C_material_projected_guarded",
+    "gate_C_opening_guarded"
+  ],
+  "unexpected_exits": {},
+  "missing_expected_failfast_exits": [],
+  "executions_log": "execution_index.log"
+}

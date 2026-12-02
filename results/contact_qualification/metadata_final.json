@@ -1,0 +1,94 @@
+{
+  "environment": "G",
+  "source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "source_path": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+  "source_status": "## bugfix/exact-mortar-segmentation\n M kratos/tests/test_exact_integration.py\n M kratos/utilities/exact_mortar_segmentation_utility.cpp\n M kratos/utilities/exact_mortar_segmentation_utility.h",
+  "interposition_source_revision": "0c666cfadd9b1a878b81242ba3d28e0b735f1458",
+  "interposition_source_status": "## HEAD (no branch)\n M kratos/tests/test_exact_integration.py\n M kratos/utilities/exact_mortar_segmentation_utility.cpp\n M kratos/utilities/exact_mortar_segmentation_utility.h",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "build": [
+    "CMAKE_BUILD_TYPE:STRING=Release",
+    "CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/g++-13",
+    "CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG"
+  ],
+  "threading": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "dynamic_environment": {
+    "LD_LIBRARY_PATH": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs",
+    "LD_PRELOAD": "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so",
+    "PYTHONPATH": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a:/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer:/mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06b"
+  },
+  "mapped": {
+    "AB2.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so",
+      "sha256": "c8ce78230266df55e64dd92d182a29f79d824e169f5140207fca8ac148f2a85f"
+    },
+    "Kratos.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/Kratos.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "f1cbfb41933fb4873e1952da550d6bea4b9028edc067541a316b5f8340afffc8"
+    },
+    "KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "64186b6fc0c994a1eabadf1cba758d062b6f1f069f2e3c10718b1697b1bd3641"
+    },
+    "KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "fcfd2a000da0334f2e586e7988a20a069d119ca471d89128564fdeb0c981bf7b"
+    },
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020"
+    },
+    "KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "b9ae1cb82474a2ad6757efcf5f3feac17bda07cd498bec5e55a00300b7dccc5f"
+    },
+    "KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746"
+    },
+    "libKratosConstitutiveLawsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+      "sha256": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+    },
+    "libKratosContactStructuralMechanicsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosContactStructuralMechanicsCore.so",
+      "sha256": "1268b9b0d83fe24b6ff8fbdb9eb7e6e2a1cf8da5dec9741ece6185d0bc23dcdb"
+    },
+    "libKratosCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+      "sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+    },
+    "libKratosShellConstitutiveLawsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so",
+      "sha256": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354"
+    },
+    "libKratosShellContactCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellContactCore.so",
+      "sha256": "480876aa5d4a0f42802ad21e0f8026b18cd416357303b290f41d3aa5aec2cbf8"
+    },
+    "libKratosStructuralMechanicsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+      "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+    }
+  },
+  "ldd": {
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "linux-vdso.so.1 (0x00007ffdd65c4000)\n\t/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so (0x0000718784304000)\n\tlibKratosShellConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so (0x0000718784107000)\n\tlibKratosConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so (0x0000718782800000)\n\tlibKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so (0x0000718781400000)\n\tlibKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so (0x000071877e000000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007187840dc000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x000071877dc00000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000718782710000)\n\tlibgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x0000718784085000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007187826e3000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000071877da0c000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007187845cb000)",
+    "KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so": "linux-vdso.so.1 (0x00007ffc4ab12000)\n\t/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so (0x00007313c76fc000)\n\tlibKratosShellContactCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellContactCore.so (0x00007313c7521000)\n\tlibKratosContactStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosContactStructuralMechanicsCore.so (0x00007313c4a00000)\n\tlibKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so (0x00007313c3600000)\n\tlibKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so (0x00007313c0200000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007313c74f6000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007313bfe00000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007313c7406000)\n\tlibgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x00007313c73af000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007313c7382000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007313c480c000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007313c79af000)",
+    "libKratosShellConstitutiveLawsCore.so": "linux-vdso.so.1 (0x00007ffc4e5af000)\n\t/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so (0x0000743ac2218000)\n\tlibKratosConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so (0x0000743ac0800000)\n\tlibKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so (0x0000743abf400000)\n\tlibKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so (0x0000743abc000000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x0000743ac21ed000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000743abbc00000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000743ac20fd000)\n\tlibgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x0000743ac20a8000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000743ac207b000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000743ac060c000)\n\t/lib64/ld-linux-x86-64.so.2 (0x0000743ac2574000)",
+    "libKratosShellContactCore.so": "linux-vdso.so.1 (0x00007ffe731d4000)\n\t/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so (0x000077bbe67fe000)\n\tlibKratosContactStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosContactStructuralMechanicsCore.so (0x000077bbe3e00000)\n\tlibKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so (0x000077bbe2a00000)\n\tlibKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so (0x000077bbdf600000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x000077bbe67d3000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x000077bbdf200000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x000077bbe3d10000)\n\tlibgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x000077bbe677e000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x000077bbe6751000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000077bbdf00c000)\n\t/lib64/ld-linux-x86-64.so.2 (0x000077bbe6b38000)"
+  },
+  "fused_projected_symbol": [
+    "000000000019d090 T Kratos::PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(Kratos::ConstitutiveLaw::Parameters&)"
+  ],
+  "kernel": "Linux 6.6.87.2-microsoft-standard-WSL2",
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "build_flags": [
+    "CMAKE_CXX_FLAGS:STRING=",
+    "CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG"
+  ]
+}

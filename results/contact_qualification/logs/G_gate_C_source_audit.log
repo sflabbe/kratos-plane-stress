@@ -1,0 +1,10 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -X faulthandler -u -m scripts.taskc02.source_audit /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-C
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a:/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer:/mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06b
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+Audited 8 source files and 13 state owners.
+Exit status: 0

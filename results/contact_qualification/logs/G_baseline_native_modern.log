@@ -1,0 +1,44 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/baseline_native && /usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.probes /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/baseline_native.json
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a:/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer:/mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06b
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+Importing    KratosShellConstitutiveLawsApplication 
+native_local_system_checks 4 rows; 0 failed
+contact_tangent_checks 16 rows; 0 failed
+contact_history_checks 12 rows; 0 failed
+input_validation_checks 14 rows; 0 failed
+Deregistering ShellContactApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering KratosMultiphysics
+Deregistering ShellConstitutiveLawsApplication
+Exit status: 0

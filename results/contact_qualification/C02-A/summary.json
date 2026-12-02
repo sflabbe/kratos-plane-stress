@@ -1,0 +1,50 @@
+{
+  "gate": "C02-A",
+  "status": "PASS",
+  "rows": {
+    "geometry_checks": 288,
+    "tangent_branch_coverage": 11424,
+    "native_tangent_checks": 68,
+    "orientation_covariance": 68,
+    "virtual_work_checks": 64,
+    "pointwise_tangent_checks": 16,
+    "scale_checks": 12,
+    "friction_history_checks": 68,
+    "friction_work_diagnostics": 48,
+    "history_ownership_checks": 10,
+    "mixed_active_state_checks": 4
+  },
+  "failed_rows": {
+    "geometry_checks": 0,
+    "tangent_branch_coverage": 0,
+    "native_tangent_checks": 0,
+    "orientation_covariance": 0,
+    "virtual_work_checks": 0,
+    "pointwise_tangent_checks": 0,
+    "scale_checks": 0,
+    "friction_history_checks": 0,
+    "friction_work_diagnostics": 0,
+    "history_ownership_checks": 0,
+    "mixed_active_state_checks": 0
+  },
+  "max_tangent_scaled_relative": 6.282691175468101e-11,
+  "native_columns": 2856,
+  "seed": 625859,
+  "finite_rotation_objectivity": "outside the fixed-reference qualification",
+  "isolated_contact_material_commits": [
+    {
+      "owner": "contact-only commit with projected J2 shell",
+      "state_observation": "direct material, indirect contact",
+      "contact_probe_change_N": 57.32451089490761,
+      "material_alpha_change": 0.0,
+      "status": "PASS"
+    },
+    {
+      "owner": "shell-only commit in Slave submodel part",
+      "state_observation": "direct material, indirect contact",
+      "contact_probe_change_N": 0.0,
+      "material_alpha_change": 0.0014819424365074818,
+      "status": "PASS"
+    }
+  ]
+}

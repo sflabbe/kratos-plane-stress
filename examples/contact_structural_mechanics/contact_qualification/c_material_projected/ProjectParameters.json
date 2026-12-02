@@ -1,0 +1,1141 @@
+{
+  "problem_data": {
+    "problem_name": "c_material_projected",
+    "parallel_type": "OpenMP",
+    "start_time": 0.0,
+    "end_time": 8.0,
+    "echo_level": 1
+  },
+  "solver_settings": {
+    "solver_type": "Static",
+    "model_part_name": "Structure",
+    "domain_size": 3,
+    "analysis_type": "non_linear",
+    "echo_level": 1,
+    "model_import_settings": {
+      "input_type": "mdpa",
+      "input_filename": "Mesh"
+    },
+    "material_import_settings": {
+      "materials_filename": "StructuralMaterials.json"
+    },
+    "time_stepping": {
+      "time_step": 1.0
+    },
+    "rotation_dofs": true,
+    "compute_reactions": true,
+    "move_mesh_flag": false,
+    "builder_and_solver_settings": {
+      "type": "block"
+    },
+    "convergence_criterion": "residual_criterion",
+    "residual_relative_tolerance": 1e-08,
+    "residual_absolute_tolerance": 1e-08,
+    "max_iteration": 35,
+    "linear_solver_settings": {
+      "solver_type": "skyline_lu_factorization"
+    },
+    "computing_sub_model_part_name": ""
+  },
+  "processes": {
+    "constraints_process_list": [
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            "0.0*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            "0.00015000000000000001*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            "0.00045*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            "0.0008500000000000001*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            "0.0012000000000000001*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            "0.0015*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            "0.001875*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Master",
+          "variable_name": "ROTATION",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Slave",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            "0.00285*x",
+            0.0,
+            null
+          ],
+          "constrained": [
+            true,
+            true,
+            false
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "DISPLACEMENT",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            null,
+            null,
+            0.0
+          ],
+          "constrained": [
+            false,
+            false,
+            true
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.SlaveBoundary",
+          "variable_name": "ROTATION",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "constrained": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    ],
+    "loads_process_list": [
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            0.75,
+            1.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -2.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            1.75,
+            2.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -25.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            2.75,
+            3.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -60.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            3.75,
+            4.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -90.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            4.75,
+            5.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -110.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            5.75,
+            6.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -120.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            6.75,
+            7.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -130.0
+          ]
+        }
+      },
+      {
+        "python_module": "assign_vector_variable_to_conditions_process",
+        "kratos_module": "KratosMultiphysics",
+        "Parameters": {
+          "model_part_name": "Structure.Load1",
+          "variable_name": "POINT_LOAD",
+          "interval": [
+            7.75,
+            8.25
+          ],
+          "value": [
+            0.0,
+            0.0,
+            -235.0
+          ]
+        }
+      }
+    ],
+    "auxiliar_process_list": [
+      {
+        "python_module": "assign_fixed_shell_contact_pairs_process",
+        "kratos_module": "KratosMultiphysics.ShellContactApplication",
+        "process_name": "AssignFixedShellContactPairsProcess",
+        "Parameters": {
+          "model_part_name": "Structure",
+          "first_condition_id": 100,
+          "properties_id": 3,
+          "pairs": [
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              4
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "output_processes": {}
+}

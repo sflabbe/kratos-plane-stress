@@ -1,0 +1,130 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_C_ambiguous_status",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle status_control /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_status_control.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_ambiguous_status.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_friction_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_friction_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_friction_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_friction_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_friction_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_friction_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_friction_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_friction_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_opening_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_opening_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_opening_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_opening_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_opening_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_opening_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_opening_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_opening_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_material_projected_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_material_projected_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_material_projected_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_material_projected_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_material_projected_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_material_projected_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_material_projected_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_material_projected_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_material_constrained_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_material_constrained_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_material_constrained_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_material_constrained_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_material_constrained_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_material_constrained_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_material_constrained_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_material_constrained_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_combined_projected_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_combined_projected_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_combined_projected_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_combined_projected_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_combined_projected_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_combined_projected_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_combined_projected_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_combined_projected_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_combined_constrained_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_combined_constrained_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_combined_constrained_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_combined_constrained_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_combined_constrained_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_combined_constrained_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_combined_constrained_guarded.json",
+    "exit_status": 2,
+    "log": "logs/G_gate_C_combined_constrained_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_continuation_standard",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_continuation_standard",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle standard /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_continuation_standard.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_continuation_standard.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_continuation_guarded",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_continuation_guarded",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle guarded /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_continuation_guarded.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_continuation_guarded.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_qualification",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.gate_c /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-C /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_qualification.log"
+  }
+]

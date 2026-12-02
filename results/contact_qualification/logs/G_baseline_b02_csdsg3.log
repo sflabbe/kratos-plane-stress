@@ -1,0 +1,146 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/baseline_structural_b02_csdsg3 && /usr/bin/python3 -X faulthandler -u MainKratos.py
+CONTACT_ENV=G
+LD_LIBRARY_PATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+LD_PRELOAD=/home/sebastian/task03a-kratos-v10.4.3/g01d/AB2.so
+PYTHONPATH=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install:/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs:/mnt/c/Users/sflab/kratos-plane-stress:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a:/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc01b/observer:/mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer:/mnt/c/Users/sflab/kratos-plane-stress/scripts/task06b
+OMP_NUM_THREADS=1
+OPENBLAS_NUM_THREADS=1
+MKL_NUM_THREADS=1
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/baseline_structural_b02_csdsg3/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 10 nodes read]
+ModelPartIO:   [Reading Elements : 8 elements read] [Type: CSDSG3ThickShellLinearElement3D3N]
+ModelPartIO:   [Reading Conditions : 10 conditions read] [Type: PointLoadCondition3D1N]
+ModelPartIO:   [Total Lines Read : 63]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 1
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 10
+        Number of Properties  : 1
+        Number of Elements    : 8
+        Number of Conditions  : 10
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 10
+            Number of Properties  : 0
+            Number of Elements    : 8
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  1.0 
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  2.0 
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  3.0 
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  4.0 
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  5.0 
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  6.0 
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  7.0 
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  8.0 
+::[KSM Simulation]:: : STEP:  9 
+::[KSM Simulation]:: : TIME:  9.0 
+::[KSM Simulation]:: : STEP:  10 
+::[KSM Simulation]:: : TIME:  10.0 
+::[KSM Simulation]:: : STEP:  11 
+::[KSM Simulation]:: : TIME:  11.0 
+::[KSM Simulation]:: : STEP:  12 
+::[KSM Simulation]:: : TIME:  12.0 
+::[KSM Simulation]:: : STEP:  13 
+::[KSM Simulation]:: : TIME:  13.0 
+::[KSM Simulation]:: : STEP:  14 
+::[KSM Simulation]:: : TIME:  14.0 
+::[KSM Simulation]:: : STEP:  15 
+::[KSM Simulation]:: : TIME:  15.0 
+::[KSM Simulation]:: : STEP:  16 
+::[KSM Simulation]:: : TIME:  16.0 
+::[KSM Simulation]:: : STEP:  17 
+::[KSM Simulation]:: : TIME:  17.0 
+::[KSM Simulation]:: : STEP:  18 
+::[KSM Simulation]:: : TIME:  18.0 
+::[KSM Simulation]:: : STEP:  19 
+::[KSM Simulation]:: : TIME:  19.0 
+::[KSM Simulation]:: : STEP:  20 
+::[KSM Simulation]:: : TIME:  20.0 
+::[KSM Simulation]:: : STEP:  21 
+::[KSM Simulation]:: : TIME:  21.0 
+::[KSM Simulation]:: : STEP:  22 
+::[KSM Simulation]:: : TIME:  22.0 
+::[KSM Simulation]:: : STEP:  23 
+::[KSM Simulation]:: : TIME:  23.0 
+::[KSM Simulation]:: : STEP:  24 
+::[KSM Simulation]:: : TIME:  24.0 
+::[KSM Simulation]:: : STEP:  25 
+::[KSM Simulation]:: : TIME:  25.0 
+::[KSM Simulation]:: : STEP:  26 
+::[KSM Simulation]:: : TIME:  26.0 
+::[KSM Simulation]:: : STEP:  27 
+::[KSM Simulation]:: : TIME:  27.0 
+::[KSM Simulation]:: : STEP:  28 
+::[KSM Simulation]:: : TIME:  28.0 
+::[KSM Simulation]:: : STEP:  29 
+::[KSM Simulation]:: : TIME:  29.0 
+::[KSM Simulation]:: : STEP:  30 
+::[KSM Simulation]:: : TIME:  30.0 
+::[KSM Simulation]:: : STEP:  31 
+::[KSM Simulation]:: : TIME:  31.0 
+::[KSM Simulation]:: : STEP:  32 
+::[KSM Simulation]:: : TIME:  32.0 
+::[KSM Simulation]:: : Analysis -END-  
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+Exit status: 0

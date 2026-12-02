@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">C02-A nonproportional friction</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Tangential traction x [MPa]</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Tangential traction y [MPa]</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-0.0651</text>
+<text x="90.00" y="394.00" text-anchor="end" >-0.0627</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >-0.0384</text>
+<text x="90.00" y="329.60" text-anchor="end" >-0.0441</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >-0.0117</text>
+<text x="90.00" y="265.20" text-anchor="end" >-0.0254</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >0.015</text>
+<text x="90.00" y="200.80" text-anchor="end" >-0.00672</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >0.0417</text>
+<text x="90.00" y="136.40" text-anchor="end" >0.012</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >0.0684</text>
+<text x="90.00" y="72.00" text-anchor="end" >0.0306</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="429.60,173.63 429.60,173.63 521.30,197.77 752.81,110.92 752.81,110.92 577.32,378.07 226.20,354.86 123.19,79.93 123.19,79.93 262.46,122.52 429.60,173.63 429.60,173.63 480.54,242.60" stroke="#165a91" stroke-width="2" fill="none"/>
+<circle cx="429.60" cy="173.63" r="2.7" fill="#165a91"/>
+<circle cx="429.60" cy="173.63" r="2.7" fill="#165a91"/>
+<circle cx="521.30" cy="197.77" r="2.7" fill="#165a91"/>
+<circle cx="752.81" cy="110.92" r="2.7" fill="#165a91"/>
+<circle cx="752.81" cy="110.92" r="2.7" fill="#165a91"/>
+<circle cx="577.32" cy="378.07" r="2.7" fill="#165a91"/>
+<circle cx="226.20" cy="354.86" r="2.7" fill="#165a91"/>
+<circle cx="123.19" cy="79.93" r="2.7" fill="#165a91"/>
+<circle cx="123.19" cy="79.93" r="2.7" fill="#165a91"/>
+<circle cx="262.46" cy="122.52" r="2.7" fill="#165a91"/>
+<circle cx="429.60" cy="173.63" r="2.7" fill="#165a91"/>
+<circle cx="429.60" cy="173.63" r="2.7" fill="#165a91"/>
+<circle cx="480.54" cy="242.60" r="2.7" fill="#165a91"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >Accepted traction path</text>
+</g>
+</svg>

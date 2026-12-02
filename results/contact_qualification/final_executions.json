@@ -1,0 +1,170 @@
+[
+  {
+    "environment": "G",
+    "case": "final_provenance",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.modern",
+    "exit_status": 0,
+    "log": "logs/G_final_provenance.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_portable_inputs",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m unittest -v tests.test_contact_canonical_inputs",
+    "exit_status": 0,
+    "log": "logs/G_final_portable_inputs.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_kernel",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/fixed_face_penalty",
+    "exit_status": 0,
+    "log": "logs/G_final_kernel.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_native_legacy",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m unittest -v tests.test_contact_canonical_native",
+    "exit_status": 0,
+    "log": "logs/G_final_native_legacy.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_legacy_normal_full_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_legacy_normal_full_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_legacy_normal_full_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_area_normal_full_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_legacy_normal_full_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_final_area_normal_full_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_legacy_normal_partial_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_legacy_normal_partial_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_legacy_normal_partial_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_area_normal_partial_overlap",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_legacy_normal_partial_overlap",
+    "command": "/usr/bin/python3 -X faulthandler -u -m tests.observe_contact_baseline",
+    "exit_status": 0,
+    "log": "logs/G_final_area_normal_partial_overlap.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_n01_full_tri",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_n01_full_tri",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_n01_full_tri.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_n02_tri_slave",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_n02_tri_slave",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_n02_tri_slave.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_f01_cycle_quad",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_f01_cycle_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_f01_cycle_quad.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_e01_free_quad",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_e01_free_quad",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_e01_free_quad.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_e02_flexible",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_e02_flexible",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_e02_flexible.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_e03_projected",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_e03_projected",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_e03_projected.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_e03_constrained",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_e03_constrained",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_e03_constrained.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_native_modern",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_native",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.probes /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/final_native.json",
+    "exit_status": 0,
+    "log": "logs/G_final_native_modern.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_fused",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts",
+    "exit_status": 0,
+    "log": "logs/G_final_fused.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_b02_csdsg3",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_structural_b02_csdsg3",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_b02_csdsg3.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_b02_mitc4",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_structural_b02_mitc4",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_b02_mitc4.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_p01_csdsg3",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_structural_p01_csdsg3",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_p01_csdsg3.log"
+  },
+  {
+    "environment": "G",
+    "case": "final_p01_mitc4",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/final_structural_p01_mitc4",
+    "command": "/usr/bin/python3 -X faulthandler -u MainKratos.py",
+    "exit_status": 0,
+    "log": "logs/G_final_p01_mitc4.log"
+  }
+]

@@ -1,0 +1,12 @@
+case,standard,guarded,standard_failed_finalized,standard_failed_output,guarded_failed_finalized,guarded_failed_output,last_step,last_native_status,same_failed_trial,status,status_source,captured_calls
+friction,completed,unaccepted_step,True,True,False,False,5,False,True,PASS,,
+opening,completed,unaccepted_step,True,True,False,False,5,False,True,PASS,,
+material_projected,completed,unaccepted_step,True,True,False,False,8,False,True,PASS,,
+material_constrained,completed,unaccepted_step,True,True,False,False,8,False,True,PASS,,
+combined_projected,completed,unaccepted_step,True,True,False,False,8,False,True,PASS,,
+combined_constrained,completed,unaccepted_step,True,True,False,False,8,False,True,PASS,,
+explicit_status_None,,,,,,,,,,PASS,synthetic guard API control,"['initialize', 'solve']"
+explicit_status_0,,,,,,,,,,PASS,synthetic guard API control,"['initialize', 'solve']"
+explicit_status_1,,,,,,,,,,PASS,synthetic guard API control,"['initialize', 'solve']"
+explicit_status_'converged',,,,,,,,,,PASS,synthetic guard API control,"['initialize', 'solve']"
+explicit_status_False,,,,,,,,,,PASS,synthetic guard API control,"['initialize', 'solve']"

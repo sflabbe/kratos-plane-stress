@@ -1,0 +1,28 @@
+{
+  "gate": "C02-C",
+  "status": "PASS",
+  "failed_checks": {
+    "failed_step_reproducer": 0,
+    "finalization_call_trace": 0,
+    "friction_commit_comparison": 0,
+    "opening_history_comparison": 0,
+    "material_commit_comparison": 0,
+    "combined_history_comparison": 0,
+    "fail_fast_success_controls": 0,
+    "fail_fast_failure_controls": 0,
+    "fresh_model_replay": 0
+  },
+  "evidence_rows": {
+    "failed_step_reproducer": 100,
+    "finalization_call_trace": 888,
+    "friction_commit_comparison": 3,
+    "opening_history_comparison": 1,
+    "material_commit_comparison": 4,
+    "combined_history_comparison": 2,
+    "fail_fast_success_controls": 7,
+    "fail_fast_failure_controls": 11,
+    "fresh_model_replay": 1
+  },
+  "actual_failure_cases": 6,
+  "scope": "fail-fast verification termination before accepted-step finalization"
+}

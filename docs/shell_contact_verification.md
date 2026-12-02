@@ -63,6 +63,13 @@ broader orientation, history, tangent and solver lifecycle gates.
 
 ## C2 — Qualification before any upstream proposal
 
+C02-A passed the bounded geometry, orientation, history, virtual-work and
+smooth-tangent campaign. C02-B established the limitations of fixed
+samples at moving active boundaries. C02-C verified termination before
+accepted finalization and replay from a fresh model. The observed failed
+standard finalization changes both friction and material histories.
+[Qualification findings](contact_qualification_findings.md)
+
 - Reproduce the pinned segmentation geometry independently for 100/75/50/25/0 percent overlap, including rotated in-plane meshes and mixed TRI3/QUAD4 pairs. Assert area and constant-pressure resultants; preserve raw quadrature evidence. Any discrepancy belongs in a standalone stock reproduction, not a corrective weight hack.
 - Native local system finite-difference test over all translation and rotation columns with fixed committed history; test rotations and offsets explicitly. Verify residual sign, nonsymmetric slip tangent, trial/commit behavior, and equilibrium/reaction moments. Require native global Newton convergence with free DOFs, not only prescribed patches.
 - Validate that a common small rigid motion of initially coincident physical faces produces no spurious relative motion. Quantify the small-motion approximation when gap and rotation are nonzero. Add a precise rotational scope or extend the formulation only if evidence requires it.

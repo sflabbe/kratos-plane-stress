@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">C02-B active region and fixed samples</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Boundary cut [mm]</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Active area [mm²]</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-0.0747</text>
+<text x="90.00" y="394.00" text-anchor="end" >-3.55</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >2.97</text>
+<text x="90.00" y="329.60" text-anchor="end" >15.6</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >6.02</text>
+<text x="90.00" y="265.20" text-anchor="end" >34.8</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >9.07</text>
+<text x="90.00" y="200.80" text-anchor="end" >54</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >12.1</text>
+<text x="90.00" y="136.40" text-anchor="end" >73.2</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >15.2</text>
+<text x="90.00" y="72.00" text-anchor="end" >92.4</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="123.19,378.07 141.30,378.07 141.70,378.07 144.57,378.05 152.88,377.79 160.22,377.33 178.74,375.22 197.26,371.72 215.78,366.85 234.30,360.61 252.81,352.98 271.33,343.99 289.85,333.61 308.37,321.86 326.89,308.82 345.41,295.52 363.93,282.22 382.44,268.91 400.96,255.61 419.48,242.30 438.00,229.00 456.52,215.70 475.04,202.39 493.56,189.09 512.07,175.78 530.59,162.48 549.11,149.18 567.63,136.14 586.15,124.39 604.67,114.01 623.19,105.02 641.70,97.39 660.22,91.15 678.74,86.28 697.26,82.78 715.78,80.67 734.30,79.93 752.81,79.93" stroke="#165a91" stroke-width="2" fill="none"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >Analytical clipping</text>
+<polyline points="123.19,378.07 141.30,378.07 141.70,378.07 144.57,378.07 152.88,378.07 160.22,378.07 178.74,378.07 197.26,378.07 215.78,361.68 234.30,345.29 252.81,345.29 271.33,345.29 289.85,311.99 308.37,311.99 326.89,311.99 345.41,295.60 363.93,295.60 382.44,295.60 400.96,262.30 419.48,262.30 438.00,229.00 456.52,195.70 475.04,195.70 493.56,162.40 512.07,162.40 530.59,162.40 549.11,146.01 567.63,146.01 586.15,146.01 604.67,112.71 623.19,112.71 641.70,112.71 660.22,96.32 678.74,79.93 697.26,79.93 715.78,79.93 734.30,79.93 752.81,79.93" stroke="#bb4b25" stroke-width="2" fill="none" stroke-dasharray="6 3"/>
+<path d="M326 457h20" stroke="#bb4b25" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="352.00" y="461.00" text-anchor="start" >Fixed quadrature</text>
+</g>
+</svg>

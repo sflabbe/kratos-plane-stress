@@ -1,0 +1,168 @@
+{
+  "states": [
+    {
+      "state": "historical nodal data",
+      "owner": "Node and solution-step buffer",
+      "mutation": "CloneTimeStep, constraints, scheme update",
+      "kind": "committed prefix plus trial buffer",
+      "supported_snapshot": "per-variable read/write and historical indices",
+      "copying_or_cloning": "buffer advances by cloning current slot",
+      "serialization": "ordinary model serialization supported",
+      "demonstrated_restoration": false,
+      "native_observation": "accepted/trial nodal solutions read",
+      "boundary_or_blocker": "must restore every slot and variable"
+    },
+    {
+      "state": "time and buffer",
+      "owner": "ModelPart and ProcessInfo",
+      "mutation": "AdvanceInTime increments STEP and clones time",
+      "kind": "advanced trial metadata",
+      "supported_snapshot": "public reads for time/step/buffer",
+      "copying_or_cloning": "partial copy is insufficient",
+      "serialization": "model serializer for supported entities",
+      "demonstrated_restoration": false,
+      "native_observation": "rejected step/time remains advanced",
+      "boundary_or_blocker": "restore history linkage and data"
+    },
+    {
+      "state": "DOF configuration",
+      "owner": "Node and Dof, builder",
+      "mutation": "process fixity, equation IDs and scheme update",
+      "kind": "mixed configuration and trial values",
+      "supported_snapshot": "individual values, fixity and IDs readable",
+      "copying_or_cloning": "Dof copy is not independent model",
+      "serialization": "model serializer for supported entities",
+      "demonstrated_restoration": false,
+      "native_observation": "four active DOFs recorded",
+      "boundary_or_blocker": "identity and constraints must be retained"
+    },
+    {
+      "state": "current coordinates",
+      "owner": "Node",
+      "mutation": "strategy prediction/update when move mesh enabled",
+      "kind": "trial coordinates",
+      "supported_snapshot": "coordinates readable and writable",
+      "copying_or_cloning": "model node copy is only a component",
+      "serialization": "geometry/node serialization supported",
+      "demonstrated_restoration": false,
+      "native_observation": "move_mesh_flag=false for tested plates",
+      "boundary_or_blocker": "restore coordinates consistently with DOFs"
+    },
+    {
+      "state": "process information",
+      "owner": "ProcessInfo",
+      "mutation": "advance, convergence and process callbacks",
+      "kind": "trial counters and state",
+      "supported_snapshot": "individual data and time access",
+      "copying_or_cloning": "partial copies do not capture all dependencies",
+      "serialization": "standard serialization for ProcessInfo",
+      "demonstrated_restoration": false,
+      "native_observation": "STEP, TIME and nonlinear iteration recorded",
+      "boundary_or_blocker": "restore chain and flags"
+    },
+    {
+      "state": "corotational quaternion and rotation history",
+      "owner": "Q4/T3 corotational transformation",
+      "mutation": "nonlinear iteration updates and accepted finalization",
+      "kind": "trial plus converged values",
+      "supported_snapshot": "serialized trace inspection",
+      "copying_or_cloning": "no independent contact-coupled clone demonstrated",
+      "serialization": "source provides orientation serialization",
+      "demonstrated_restoration": false,
+      "native_observation": "source audit, linear plates tested",
+      "boundary_or_blocker": "capture both trial and converged fields"
+    },
+    {
+      "state": "EAS internal modes",
+      "owner": "MITC4 element",
+      "mutation": "assembly and nonlinear iteration update, solution-step finalization",
+      "kind": "trial and converged element modes",
+      "supported_snapshot": "diagnostic trace where serialized",
+      "copying_or_cloning": "no restoration demonstrated",
+      "serialization": "element serializer includes EAS fields",
+      "demonstrated_restoration": false,
+      "native_observation": "source audit",
+      "boundary_or_blocker": "full cache congruence with nodal state"
+    },
+    {
+      "state": "inner law state",
+      "owner": "each J2 law instance per shell section layer",
+      "mutation": "material response and FinalizeMaterialResponse",
+      "kind": "committed strain, plasticity and stress plus transient work",
+      "supported_snapshot": "read-only committed layer trace via serializer",
+      "copying_or_cloning": "law-level clone exists",
+      "serialization": "law serialization exists",
+      "demonstrated_restoration": false,
+      "native_observation": "committed plastic stress, strain, alpha and dissipation compared",
+      "boundary_or_blocker": "mapping each instance and incidental mutable counters"
+    },
+    {
+      "state": "thickness-integrated section history",
+      "owner": "upstream wrapper per surface point",
+      "mutation": "element delegates to wrapper and per-layer material response",
+      "kind": "committed layer objects and trial response",
+      "supported_snapshot": "read-only element trace",
+      "copying_or_cloning": "wrapper Clone available, placement/state identity require verification",
+      "serialization": "serialized active wrapper blocks observed",
+      "demonstrated_restoration": false,
+      "native_observation": "qualified active derived sections inspected",
+      "boundary_or_blocker": "restore same point ownership and wrapper state"
+    },
+    {
+      "state": "friction history",
+      "owner": "contact condition and per-sample history vector",
+      "mutation": "FinalizeSolutionStep",
+      "kind": "committed slip anchor, trial return is temporary",
+      "supported_snapshot": "inferred from native RHS; private fields",
+      "copying_or_cloning": "single-array Clone explicitly rejected",
+      "serialization": "condition restart rejected",
+      "demonstrated_restoration": false,
+      "native_observation": "trial unchanged, failed standard finalization changes anchor",
+      "boundary_or_blocker": "no supported snapshot/restore; future API required"
+    },
+    {
+      "state": "contact sample ownership",
+      "owner": "contact condition",
+      "mutation": "reference initialization creates immutable projection and sample ordering",
+      "kind": "fixed reference state plus sample history identity",
+      "supported_snapshot": "reference area and duplicate native quadrature probe",
+      "copying_or_cloning": "V1 clone rejected",
+      "serialization": "V1 restart rejected",
+      "demonstrated_restoration": false,
+      "native_observation": "per-sample independence inferred",
+      "boundary_or_blocker": "restore projection identity with history atomically"
+    },
+    {
+      "state": "solver and strategy state",
+      "owner": "Newton strategy, scheme, criteria, builder and linear solver",
+      "mutation": "initialize/predict/iterate/finalize and reaction assembly",
+      "kind": "matrix, residual, increments, caches and options",
+      "supported_snapshot": "selected status and trace only",
+      "copying_or_cloning": "no supported full checkpoint demonstrated",
+      "serialization": "no full usable checkpoint established",
+      "demonstrated_restoration": false,
+      "native_observation": "residual/linear-solve counts measured; reactions assembled",
+      "boundary_or_blocker": "rebuild or snapshot caches consistently"
+    },
+    {
+      "state": "external process state",
+      "owner": "configured boundary, load and output processes",
+      "mutation": "initialize/finalize/output callbacks; possible external side effects",
+      "kind": "process-specific",
+      "supported_snapshot": "no generic capture",
+      "copying_or_cloning": "process-specific",
+      "serialization": "process-specific",
+      "demonstrated_restoration": false,
+      "native_observation": "actual finalize and output callbacks traced",
+      "boundary_or_blocker": "isolate side effects until acceptance; opt-in rollback contract"
+    }
+  ],
+  "proposed_boundary": "Snapshot the accepted state before AdvanceInTime. Isolate input, solve and output side effects until verified acceptance. Future rollback must restore every owner or reconstruct a fresh model.",
+  "future_acceptance": [
+    "known accepted prefix followed by rejected contact opening and combined plastic/sliding attempt",
+    "state-by-state equality to pre-attempt snapshot including buffer, EAS and material/contact histories",
+    "alternative continuation matches independently reconstructed accepted history",
+    "no failed-output or duplicate process effects",
+    "clone/restart contract and unsupported cases checked"
+  ]
+}

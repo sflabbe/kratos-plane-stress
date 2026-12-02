@@ -1,0 +1,26 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_B_pressure_b_plate_2x2",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/B_pressure_b_plate_2x2",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.plate /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/B_pressure_2x2.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_pressure_b_plate_2x2.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_pressure_b_plate_4x4",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/B_pressure_b_plate_4x4",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.plate /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/B_pressure_4x4.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_pressure_b_plate_4x4.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_pressure_compare",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.gate_b pressure /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-B /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_pressure_compare.log"
+  }
+]

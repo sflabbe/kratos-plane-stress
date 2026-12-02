@@ -1,0 +1,10 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_C_source_audit_final",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.source_audit /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-C",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_source_audit_final.log"
+  }
+]

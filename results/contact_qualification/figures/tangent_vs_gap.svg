@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">C02-B affine gap</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Gap at reference origin [mm]</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Normal tangent [N/mm]</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-0.243</text>
+<text x="90.00" y="394.00" text-anchor="end" >-7.11</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >-0.194</text>
+<text x="90.00" y="329.60" text-anchor="end" >31.3</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >-0.145</text>
+<text x="90.00" y="265.20" text-anchor="end" >69.6</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >-0.0963</text>
+<text x="90.00" y="200.80" text-anchor="end" >108</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >-0.0476</text>
+<text x="90.00" y="136.40" text-anchor="end" >146</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >0.0012</text>
+<text x="90.00" y="72.00" text-anchor="end" >185</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="123.19,79.93 141.70,79.93 160.22,80.67 178.74,82.78 197.26,86.28 215.78,91.15 234.30,97.39 252.81,105.02 271.33,114.01 289.85,124.39 308.37,136.14 326.89,149.18 345.41,162.48 363.93,175.78 382.44,189.09 400.96,202.39 419.48,215.70 438.00,229.00 456.52,242.30 475.04,255.61 493.56,268.91 512.07,282.22 530.59,295.52 549.11,308.82 567.63,321.86 586.15,333.61 604.67,343.99 623.19,352.98 641.70,360.61 660.22,366.85 678.74,371.72 697.26,375.22 715.78,377.33 723.12,377.79 731.43,378.05 734.30,378.07 734.70,378.07 752.81,378.07" stroke="#165a91" stroke-width="2" fill="none"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >Analytical clipping</text>
+<polyline points="123.19,79.93 141.70,79.93 160.22,79.93 178.74,79.93 197.26,79.93 215.78,96.32 234.30,112.71 252.81,112.71 271.33,112.71 289.85,146.01 308.37,146.01 326.89,146.01 345.41,162.40 363.93,162.40 382.44,162.40 400.96,195.70 419.48,195.70 438.00,229.00 456.52,262.30 475.04,262.30 493.56,295.60 512.07,295.60 530.59,295.60 549.11,311.99 567.63,311.99 586.15,311.99 604.67,345.29 623.19,345.29 641.70,345.29 660.22,361.68 678.74,378.07 697.26,378.07 715.78,378.07 723.12,378.07 731.43,378.07 734.30,378.07 734.70,378.07 752.81,378.07" stroke="#bb4b25" stroke-width="2" fill="none" stroke-dasharray="6 3"/>
+<path d="M326 457h20" stroke="#bb4b25" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="352.00" y="461.00" text-anchor="start" >Production quadrature</text>
+</g>
+</svg>

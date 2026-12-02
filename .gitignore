@@ -33,3 +33,5 @@ vtk_output/
 !results/structural_benchmarks/**/*.csv
 # Task C01b portable contact verification evidence.
 !results/modern_shell_contact/**/*.csv
+# Task C02 portable contact qualification tables.
+!results/contact_qualification/**/*.csv

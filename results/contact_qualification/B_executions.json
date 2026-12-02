@@ -1,0 +1,42 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_B_patch_quadrature",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.gate_b patch /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-B /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_patch_quadrature.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_C01b_elastic_observe",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/B_c01b_flexible",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.observe /mnt/c/Users/sflab/kratos-plane-stress/results/modern_shell_contact/benchmark_definitions.json e02_flexible /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/B_c01b_flexible.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_C01b_elastic_observe.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_b_plate_2x2",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/b_plate_2x2",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.plate /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/b_plate_2x2.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_b_plate_2x2.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_b_plate_4x4",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/b_plate_4x4",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.plate /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/b_plate_4x4.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_b_plate_4x4.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_B_collect",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.gate_b collect /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-B /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02",
+    "exit_status": 0,
+    "log": "logs/G_gate_B_collect.log"
+  }
+]

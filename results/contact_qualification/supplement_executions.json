@@ -1,0 +1,26 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_C_source_audit",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.source_audit /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-C",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_source_audit.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_C_original_diagnostic",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_historical_diagnostic",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc01b.lifecycle /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/C_original_diagnostic.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_C_original_diagnostic.log"
+  },
+  {
+    "environment": "G",
+    "case": "gate_A_contact_material_ownership",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/G/C_contact_material_ownership",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.lifecycle ownership /mnt/c/Users/sflab/kratos-plane-stress/.build/taskc02/A_contact_material_ownership.json",
+    "exit_status": 0,
+    "log": "logs/G_gate_A_contact_material_ownership.log"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "environment": "G",
+    "case": "gate_A_geometry_history_tangent",
+    "cwd": "/mnt/c/Users/sflab/kratos-plane-stress",
+    "command": "/usr/bin/python3 -X faulthandler -u -m scripts.taskc02.gate_a /mnt/c/Users/sflab/kratos-plane-stress/results/contact_qualification/C02-A",
+    "exit_status": 0,
+    "log": "logs/G_gate_A_geometry_history_tangent.log"
+  }
+]
