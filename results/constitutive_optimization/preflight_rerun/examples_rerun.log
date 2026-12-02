@@ -1,0 +1,17 @@
+=== Task 06a preflight: canonical projected shell example rerun ===
+date_utc: 2026-12-02T00:37:50Z
+host: Linux SLDESKTOP 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+--- baseline (install=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline) ---
+core_sha256: fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5
+shellclaws_sha256: 5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f
+baseline j2_projected_shell_patch exit=0 vtk_files=8 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_baseline/j2_projected_shell_patch
+3b7accc833acef6ffc0575c5fea5b596d3b4ca66bde274cce3fb8b45f791f6a6  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_baseline/j2_projected_shell_patch/run.log
+baseline j2_projected_mitc4_patch exit=0 vtk_files=8 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_baseline/j2_projected_mitc4_patch
+4d34841914b83ef385103b7d74126e2d833345d8e813244fe9c18a8fbfcd00e3  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_baseline/j2_projected_mitc4_patch/run.log
+--- optimized (install=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install) ---
+core_sha256: fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5
+shellclaws_sha256: 5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354
+optimized j2_projected_shell_patch exit=0 vtk_files=8 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_optimized/j2_projected_shell_patch
+07ff1b5882bdc9eef57de649a2668b230fce02a6417319a7265ed30957d59521  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_optimized/j2_projected_shell_patch/run.log
+optimized j2_projected_mitc4_patch exit=0 vtk_files=8 cwd=/mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_optimized/j2_projected_mitc4_patch
+c785a260e680107c312fb6da77adee6a5b99c16e492e59c00f427aed0afa78bc  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_optimization/preflight_rerun/examples_optimized/j2_projected_mitc4_patch/run.log

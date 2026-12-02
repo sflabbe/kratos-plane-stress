@@ -1,0 +1,76 @@
+{
+  "environment": {
+    "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "kratos_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+    "python": "3.13.5",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "omp_num_threads": "1",
+    "lib_sha256": {
+      "libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+      "libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+      "libKratosShellConstitutiveLawsCore.so": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+      "libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+    },
+    "repo_head_note": "working tree of the owner repo; see git status"
+  },
+  "registered_inner_laws": {
+    "E": {
+      "name": "KirchhoffSaintVenantPlaneStress2DLaw",
+      "strain_size": 3,
+      "working_space_dimension": 2,
+      "kind": "elastic"
+    },
+    "P": {
+      "name": "PlaneStressJ2ProjectedLaw",
+      "strain_size": 3,
+      "working_space_dimension": 2,
+      "kind": "projected"
+    },
+    "C": {
+      "name": "PlaneStressJ2ElastoPlasticLaw",
+      "strain_size": 3,
+      "working_space_dimension": 2,
+      "kind": "constrained"
+    },
+    "S": {
+      "name": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises",
+      "strain_size": 3,
+      "working_space_dimension": 2,
+      "kind": "stock"
+    }
+  },
+  "wrapper": {
+    "name": "ThicknessIntegratedIsotropicConstitutiveLaw",
+    "strain_size": 8,
+    "working_space_dimension": 3
+  },
+  "quadrature_default_5": [
+    [
+      1.0,
+      0.5,
+      0.0,
+      -0.5,
+      -1.0
+    ],
+    [
+      0.16666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.16666666666666666
+    ]
+  ],
+  "stenberg_factor_h2_hmax_sqrt2": 0.7936507936507936,
+  "notes": [
+    "Wrapper: ThicknessIntegratedIsotropicConstitutiveLaw, VoigtSize=8 (3 membrane + 3 bending + 2 transverse shear), WorkingSpaceDimension=3.",
+    "Inner laws: plane-stress, strain size 3 (xx, yy, engineering gamma_xy), WorkingSpaceDimension=2.",
+    "Section strain map: eps(z) = [g0+z*g3, g1+z*g4, g2+z*g5], z from +h/2 (layer 0, top) to -h/2 (layer N-1, bottom).",
+    "Resultants: N_i = sum w sigma_i, M_i = sum w z sigma_i; transverse shear elastic only: V = stenberg * G * gamma * sum(w).",
+    "Thickness quadrature: composite Simpson, weights normalized to sum 1, physical weight = w*h; coordinates evenly spaced h/2 .. -h/2.",
+    "Stenberg shear factor: (5/6) t^2 / (t^2 + 0.1 h_max^2), h_max = max reference edge length of the element geometry.",
+    "Elements set COMPUTE_STRESS and COMPUTE_CONSTITUTIVE_TENSOR together with USE_ELEMENT_PROVIDED_STRAIN (CSDSG3 CalculateLocalSystem/LHS; MITC4 CalculateAll), so combined stress+tangent requests hit the fused Task 05b path of PlaneStressJ2ProjectedLaw.",
+    "CSDSG3ThickShellLinearElement3D3N: Triangle3D3, 6 DOFs/node (DISPLACEMENT+ROTATION), 3 surface GPs at edge midpoints, weight Area/3.",
+    "MITCThickShellElement3D4N: Quadrilateral3D4, 6 DOFs/node, 4 surface GPs (2x2 Gauss, dA = w*detJ), EAS membrane enhancement, MITC4 shear tying.",
+    "Corotational variants are the same classes instantiated with corotational coordinate transformations."
+  ]
+}

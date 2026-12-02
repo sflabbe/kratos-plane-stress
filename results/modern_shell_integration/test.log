@@ -1,0 +1,60 @@
+Task 06a verification test log
+============================================================
+
+Driver exit statuses:
+  section_verify exit=0
+  element_verify exit=0
+  run_examples exit=0
+
+--- section_verify.log (present, sha256=b64b1b74a45b0ad33dedcbfe5a3db37e7d66313a1c8ff6960fe9a2e21865ca00) ---
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+wrote interface_audit.json
+wrote section_elastic_comparison.csv 9 rows
+elastic coupling block max: 3.637978807091713e-12
+wrote section_plastic_comparison.csv 108 rows
+wrote section_tangent_comparison.csv 8 rows
+wrote section_history_checks.csv 9 rows
+wrote section_quadrature_refinement.csv 6 rows
+section_verify done
+Deregistering KratosMultiphysics
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+
+--- element_verify.log (present, sha256=3f0dc2a36608a66e239ea3a368448ad47817d7ef28bc80b2ff2b416e8e57477e) ---
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+wrote shell_patch_comparison.csv 32 rows
+wrote shell_bending_comparison.csv 18 rows
+wrote corotational_checks.csv 16 rows
+wrote element_history_checks.csv 2 rows
+element_verify done
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+--- run_examples.log (present, sha256=a93cf67413901f5561276f5edfc18e5d4b119544c0531f6ba9728c752cc6ba44) ---
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+finalize done: 230 hashed files
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+evidence files hashed in evidence_hashes.txt: 229 (+ test.log itself)

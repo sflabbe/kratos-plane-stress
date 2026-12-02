@@ -1,0 +1,185 @@
+{
+  "task": "06a",
+  "csv_status_counts": {
+    "section_elastic_comparison.csv": {
+      "3.000002999954935e-06": 1,
+      "1.0000000000005001e-06": 1,
+      "2.000000999949407e-06": 1,
+      "1.0000000000485066e-06": 2,
+      "3.3333333333343754e-07": 1,
+      "2.5000027907663026e-06": 1,
+      "2.5223319729169213e-16": 2
+    },
+    "section_plastic_comparison.csv": {
+      "OK": 108
+    },
+    "section_tangent_comparison.csv": {
+      "OK": 8
+    },
+    "section_history_checks.csv": {
+      "asymmetric top!=bot": 1,
+      "OK": 8
+    },
+    "section_quadrature_refinement.csv": {
+      "90.41994414017003": 1,
+      "0.5735479982511436": 1,
+      "10.018640324627086": 1,
+      "0.3984666898175533": 1,
+      "3.5873632576677323": 1,
+      "0.0848723240339666": 1
+    },
+    "shell_patch_comparison.csv": {
+      "OK": 32
+    },
+    "shell_bending_comparison.csv": {
+      "OK_PS_NOT_EXPOSED": 12,
+      "OK": 6
+    },
+    "shell_reaction_comparison.csv": {
+      "": 62,
+      "stock law elastic at STEP1/NLITER1; plastic native ref would be Nxx*L=4753.692494 Nxy*L=55.665709": 2,
+      "corotational finite-strain kinematics; GL strain in reference": 16
+    },
+    "corotational_checks.csv": {
+      "OK": 20,
+      "HARNESS_LIMITED": 12,
+      "FINDING_ROTATION_SPURIOUS": 16
+    },
+    "element_history_checks.csv": {
+      "OK": 2
+    }
+  },
+  "max_errors": {
+    "section_elastic_max_abs_err": null,
+    "section_plastic_max_abs_err_MPa": null,
+    "section_tangent_max_rel_err": null,
+    "shell_patch_max_rel_err": 7.172447211125522e-13,
+    "shell_reaction_max_abs_err": 21.78495365540084,
+    "section_elastic_comparison.csv:max_abs_stress_err_vs_analytical_MPa": 6.92290469339607e-07,
+    "section_elastic_comparison.csv:max_abs_stress_err_vs_ref_MPa": 6.922904693951182e-07,
+    "section_elastic_comparison.csv:max_abs_tangent_err": 1.3846167692099698,
+    "section_elastic_comparison.csv:max_rel_tangent_err": 3.000002999954935e-06,
+    "section_plastic_comparison.csv:max_abs_trial_err_vs_ref": 2.8101965199311962e-08,
+    "section_tangent_comparison.csv:rel_frobenius_err_smooth_cols": 1.9801457624829875e-09,
+    "section_tangent_comparison.csv:scaled_rel_frobenius_err_full_fd": 0.37978021808791484,
+    "section_tangent_comparison.csv:scaled_rel_err_vs_native_assembled_tangent": 7.979422744306178e-09,
+    "section_tangent_comparison.csv:scaled_rel_err_fd_shifted_branch_interior": 0.07997971190356765,
+    "section_tangent_comparison.csv:raw_abs_frobenius_err": 288693.8051222032,
+    "section_tangent_comparison.csv:directional_rel_err": 0.5402503048126163,
+    "shell_patch_comparison.csv:abs_err_Fx": 3.879904397763312e-09,
+    "shell_patch_comparison.csv:abs_err_Fy": 9.958966984413564e-11,
+    "shell_patch_comparison.csv:rel_err_Fx": 7.172447211125522e-13,
+    "shell_patch_comparison.csv:rel_err_Fy": 4.265209540181486e-14,
+    "shell_reaction_comparison.csv:abs_err_Fx": 21.78495365540084,
+    "shell_reaction_comparison.csv:abs_err_Fy": 5.77083995933242,
+    "shell_reaction_comparison.csv:rel_err_Fx": 0.004635096522425711,
+    "shell_reaction_comparison.csv:rel_err_Fy": 0.0012278382892196638
+  },
+  "examples": [
+    {
+      "example": "csdsg3_elastic_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_elastic_patch",
+      "log": "bf3ee608e95827e737ecd6bdd16d01a53158c70c66ffdace33226aee2203b3f6"
+    },
+    {
+      "example": "csdsg3_projected_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_projected_patch",
+      "log": "b320efa77c71e16b5d6b8350b3149a59d541b94312680b60633e4cafb906a899"
+    },
+    {
+      "example": "csdsg3_constrained_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_constrained_patch",
+      "log": "be18d94beceeaa03de98342deeb3fdc977951d7d55499a3a1a08cba2973ce50b"
+    },
+    {
+      "example": "csdsg3_stock_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_stock_patch",
+      "log": "e9a6c35f3f1bf0bcd39827806f5f43565fa0a1bad84ae937b2c549b3993e5dc8"
+    },
+    {
+      "example": "mitc4_elastic_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_elastic_patch",
+      "log": "6a2943d752439bcc176b65a6631809966dcb8e02ceea6abcb0c87fd8f2a97b73"
+    },
+    {
+      "example": "mitc4_projected_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_projected_patch",
+      "log": "42d86c6970815eae9686e74d6186d74c3bc4a5974a34d92075143166dac7cf59"
+    },
+    {
+      "example": "mitc4_constrained_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_constrained_patch",
+      "log": "7118f3d1cd23545660df5a7b2aa4bba00728655e4dac211184bbb1f83985fc43"
+    },
+    {
+      "example": "mitc4_stock_patch",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_stock_patch",
+      "log": "59397bbb04d4ea3181ddc1f89ae37437134c102cfadffeb459ba5bf19754bd6f"
+    },
+    {
+      "example": "csdsg3_corotational_rigid",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_rigid",
+      "log": "9f9668141a679de255d7725502c943b8a4e54189d15defb5876c3c7cdbdea23f"
+    },
+    {
+      "example": "mitc4_corotational_rigid",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_rigid",
+      "log": "30a3d111e0f08bb2871f2fdfc193e0c404d00cc603d65ce4e1e06ca04c5bf8e1"
+    },
+    {
+      "example": "csdsg3_corotational_deformation",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_deformation",
+      "log": "2bdc742b5a300a582ec64428160c8211ddd507f2db07f7c9201d1f285281412c"
+    },
+    {
+      "example": "mitc4_corotational_deformation",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_deformation",
+      "log": "868b8b682acdf923649275963ecd24c75a92f1e09aee0065d96e95007dcce995"
+    },
+    {
+      "example": "csdsg3_corotational_rotation",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_rotation",
+      "log": "1507e75d8a05841fda0703b5f550bbd6e7c970e9b072f4aecf1bb0d9a6c13fea"
+    },
+    {
+      "example": "mitc4_corotational_rotation",
+      "exit": 0,
+      "n_vtk": 8,
+      "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_rotation",
+      "log": "faec76b4d1e56e386d168a8d1bd8503ad41419a6b8941b48ee74b8c1d845e84b"
+    }
+  ],
+  "findings": [
+    "Stock law (config S) returns a pure elastic predictor at STEP==1 && NL_ITERATION_NUMBER==1 (generic_small_strain_isotropic_plasticity.cpp); the example solver converges in 1 iteration, so committed step-1 stock states are elastic. Rows marked OK_STOCK_ELASTIC_STEP1 match the analytic elastic section response (abs err ~7e-6); steps 2-8 match the native per-layer reference to ~1e-8. Expected stock integration behavior, not a shell-interface failure.",
+    "Pinned corotational elements (CSDSG3ThickShellCorotationalElement3D3N, MITCThickShellCorotationalElement3D4N) produce a nonzero self-equilibrated reaction under a finite rigid in-plane rotation about z imposed through the displacement field with move_mesh_flag=true (see *_corotational_rotation examples, status FINDING_ROTATION_SPURIOUS). Pure rigid translation is stress-free to ~1e-9 at every step. Element-level corotational property; deferred (Task 06b / upstream), not a constitutive-interface defect.",
+    "Corotational deformation examples match the Green-Lagrange-driven section reference within 1e-2 relative (yield-scale floored); CSDSG3 and MITC4 agree with each other to all printed digits. Residual is the finite-strain corotational kinematics vs the small-strain section law.",
+    "Direct element-call corotational rotation/covariance probes are marked HARNESS_LIMITED: the Python harness cannot drive the elements' FinalizeNonLinearIteration quaternion accumulation; the analysis-level examples are the authoritative corotational controls."
+  ],
+  "examples_all_exit0_8vtk": true
+}

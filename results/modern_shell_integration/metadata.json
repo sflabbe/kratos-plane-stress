@@ -1,0 +1,50 @@
+{
+  "task": "06a modern shell integration and constitutive section qualification",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "repo_revision": "",
+  "kratos_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "build_type": "Release",
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "python": "3.13.5",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "omp_num_threads": "1",
+  "lib_sha256": {
+    "libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+    "libKratosShellConstitutiveLawsCore.so": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+    "libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  "lib_shell_constitutive_laws_core": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+  "optimized_projected_law_loaded": true,
+  "baseline_task05b_lib_sha256": "5b85aad5 (see results/constitutive_optimization/preflight_rerun/)",
+  "stock_vs_patched_core": "Core unpatched (stock); only the ShellConstitutiveLawsCore application library carries the optimized fused-response PlaneStressJ2ProjectedLaw (Task 05b build), sha256 above",
+  "enabled_applications": [
+    "KratosCore",
+    "KratosConstitutiveLawsApplication",
+    "KratosShellConstitutiveLawsApplication",
+    "KratosStructuralMechanicsApplication"
+  ],
+  "target_elements": [
+    "CSDSG3ThickShellLinearElement3D3N",
+    "MITCThickShellElement3D4N",
+    "CSDSG3ThickShellCorotationalElement3D3N",
+    "MITCThickShellCorotationalElement3D4N"
+  ],
+  "section_wrapper": "ThicknessIntegratedIsotropicConstitutiveLaw",
+  "inner_laws": {
+    "E": "KirchhoffSaintVenantPlaneStress2DLaw",
+    "P": "PlaneStressJ2ProjectedLaw (optimized fused response)",
+    "C": "PlaneStressJ2ElastoPlasticLaw",
+    "S": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises (stock)"
+  },
+  "material_properties": {
+    "E_MPa": 210000.0,
+    "nu": 0.3,
+    "fy_MPa": 235.0,
+    "H": 0.0,
+    "thickness_mm": 2.0,
+    "thickness_points": 5
+  },
+  "git_operations": "none (no add/commit/push/tag/merge/rebase by the agent; all changes left unstaged)"
+}

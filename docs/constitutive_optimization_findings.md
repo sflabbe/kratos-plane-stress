@@ -18,6 +18,25 @@ The historical Task 05 evidence in `results/constitutive_performance/` is
 untouched and remains the *historical* baseline; it was produced with the
 uncorrected harness and is not mixed with the Task 05b numbers.
 
+**Task 06a preflight closure (evidence-consistency note).** The archived
+`results/constitutive_optimization/test.log`, `baseline/test_baseline.log` and
+`optimized/test_optimized.log` record `probe_exit=127` and
+`j2_projected_shell_patch exit=1 vtk_files=0` /
+`j2_projected_mitc4_patch exit=1 vtk_files=0`. Those attempts were invoked from
+a working directory that did not contain `MainKratos.py` /
+`ProjectParameters.json` (the canonical examples require the process CWD to
+be the example directory); they are preserved unchanged as *historical failed
+attempts* and are not evidence about the constitutive implementations. The
+separately identified successful reruns live in
+`results/constitutive_optimization/preflight_rerun/` (`probe_rerun.log`,
+`examples_rerun.log`, `vtk_comparison.csv`, baseline/optimized example trees):
+the initial-state probe was rerun against both the preserved baseline install
+and the optimized install (exact executables, sha256 hashes, `ldd` output,
+exit=0, 640 rows each, CSVs byte-identical), and both canonical projected shell
+examples were rerun from their own directories on both installs (exit=0,
+8 VTK files each, VTK trees byte-identical baseline vs optimized). See
+`docs/modern_shell_integration_findings.md` §0.
+
 ## 1. Original redundant dispatch mechanism (verified against the pinned sources)
 
 `LinearPlaneStress` (base of the projected law) does not override

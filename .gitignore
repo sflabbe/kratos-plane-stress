@@ -24,3 +24,6 @@ WORK_PLAN.md
 .venv/
 
 vtk_output/
+!results/constitutive_optimization/preflight_rerun/*.csv
+# Task 06a modern shell integration evidence
+!results/modern_shell_integration/*.csv

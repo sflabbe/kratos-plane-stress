@@ -1,0 +1,35 @@
+{
+    "properties": [
+        {
+            "model_part_name": "Structure.Shell",
+            "properties_id": 1,
+            "Material": {
+                "constitutive_law": {
+                    "name": "ThicknessIntegratedIsotropicConstitutiveLaw",
+                    "thickness_integration_points": 5
+                },
+                "Variables": {
+                    "THICKNESS": 2.0,
+                    "DENSITY": 0.0
+                },
+                "Tables": {}
+            },
+            "sub_properties": [
+                {
+                    "properties_id": 11,
+                    "Material": {
+                        "constitutive_law": {
+                            "name": "KirchhoffSaintVenantPlaneStress2DLaw"
+                        },
+                        "Variables": {
+                            "YOUNG_MODULUS": 210000.0,
+                            "POISSON_RATIO": 0.3,
+                            "DENSITY": 0.0
+                        },
+                        "Tables": {}
+                    }
+                }
+            ]
+        }
+    ]
+}

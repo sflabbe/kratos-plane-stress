@@ -1,0 +1,10 @@
+drwxrwxrwx 1 sebastian sebastian 4096 2026-12-02 01:37:50.846395100 +0100 .
+drwxrwxrwx 1 sebastian sebastian 4096 2026-12-02 01:37:50.578195100 +0100 ..
+-rwxrwxrwx 1 sebastian sebastian    0 2026-12-02 01:37:50.846395100 +0100 file_listing.txt
+-rwxrwxrwx 1 sebastian sebastian  477 2026-12-02 01:37:50.582887700 +0100 MainKratos.py
+-rwxrwxrwx 1 sebastian sebastian  577 2026-12-02 01:37:50.584888200 +0100 Mesh.mdpa
+-rwxrwxrwx 1 sebastian sebastian 3619 2026-12-02 01:37:50.587683600 +0100 ProjectParameters.json
+-rwxrwxrwx 1 sebastian sebastian 9527 2026-12-02 01:37:50.776386800 +0100 run.log
+-rwxrwxrwx 1 sebastian sebastian 1073 2026-12-02 01:37:50.589691000 +0100 StructuralMaterials.json
+-rwxrwxrwx 1 sebastian sebastian  776 2026-12-02 01:37:50.833328800 +0100 vtk_hashes.txt
+drwxrwxrwx 1 sebastian sebastian 4096 2026-12-02 01:37:50.768192700 +0100 vtk_output

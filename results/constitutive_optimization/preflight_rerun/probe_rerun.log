@@ -1,0 +1,36 @@
+=== Task 06a preflight: Task 05b initial-state probe rerun ===
+date_utc: 2026-12-02T00:37:46Z
+host: Linux SLDESKTOP 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+python: Python 3.13.5
+compiler: g++-13 (Debian 13.3.0-16) 13.3.0
+--- baseline ---
+probe_exe: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/task05b_probe_baseline
+probe_sha256: cacd4e7927202de4e1611b64d5cd6d436df660e62840a5e7ffa6045f044608c3
+install: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline
+lib_sha256 libKratosShellConstitutiveLawsCore.so: 5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f
+lib_sha256 libKratosConstitutiveLawsCore.so: cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905
+lib_sha256 libKratosCore.so: fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5
+--- baseline ldd (loaded libraries at runtime) ---
+	libKratosShellConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosShellConstitutiveLawsCore.so (0x00007c8bd6d4b000)
+	libKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosStructuralMechanicsCore.so (0x00007c8bd5a00000)
+	libKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosCore.so (0x00007c8bd2600000)
+	libKratosConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosConstitutiveLawsCore.so (0x00007c8bd0600000)
+baseline probe_exit=0 rows=641 csv_sha256=1afdbd20ae76b91212e3c63eebe7891a86f36c193800a920ba40f6aa8e9c6fc7
+--- optimized ---
+probe_exe: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/task05b_probe_optimized
+probe_sha256: 29ff17da6f5325f723531994890a5b034589439ebca15d546c6182ef4d83d1d3
+install: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+lib_sha256 libKratosShellConstitutiveLawsCore.so: 5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354
+lib_sha256 libKratosConstitutiveLawsCore.so: cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905
+lib_sha256 libKratosCore.so: fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5
+--- optimized ldd (loaded libraries at runtime) ---
+	libKratosShellConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so (0x00007f233b05b000)
+	libKratosStructuralMechanicsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so (0x00007f2339e00000)
+	libKratosCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so (0x00007f2336a00000)
+	libKratosConstitutiveLawsCore.so => /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so (0x00007f2334a00000)
+optimized probe_exit=0 rows=641 csv_sha256=1afdbd20ae76b91212e3c63eebe7891a86f36c193800a920ba40f6aa8e9c6fc7
+header_identical: True
+rows_baseline: 640 rows_optimized: 640
+numeric_cells_compared: 10240
+max_abs_diff: 0.0 at None
+byte_identical: True

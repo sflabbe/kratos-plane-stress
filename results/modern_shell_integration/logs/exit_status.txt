@@ -1,0 +1,3 @@
+section_verify exit=0
+element_verify exit=0
+run_examples exit=0

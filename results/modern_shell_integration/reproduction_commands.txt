@@ -1,0 +1,22 @@
+Task 06a reproduction commands (Debian WSL2, pinned Kratos v10.4.3 96bad120e292818e24589cb5edc5a1237c89c550).
+
+REPO_WIN=/mnt/c/Users/sflab/kratos-plane-stress
+REPO=/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress
+
+# 0. sync working repo into the WSL build copy (from Windows Git Bash):
+MSYS_NO_PATHCONV=1 wsl -d Debian -- bash /mnt/c/Users/sflab/kratos-plane-stress/scripts/task06a/wsl_sync.sh
+
+# 1. environment + run all verification drivers (inside WSL):
+wsl -d Debian -- bash -c 'source /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/scripts/task06a/wsl_env.sh; cd /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress;   rm -f results/modern_shell_integration/logs/exit_status.txt; mkdir -p results/modern_shell_integration/logs;   python3 -u scripts/task06a/section_verify.py  > results/modern_shell_integration/logs/section_verify.log 2>&1; echo "section_verify exit=$?" >> results/modern_shell_integration/logs/exit_status.txt;   python3 -u scripts/task06a/element_verify.py  > results/modern_shell_integration/logs/element_verify.log  2>&1; echo "element_verify exit=$?" >> results/modern_shell_integration/logs/exit_status.txt;   python3 -u scripts/task06a/run_examples.py    > results/modern_shell_integration/logs/run_examples.log    2>&1; echo "run_examples exit=$?"    >> results/modern_shell_integration/logs/exit_status.txt;   python3 -u scripts/task06a/finalize.py'
+
+# 2. regenerate the canonical examples (platform-independent, run anywhere):
+python3 scripts/task06a/gen_examples.py        # writes examples/structural_mechanics/modern_shell_validation/
+
+# 3. run one example manually from its own directory:
+cd results/modern_shell_integration/examples/csdsg3_projected_patch && python3 -u MainKratos.py
+
+# 4. sync results back to Windows:
+MSYS_NO_PATHCONV=1 wsl -d Debian -- bash /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/scripts/task06a/wsl_sync_back.sh
+
+# Task 05b preflight rerun evidence (separately identified successful reruns):
+#   results/constitutive_optimization/preflight_rerun/{probe_rerun.log, examples_rerun.log, vtk_comparison.csv}

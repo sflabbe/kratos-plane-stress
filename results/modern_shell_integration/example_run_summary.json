@@ -1,0 +1,100 @@
+[
+  {
+    "example": "csdsg3_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_elastic_patch",
+    "log": "bf3ee608e95827e737ecd6bdd16d01a53158c70c66ffdace33226aee2203b3f6"
+  },
+  {
+    "example": "csdsg3_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_projected_patch",
+    "log": "b320efa77c71e16b5d6b8350b3149a59d541b94312680b60633e4cafb906a899"
+  },
+  {
+    "example": "csdsg3_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_constrained_patch",
+    "log": "be18d94beceeaa03de98342deeb3fdc977951d7d55499a3a1a08cba2973ce50b"
+  },
+  {
+    "example": "csdsg3_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_stock_patch",
+    "log": "e9a6c35f3f1bf0bcd39827806f5f43565fa0a1bad84ae937b2c549b3993e5dc8"
+  },
+  {
+    "example": "mitc4_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_elastic_patch",
+    "log": "6a2943d752439bcc176b65a6631809966dcb8e02ceea6abcb0c87fd8f2a97b73"
+  },
+  {
+    "example": "mitc4_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_projected_patch",
+    "log": "42d86c6970815eae9686e74d6186d74c3bc4a5974a34d92075143166dac7cf59"
+  },
+  {
+    "example": "mitc4_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_constrained_patch",
+    "log": "7118f3d1cd23545660df5a7b2aa4bba00728655e4dac211184bbb1f83985fc43"
+  },
+  {
+    "example": "mitc4_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_stock_patch",
+    "log": "59397bbb04d4ea3181ddc1f89ae37437134c102cfadffeb459ba5bf19754bd6f"
+  },
+  {
+    "example": "csdsg3_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_rigid",
+    "log": "9f9668141a679de255d7725502c943b8a4e54189d15defb5876c3c7cdbdea23f"
+  },
+  {
+    "example": "mitc4_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_rigid",
+    "log": "30a3d111e0f08bb2871f2fdfc193e0c404d00cc603d65ce4e1e06ca04c5bf8e1"
+  },
+  {
+    "example": "csdsg3_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_deformation",
+    "log": "2bdc742b5a300a582ec64428160c8211ddd507f2db07f7c9201d1f285281412c"
+  },
+  {
+    "example": "mitc4_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_deformation",
+    "log": "868b8b682acdf923649275963ecd24c75a92f1e09aee0065d96e95007dcce995"
+  },
+  {
+    "example": "csdsg3_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/csdsg3_corotational_rotation",
+    "log": "1507e75d8a05841fda0703b5f550bbd6e7c970e9b072f4aecf1bb0d9a6c13fea"
+  },
+  {
+    "example": "mitc4_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/modern_shell_integration/examples/mitc4_corotational_rotation",
+    "log": "faec76b4d1e56e386d168a8d1bd8503ad41419a6b8941b48ee74b8c1d845e84b"
+  }
+]
