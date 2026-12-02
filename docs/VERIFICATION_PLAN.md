@@ -1,7 +1,8 @@
 # kratos-plane-stress — upstream technical verification annex (revision 7)
 
-**Date:** 2026-12-01  
-**Status:** revision 7, aligned with the upstream structural-element migration. Tasks 01, 02, 03a, 03b, 03b.1, C01a and G01a–d have archived results. Task 04 instructions issued; modern-shell qualification remains planned. This revision additionally records independent Python companion reruns; no new native Kratos execution, publication clearance or upstream acceptance is implied.
+**Date:** 2026-12-02
+
+**Status:** revision 7, aligned with the upstream structural-element migration. The evidence ledger covers the pinned native constitutive, modern-shell and contact verification runs. Task 06b adds the bounded free-DOF structural campaign described in P4. Publication clearance and upstream acceptance remain separate.
 
 ## Objective and scope
 
@@ -245,6 +246,8 @@ The companion `finite_strain_verify.py` uses multiplicative plasticity, quadrati
 **P4.0 exit met for the selected linear section interface and prescribed corotational histories.** Task 06a.1 adds all eight smooth section tangent columns across six targets, independently integrated asymmetric coupling, a registered linear elastic reference, shared Properties ownership between sections and elements, and independent surface GP history in each linear family. Section acceptance uses separate dimensional tolerances and thickness-scaled tangent coordinates. Portable evidence and regenerable outputs have separate manifests. [Supplemental findings](modern_shell_integration_findings.md#15-task-06a1-verification-coverage-closure)
 
 ### P4 — Structural verification after the migration gate
+
+Task 06b completed the bounded free-DOF tests with the pinned modern shell families. M01 checks homogeneous elastic and perfectly plastic uniaxial equilibrium, and M01S compares a separate normal/shear history with increment refinement. B01 and B02 use the cylindrical section reference below with matched Simpson points. P01 resolves nonuniform plate plastification, mesh refinement and residual displacement. The evidence includes accepted and rejected Newton steps, dimensional force and moment checks, committed layer histories, two repeated timing workloads and a free-rotation corotational cantilever. The published collapse cases and later NENT, five-component and contact extensions retain their separate gates. [Task 06b findings](structural_benchmark_findings.md)
 
 - [ ] Retain the four existing canonical cases (three patches with two legacy TRI3 elements each and one projected MITC4). Keep stock `StructuralMechanicsAnalysis`, `MainKratos.py`, `ProjectParameters.json`, `StructuralMaterials.json` and `Mesh.mdpa`. Test observers and independent oracles may live in tests; no custom Python solver loops or mesh construction in examples. Use the modern-shell variants from P4.0 as the primary free-DOF and bending targets; keep the stock thickness wrapper and `sub_properties` where supported.
 - [ ] Recognize that existing affine patches prescribe all displacement/rotation DOFs: they verify constitutive coupling and reactions, not nonlinear equilibrium convergence. Add one tiny free-DOF membrane strip with independent force/displacement and reaction references; use stable displacement control for perfect plasticity, and demonstrate actual global Newton iterations. Compare stock and selected candidate with identical mesh, constraints, solver and tolerances.

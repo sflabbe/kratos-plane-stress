@@ -1,0 +1,113 @@
+{
+    "problem_data": {
+        "problem_name": "mitc4_elastic_patch",
+        "parallel_type": "OpenMP",
+        "start_time": 0.0,
+        "end_time": 1.0,
+        "echo_level": 1
+    },
+    "solver_settings": {
+        "solver_type": "Static",
+        "model_part_name": "Structure",
+        "domain_size": 3,
+        "analysis_type": "non_linear",
+        "echo_level": 1,
+        "model_import_settings": {
+            "input_type": "mdpa",
+            "input_filename": "Mesh"
+        },
+        "material_import_settings": {
+            "materials_filename": "StructuralMaterials.json"
+        },
+        "time_stepping": {
+            "time_step": 0.125
+        },
+        "rotation_dofs": true,
+        "compute_reactions": true,
+        "move_mesh_flag": false,
+        "builder_and_solver_settings": {
+            "type": "block"
+        },
+        "convergence_criterion": "residual_criterion",
+        "residual_relative_tolerance": 1e-08,
+        "residual_absolute_tolerance": 1e-08,
+        "max_iteration": 20,
+        "linear_solver_settings": {
+            "solver_type": "skyline_lu_factorization"
+        }
+    },
+    "processes": {
+        "constraints_process_list": [
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.AllNodes",
+                    "variable_name": "DISPLACEMENT",
+                    "interval": [
+                        0.0,
+                        "End"
+                    ],
+                    "value": [
+                        "0.004*sin(6.283185307179586*t)*x + 0.001*sin(6.283185307179586*t)*y",
+                        "0.002*sin(6.283185307179586*t)*y + 0.001*sin(6.283185307179586*t)*x",
+                        0.0
+                    ],
+                    "constrained": [
+                        true,
+                        true,
+                        true
+                    ]
+                }
+            },
+            {
+                "python_module": "assign_vector_variable_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "AssignVectorVariableProcess",
+                "Parameters": {
+                    "model_part_name": "Structure.AllNodes",
+                    "variable_name": "ROTATION",
+                    "interval": [
+                        0.0,
+                        "End"
+                    ],
+                    "value": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "constrained": [
+                        true,
+                        true,
+                        true
+                    ]
+                }
+            }
+        ],
+        "loads_process_list": []
+    },
+    "output_processes": {
+        "vtk_output": [
+            {
+                "python_module": "vtk_output_process",
+                "kratos_module": "KratosMultiphysics",
+                "process_name": "VtkOutputProcess",
+                "Parameters": {
+                    "model_part_name": "Structure",
+                    "output_control_type": "step",
+                    "output_interval": 1,
+                    "file_format": "ascii",
+                    "output_path": "vtk_output",
+                    "save_output_files_in_folder": true,
+                    "nodal_solution_step_data_variables": [
+                        "DISPLACEMENT",
+                        "REACTION",
+                        "ROTATION",
+                        "REACTION_MOMENT"
+                    ]
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,33 @@
+{
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "python": "3.13.5",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "omp_num_threads": "1",
+  "lib_sha256": {
+    "libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+    "libKratosShellConstitutiveLawsCore.so": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+    "libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  "task": "06a.1 modern shell verification coverage closure",
+  "kratos_source": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+  "kratos_source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "build_type": "Release",
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "python_executable": "/usr/bin/python3",
+  "architecture": "x86_64",
+  "execution_time": "2026-12-02T12:42:06+01:00",
+  "optimized_projected_law_loaded": true,
+  "loaded_fused_library": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so",
+  "fused_symbol": "000000000019d090 T Kratos::PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(Kratos::ConstitutiveLaw::Parameters&)",
+  "hashes_equal_task06a": true,
+  "source_checkout_status": [
+    "## bugfix/exact-mortar-segmentation",
+    " M kratos/tests/test_exact_integration.py",
+    " M kratos/utilities/exact_mortar_segmentation_utility.cpp",
+    " M kratos/utilities/exact_mortar_segmentation_utility.h"
+  ],
+  "workspace_revision": "83569df40f3a8c336e124e53cca67c1274ebdfad",
+  "working_directory": "/mnt/c/Users/sflab/kratos-plane-stress"
+}

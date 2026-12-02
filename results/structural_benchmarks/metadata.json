@@ -1,0 +1,148 @@
+{
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "python": "3.13.5",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "omp_num_threads": "1",
+  "lib_sha256": {
+    "libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+    "libKratosShellConstitutiveLawsCore.so": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+    "libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  "kratos_source": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+  "source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "loaded_libraries": {
+    "libKratosCore.so": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+    "libKratosConstitutiveLawsCore.so": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+    "libKratosShellConstitutiveLawsCore.so": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so",
+    "libKratosStructuralMechanicsCore.so": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so"
+  },
+  "fused_symbol": "000000000019d090 T Kratos::PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(Kratos::ConstitutiveLaw::Parameters&)",
+  "optimized_library_loaded": true,
+  "core_provenance": "Core unpatched (stock); only the ShellConstitutiveLawsCore application library carries the optimized fused-response PlaneStressJ2ProjectedLaw (Task 05b build), sha256 above",
+  "source_status": [
+    "## bugfix/exact-mortar-segmentation",
+    " M kratos/tests/test_exact_integration.py",
+    " M kratos/utilities/exact_mortar_segmentation_utility.cpp",
+    " M kratos/utilities/exact_mortar_segmentation_utility.h"
+  ],
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "cmake": [
+    "CMAKE_BUILD_TYPE:STRING=Release",
+    "CMAKE_CXX_FLAGS:STRING=",
+    "CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG"
+  ],
+  "target_build_flags": {
+    "model_part.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ],
+    "cs_dsg3_thick_shell_element_3D3N.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ],
+    "mitc_thick_shell_element_3D4N.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ],
+    "thickness_integrated_isotropic_constitutive_law.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ],
+    "plane_stress_j2_elastoplastic_law.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ],
+    "plane_stress_j2_projected_law.cpp": [
+      "-funroll-loops",
+      "-fopenmp",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c++20",
+      "-fPIC",
+      "-fPIC"
+    ]
+  },
+  "blas_threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "architecture": "x86_64",
+  "python_executable": "/usr/bin/python3",
+  "python_no_user_site": "1",
+  "workspace_revision": "83569df40f3a8c336e124e53cca67c1274ebdfad",
+  "solver": {
+    "strategy": "standard static full Newton",
+    "builder": "block",
+    "linear_solver": "skyline_lu_factorization",
+    "max_iterations": 35,
+    "tangent_rebuild_level": 2,
+    "fixed_increments": true,
+    "line_search": false,
+    "relative": 1e-08,
+    "absolute_per_free_dof": 1e-08,
+    "compute_reactions": true,
+    "move_mesh": "corotational cases only"
+  }
+}

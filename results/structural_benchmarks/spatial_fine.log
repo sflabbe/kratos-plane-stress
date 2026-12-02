@@ -1,0 +1,47 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=python3 -u scripts/task06b/run.py spatial_fine /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks --observer /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer --work-json /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/campaign 
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_MITC4_P_2x1_n64_z5 status=accepted steps=320 linear_calls=579 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_MITC4_P_4x1_n64_z5 status=accepted steps=320 linear_calls=640 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_MITC4_P_8x2_n64_z5 status=accepted steps=320 linear_calls=656 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_CSDSG3_P_2x1_n64_z5 status=accepted steps=320 linear_calls=587 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_CSDSG3_P_4x1_n64_z5 status=accepted steps=320 linear_calls=640 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B01_CSDSG3_P_8x2_n64_z5 status=accepted steps=320 linear_calls=656 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_MITC4_P_2x1_n64_z5 status=accepted steps=256 linear_calls=419 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_MITC4_P_4x1_n64_z5 status=accepted steps=256 linear_calls=432 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_MITC4_P_8x2_n64_z5 status=accepted steps=256 linear_calls=448 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_CSDSG3_P_2x1_n64_z5 status=accepted steps=256 linear_calls=419 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_CSDSG3_P_4x1_n64_z5 status=accepted steps=256 linear_calls=432 
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+mesh_fine_steps_B02_CSDSG3_P_8x2_n64_z5 status=accepted steps=256 linear_calls=448 
+exit=0

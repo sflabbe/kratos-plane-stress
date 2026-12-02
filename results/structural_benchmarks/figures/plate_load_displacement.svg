@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">P01 sinusoidal pressure cycle</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Center deflection [mm]</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Applied vertical load [N]</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-0.005</text>
+<text x="90.00" y="394.00" text-anchor="end" >-91.7</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >0.0734</text>
+<text x="90.00" y="329.60" text-anchor="end" >403</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >0.152</text>
+<text x="90.00" y="265.20" text-anchor="end" >899</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >0.23</text>
+<text x="90.00" y="200.80" text-anchor="end" >1.39e+03</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >0.309</text>
+<text x="90.00" y="136.40" text-anchor="end" >1.89e+03</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >0.387</text>
+<text x="90.00" y="72.00" text-anchor="end" >2.38e+03</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="132.26,365.85 157.84,353.64 183.43,341.42 209.01,329.20 234.60,316.98 260.18,304.76 285.77,292.54 311.35,280.32 352.93,260.46 394.51,240.61 436.08,220.75 477.66,200.90 519.24,181.04 560.81,161.18 602.39,141.33 645.41,121.47 658.09,116.28 670.85,111.08 683.81,105.89 696.96,100.70 710.22,95.51 724.40,90.31 738.61,85.12 752.81,79.93 674.78,117.19 596.74,154.46 518.71,191.73 440.67,229.00 362.64,266.27 284.60,303.54 206.57,340.81 128.53,378.07 166.91,359.75 205.29,341.42 243.67,323.09 282.04,304.76 320.42,286.43 358.80,268.10 397.18,249.77 435.56,231.44" stroke="#165a91" stroke-width="2" fill="none"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >MITC4</text>
+<polyline points="131.36,365.85 156.06,353.64 180.75,341.42 205.44,329.20 230.13,316.98 254.83,304.76 279.52,292.54 304.21,280.32 344.34,260.46 384.46,240.61 424.59,220.75 464.71,200.90 504.84,181.04 544.96,161.18 585.09,141.33 625.58,121.47 636.74,116.28 648.47,111.08 660.40,105.89 672.73,100.70 685.21,95.51 698.47,90.31 712.02,85.12 725.68,79.93 650.37,117.19 575.06,154.46 499.74,191.73 424.43,229.00 349.12,266.27 273.81,303.54 198.50,340.81 123.19,378.07 160.22,359.75 197.26,341.42 234.30,323.09 271.34,304.76 308.38,286.43 345.42,268.10 382.45,249.77 419.49,231.44" stroke="#bb4b25" stroke-width="2" fill="none" stroke-dasharray="6 3"/>
+<path d="M326 457h20" stroke="#bb4b25" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="352.00" y="461.00" text-anchor="start" >CSDSG3</text>
+</g>
+</svg>

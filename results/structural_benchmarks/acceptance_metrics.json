@@ -1,0 +1,21 @@
+{
+  "material_stress_MPa": {
+    "P": 0.0001,
+    "C": 0.005
+  },
+  "smooth_tangent_relative": 1e-06,
+  "equilibrium_force_over_Fy": 2e-06,
+  "equilibrium_moment_over_Fy_L": 2e-06,
+  "m01_force_over_Fy": 0.0002,
+  "m01_displacement_over_yield_extension": 0.0002,
+  "bending_moment_over_My": 0.003,
+  "bending_curvature_over_ky": 0.003,
+  "bending_axial_displacement_over_yield_extension": 0.003,
+  "p01_fine_elastic_Kirchhoff_relative": 0.15,
+  "p01_projected_constrained_center_mm_over_h": 0.0002,
+  "p01_projected_constrained_reaction_over_Fy": 2e-05,
+  "corotational_small_moment_rotation_relative": 0.03,
+  "active_alpha": 1e-10,
+  "solver_relative_residual": 1e-08,
+  "solver_absolute_residual_per_free_dof": 1e-08
+}

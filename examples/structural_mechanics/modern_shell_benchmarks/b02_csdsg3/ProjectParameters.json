@@ -1,0 +1,41 @@
+{
+  "problem_data": {
+    "problem_name": "B02",
+    "parallel_type": "OpenMP",
+    "start_time": 0.0,
+    "end_time": 32,
+    "echo_level": 0
+  },
+  "solver_settings": {
+    "solver_type": "Static",
+    "model_part_name": "Structure",
+    "domain_size": 3,
+    "analysis_type": "non_linear",
+    "echo_level": 0,
+    "model_import_settings": {
+      "input_type": "mdpa",
+      "input_filename": "Mesh"
+    },
+    "material_import_settings": {
+      "materials_filename": "StructuralMaterials.json"
+    },
+    "time_stepping": {
+      "time_step": 1.0
+    },
+    "rotation_dofs": true,
+    "compute_reactions": true,
+    "move_mesh_flag": false,
+    "builder_and_solver_settings": {
+      "type": "block"
+    },
+    "convergence_criterion": "residual_criterion",
+    "residual_relative_tolerance": 1e-08,
+    "residual_absolute_tolerance": 1e-08,
+    "max_iteration": 35,
+    "linear_solver_settings": {
+      "solver_type": "skyline_lu_factorization"
+    }
+  },
+  "processes": {},
+  "output_processes": {}
+}

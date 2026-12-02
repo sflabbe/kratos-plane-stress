@@ -1,0 +1,5 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=python3 -u scripts/task06b/package.py assemble /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/campaign 
+48 primary runs, 295 total runs, 15 baseline groups, 10 canonical examples
+53030/53030 dimensional checks within preregistered limits
+exit=0

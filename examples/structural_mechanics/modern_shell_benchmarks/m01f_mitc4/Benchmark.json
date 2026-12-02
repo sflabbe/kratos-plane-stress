@@ -1,0 +1,113 @@
+{
+  "case": "M01F",
+  "family": "MITC4",
+  "law": "E",
+  "length": 40.0,
+  "width": 20.0,
+  "thickness": 2.0,
+  "layers": 5,
+  "mesh": [
+    4,
+    2
+  ],
+  "subdivisions": 8,
+  "alternate": false,
+  "path": [
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        763.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        1527.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        2291.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        3055.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        3818.75,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        4582.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        5346.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": true,
+      "commands": [
+        6110.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

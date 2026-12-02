@@ -1,0 +1,236 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress/examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4
+argv=/usr/bin/python3 -u MainKratos.py
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/mnt/c/Users/sflab/kratos-plane-stress/examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 10 nodes read]
+ModelPartIO:   [Reading Elements : 4 elements read] [Type: MITCThickShellElement3D4N]
+ModelPartIO:   [Reading Conditions : 10 conditions read] [Type: PointLoadCondition3D1N]
+ModelPartIO:   [Total Lines Read : 55]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 1
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 10
+        Number of Properties  : 1
+        Number of Elements    : 4
+        Number of Conditions  : 10
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 10
+            Number of Properties  : 0
+            Number of Elements    : 4
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  1.0 
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  2.0 
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  3.0 
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  4.0 
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  5.0 
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  6.0 
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  7.0 
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  8.0 
+::[KSM Simulation]:: : STEP:  9 
+::[KSM Simulation]:: : TIME:  9.0 
+::[KSM Simulation]:: : STEP:  10 
+::[KSM Simulation]:: : TIME:  10.0 
+::[KSM Simulation]:: : STEP:  11 
+::[KSM Simulation]:: : TIME:  11.0 
+::[KSM Simulation]:: : STEP:  12 
+::[KSM Simulation]:: : TIME:  12.0 
+::[KSM Simulation]:: : STEP:  13 
+::[KSM Simulation]:: : TIME:  13.0 
+::[KSM Simulation]:: : STEP:  14 
+::[KSM Simulation]:: : TIME:  14.0 
+::[KSM Simulation]:: : STEP:  15 
+::[KSM Simulation]:: : TIME:  15.0 
+::[KSM Simulation]:: : STEP:  16 
+::[KSM Simulation]:: : TIME:  16.0 
+::[KSM Simulation]:: : STEP:  17 
+::[KSM Simulation]:: : TIME:  17.0 
+::[KSM Simulation]:: : STEP:  18 
+::[KSM Simulation]:: : TIME:  18.0 
+::[KSM Simulation]:: : STEP:  19 
+::[KSM Simulation]:: : TIME:  19.0 
+::[KSM Simulation]:: : STEP:  20 
+::[KSM Simulation]:: : TIME:  20.0 
+::[KSM Simulation]:: : STEP:  21 
+::[KSM Simulation]:: : TIME:  21.0 
+::[KSM Simulation]:: : STEP:  22 
+::[KSM Simulation]:: : TIME:  22.0 
+::[KSM Simulation]:: : STEP:  23 
+::[KSM Simulation]:: : TIME:  23.0 
+::[KSM Simulation]:: : STEP:  24 
+::[KSM Simulation]:: : TIME:  24.0 
+::[KSM Simulation]:: : STEP:  25 
+::[KSM Simulation]:: : TIME:  25.0 
+::[KSM Simulation]:: : STEP:  26 
+::[KSM Simulation]:: : TIME:  26.0 
+::[KSM Simulation]:: : STEP:  27 
+::[KSM Simulation]:: : TIME:  27.0 
+::[KSM Simulation]:: : STEP:  28 
+::[KSM Simulation]:: : TIME:  28.0 
+::[KSM Simulation]:: : STEP:  29 
+::[KSM Simulation]:: : TIME:  29.0 
+::[KSM Simulation]:: : STEP:  30 
+::[KSM Simulation]:: : TIME:  30.0 
+::[KSM Simulation]:: : STEP:  31 
+::[KSM Simulation]:: : TIME:  31.0 
+::[KSM Simulation]:: : STEP:  32 
+::[KSM Simulation]:: : TIME:  32.0 
+::[KSM Simulation]:: : STEP:  33 
+::[KSM Simulation]:: : TIME:  33.0 
+::[KSM Simulation]:: : STEP:  34 
+::[KSM Simulation]:: : TIME:  34.0 
+::[KSM Simulation]:: : STEP:  35 
+::[KSM Simulation]:: : TIME:  35.0 
+::[KSM Simulation]:: : STEP:  36 
+::[KSM Simulation]:: : TIME:  36.0 
+::[KSM Simulation]:: : STEP:  37 
+::[KSM Simulation]:: : TIME:  37.0 
+::[KSM Simulation]:: : STEP:  38 
+::[KSM Simulation]:: : TIME:  38.0 
+::[KSM Simulation]:: : STEP:  39 
+::[KSM Simulation]:: : TIME:  39.0 
+::[KSM Simulation]:: : STEP:  40 
+::[KSM Simulation]:: : TIME:  40.0 
+::[KSM Simulation]:: : STEP:  41 
+::[KSM Simulation]:: : TIME:  41.0 
+::[KSM Simulation]:: : STEP:  42 
+::[KSM Simulation]:: : TIME:  42.0 
+::[KSM Simulation]:: : STEP:  43 
+::[KSM Simulation]:: : TIME:  43.0 
+::[KSM Simulation]:: : STEP:  44 
+::[KSM Simulation]:: : TIME:  44.0 
+::[KSM Simulation]:: : STEP:  45 
+::[KSM Simulation]:: : TIME:  45.0 
+::[KSM Simulation]:: : STEP:  46 
+::[KSM Simulation]:: : TIME:  46.0 
+::[KSM Simulation]:: : STEP:  47 
+::[KSM Simulation]:: : TIME:  47.0 
+::[KSM Simulation]:: : STEP:  48 
+::[KSM Simulation]:: : TIME:  48.0 
+::[KSM Simulation]:: : STEP:  49 
+::[KSM Simulation]:: : TIME:  49.0 
+::[KSM Simulation]:: : STEP:  50 
+::[KSM Simulation]:: : TIME:  50.0 
+::[KSM Simulation]:: : STEP:  51 
+::[KSM Simulation]:: : TIME:  51.0 
+::[KSM Simulation]:: : STEP:  52 
+::[KSM Simulation]:: : TIME:  52.0 
+::[KSM Simulation]:: : STEP:  53 
+::[KSM Simulation]:: : TIME:  53.0 
+::[KSM Simulation]:: : STEP:  54 
+::[KSM Simulation]:: : TIME:  54.0 
+::[KSM Simulation]:: : STEP:  55 
+::[KSM Simulation]:: : TIME:  55.0 
+::[KSM Simulation]:: : STEP:  56 
+::[KSM Simulation]:: : TIME:  56.0 
+::[KSM Simulation]:: : STEP:  57 
+::[KSM Simulation]:: : TIME:  57.0 
+::[KSM Simulation]:: : STEP:  58 
+::[KSM Simulation]:: : TIME:  58.0 
+::[KSM Simulation]:: : STEP:  59 
+::[KSM Simulation]:: : TIME:  59.0 
+::[KSM Simulation]:: : STEP:  60 
+::[KSM Simulation]:: : TIME:  60.0 
+::[KSM Simulation]:: : STEP:  61 
+::[KSM Simulation]:: : TIME:  61.0 
+::[KSM Simulation]:: : STEP:  62 
+::[KSM Simulation]:: : TIME:  62.0 
+::[KSM Simulation]:: : STEP:  63 
+::[KSM Simulation]:: : TIME:  63.0 
+::[KSM Simulation]:: : STEP:  64 
+::[KSM Simulation]:: : TIME:  64.0 
+::[KSM Simulation]:: : STEP:  65 
+::[KSM Simulation]:: : TIME:  65.0 
+::[KSM Simulation]:: : STEP:  66 
+::[KSM Simulation]:: : TIME:  66.0 
+::[KSM Simulation]:: : STEP:  67 
+::[KSM Simulation]:: : TIME:  67.0 
+::[KSM Simulation]:: : STEP:  68 
+::[KSM Simulation]:: : TIME:  68.0 
+::[KSM Simulation]:: : STEP:  69 
+::[KSM Simulation]:: : TIME:  69.0 
+::[KSM Simulation]:: : STEP:  70 
+::[KSM Simulation]:: : TIME:  70.0 
+::[KSM Simulation]:: : STEP:  71 
+::[KSM Simulation]:: : TIME:  71.0 
+::[KSM Simulation]:: : STEP:  72 
+::[KSM Simulation]:: : TIME:  72.0 
+::[KSM Simulation]:: : STEP:  73 
+::[KSM Simulation]:: : TIME:  73.0 
+::[KSM Simulation]:: : STEP:  74 
+::[KSM Simulation]:: : TIME:  74.0 
+::[KSM Simulation]:: : STEP:  75 
+::[KSM Simulation]:: : TIME:  75.0 
+::[KSM Simulation]:: : STEP:  76 
+::[KSM Simulation]:: : TIME:  76.0 
+::[KSM Simulation]:: : STEP:  77 
+::[KSM Simulation]:: : TIME:  77.0 
+::[KSM Simulation]:: : STEP:  78 
+::[KSM Simulation]:: : TIME:  78.0 
+::[KSM Simulation]:: : STEP:  79 
+::[KSM Simulation]:: : TIME:  79.0 
+::[KSM Simulation]:: : STEP:  80 
+::[KSM Simulation]:: : TIME:  80.0 
+::[KSM Simulation]:: : Analysis -END-  
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+exit=0

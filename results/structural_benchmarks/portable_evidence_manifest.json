@@ -1,0 +1,2084 @@
+{
+  "task": "06b",
+  "files": [
+    {
+      "scope": "repository",
+      "path": ".gitignore",
+      "bytes": 1283,
+      "raw_sha256": "a3a6a1f7c260476c7d3c3dfc012d82a44afbe85ce037c983599b0126b7a16330",
+      "canonical_lf_sha256": "cc033cda235fb5bb44388bbde8097b2ce5aa4519cfdc55c271b6ed3c7aaa1ff1"
+    },
+    {
+      "scope": "repository",
+      "path": "WORK_PLAN.md",
+      "bytes": 19828,
+      "raw_sha256": "a9d76c37b1b37243c3ce6ace7021e0ac2ee357a58e038eeb9b1e51c931983cc0",
+      "canonical_lf_sha256": "e84a81560ef54499b292fa9da312643b9f350c7e9939d36d0a48e93235c13dd1"
+    },
+    {
+      "scope": "repository",
+      "path": "docs/VERIFICATION_PLAN.md",
+      "bytes": 70193,
+      "raw_sha256": "459dfd9c69d02c772412edf40497652be12eb35f9c903ffc1d1eece923eecb03",
+      "canonical_lf_sha256": "321f518302d0d4f26c37466d11bd5a7aa4821b341d7d165ad86b7cd2cb776676"
+    },
+    {
+      "scope": "repository",
+      "path": "docs/structural_benchmark_findings.md",
+      "bytes": 18577,
+      "raw_sha256": "723b75770b100b7d807328ccdd394d7067f1bb3b1d916eeaeaf68614d34ce0ea",
+      "canonical_lf_sha256": "723b75770b100b7d807328ccdd394d7067f1bb3b1d916eeaeaf68614d34ce0ea"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/README.md",
+      "bytes": 1886,
+      "raw_sha256": "cf9ca832c5bc47b513b4f44d4233216465b7604ee2a112c522a2875a81de1c55",
+      "canonical_lf_sha256": "cf9ca832c5bc47b513b4f44d4233216465b7604ee2a112c522a2875a81de1c55"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/Benchmark.json",
+      "bytes": 14535,
+      "raw_sha256": "9e5fe3b154f531897ac2c2a16d2e11ce48f9a28c715b712d3f54f0ae91dcd027",
+      "canonical_lf_sha256": "9e5fe3b154f531897ac2c2a16d2e11ce48f9a28c715b712d3f54f0ae91dcd027"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/Mesh.mdpa",
+      "bytes": 626,
+      "raw_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc",
+      "canonical_lf_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "a582dff91633aa39fc20f695f6cc7c767e20c6671dd14aaa1493c52bec65bbf0",
+      "canonical_lf_sha256": "a582dff91633aa39fc20f695f6cc7c767e20c6671dd14aaa1493c52bec65bbf0"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/README.md",
+      "bytes": 414,
+      "raw_sha256": "fefaca4c657728cec3d39374ac8cb52552c200ae7054e4a5aed157660b2b9234",
+      "canonical_lf_sha256": "fefaca4c657728cec3d39374ac8cb52552c200ae7054e4a5aed157660b2b9234"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_csdsg3/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/Benchmark.json",
+      "bytes": 14534,
+      "raw_sha256": "f77f25e33409d23ce4c72b8256ede449f9cb0a64d19a9c6fb1a72be38f3db34a",
+      "canonical_lf_sha256": "f77f25e33409d23ce4c72b8256ede449f9cb0a64d19a9c6fb1a72be38f3db34a"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/Mesh.mdpa",
+      "bytes": 577,
+      "raw_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf",
+      "canonical_lf_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "a582dff91633aa39fc20f695f6cc7c767e20c6671dd14aaa1493c52bec65bbf0",
+      "canonical_lf_sha256": "a582dff91633aa39fc20f695f6cc7c767e20c6671dd14aaa1493c52bec65bbf0"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/README.md",
+      "bytes": 413,
+      "raw_sha256": "7d6883218a65ee590450e52f7b84949769a4311344d88e54fc462234c7bc8042",
+      "canonical_lf_sha256": "7d6883218a65ee590450e52f7b84949769a4311344d88e54fc462234c7bc8042"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b01_mitc4/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/Benchmark.json",
+      "bytes": 6047,
+      "raw_sha256": "ea4ce372c6b36ded403728697ed205d0e94849262933246926f1e87c94cbd72c",
+      "canonical_lf_sha256": "ea4ce372c6b36ded403728697ed205d0e94849262933246926f1e87c94cbd72c"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/Mesh.mdpa",
+      "bytes": 626,
+      "raw_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc",
+      "canonical_lf_sha256": "c054667d57667ce662b570fa1de06ccf9256652f29508d78565a6b9d79fc41cc"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be",
+      "canonical_lf_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/README.md",
+      "bytes": 430,
+      "raw_sha256": "2b793776249c0882db1311c3cc55a044d2e637687be5efa0b1f20c3d46ef9821",
+      "canonical_lf_sha256": "2b793776249c0882db1311c3cc55a044d2e637687be5efa0b1f20c3d46ef9821"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_csdsg3/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/Benchmark.json",
+      "bytes": 6046,
+      "raw_sha256": "a5254c432d40d4aaafe323e55e0d02bf36b7578f120e4ce369dfe33f962a47ea",
+      "canonical_lf_sha256": "a5254c432d40d4aaafe323e55e0d02bf36b7578f120e4ce369dfe33f962a47ea"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/Mesh.mdpa",
+      "bytes": 577,
+      "raw_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf",
+      "canonical_lf_sha256": "26ada0d56d6a41bd0bbe0c6e1f3ee0bb5f79b2877a6068a6c7a71e9c2d8f2ebf"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be",
+      "canonical_lf_sha256": "d9d6d4409a2353ac595d2d67a3560278a225544fea3490c5a685636a376462be"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/README.md",
+      "bytes": 429,
+      "raw_sha256": "45c507bcf1a63285f56b3f18ea5d78c58a73a14b7211aec3572a61b401b3c4f6",
+      "canonical_lf_sha256": "45c507bcf1a63285f56b3f18ea5d78c58a73a14b7211aec3572a61b401b3c4f6"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/b02_mitc4/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/Benchmark.json",
+      "bytes": 5948,
+      "raw_sha256": "336a4cd19400d236ef8f4b7939f299bea7af972c2e360ea2269cb4d57497f6f5",
+      "canonical_lf_sha256": "336a4cd19400d236ef8f4b7939f299bea7af972c2e360ea2269cb4d57497f6f5"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/Mesh.mdpa",
+      "bytes": 502,
+      "raw_sha256": "1bf2a2da270fee8bbc82ec8578422ce7f18355ac8b11dfc92c4b906c149856f6",
+      "canonical_lf_sha256": "1bf2a2da270fee8bbc82ec8578422ce7f18355ac8b11dfc92c4b906c149856f6"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "029bd576a4657d39c536406278b9f68669c021fa11b5e9b13554e65aa2fb8dee",
+      "canonical_lf_sha256": "029bd576a4657d39c536406278b9f68669c021fa11b5e9b13554e65aa2fb8dee"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/README.md",
+      "bytes": 433,
+      "raw_sha256": "af68c4d77ad8584530417b7927c777d339f1085a48c911f0e715da8a21a5ed43",
+      "canonical_lf_sha256": "af68c4d77ad8584530417b7927c777d339f1085a48c911f0e715da8a21a5ed43"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_csdsg3/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/Benchmark.json",
+      "bytes": 5947,
+      "raw_sha256": "7da2e8c067df49f6c00ca81278d922cadb09ff60c3cf3ba525a500d2e2ce0d26",
+      "canonical_lf_sha256": "7da2e8c067df49f6c00ca81278d922cadb09ff60c3cf3ba525a500d2e2ce0d26"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/Mesh.mdpa",
+      "bytes": 474,
+      "raw_sha256": "a687ee956b18cd3373dd473f103b7f7d2641c9812513dab5e60c628e64af61b5",
+      "canonical_lf_sha256": "a687ee956b18cd3373dd473f103b7f7d2641c9812513dab5e60c628e64af61b5"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "029bd576a4657d39c536406278b9f68669c021fa11b5e9b13554e65aa2fb8dee",
+      "canonical_lf_sha256": "029bd576a4657d39c536406278b9f68669c021fa11b5e9b13554e65aa2fb8dee"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/README.md",
+      "bytes": 432,
+      "raw_sha256": "9ca63580d434d4f84606ecf40b4d3c2876accdcac34dd7f1b2dc0069a3d24c1e",
+      "canonical_lf_sha256": "9ca63580d434d4f84606ecf40b4d3c2876accdcac34dd7f1b2dc0069a3d24c1e"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01_mitc4/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/Benchmark.json",
+      "bytes": 1546,
+      "raw_sha256": "51580f035897de56199069962da5b14fe79f3758e55c641b6367884156365c78",
+      "canonical_lf_sha256": "51580f035897de56199069962da5b14fe79f3758e55c641b6367884156365c78"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/Mesh.mdpa",
+      "bytes": 858,
+      "raw_sha256": "6acec226018638173503142cca5e344ab471026b01cc2889a4443453f443f751",
+      "canonical_lf_sha256": "6acec226018638173503142cca5e344ab471026b01cc2889a4443453f443f751"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "358a77e492a8bef840cfe106a8dd8d81f85eb7d7b94eab3f177712f4ce69509a",
+      "canonical_lf_sha256": "358a77e492a8bef840cfe106a8dd8d81f85eb7d7b94eab3f177712f4ce69509a"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/README.md",
+      "bytes": 428,
+      "raw_sha256": "c2925658edca3ef560e5ba1b29fc1d08b09c47d6440f4ac0435a206ee6917401",
+      "canonical_lf_sha256": "c2925658edca3ef560e5ba1b29fc1d08b09c47d6440f4ac0435a206ee6917401"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_csdsg3/StructuralMaterials.json",
+      "bytes": 829,
+      "raw_sha256": "ed5798418353851558e62f363b0b227a079d59980900609ce1aae6661128b274",
+      "canonical_lf_sha256": "ed5798418353851558e62f363b0b227a079d59980900609ce1aae6661128b274"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/Benchmark.json",
+      "bytes": 1545,
+      "raw_sha256": "cc926270a7a71e6fa39afdc72e1bfeb244cdb0de09d5ea7520d00e8af3504e49",
+      "canonical_lf_sha256": "cc926270a7a71e6fa39afdc72e1bfeb244cdb0de09d5ea7520d00e8af3504e49"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/Mesh.mdpa",
+      "bytes": 751,
+      "raw_sha256": "055a22df1fb774dcad19e63cc73934fadd7815133a80500d2973a882c2ec153a",
+      "canonical_lf_sha256": "055a22df1fb774dcad19e63cc73934fadd7815133a80500d2973a882c2ec153a"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "358a77e492a8bef840cfe106a8dd8d81f85eb7d7b94eab3f177712f4ce69509a",
+      "canonical_lf_sha256": "358a77e492a8bef840cfe106a8dd8d81f85eb7d7b94eab3f177712f4ce69509a"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/README.md",
+      "bytes": 427,
+      "raw_sha256": "c5de238fd88b0767c8ad3328366badec382d2547bbf64978f1e9f735a5bd4833",
+      "canonical_lf_sha256": "c5de238fd88b0767c8ad3328366badec382d2547bbf64978f1e9f735a5bd4833"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/m01f_mitc4/StructuralMaterials.json",
+      "bytes": 829,
+      "raw_sha256": "ed5798418353851558e62f363b0b227a079d59980900609ce1aae6661128b274",
+      "canonical_lf_sha256": "ed5798418353851558e62f363b0b227a079d59980900609ce1aae6661128b274"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/Benchmark.json",
+      "bytes": 7318,
+      "raw_sha256": "dfbf46d4cb8ed6b611897bb1ee131cd12a9b13a868a549a26b9561d03c3cb613",
+      "canonical_lf_sha256": "dfbf46d4cb8ed6b611897bb1ee131cd12a9b13a868a549a26b9561d03c3cb613"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/Mesh.mdpa",
+      "bytes": 4397,
+      "raw_sha256": "ba836e53a40996c32f173843b5524046be5b2f95f7434d732add429da3724afd",
+      "canonical_lf_sha256": "ba836e53a40996c32f173843b5524046be5b2f95f7434d732add429da3724afd"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559",
+      "canonical_lf_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/README.md",
+      "bytes": 425,
+      "raw_sha256": "95e4fca22aa35621bc2fa7fdbeb68b4e5bf84bf76b22e8c9c92899e374a704a7",
+      "canonical_lf_sha256": "95e4fca22aa35621bc2fa7fdbeb68b4e5bf84bf76b22e8c9c92899e374a704a7"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_csdsg3/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/Benchmark.json",
+      "bytes": 7317,
+      "raw_sha256": "cfb3d145a982e81b9fe7a5cb1515b2901c3d786879b51d7163f07547e4d64591",
+      "canonical_lf_sha256": "cfb3d145a982e81b9fe7a5cb1515b2901c3d786879b51d7163f07547e4d64591"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/MainKratos.py",
+      "bytes": 104,
+      "raw_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493",
+      "canonical_lf_sha256": "8862555401ec75fbdd7db17f8d3611703015058fa782c6d9ddf058c3c6c4d493"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/Mesh.mdpa",
+      "bytes": 3443,
+      "raw_sha256": "ba8119234ff1ac2e4e84125182eff17d23f812e8d94f837661146bf836f2f956",
+      "canonical_lf_sha256": "ba8119234ff1ac2e4e84125182eff17d23f812e8d94f837661146bf836f2f956"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/ProjectParameters.json",
+      "bytes": 1010,
+      "raw_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559",
+      "canonical_lf_sha256": "79d6b813e2626db01a46030ab6105e23790e0d1c600500f8a31ace9164f72559"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/README.md",
+      "bytes": 424,
+      "raw_sha256": "02dc1cf7d14455a929370e999b0fa9ea298443f8725c69a8c089e4f7cf839b86",
+      "canonical_lf_sha256": "02dc1cf7d14455a929370e999b0fa9ea298443f8725c69a8c089e4f7cf839b86"
+    },
+    {
+      "scope": "repository",
+      "path": "examples/structural_mechanics/modern_shell_benchmarks/p01_mitc4/StructuralMaterials.json",
+      "bytes": 825,
+      "raw_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f",
+      "canonical_lf_sha256": "64bbbb0115080c994b9cd449bad013513339af6abe94a03d8aff2f1597927c0f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/REPRODUCE.md",
+      "bytes": 2768,
+      "raw_sha256": "61058b7479b811d627351556f89053e5b3f2dfe68d308b1e1ba97e4fb52aa1b7",
+      "canonical_lf_sha256": "61058b7479b811d627351556f89053e5b3f2dfe68d308b1e1ba97e4fb52aa1b7"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/acceptance_metrics.json",
+      "bytes": 722,
+      "raw_sha256": "a8244e203b2df581de1886130dc104772739359fffee738f00893835c8f77c05",
+      "canonical_lf_sha256": "a8244e203b2df581de1886130dc104772739359fffee738f00893835c8f77c05"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/accuracy_vs_cost.csv",
+      "bytes": 9642,
+      "raw_sha256": "5184332b3fc2b9834db9bda30a86449258f6b4f4059f5ad21866f09684606ce1",
+      "canonical_lf_sha256": "5184332b3fc2b9834db9bda30a86449258f6b4f4059f5ad21866f09684606ce1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/dimensional_resultants.log",
+      "bytes": 1284,
+      "raw_sha256": "ec62645141ccc4172ac9f4c8f73b89c65ace11a5212de1fe8c95ecb0db8a821a",
+      "canonical_lf_sha256": "ec62645141ccc4172ac9f4c8f73b89c65ace11a5212de1fe8c95ecb0db8a821a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/elastic.log",
+      "bytes": 1246,
+      "raw_sha256": "b13cd5d8718197bcebb1c2a849704409ce6b6e2fda0d57bb2e7bd6c4a69b1ae4",
+      "canonical_lf_sha256": "b13cd5d8718197bcebb1c2a849704409ce6b6e2fda0d57bb2e7bd6c4a69b1ae4"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/examples/CSDSG3_rigid_motion.log",
+      "bytes": 50140,
+      "raw_sha256": "32b6712c8d30ad6b2392e96a9294073795b4b2f0655560e1bbe6323fdc6b3391",
+      "canonical_lf_sha256": "32b6712c8d30ad6b2392e96a9294073795b4b2f0655560e1bbe6323fdc6b3391"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/examples/MITC4_rigid_motion.log",
+      "bytes": 55304,
+      "raw_sha256": "e1b08a475527f519aad1b47786c2fa09d7b080fa5787ebe06c6f746981ab630f",
+      "canonical_lf_sha256": "e1b08a475527f519aad1b47786c2fa09d7b080fa5787ebe06c6f746981ab630f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/history.log",
+      "bytes": 2654,
+      "raw_sha256": "1495533f3e1f91db378a0e6d17c428fbc6ec357712cf9209ca65f279a1845be8",
+      "canonical_lf_sha256": "1495533f3e1f91db378a0e6d17c428fbc6ec357712cf9209ca65f279a1845be8"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/kratos_source_status.txt",
+      "bytes": 192,
+      "raw_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397",
+      "canonical_lf_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/metadata.json",
+      "bytes": 1880,
+      "raw_sha256": "ea349dd2785430eaff431d7ab0fe0c952281e918aed5da3506487f4f9ecfc27d",
+      "canonical_lf_sha256": "ea349dd2785430eaff431d7ab0fe0c952281e918aed5da3506487f4f9ecfc27d"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/native_observer_build.log",
+      "bytes": 875,
+      "raw_sha256": "a22a17649dbd583c3e7322feb1190d1cf748ee0f5aec5b2b7e8364e22ab89858",
+      "canonical_lf_sha256": "a22a17649dbd583c3e7322feb1190d1cf748ee0f5aec5b2b7e8364e22ab89858"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/processes.tsv",
+      "bytes": 1707,
+      "raw_sha256": "f08d8bc9babdb9697cfe58cd78de2b0bfebd998efed26e0d0f84c108a981e176",
+      "canonical_lf_sha256": "f08d8bc9babdb9697cfe58cd78de2b0bfebd998efed26e0d0f84c108a981e176"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/provenance.log",
+      "bytes": 1275,
+      "raw_sha256": "b46315c177d9fc3d572fc4011dcac74b8051238e221a58078aef8eb991ae62d3",
+      "canonical_lf_sha256": "b46315c177d9fc3d572fc4011dcac74b8051238e221a58078aef8eb991ae62d3"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/regression/processes.tsv",
+      "bytes": 1277,
+      "raw_sha256": "d36ad3661e37669e072398d32d6b0b90f9b9b83e7a011022451d48d093d704ac",
+      "canonical_lf_sha256": "d36ad3661e37669e072398d32d6b0b90f9b9b83e7a011022451d48d093d704ac"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/regression/section_plastic_comparison.csv",
+      "bytes": 25657,
+      "raw_sha256": "5cb676909cbb486c386b53a31ebdef23d290659715abd2e4e59307b6471d9962",
+      "canonical_lf_sha256": "f16dc473f09dee93eb22f5f61b7425093660018f119d52c5e624bdb123a0e92b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/rigid_motion_checks.csv",
+      "bytes": 4376152,
+      "raw_sha256": "a3f7214e7041e218016c474b62616aa845eb7ad342bffc3a0170df45e82ed764",
+      "canonical_lf_sha256": "a3f7214e7041e218016c474b62616aa845eb7ad342bffc3a0170df45e82ed764"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/rotation_covariance.csv",
+      "bytes": 46628,
+      "raw_sha256": "bdc45977223cf14e72347f602164a7cedd5a4befbe1bef7652d9b68b910d46c2",
+      "canonical_lf_sha256": "bdc45977223cf14e72347f602164a7cedd5a4befbe1bef7652d9b68b910d46c2"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/rotation_refinement.csv",
+      "bytes": 13456,
+      "raw_sha256": "f1859e8f87d5aa5152f43c7661b2a648ce2ee3b464ed830ac6ec32cccf6b6005",
+      "canonical_lf_sha256": "f1859e8f87d5aa5152f43c7661b2a648ce2ee3b464ed830ac6ec32cccf6b6005"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_elastic_comparison.csv",
+      "bytes": 45005,
+      "raw_sha256": "4383da0dc450711a782c1eb155dd43d84afb9620242eeb153858ca5c7df99be9",
+      "canonical_lf_sha256": "4383da0dc450711a782c1eb155dd43d84afb9620242eeb153858ca5c7df99be9"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_resultant_acceptance.csv",
+      "bytes": 13684,
+      "raw_sha256": "d61c48bcc29c030bea87af1610f89d38cf0d21687e03604475113760e70e7c18",
+      "canonical_lf_sha256": "d61c48bcc29c030bea87af1610f89d38cf0d21687e03604475113760e70e7c18"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_tangent.log",
+      "bytes": 1857,
+      "raw_sha256": "02015b1087846bfb16013faa0a1f6364af8eb94abacc6f6a22dbb36b34283adb",
+      "canonical_lf_sha256": "02015b1087846bfb16013faa0a1f6364af8eb94abacc6f6a22dbb36b34283adb"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_tangent_branch_coverage.csv",
+      "bytes": 267794,
+      "raw_sha256": "45ef5fd4071941c3b4332b0a04be60d0606866dfb3c4bf14a6729caed9ef1ef7",
+      "canonical_lf_sha256": "45ef5fd4071941c3b4332b0a04be60d0606866dfb3c4bf14a6729caed9ef1ef7"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_tangent_comparison.csv",
+      "bytes": 49149,
+      "raw_sha256": "98cca2ba59794f4556fe36225eb3d89bef4ebde59bf9807d311a750bfa82254f",
+      "canonical_lf_sha256": "98cca2ba59794f4556fe36225eb3d89bef4ebde59bf9807d311a750bfa82254f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_tangent_matrices.csv",
+      "bytes": 16861,
+      "raw_sha256": "c0ca71b33d85dba2b386f90cfa167cbcb26f3a5cd671be7d7704f7cd200c3acd",
+      "canonical_lf_sha256": "c0ca71b33d85dba2b386f90cfa167cbcb26f3a5cd671be7d7704f7cd200c3acd"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/section_tangent_transition_checks.csv",
+      "bytes": 1067,
+      "raw_sha256": "cc441b2db64c7551287d32fc5109aa74ed917a16cb31d541ff12e179ed909c0a",
+      "canonical_lf_sha256": "cc441b2db64c7551287d32fc5109aa74ed917a16cb31d541ff12e179ed909c0a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/shared_properties_history_checks.csv",
+      "bytes": 28724,
+      "raw_sha256": "6a5c7491a2010c032a69bb85dd02565e25fa69542e490a3b6260720449f5174d",
+      "canonical_lf_sha256": "6a5c7491a2010c032a69bb85dd02565e25fa69542e490a3b6260720449f5174d"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/shared_properties_layer_checks.csv",
+      "bytes": 13668,
+      "raw_sha256": "8a882fbd06270c4c158a32d33b1022d85fcf1e9ced6e7b9764d93695f0d123f1",
+      "canonical_lf_sha256": "8a882fbd06270c4c158a32d33b1022d85fcf1e9ced6e7b9764d93695f0d123f1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1/surface_gp_history_checks.csv",
+      "bytes": 40375,
+      "raw_sha256": "dfa8c109e327f1fbb530ba64b005f07284e9712f89cd34341ec10e28fc7bd1bc",
+      "canonical_lf_sha256": "dfa8c109e327f1fbb530ba64b005f07284e9712f89cd34341ec10e28fc7bd1bc"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_06a1.log",
+      "bytes": 430,
+      "raw_sha256": "7fd291928f1792db97645a2de326d27472b22a3edb7511e7be6ee90fc8ce35b0",
+      "canonical_lf_sha256": "7fd291928f1792db97645a2de326d27472b22a3edb7511e7be6ee90fc8ce35b0"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/baseline_regression.log",
+      "bytes": 2630,
+      "raw_sha256": "80b616831c975687270f5c220ff56dfc5bda927d6c77f13747b6ed03e62dad20",
+      "canonical_lf_sha256": "80b616831c975687270f5c220ff56dfc5bda927d6c77f13747b6ed03e62dad20"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/benchmark_definitions.json",
+      "bytes": 7896,
+      "raw_sha256": "bf0a36bca68553c9ef1a32bab2f9ee96b116b04fac625267657ef52593b065cd",
+      "canonical_lf_sha256": "bf0a36bca68553c9ef1a32bab2f9ee96b116b04fac625267657ef52593b065cd"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/bending_comparison.csv",
+      "bytes": 3590970,
+      "raw_sha256": "6b81ee10cbcc2b98983e4a107948a53b9b069a71d952d1c514c0c5605f4e693c",
+      "canonical_lf_sha256": "6b81ee10cbcc2b98983e4a107948a53b9b069a71d952d1c514c0c5605f4e693c"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/canonical.log",
+      "bytes": 346,
+      "raw_sha256": "3062f6dbe9618c78aa1d7c6d93a7ee435a02b1d15e540b08571e6b9ed0f4417b",
+      "canonical_lf_sha256": "3062f6dbe9618c78aa1d7c6d93a7ee435a02b1d15e540b08571e6b9ed0f4417b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/combined_membrane_bending.csv",
+      "bytes": 2457055,
+      "raw_sha256": "2fc4d7a171cd472268aacb2b7de64138e00a6dfeaabbae774251e15af91a9eea",
+      "canonical_lf_sha256": "2fc4d7a171cd472268aacb2b7de64138e00a6dfeaabbae774251e15af91a9eea"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/corotational.log",
+      "bytes": 6575,
+      "raw_sha256": "a7e6905b095584f3a858093c8d347cf0ad8a9748ac2a98fdf7bc9cb7c299839f",
+      "canonical_lf_sha256": "a7e6905b095584f3a858093c8d347cf0ad8a9748ac2a98fdf7bc9cb7c299839f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/corotational_comparison.csv",
+      "bytes": 503774,
+      "raw_sha256": "7e15faa15b2423f71f31d1fbf101d6087ce9bba2eba77fcdd4988f6a4a2fd031",
+      "canonical_lf_sha256": "7e15faa15b2423f71f31d1fbf101d6087ce9bba2eba77fcdd4988f6a4a2fd031"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/corotational_run_plan.json",
+      "bytes": 1827,
+      "raw_sha256": "af2b74ec4c1f492f742f71e83c28bf5dbb0de310a7f7e9802421abc06068a09b",
+      "canonical_lf_sha256": "af2b74ec4c1f492f742f71e83c28bf5dbb0de310a7f7e9802421abc06068a09b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/definitions.log",
+      "bytes": 171,
+      "raw_sha256": "0940b5d9f8b925d014ba7fc0a5950dae55badb066931fca146ef581238d1dc28",
+      "canonical_lf_sha256": "0940b5d9f8b925d014ba7fc0a5950dae55badb066931fca146ef581238d1dc28"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/energy_diagnostics.csv",
+      "bytes": 2022763,
+      "raw_sha256": "b68bb07c323a26f0deb7624cd1aea8244148513f18f70f4f383733e6dd4708fa",
+      "canonical_lf_sha256": "b68bb07c323a26f0deb7624cd1aea8244148513f18f70f4f383733e6dd4708fa"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/equilibrium_checks.csv",
+      "bytes": 4388111,
+      "raw_sha256": "259fd8470f48c70a28ea3bdde9cde2f235c2a87571b59526b30d86144b1fb2ec",
+      "canonical_lf_sha256": "259fd8470f48c70a28ea3bdde9cde2f235c2a87571b59526b30d86144b1fb2ec"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/b01_csdsg3.log",
+      "bytes": 9028,
+      "raw_sha256": "68dba19fa7790c2ef0a6c2d8015f2f036b2eac9ff17c74c22221b2abdf410e62",
+      "canonical_lf_sha256": "68dba19fa7790c2ef0a6c2d8015f2f036b2eac9ff17c74c22221b2abdf410e62"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/b01_mitc4.log",
+      "bytes": 9018,
+      "raw_sha256": "3e28ac51b32bcb7bdbb9998aff6f9991139f442c0bd120ed741319d6ba3df3cf",
+      "canonical_lf_sha256": "3e28ac51b32bcb7bdbb9998aff6f9991139f442c0bd120ed741319d6ba3df3cf"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/b02_csdsg3.log",
+      "bytes": 5668,
+      "raw_sha256": "26a7fd6870d6ff9d233bb96c75dba4eb2051eaf9f8fc8a5b21f5e97f9ad62a06",
+      "canonical_lf_sha256": "26a7fd6870d6ff9d233bb96c75dba4eb2051eaf9f8fc8a5b21f5e97f9ad62a06"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/b02_mitc4.log",
+      "bytes": 5658,
+      "raw_sha256": "12dc7895c930f665f613de8968cbb5675b24156cc84d3073a7940c1b6f726961",
+      "canonical_lf_sha256": "12dc7895c930f665f613de8968cbb5675b24156cc84d3073a7940c1b6f726961"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/m01_csdsg3.log",
+      "bytes": 5663,
+      "raw_sha256": "7136e99cf18dc0a1427c31f905d0bc094ea0fa99b6b10563a08d6846231e4dbc",
+      "canonical_lf_sha256": "7136e99cf18dc0a1427c31f905d0bc094ea0fa99b6b10563a08d6846231e4dbc"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/m01_mitc4.log",
+      "bytes": 5653,
+      "raw_sha256": "4cbf7cf0763ce48756c0aae57e11a75ca8715504d73797f5364efbcd39192a00",
+      "canonical_lf_sha256": "4cbf7cf0763ce48756c0aae57e11a75ca8715504d73797f5364efbcd39192a00"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/m01f_csdsg3.log",
+      "bytes": 3995,
+      "raw_sha256": "a974c4775b3814e238f9ad40d0950a975fa16ceb75be9f0d9569111cff6d7721",
+      "canonical_lf_sha256": "a974c4775b3814e238f9ad40d0950a975fa16ceb75be9f0d9569111cff6d7721"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/m01f_mitc4.log",
+      "bytes": 3982,
+      "raw_sha256": "1937fe4d24952d59a900a18d41774264ad256c1df25c7e511de7602cd3d80db0",
+      "canonical_lf_sha256": "1937fe4d24952d59a900a18d41774264ad256c1df25c7e511de7602cd3d80db0"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/p01_csdsg3.log",
+      "bytes": 6235,
+      "raw_sha256": "086204c869e81af7b0b19597ae67b36e36b2de78070f542c111cac5db79dd63a",
+      "canonical_lf_sha256": "086204c869e81af7b0b19597ae67b36e36b2de78070f542c111cac5db79dd63a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/examples/p01_mitc4.log",
+      "bytes": 6222,
+      "raw_sha256": "ec4b134ff4ee0b2fb5c281bec45d3aa5737632b417142e18c5bb722f2d999d3c",
+      "canonical_lf_sha256": "ec4b134ff4ee0b2fb5c281bec45d3aa5737632b417142e18c5bb722f2d999d3c"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/export_reproduction.log",
+      "bytes": 324,
+      "raw_sha256": "a5db1bce92795b4a2cb0eea9687be38716def705c946b16b69e8f59a6e2739b9",
+      "canonical_lf_sha256": "a5db1bce92795b4a2cb0eea9687be38716def705c946b16b69e8f59a6e2739b9"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/accuracy_vs_cost_b02.svg",
+      "bytes": 3258,
+      "raw_sha256": "6f1b206c44c144a89d71e9e7dd372273f963e66d34cdf8f2b5e1fcffb185499f",
+      "canonical_lf_sha256": "6f1b206c44c144a89d71e9e7dd372273f963e66d34cdf8f2b5e1fcffb185499f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/accuracy_vs_cost_m01s.svg",
+      "bytes": 3046,
+      "raw_sha256": "a59c6216f5ee8ca8c3ea245f859b63f9bff9bd844a944e7224117dadfd8860c9",
+      "canonical_lf_sha256": "a59c6216f5ee8ca8c3ea245f859b63f9bff9bd844a944e7224117dadfd8860c9"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/cantilever_cycle.svg",
+      "bytes": 4381,
+      "raw_sha256": "41e1f632e8b9803ecb5c0d55d0e9f3a4197878d7a2025431d0c2795fedae815b",
+      "canonical_lf_sha256": "41e1f632e8b9803ecb5c0d55d0e9f3a4197878d7a2025431d0c2795fedae815b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/global_newton.svg",
+      "bytes": 3449,
+      "raw_sha256": "23fd61fdf10504225b0472c8c4f370ba4b2005a41726b1e1f68317ed8378c0fb",
+      "canonical_lf_sha256": "23fd61fdf10504225b0472c8c4f370ba4b2005a41726b1e1f68317ed8378c0fb"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/load_increment_refinement.svg",
+      "bytes": 3467,
+      "raw_sha256": "933aa2d036863124bfc1e1282c0a1a1fbeda4c2b5a19e9d70ed9db4ef9b1728e",
+      "canonical_lf_sha256": "933aa2d036863124bfc1e1282c0a1a1fbeda4c2b5a19e9d70ed9db4ef9b1728e"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/membrane_load_displacement.svg",
+      "bytes": 4344,
+      "raw_sha256": "937c5fec2d956d2dd7be982fb15e0ed1b8104c8e68153159f2de222d21a8392a",
+      "canonical_lf_sha256": "937c5fec2d956d2dd7be982fb15e0ed1b8104c8e68153159f2de222d21a8392a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/mesh_refinement.svg",
+      "bytes": 3020,
+      "raw_sha256": "fd7094d0bb24b94da1704c1759b952331e3bf0e773e704db7c32fb3c81bfcd93",
+      "canonical_lf_sha256": "fd7094d0bb24b94da1704c1759b952331e3bf0e773e704db7c32fb3c81bfcd93"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/moment_curvature.svg",
+      "bytes": 7006,
+      "raw_sha256": "2bf3372ef258e40c03b3d3083fcb4eb30fbe10e3087a300e20d8aff367fa1412",
+      "canonical_lf_sha256": "2bf3372ef258e40c03b3d3083fcb4eb30fbe10e3087a300e20d8aff367fa1412"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/plate_load_displacement.svg",
+      "bytes": 3279,
+      "raw_sha256": "b118a4434f614161221c9e74c18a05f00f9f17eedfd8abc839ba3554e33eb0f5",
+      "canonical_lf_sha256": "b118a4434f614161221c9e74c18a05f00f9f17eedfd8abc839ba3554e33eb0f5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/structural_solve_time_b02.svg",
+      "bytes": 2561,
+      "raw_sha256": "6c25bffcd0cd14c0eb9aacb02ae6a5bc58929f3d67939cfc920fd5d2b67b404e",
+      "canonical_lf_sha256": "6c25bffcd0cd14c0eb9aacb02ae6a5bc58929f3d67939cfc920fd5d2b67b404e"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/structural_solve_time_m01s.svg",
+      "bytes": 2564,
+      "raw_sha256": "7ba946cc82a68483d278bc30a4210c58463ccd251b4ad4c8abfc5106721e3bd7",
+      "canonical_lf_sha256": "7ba946cc82a68483d278bc30a4210c58463ccd251b4ad4c8abfc5106721e3bd7"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/figures/thickness_yielding.svg",
+      "bytes": 8443,
+      "raw_sha256": "55a62e1e88057efaf781c76f14cf66351a6fc1126adbd820db7389e464754fdd",
+      "canonical_lf_sha256": "55a62e1e88057efaf781c76f14cf66351a6fc1126adbd820db7389e464754fdd"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/generate.log",
+      "bytes": 95,
+      "raw_sha256": "f99a5df7cc0a9f2d72dde9078debfcc6a7a36473e2b8f87b9d6692c9d32c6262",
+      "canonical_lf_sha256": "f99a5df7cc0a9f2d72dde9078debfcc6a7a36473e2b8f87b9d6692c9d32c6262"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/global_newton_history.csv",
+      "bytes": 8932208,
+      "raw_sha256": "972095c5ae404d4afa47fb3bfbee52ba39e8ba21062dbab0258ebc79b922c5ad",
+      "canonical_lf_sha256": "972095c5ae404d4afa47fb3bfbee52ba39e8ba21062dbab0258ebc79b922c5ad"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/kratos_source_status_final.txt",
+      "bytes": 192,
+      "raw_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397",
+      "canonical_lf_sha256": "7241c23e7bee08d2e88cddc1199c29d2ffab26a5926b573e995b018b099db397"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/linear.log",
+      "bytes": 18032,
+      "raw_sha256": "c6e8a516650f2b08c92268312242eb6692c0f90be8e44ad2485d2bb0f7b9d706",
+      "canonical_lf_sha256": "c6e8a516650f2b08c92268312242eb6692c0f90be8e44ad2485d2bb0f7b9d706"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/linear_run_plan.json",
+      "bytes": 5187,
+      "raw_sha256": "aac67cee0000e058dafd7b6b260422670cafad1893deff4be846e4e39c098624",
+      "canonical_lf_sha256": "aac67cee0000e058dafd7b6b260422670cafad1893deff4be846e4e39c098624"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/load_increment_refinement.csv",
+      "bytes": 202965,
+      "raw_sha256": "abc98e2b005625ed4d81fc28aedf0de39da8b5db0e7c8fa58fdc0fe0e08dfe4a",
+      "canonical_lf_sha256": "abc98e2b005625ed4d81fc28aedf0de39da8b5db0e7c8fa58fdc0fe0e08dfe4a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/material_history_checks.csv",
+      "bytes": 8411606,
+      "raw_sha256": "ce976b6979d0cb7fb5846fa9209978872e1223d2faa8c069e431439c372a2b46",
+      "canonical_lf_sha256": "ce976b6979d0cb7fb5846fa9209978872e1223d2faa8c069e431439c372a2b46"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/membrane_comparison.csv",
+      "bytes": 2030827,
+      "raw_sha256": "bf2f3a67f59d6ff8c4d4807fe0fcc4fda39f935495b4694510fd447d75dcbbae",
+      "canonical_lf_sha256": "bf2f3a67f59d6ff8c4d4807fe0fcc4fda39f935495b4694510fd447d75dcbbae"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/mesh_refinement.csv",
+      "bytes": 220781,
+      "raw_sha256": "8a17292a56bdffd394663e93e7fd294d80c7bc78f24a1eb4cad27cfa49ee6b1c",
+      "canonical_lf_sha256": "8a17292a56bdffd394663e93e7fd294d80c7bc78f24a1eb4cad27cfa49ee6b1c"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/metadata.json",
+      "bytes": 4329,
+      "raw_sha256": "8fceae9c2e42601fcf0fad08a57cf58132603e5f3326f8398da0bffd060a1180",
+      "canonical_lf_sha256": "8fceae9c2e42601fcf0fad08a57cf58132603e5f3326f8398da0bffd060a1180"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/observer_build.log",
+      "bytes": 1436,
+      "raw_sha256": "15fac98282142fee91970510c02b7361f67192e52a222dc66dc957cef032e0e5",
+      "canonical_lf_sha256": "15fac98282142fee91970510c02b7361f67192e52a222dc66dc957cef032e0e5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/plate_comparison.csv",
+      "bytes": 531727,
+      "raw_sha256": "474688c72430e642fc4e746489ecadca29aef292afcf25deaa5c6bc3f5e72c7b",
+      "canonical_lf_sha256": "474688c72430e642fc4e746489ecadca29aef292afcf25deaa5c6bc3f5e72c7b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/provenance.log",
+      "bytes": 1287,
+      "raw_sha256": "15340f25b3f28d4645a5dd91c81dbdc4d05c0693972ae93365335b8052e690d8",
+      "canonical_lf_sha256": "15340f25b3f28d4645a5dd91c81dbdc4d05c0693972ae93365335b8052e690d8"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/refinement.log",
+      "bytes": 2273403,
+      "raw_sha256": "697cb66ef9ca05f7093d8cb1212c70196167f27c1e7016f3c669ec6cfa71e18c",
+      "canonical_lf_sha256": "697cb66ef9ca05f7093d8cb1212c70196167f27c1e7016f3c669ec6cfa71e18c"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/refinement_run_plan.json",
+      "bytes": 9325,
+      "raw_sha256": "d662924b357b5afb8a916a08cd7a26113d9493791abbbb7ab724bf348886385a",
+      "canonical_lf_sha256": "d662924b357b5afb8a916a08cd7a26113d9493791abbbb7ab724bf348886385a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/corotational_checks.csv",
+      "bytes": 4654,
+      "raw_sha256": "60660d46ec6b0089faea829791441cb1aee134faf40c43e18f8724f1c774137a",
+      "canonical_lf_sha256": "4ae27e430c66494d127259ed4222bf9f110ae54e2634ab6b625640b1a5a18408"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/element_history_checks.csv",
+      "bytes": 379,
+      "raw_sha256": "72ee091fcdb97829c5d6a73305c4acb11fdaa2fe864999da4ebfc66dfb505ed8",
+      "canonical_lf_sha256": "89b94287c1eaa7954b873ce1f4b78d62e5c171b103eb49f3e1abdc30a54a8288"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/example_run_summary.json",
+      "bytes": 4090,
+      "raw_sha256": "28dae5c0c1bcae881997708e885b61e6fdea463fbf6c5dc2cd69aee50fe1cd00",
+      "canonical_lf_sha256": "28dae5c0c1bcae881997708e885b61e6fdea463fbf6c5dc2cd69aee50fe1cd00"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/ProjectParameters.json",
+      "bytes": 3889,
+      "raw_sha256": "6d734b18c4aef31cf9ad4936688ad6a6f309e815ab65b187b0c688b178884c8d",
+      "canonical_lf_sha256": "d195e836e3cf1de130eaff6644f1216d90959df90ac5ac3683f97303a3f2ad67"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "e6a8c094e4a557fd36ae2c9823330e2c424b76ddcfd326753f39702afdd60bdc",
+      "canonical_lf_sha256": "e6a8c094e4a557fd36ae2c9823330e2c424b76ddcfd326753f39702afdd60bdc"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/run.log",
+      "bytes": 9514,
+      "raw_sha256": "cb9cedb39bb3b425a06d480a2d5a502cff1409dd518856a8bdfdaaf16864719a",
+      "canonical_lf_sha256": "cb9cedb39bb3b425a06d480a2d5a502cff1409dd518856a8bdfdaaf16864719a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_constrained_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "5c07e9436736c80909b9172b5d53bf2840eb1de11c79e47fd1357a7ac60663b8",
+      "canonical_lf_sha256": "5c07e9436736c80909b9172b5d53bf2840eb1de11c79e47fd1357a7ac60663b8"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/ProjectParameters.json",
+      "bytes": 4846,
+      "raw_sha256": "1554b6ee76ddd3a15af274eb1eadd0fca97b732dc3649e7b402d8421a91fa52d",
+      "canonical_lf_sha256": "061fbdccfc4888569875c969ed62a545c23520ec3fd6c6ca3559d597a06c1c44"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "1aae643eff486093fdc2167288a0753ab1ec1f4933fbb2193fd7099d5a20631f",
+      "canonical_lf_sha256": "1aae643eff486093fdc2167288a0753ab1ec1f4933fbb2193fd7099d5a20631f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/run.log",
+      "bytes": 10006,
+      "raw_sha256": "111afb0acb78ff957ec3d1f604215da6aae942b98f6691fa9b4e94e75032696f",
+      "canonical_lf_sha256": "111afb0acb78ff957ec3d1f604215da6aae942b98f6691fa9b4e94e75032696f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "48fee99fdb69597e2b251863b85d07b267a368722c53f0dd37add3110a49c8b8",
+      "canonical_lf_sha256": "48fee99fdb69597e2b251863b85d07b267a368722c53f0dd37add3110a49c8b8"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/ProjectParameters.json",
+      "bytes": 3764,
+      "raw_sha256": "f9c42b8f14d58a03419dd91f67ea95141d429c7f536943c1821002daebb817fb",
+      "canonical_lf_sha256": "7dd65053c902f38b663797fa5f7a46ff9af39abcf1acb6fe82ffcc8963aaaa07"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "678320624fde5210d24184297d6ea7b7138e311f011cd31f89bf9197c28bac74",
+      "canonical_lf_sha256": "678320624fde5210d24184297d6ea7b7138e311f011cd31f89bf9197c28bac74"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/run.log",
+      "bytes": 10004,
+      "raw_sha256": "b4d2433886c4281a58b29dede64dd99acc07e287805d74f0dcefd9a0b649a050",
+      "canonical_lf_sha256": "b4d2433886c4281a58b29dede64dd99acc07e287805d74f0dcefd9a0b649a050"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "4e613ab7324e96d60050c76a9388e80bc12d38a7e8705abbbe56255334c69716",
+      "canonical_lf_sha256": "4e613ab7324e96d60050c76a9388e80bc12d38a7e8705abbbe56255334c69716"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/Mesh.mdpa",
+      "bytes": 689,
+      "raw_sha256": "cb74921dcd37e6a23c1ad7623841d0d459de6379dd9a1bc8484664d3964849b2",
+      "canonical_lf_sha256": "6f49e1373d626c7be042b85da203a6044f18d70b88a60da9b67ede7706d519ee"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/ProjectParameters.json",
+      "bytes": 3820,
+      "raw_sha256": "fb5816dfaf5ec04000aef361862ac59664ebc22094ae3c44a46d3d3e4be8857c",
+      "canonical_lf_sha256": "d3c7c62440f59aa52bb2b751cd95b735921983018b21fa1117894c7d94519695"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "67c51819b1ef46588144da630e794eda16ab1368849c5bee5c4a007cacc603ee",
+      "canonical_lf_sha256": "67c51819b1ef46588144da630e794eda16ab1368849c5bee5c4a007cacc603ee"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/run.log",
+      "bytes": 10005,
+      "raw_sha256": "7c7e5fd59e2579cc5e74d95b2f892f178cb408ea944c2f9395053382c2169cdd",
+      "canonical_lf_sha256": "7c7e5fd59e2579cc5e74d95b2f892f178cb408ea944c2f9395053382c2169cdd"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "d7a410134c15ead8bc729f5a75f793512e4ed0f5c5f02784ec2de9e4575305ac",
+      "canonical_lf_sha256": "d7a410134c15ead8bc729f5a75f793512e4ed0f5c5f02784ec2de9e4575305ac"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/ProjectParameters.json",
+      "bytes": 3885,
+      "raw_sha256": "6ba8f716f1c394f9f039b4926686335b41a4eb594c40d6d02919fbde38eb7c74",
+      "canonical_lf_sha256": "60c25e5abebd182e2970851481434271df79228a117070385b1c171fc2630526"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "ee1ca609ed9ddb6a7632a387dc5d96053911ccd50134f2124bba85924750751a",
+      "canonical_lf_sha256": "ee1ca609ed9ddb6a7632a387dc5d96053911ccd50134f2124bba85924750751a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/run.log",
+      "bytes": 9514,
+      "raw_sha256": "35493fd6563aa757b4ba8613982f2c480468aea5102d2f25341a44f5e702509a",
+      "canonical_lf_sha256": "35493fd6563aa757b4ba8613982f2c480468aea5102d2f25341a44f5e702509a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_elastic_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "54756b1412ea2fe040abc359802e36d7884226cdc0ca982ea6940654912bd620",
+      "canonical_lf_sha256": "54756b1412ea2fe040abc359802e36d7884226cdc0ca982ea6940654912bd620"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/ProjectParameters.json",
+      "bytes": 3887,
+      "raw_sha256": "f0194ef5dd0b51b3dff4201c342e2f0df6d29a928285a94a0eb20a3c60d7c33f",
+      "canonical_lf_sha256": "eb8ba85d695dfa23e72a4a918a386cd6e70a6c6834d932e1a9ae289e581a02ed"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "c1607dc17a89e18bb9910f104604b27ee2772ad83ee4e5fb709585627cfc6038",
+      "canonical_lf_sha256": "c1607dc17a89e18bb9910f104604b27ee2772ad83ee4e5fb709585627cfc6038"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/run.log",
+      "bytes": 9516,
+      "raw_sha256": "c633a9264fa50e8594f5ce118e4cacc0d916f05ceae86a1206ba079778395023",
+      "canonical_lf_sha256": "c633a9264fa50e8594f5ce118e4cacc0d916f05ceae86a1206ba079778395023"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_projected_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "4bd6757593db3837db901106c32598686bdf56b06bd60d4ffa58cd10cd7d85b3",
+      "canonical_lf_sha256": "4bd6757593db3837db901106c32598686bdf56b06bd60d4ffa58cd10cd7d85b3"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/Mesh.mdpa",
+      "bytes": 683,
+      "raw_sha256": "2364ee2e86fc33bf48b2748c59bb4c1b8740307d4bf9108388e4022b371f410e",
+      "canonical_lf_sha256": "17c30f5832dcf917d44718de98356f14c57b455054aeb12a53e348caabca7c31"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/ProjectParameters.json",
+      "bytes": 3883,
+      "raw_sha256": "dc05f0ec3bc9680ca503fa9932f8fb5dc371c9252737c9a1adf8ea54f19a9fe2",
+      "canonical_lf_sha256": "88d9a8161d16ed5fbdf904e4cedc27c5c0a7361e3a5fa10352c95c059f976c69"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "250d3be41decaead0d47794d13ad31d1e3cf75713892da7e0b43081d955f0ba5",
+      "canonical_lf_sha256": "250d3be41decaead0d47794d13ad31d1e3cf75713892da7e0b43081d955f0ba5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/run.log",
+      "bytes": 9513,
+      "raw_sha256": "8f64d418c5a62db6e1485c67ddea88c403145a324a65d269b36bcf9277e727cd",
+      "canonical_lf_sha256": "8f64d418c5a62db6e1485c67ddea88c403145a324a65d269b36bcf9277e727cd"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/csdsg3_stock_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "dedea9e577dac98b1836fb9eef25f1c2053e083f177f2de04a2eac1446353e72",
+      "canonical_lf_sha256": "dedea9e577dac98b1836fb9eef25f1c2053e083f177f2de04a2eac1446353e72"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/ProjectParameters.json",
+      "bytes": 3888,
+      "raw_sha256": "11d06b417a673891fd18fa46f5992fd3c39e6490ceb8879bd6014fd53eb85803",
+      "canonical_lf_sha256": "3be288b6005c83812e88f5cc92f6b5cc3d1e1c192de31112b9a78badc8bae244"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/StructuralMaterials.json",
+      "bytes": 1241,
+      "raw_sha256": "053cddee3f982f3c747cf2a37fb8ea9237648992c48ca2a299062e56a0e76ae4",
+      "canonical_lf_sha256": "d8ce89f437eadcaa9379fffd41fd8d5b3bf288704c5a38c5ac709c5925837d9d"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "e2dc473d3860e719cee1145e655675c92566e9ef650c47eede721cebd39a026a",
+      "canonical_lf_sha256": "e2dc473d3860e719cee1145e655675c92566e9ef650c47eede721cebd39a026a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/run.log",
+      "bytes": 9506,
+      "raw_sha256": "ee13653ad162e8e39c8313beaf507d9769e431b59d489ef6917bdfa1e5a19bda",
+      "canonical_lf_sha256": "ee13653ad162e8e39c8313beaf507d9769e431b59d489ef6917bdfa1e5a19bda"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_constrained_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "eb275c7394784e323fdf7234a701d350d0b1dc0fafb90237620d2b00e7fa55d1",
+      "canonical_lf_sha256": "eb275c7394784e323fdf7234a701d350d0b1dc0fafb90237620d2b00e7fa55d1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/ProjectParameters.json",
+      "bytes": 4845,
+      "raw_sha256": "9c716dbbb55655fd3d49c7af30cb3a291e05e2ad4c9e1b660238c96d13ade2bc",
+      "canonical_lf_sha256": "a21a98b07aff5a9ac9dbd50a42f040b55cf9a08c0653ed7b931db2da3a59faa3"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "65f209e0a75ca9acf82025151b7962a7b1708f3210ab8e5695cc8307f1843c57",
+      "canonical_lf_sha256": "65f209e0a75ca9acf82025151b7962a7b1708f3210ab8e5695cc8307f1843c57"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/run.log",
+      "bytes": 10005,
+      "raw_sha256": "d94652f07454e69ca43b9bca342c54d9233c53672cfa842a1ac2273e3fa04da9",
+      "canonical_lf_sha256": "d94652f07454e69ca43b9bca342c54d9233c53672cfa842a1ac2273e3fa04da9"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_deformation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "797dbaf8eb70c02f14e3ede2b938909b87949d6e49183113919529fbb833319a",
+      "canonical_lf_sha256": "797dbaf8eb70c02f14e3ede2b938909b87949d6e49183113919529fbb833319a"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/ProjectParameters.json",
+      "bytes": 3763,
+      "raw_sha256": "0f14a67606b11d64dc802565847fd13ead37ed5388901ec0a43cf0cfaa4fe12e",
+      "canonical_lf_sha256": "123414d7c8f2faeead47b7e9aeb3cbf9fb6dd4b7a005627ccc48d9fb20849ac1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "60fa2192490334c1565163ebc98ed704f95482d1b328c165dc5290c3828a24c6",
+      "canonical_lf_sha256": "60fa2192490334c1565163ebc98ed704f95482d1b328c165dc5290c3828a24c6"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/run.log",
+      "bytes": 10000,
+      "raw_sha256": "4afec35d9c861b95a35a0bca712113ff6e36d1d748fe925e04361a5c2d7818bb",
+      "canonical_lf_sha256": "4afec35d9c861b95a35a0bca712113ff6e36d1d748fe925e04361a5c2d7818bb"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rigid/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "3c041f6b968a139ce65a8f6360d001428c1cf66824bac19232e27fa25cf92eae",
+      "canonical_lf_sha256": "3c041f6b968a139ce65a8f6360d001428c1cf66824bac19232e27fa25cf92eae"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/Mesh.mdpa",
+      "bytes": 661,
+      "raw_sha256": "b996b9b4678089a1bb6372f336880364473e54ff4a26ca6ba1b3ee55f3abfc3b",
+      "canonical_lf_sha256": "aa4701517814fa6d87306da01866fdac394ba80ab24e8bfeeea0dbffcef24e15"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/ProjectParameters.json",
+      "bytes": 3819,
+      "raw_sha256": "8293bba01cb01ed21fb27d497d811953bf21fd429a9a797f23b2a24a7a09fdd7",
+      "canonical_lf_sha256": "70aba860e3d6373ee6c7583545e607041b7eac5a03028212aec0f7b31de2f713"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "b2449196af5cc9fcdb3e9b6112f5301bce32a9a2c0d73526dfba46b4a13081c0",
+      "canonical_lf_sha256": "b2449196af5cc9fcdb3e9b6112f5301bce32a9a2c0d73526dfba46b4a13081c0"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/run.log",
+      "bytes": 10000,
+      "raw_sha256": "2f19395d617224e1a48874cac60a4363208220f0a43af5f9e5a4b0ced1cb4def",
+      "canonical_lf_sha256": "2f19395d617224e1a48874cac60a4363208220f0a43af5f9e5a4b0ced1cb4def"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_corotational_rotation/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "5eb6b35605184f7784f9552765861a0a7985a74f3ad2490810f942e932a21fcc",
+      "canonical_lf_sha256": "5eb6b35605184f7784f9552765861a0a7985a74f3ad2490810f942e932a21fcc"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/ProjectParameters.json",
+      "bytes": 3884,
+      "raw_sha256": "7eaea43c13323e89207d8e536ccd8fb5da5eb596be041b09d4c1d2a0135de5e6",
+      "canonical_lf_sha256": "ba4ada1e8c80cd99227a0cdb6d12f41bc6bfa2bdadd2fdf112c555d2e71c4013"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/StructuralMaterials.json",
+      "bytes": 1122,
+      "raw_sha256": "3fb05984ca6df868d8f8877debab9fecae8c5913a40b9405fa5574fdad489e4e",
+      "canonical_lf_sha256": "050bcc3211c73b25ab3b1974115ef2b264dab5509b495e34437cf2ebc708a24f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "5e0797f2a7dd395f9bba01907745a454a472c0ac4859588d70c9816023e6af33",
+      "canonical_lf_sha256": "5e0797f2a7dd395f9bba01907745a454a472c0ac4859588d70c9816023e6af33"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/run.log",
+      "bytes": 9504,
+      "raw_sha256": "557f90ca014d875f8d05add0630eaf283aec0a786fb989685ffddbbb3f199c9c",
+      "canonical_lf_sha256": "557f90ca014d875f8d05add0630eaf283aec0a786fb989685ffddbbb3f199c9c"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_elastic_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "936e3871c7aa2386024c121b3235a1f16c9159e3733ea7ac92420a2af1d54080",
+      "canonical_lf_sha256": "936e3871c7aa2386024c121b3235a1f16c9159e3733ea7ac92420a2af1d54080"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/ProjectParameters.json",
+      "bytes": 3886,
+      "raw_sha256": "d3cabd86fde7e5ff7174d738b2ea7744318a30e198f1bc191ba681a6a3e1699c",
+      "canonical_lf_sha256": "f3a3d997bee662aa491e538be8dc14fe7284b931e88cccbd45b0e18fb4d14869"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/StructuralMaterials.json",
+      "bytes": 1163,
+      "raw_sha256": "91dbd4e5ed5cad4999ebf1f4b4153d03f74c3cdc221a04bf2c2569626a76fe3c",
+      "canonical_lf_sha256": "902c21fb229105cc95e6b89f1de0b258b6ef4acc770e3a576e7c4e7a96eb4164"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "1eb8ef584986014172ac6c9ced982590b05d9febe9a576ea2d82fe1f3556b0d5",
+      "canonical_lf_sha256": "1eb8ef584986014172ac6c9ced982590b05d9febe9a576ea2d82fe1f3556b0d5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/run.log",
+      "bytes": 9504,
+      "raw_sha256": "9e21680b2c162e79cf44b17749ccecd03cf70ae8a3448fb5fc0b5912ac6c6a38",
+      "canonical_lf_sha256": "9e21680b2c162e79cf44b17749ccecd03cf70ae8a3448fb5fc0b5912ac6c6a38"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_projected_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "ca7083087ca4ee02f631535fe763e9b41df28b8845bd0f7d8a75c99c8a4a86ab",
+      "canonical_lf_sha256": "ca7083087ca4ee02f631535fe763e9b41df28b8845bd0f7d8a75c99c8a4a86ab"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/MainKratos.py",
+      "bytes": 486,
+      "raw_sha256": "1e9492ce94e2d1154c543e975b7ee8feddbb2e757d9ecc4c51f51d8a897dc844",
+      "canonical_lf_sha256": "c937d60c84dd04423f43567cf721deed0fdcb97ab586ee32d916cf72e5f6efa5"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/Mesh.mdpa",
+      "bytes": 649,
+      "raw_sha256": "b9e395e8779b4a364511a0be8384021452f96e6ebcf13781911efc67ec219906",
+      "canonical_lf_sha256": "d378be139bb8d5bd58f2a66ecf3b32bea2114a7c7b3e4ebc929dabaeb0c5a2a1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/ProjectParameters.json",
+      "bytes": 3882,
+      "raw_sha256": "dfc53f44bd79fbb953274a87e3c8d1bd5abbfd470fe490547bbcef1d3600b1a4",
+      "canonical_lf_sha256": "32cee6bdc3768378f607f76a7b6d48ae2112188d594bacd3b3583ae62c6db314"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/StructuralMaterials.json",
+      "bytes": 1302,
+      "raw_sha256": "75de683a0c0c18fc4582e8ab68932931080fef37edcd57c0ad4d35590400f750",
+      "canonical_lf_sha256": "70d3c4f87a818abcdd5f8d2e5086b46f82bdedb40f0a9da259546cd035907d46"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/input_hashes.txt",
+      "bytes": 336,
+      "raw_sha256": "f89d62485bc7ebd18327a25abf5b8beab7e47e43f5af53cd6b5b1b65f10a8c72",
+      "canonical_lf_sha256": "f89d62485bc7ebd18327a25abf5b8beab7e47e43f5af53cd6b5b1b65f10a8c72"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/run.log",
+      "bytes": 9501,
+      "raw_sha256": "903853ced9653eb826a62ac6faf36a4d8f381ffa523836562212a8e7731e7640",
+      "canonical_lf_sha256": "903853ced9653eb826a62ac6faf36a4d8f381ffa523836562212a8e7731e7640"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/examples/mitc4_stock_patch/vtk_hashes.txt",
+      "bytes": 672,
+      "raw_sha256": "446426243e4e1803b1f3a64d3d7d8af2479e9016d222d334d074deef8e429a84",
+      "canonical_lf_sha256": "446426243e4e1803b1f3a64d3d7d8af2479e9016d222d334d074deef8e429a84"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/fused_contracts.log",
+      "bytes": 3260,
+      "raw_sha256": "48f9b274c5f44e85a0690f59810895b99bdd090182017eb4a02de957e7945802",
+      "canonical_lf_sha256": "48f9b274c5f44e85a0690f59810895b99bdd090182017eb4a02de957e7945802"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/interface_audit.json",
+      "bytes": 3380,
+      "raw_sha256": "e84ad8ea2ef74770398ec40fb82ce073a45aef70a6ea39880fefae92702bae1f",
+      "canonical_lf_sha256": "e84ad8ea2ef74770398ec40fb82ce073a45aef70a6ea39880fefae92702bae1f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/native_constitutive.log",
+      "bytes": 36008,
+      "raw_sha256": "be87c23b3e2e7829d54a6b79c17cdedeecea912544d02cd9cc6736240d96681f",
+      "canonical_lf_sha256": "be87c23b3e2e7829d54a6b79c17cdedeecea912544d02cd9cc6736240d96681f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/native_install.log",
+      "bytes": 4945,
+      "raw_sha256": "49db7435e9f189457bbcae72511eadc2a7c4dbc64f596424dc92a97280fe6a1e",
+      "canonical_lf_sha256": "49db7435e9f189457bbcae72511eadc2a7c4dbc64f596424dc92a97280fe6a1e"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/processes.tsv",
+      "bytes": 1277,
+      "raw_sha256": "d36ad3661e37669e072398d32d6b0b90f9b9b83e7a011022451d48d093d704ac",
+      "canonical_lf_sha256": "d36ad3661e37669e072398d32d6b0b90f9b9b83e7a011022451d48d093d704ac"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/qualification.log",
+      "bytes": 8556,
+      "raw_sha256": "0a86824598a6697cea22fe07e155d5e44562688e88b66a56715b24896a411602",
+      "canonical_lf_sha256": "0a86824598a6697cea22fe07e155d5e44562688e88b66a56715b24896a411602"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/section_elastic_comparison.csv",
+      "bytes": 4615,
+      "raw_sha256": "12348b03ee012d08b8238152d5f782da170b6539e1664b9f6efa472ff4ee6d32",
+      "canonical_lf_sha256": "bbace5e6c9436a7586d3df381a2567a0f8fa28381edc5cde865148416ac7a493"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/section_history_checks.csv",
+      "bytes": 2272,
+      "raw_sha256": "0bd9086a500bce6c1fef2deb1a376eaa0006b93c19bafd29e4d2353f9ad00788",
+      "canonical_lf_sha256": "3263d26bbd1163d66fbc408bea6bb66106af50c1034bb26281f70c6606eba461"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/section_plastic_comparison.csv",
+      "bytes": 25657,
+      "raw_sha256": "5cb676909cbb486c386b53a31ebdef23d290659715abd2e4e59307b6471d9962",
+      "canonical_lf_sha256": "f16dc473f09dee93eb22f5f61b7425093660018f119d52c5e624bdb123a0e92b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/section_quadrature_refinement.csv",
+      "bytes": 854,
+      "raw_sha256": "5374cadac965e36d3fbcc5b1578a0d73b9dd4ba7eab908cf68c84f7fa34f895c",
+      "canonical_lf_sha256": "372712250990d51982b2d6f3bc9adbac55f9a3966eebf711add2b08e67c11060"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/section_tangent_comparison.csv",
+      "bytes": 2558,
+      "raw_sha256": "190f2f0d3e36d148003fd8ee8896911b59fae37ac36807672759efd480b18c6d",
+      "canonical_lf_sha256": "4a1116d274bbac224709ce4e18cdfced0c1739b9e56178fcaac5d71a105ac8ba"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/shell_bending_comparison.csv",
+      "bytes": 3136,
+      "raw_sha256": "aeb90b4cbaf6c4fdd96a8935a35e178bb22eb5ef4b998f812cf3c641193629d6",
+      "canonical_lf_sha256": "e54265bf8f3aaa761ab76441576dec12d073be2a66c8d655c4f8ba3b3e8b1a25"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/shell_patch_comparison.csv",
+      "bytes": 6142,
+      "raw_sha256": "2d56673375213c7bff478d35fd0ce73a7f31d8c15a9f0f8e2a1e7d9dee7f0fab",
+      "canonical_lf_sha256": "8e17b48eea6a4a69608c9f632ce44080401273746c6581f98ea3857ad28c27aa"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/shell_reaction_comparison.csv",
+      "bytes": 21223,
+      "raw_sha256": "ff212480c217fe0ea40e273858dad3c1e758db678632acd1e57a3904221c22cb",
+      "canonical_lf_sha256": "37c87f9dc024c8cfa5cbd8d05f6730cf3f0e5ec9dcba888db877dc16d2441e69"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/task06a_element.log",
+      "bytes": 1390,
+      "raw_sha256": "7a597ed4f3a6f3b2498aca79bcca7aeb8e1633f5932db65be589c08db612e688",
+      "canonical_lf_sha256": "7a597ed4f3a6f3b2498aca79bcca7aeb8e1633f5932db65be589c08db612e688"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/task06a_examples.log",
+      "bytes": 1845,
+      "raw_sha256": "dc84760937eea036a01705a7880ea0d812f23df03193918c82230ec39e006b5b",
+      "canonical_lf_sha256": "dc84760937eea036a01705a7880ea0d812f23df03193918c82230ec39e006b5b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/regression/task06a_section.log",
+      "bytes": 1526,
+      "raw_sha256": "55fffd1984e49c9b8cd3b877c54439beb59c5d63c3da776bf1973de9dae60bd1",
+      "canonical_lf_sha256": "55fffd1984e49c9b8cd3b877c54439beb59c5d63c3da776bf1973de9dae60bd1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/runs.csv",
+      "bytes": 226081,
+      "raw_sha256": "55f10032cc414e7316d1c9e674715d61c075834043e1789675adb3973fc7cf3f",
+      "canonical_lf_sha256": "55f10032cc414e7316d1c9e674715d61c075834043e1789675adb3973fc7cf3f"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/spatial_fine.log",
+      "bytes": 5142,
+      "raw_sha256": "3cfa3a8601c9fa58c9fef8109a6d207ea4318e8260bc54114092360977da579d",
+      "canonical_lf_sha256": "3cfa3a8601c9fa58c9fef8109a6d207ea4318e8260bc54114092360977da579d"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/spatial_fine_run_plan.json",
+      "bytes": 1401,
+      "raw_sha256": "5de06c643737e42f2822b26de29cea0508b00c17e35a78756691f4dff37d9f1b",
+      "canonical_lf_sha256": "5de06c643737e42f2822b26de29cea0508b00c17e35a78756691f4dff37d9f1b"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/structural_acceptance.csv",
+      "bytes": 8899274,
+      "raw_sha256": "92fed96cc2e026071f01a9ed6f44d5ba5847e5eea27cee6af772f1466cd76877",
+      "canonical_lf_sha256": "92fed96cc2e026071f01a9ed6f44d5ba5847e5eea27cee6af772f1466cd76877"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/structural_timing_raw.csv",
+      "bytes": 41500,
+      "raw_sha256": "b84ab0127d7767cace88ea3cc669ae666238621eb4f2929e20e0006de77364f3",
+      "canonical_lf_sha256": "b84ab0127d7767cace88ea3cc669ae666238621eb4f2929e20e0006de77364f3"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/structural_timing_summary.csv",
+      "bytes": 2474,
+      "raw_sha256": "e7a1e84843d37c8035f2012ac1e52fddf09b72841346899919bb43feeaed53a3",
+      "canonical_lf_sha256": "e7a1e84843d37c8035f2012ac1e52fddf09b72841346899919bb43feeaed53a3"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/summary.json",
+      "bytes": 42342,
+      "raw_sha256": "d31d1295886e2b37fe09414e50b606ea22df2456eb7d961fc3a184d05961eda1",
+      "canonical_lf_sha256": "d31d1295886e2b37fe09414e50b606ea22df2456eb7d961fc3a184d05961eda1"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/test.log",
+      "bytes": 369,
+      "raw_sha256": "40eefe3b794d19ebf2c83a33c2da405247b352f1fd7a3b55d57ee2b392f6e941",
+      "canonical_lf_sha256": "40eefe3b794d19ebf2c83a33c2da405247b352f1fd7a3b55d57ee2b392f6e941"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/thickness_refinement.csv",
+      "bytes": 50097,
+      "raw_sha256": "bc851fd18bdb2ad3ec4cc74390f2e9567b26d76f35c107ea8b548090f3786b08",
+      "canonical_lf_sha256": "bc851fd18bdb2ad3ec4cc74390f2e9567b26d76f35c107ea8b548090f3786b08"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/timing.log",
+      "bytes": 240207,
+      "raw_sha256": "959a92af7af7e1079af26a8ead97af74965f539166ce0bb7ca3846df481c9665",
+      "canonical_lf_sha256": "959a92af7af7e1079af26a8ead97af74965f539166ce0bb7ca3846df481c9665"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/timing_run_plan.json",
+      "bytes": 14613,
+      "raw_sha256": "f1c6012f624f52fc6261e746bfd1422bc3f11b26238592a034e68a3b9603edea",
+      "canonical_lf_sha256": "f1c6012f624f52fc6261e746bfd1422bc3f11b26238592a034e68a3b9603edea"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/workspace_status_final.txt",
+      "bytes": 292,
+      "raw_sha256": "62d8f3ec967452424ff554555ac69b449eb0fba2f189a97ddde9c0be95667222",
+      "canonical_lf_sha256": "b11f6a4c2847bd6471a46fb4328e238291c5ef96f9069e3ff9af04bbdce93623"
+    },
+    {
+      "scope": "repository",
+      "path": "results/structural_benchmarks/workspace_status_initial.txt",
+      "bytes": 154,
+      "raw_sha256": "9878519f50f47c4ca9f94611c8a95fe2572d8d48efc3732171591bc7629af7a1",
+      "canonical_lf_sha256": "9878519f50f47c4ca9f94611c8a95fe2572d8d48efc3732171591bc7629af7a1"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/BenchmarkSetup.py",
+      "bytes": 4670,
+      "raw_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f",
+      "canonical_lf_sha256": "91c4e2973abe4ed82c79ac916affd5741e37d3db1520b8ea855834ea57db197f"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/build_observer.sh",
+      "bytes": 579,
+      "raw_sha256": "9004141b3e5551d673b779ade53468c348101b2fc9a3cc54bc57f26e9f05efc5",
+      "canonical_lf_sha256": "9004141b3e5551d673b779ade53468c348101b2fc9a3cc54bc57f26e9f05efc5"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/definitions.py",
+      "bytes": 4063,
+      "raw_sha256": "c5111266cadecd4d2fc1725182c81a29cea737dd4e671355f25da9995d5c5ce7",
+      "canonical_lf_sha256": "c5111266cadecd4d2fc1725182c81a29cea737dd4e671355f25da9995d5c5ce7"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/generate.py",
+      "bytes": 5400,
+      "raw_sha256": "6f584d2931c216f4f734b767bdba0aca1b21ec02c002935be882069c24f7c528",
+      "canonical_lf_sha256": "6f584d2931c216f4f734b767bdba0aca1b21ec02c002935be882069c24f7c528"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/newton.cpp",
+      "bytes": 3785,
+      "raw_sha256": "5382c5dfb1509ce578b56079dc5083b0207a9aa61e14ae065a4514b891fadf99",
+      "canonical_lf_sha256": "5382c5dfb1509ce578b56079dc5083b0207a9aa61e14ae065a4514b891fadf99"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/observe.py",
+      "bytes": 16906,
+      "raw_sha256": "2756de59953b0d29d569bdf96a28be7e5ce9f1b58fed82b3e82a6b7b3d291d31",
+      "canonical_lf_sha256": "2756de59953b0d29d569bdf96a28be7e5ce9f1b58fed82b3e82a6b7b3d291d31"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/package.py",
+      "bytes": 23612,
+      "raw_sha256": "05143bf57e54440227eb9e33abfd598c4240f3be57a19cb5b36dc2f5e9ed2392",
+      "canonical_lf_sha256": "05143bf57e54440227eb9e33abfd598c4240f3be57a19cb5b36dc2f5e9ed2392"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/plot.py",
+      "bytes": 7765,
+      "raw_sha256": "e1863324f761c0c59c56bd9c278fd6be4449d350b7e1259a08df05c313e66d3c",
+      "canonical_lf_sha256": "e1863324f761c0c59c56bd9c278fd6be4449d350b7e1259a08df05c313e66d3c"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/reference.py",
+      "bytes": 4527,
+      "raw_sha256": "2d41bc26fd7a2fac776261099bcd1a852f079487e21383785a294886327ae0d7",
+      "canonical_lf_sha256": "2d41bc26fd7a2fac776261099bcd1a852f079487e21383785a294886327ae0d7"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/run.py",
+      "bytes": 14937,
+      "raw_sha256": "5d82f695817568970ad962aabc2667abd7c2d6cff15ad22b24e71f7c342c54f4",
+      "canonical_lf_sha256": "5d82f695817568970ad962aabc2667abd7c2d6cff15ad22b24e71f7c342c54f4"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/run_campaign.sh",
+      "bytes": 2617,
+      "raw_sha256": "83f05a9080a179b6e802df134d8f6f89b902a7d0cd46cd48a4f20a6cfaa80cf7",
+      "canonical_lf_sha256": "83f05a9080a179b6e802df134d8f6f89b902a7d0cd46cd48a4f20a6cfaa80cf7"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/run_example.sh",
+      "bytes": 305,
+      "raw_sha256": "d1397f1550004351e8f22eb2fd45faa870878b202008ee5e11eb5a8b1e81478a",
+      "canonical_lf_sha256": "d1397f1550004351e8f22eb2fd45faa870878b202008ee5e11eb5a8b1e81478a"
+    },
+    {
+      "scope": "repository",
+      "path": "scripts/task06b/verify_export.sh",
+      "bytes": 1345,
+      "raw_sha256": "583a9dd9d0431a34e5f386eab03815f846be69af69fa4cd8160da6af53f5e7fb",
+      "canonical_lf_sha256": "583a9dd9d0431a34e5f386eab03815f846be69af69fa4cd8160da6af53f5e7fb"
+    }
+  ]
+}

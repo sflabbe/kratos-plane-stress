@@ -1,0 +1,497 @@
+{
+  "case": "P01",
+  "family": "CSDSG3",
+  "law": "P",
+  "length": 60.0,
+  "width": 60.0,
+  "thickness": 2.0,
+  "layers": 5,
+  "mesh": [
+    8,
+    8
+  ],
+  "subdivisions": 8,
+  "alternate": false,
+  "path": [
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0660785479845014
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1321570959690028
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.19823564395350418
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2643141919380056
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.330392739922507
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.39647128790700836
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4625498358915098
+      ]
+    },
+    {
+      "segment": 1,
+      "endpoint": true,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5286283838760112
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.636006024350826
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7433836648256407
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8507613053004555
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9581389457752703
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.065516586250085
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.1728942267248996
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.2802718671997144
+      ]
+    },
+    {
+      "segment": 2,
+      "endpoint": true,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.3876495076745292
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4157328905679423
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4438162734613553
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4718996563547684
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4999830392481814
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5280664221415947
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5561498050350078
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5842331879284208
+      ]
+    },
+    {
+      "segment": 3,
+      "endpoint": true,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.6123165708218339
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.4107769994691046
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.2092374281163754
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.007697856763646
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8061582854109169
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6046187140581878
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4030791427054585
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.20153957135272926
+      ]
+    },
+    {
+      "segment": 4,
+      "endpoint": true,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09911782197675208
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.19823564395350415
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.29735346593025624
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3964712879070083
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.49558910988376037
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5947069318605125
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": false,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6938247538372645
+      ]
+    },
+    {
+      "segment": 5,
+      "endpoint": true,
+      "commands": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7929425758140166
+      ]
+    }
+  ]
+}

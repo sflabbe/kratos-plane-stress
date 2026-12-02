@@ -1,0 +1,11 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=bash scripts/task06a1/supplement.sh /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer 
+provenance exit=0
+native_observer_build exit=0
+section_tangent exit=0
+elastic exit=0
+dimensional_resultants exit=0
+history exit=0
+CSDSG3_rigid_motion exit=0
+MITC4_rigid_motion exit=0
+exit=0

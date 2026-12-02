@@ -1,0 +1,405 @@
+{
+  "units": "N, mm, MPa, radians",
+  "laws": {
+    "E": "LinearElasticPlaneStress2DLaw",
+    "P": "PlaneStressJ2ProjectedLaw",
+    "C": "PlaneStressJ2ElastoPlasticLaw",
+    "S": "SmallStrainIsotropicPlasticityPlaneStressVonMisesVonMises"
+  },
+  "elements": {
+    "CSDSG3_linear": "CSDSG3ThickShellLinearElement3D3N",
+    "CSDSG3_corotational": "CSDSG3ThickShellCorotationalElement3D3N",
+    "MITC4_linear": "MITCThickShellElement3D4N",
+    "MITC4_corotational": "MITCThickShellCorotationalElement3D4N"
+  },
+  "cases": {
+    "M01F": {
+      "length": 40.0,
+      "width": 20.0,
+      "thickness": 2.0,
+      "description": "Elastic axial traction with traction-free transverse edges",
+      "base_mesh": [
+        4,
+        2
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          6110.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "M01": {
+      "length": 40.0,
+      "width": 20.0,
+      "thickness": 2.0,
+      "description": "Imposed axial extension, free Poisson contraction, unload and reload",
+      "base_mesh": [
+        1,
+        2
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.042523809523809526,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.12533333333333335,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.08057142857142859,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.14323809523809525,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "M01S": {
+      "length": 40.0,
+      "width": 20.0,
+      "thickness": 2.0,
+      "description": "Imposed axial extension and complementary shear tractions",
+      "base_mesh": [
+        1,
+        2
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.02685714285714286,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0760952380952381,
+          54.050000000000004,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.09400000000000001,
+          -65.80000000000001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.06266666666666668,
+          -23.5,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "B01": {
+      "length": 40.0,
+      "width": 10.0,
+      "thickness": 2.0,
+      "description": "Cylindrical cantilever with edge rotation control",
+      "base_mesh": [
+        4,
+        1
+      ],
+      "subdivisions": 16,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.045828580497720046,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.08020001587101008,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.10998859319452811,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.035288006983244434,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.1168628802691861,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "B02": {
+      "length": 40.0,
+      "width": 10.0,
+      "thickness": 2.0,
+      "description": "Cylindrical cantilever with axial force and edge rotation control",
+      "base_mesh": [
+        4,
+        1
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          705.0,
+          0.0,
+          0.0,
+          0.025205719273746027,
+          0.0,
+          0.0
+        ],
+        [
+          940.0,
+          0.0,
+          0.0,
+          0.08020001587101008,
+          0.0,
+          0.0
+        ],
+        [
+          564.0,
+          0.0,
+          0.0,
+          0.048120009522606054,
+          0.0,
+          0.0
+        ],
+        [
+          -564.0,
+          0.0,
+          0.0,
+          -0.050411438547492055,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "P01": {
+      "length": 60.0,
+      "width": 60.0,
+      "thickness": 2.0,
+      "description": "Simply supported square under transverse sinusoidal pressure",
+      "base_mesh": [
+        8,
+        8
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5286283838760112
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.3876495076745292
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.6123165708218339
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7929425758140166
+        ]
+      ]
+    },
+    "CRB": {
+      "length": 160.0,
+      "width": 10.0,
+      "thickness": 2.0,
+      "description": "Cylindrical cantilever under end moment with free tip rotation",
+      "base_mesh": [
+        16,
+        1
+      ],
+      "subdivisions": 8,
+      "vertices": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          176.2637711450771,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1145.714512443001,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2115.165253740925,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "free_dofs": {
+    "M01F": "ux except left and uy except origin; transverse and rotational DOFs fixed",
+    "M01_M01S": "uy except origin; ux fixed on both axial faces, rotations fixed",
+    "B01_B02": "ux and w off the root, theta_y except on root and tip",
+    "P01": "interior w and rotations except tangent-slope restraints on simply supported edges",
+    "CRB": "ux, w and theta_y off the root; orientations advanced by standard static scheme"
+  },
+  "reference": {
+    "M01F": "homogeneous uniaxial elasticity",
+    "M01": "closed-form uniaxial stress ideal plastic history",
+    "M01S": "homogeneous mixed strain/traction plane-stress modal backward Euler",
+    "B01": "cylindrical plane-stress Simpson-section modal backward Euler",
+    "B02": "cylindrical Simpson-section modal backward Euler with axial equilibrium root solve",
+    "P01": "Kirchhoff single Navier mode; unstabilized Mindlin correction shown separately",
+    "CRB": "independent Simpson-section moment equilibrium and inextensible circular arc"
+  },
+  "stock_initial_increment": "first fixed step is elastic; no ProcessInfo overrides",
+  "command_order": [
+    "axial_force_N",
+    "edge_extension_mm",
+    "shear_traction_MPa",
+    "edge_rotation_rad",
+    "end_moment_Nmm",
+    "pressure_MPa"
+  ]
+}

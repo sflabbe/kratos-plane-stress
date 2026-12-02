@@ -1,0 +1,16 @@
+exit	log	command
+0	regression/native_install.log	python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+0	regression/task06a_section.log	python3 -u scripts/task06a/section_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression
+0	regression/task06a_element.log	python3 -u scripts/task06a/element_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression
+0	regression/task06a_examples.log	python3 -u scripts/task06a/run_examples.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression
+0	regression/native_constitutive.log	python3 -u -m unittest -v tests.test_native tests.test_reference tests.test_canonical_native tests.test_canonical_inputs
+0	regression/qualification.log	python3 -u -m unittest -v tests.test_projected_qualification tests.test_projected_coverage_closure tests.test_scientific_qualification
+0	regression/fused_contracts.log	python3 -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts
+0	baseline_06a1/provenance.log	python3 -u scripts/task06a1/metadata.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1
+0	baseline_06a1/native_observer_build.log	bash scripts/task06a1/build_trace.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer
+0	baseline_06a1/section_tangent.log	python3 -u scripts/task06a1/section.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1
+0	baseline_06a1/elastic.log	python3 -u scripts/task06a1/elastic.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1
+0	baseline_06a1/dimensional_resultants.log	python3 -u scripts/task06a1/resultants.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1
+0	baseline_06a1/history.log	python3 -u scripts/task06a1/history.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer
+0	baseline_06a1/examples/CSDSG3_rigid_motion.log	python3 -u scripts/task06a1/rotation.py /tmp/tmp.6Ib64v8NX4/CSDSG3 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer examples/structural_mechanics/modern_shell_coverage/rigid_motion.json CSDSG3
+0	baseline_06a1/examples/MITC4_rigid_motion.log	python3 -u scripts/task06a1/rotation.py /tmp/tmp.6Ib64v8NX4/MITC4 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer examples/structural_mechanics/modern_shell_coverage/rigid_motion.json MITC4

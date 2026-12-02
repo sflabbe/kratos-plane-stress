@@ -1,0 +1,9 @@
+case	exit	cwd	argv
+provenance	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/metadata.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 
+native_observer_build	0	/mnt/c/Users/sflab/kratos-plane-stress	bash scripts/task06a1/build_trace.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer 
+section_tangent	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/section.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 
+elastic	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/elastic.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 
+dimensional_resultants	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/resultants.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 
+history	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/history.py /mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/baseline_06a1 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer 
+CSDSG3_rigid_motion	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/rotation.py /tmp/tmp.6Ib64v8NX4/CSDSG3 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer examples/structural_mechanics/modern_shell_coverage/rigid_motion.json CSDSG3 
+MITC4_rigid_motion	0	/mnt/c/Users/sflab/kratos-plane-stress	python3 -u scripts/task06a1/rotation.py /tmp/tmp.6Ib64v8NX4/MITC4 /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/baseline_observer examples/structural_mechanics/modern_shell_coverage/rigid_motion.json MITC4 

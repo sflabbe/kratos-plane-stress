@@ -29,3 +29,5 @@ vtk_output/
 !results/modern_shell_integration/*.csv
 # Task 06a.1 portable numerical evidence, including fresh regression CSVs.
 !results/modern_shell_integration/coverage_closure/**/*.csv
+# Task 06b portable structural benchmark evidence.
+!results/structural_benchmarks/**/*.csv

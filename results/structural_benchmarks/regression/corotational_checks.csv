@@ -1,0 +1,49 @@
+element,config,case,max_abs_nodal_force_or_Fx,max_abs_plastic_strain_or_t,status
+CSDSG3cr,E,rigid_translation,3.275287872159555e-09,0.0,OK
+CSDSG3cr,E,rigid_rotation_z_0.3rad,2719301.4095367305,0.0,HARNESS_LIMITED
+CSDSG3cr,E,elastic_covariance_Fx_right_edge,plain=923.353865 rotated=224599.088,,HARNESS_LIMITED
+CSDSG3cr,E,plastic_covariance_Fx_right_edge,plain=13908.5238 rotated=237934.222,,HARNESS_LIMITED
+CSDSG3cr,P,rigid_translation,2.7523765234569224e-09,0.0,OK
+CSDSG3cr,P,rigid_rotation_z_0.3rad,10832.355043192025,0.0,HARNESS_LIMITED
+CSDSG3cr,P,elastic_covariance_Fx_right_edge,plain=923.076923 rotated=-828.096497,,HARNESS_LIMITED
+CSDSG3cr,P,plastic_covariance_Fx_right_edge,plain=5409.45689 rotated=-780.206583,,HARNESS_LIMITED
+MITC4cr,E,rigid_translation,2.5620531337503605e-10,0.0,OK
+MITC4cr,E,rigid_rotation_z_0.3rad,121153.84615384611,0.0,HARNESS_LIMITED
+MITC4cr,E,elastic_covariance_Fx_right_edge,plain=923.353865 rotated=-6279.28487,,HARNESS_LIMITED
+MITC4cr,E,plastic_covariance_Fx_right_edge,plain=13908.5238 rotated=6115.78256,,HARNESS_LIMITED
+MITC4cr,P,rigid_translation,2.0496425070002886e-10,0.0,OK
+MITC4cr,P,rigid_rotation_z_0.3rad,121153.84615384611,0.0,HARNESS_LIMITED
+MITC4cr,P,elastic_covariance_Fx_right_edge,plain=923.076923 rotated=-6278.11679,,HARNESS_LIMITED
+MITC4cr,P,plastic_covariance_Fx_right_edge,plain=5409.45689 rotated=3553.88556,,HARNESS_LIMITED
+csdsg3_corotational_rigid,P,example_rigid_step1,maxR=7.46881e-10,t=0.125 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step2,maxR=7.46881e-10,t=0.25 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step3,maxR=7.46881e-10,t=0.375 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step4,maxR=7.46881e-10,t=0.5 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step5,maxR=7.46881e-10,t=0.625 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step6,maxR=7.46881e-10,t=0.75 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step7,maxR=7.46881e-10,t=0.875 maxRM=2.75238e-09,OK
+csdsg3_corotational_rigid,P,example_rigid_step8,maxR=7.46881e-10,t=1.0 maxRM=2.75238e-09,OK
+mitc4_corotational_rigid,P,example_rigid_step1,maxR=2.04964e-10,t=0.125 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step2,maxR=2.04964e-10,t=0.25 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step3,maxR=2.04964e-10,t=0.375 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step4,maxR=2.04964e-10,t=0.5 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step5,maxR=2.04964e-10,t=0.625 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step6,maxR=2.04964e-10,t=0.75 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step7,maxR=2.04964e-10,t=0.875 maxRM=0,OK
+mitc4_corotational_rigid,P,example_rigid_step8,maxR=2.04964e-10,t=1.0 maxRM=0,OK
+csdsg3_corotational_rotation,P,example_rotation_step1,maxR=1190.99,t=0.125 maxRM=10835,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step2,maxR=1814.23,t=0.25 maxRM=10193.4,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step3,maxR=2094.01,t=0.375 maxRM=8625.79,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step4,maxR=2080.81,t=0.5 maxRM=6816.98,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step5,maxR=2425.24,t=0.625 maxRM=5267.37,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step6,maxR=2717.19,t=0.75 maxRM=4109.74,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step7,maxR=2889.74,t=0.875 maxRM=3255.24,FINDING_ROTATION_SPURIOUS
+csdsg3_corotational_rotation,P,example_rotation_step8,maxR=2998.02,t=1.0 maxRM=2602.74,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step1,maxR=3247.28,t=0.125 maxRM=30288.5,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step2,maxR=2447.02,t=0.25 maxRM=2695.09,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step3,maxR=2663.7,t=0.375 maxRM=1914.73,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step4,maxR=2802.43,t=0.5 maxRM=1745.42,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step5,maxR=2904.48,t=0.625 maxRM=1719.12,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step6,maxR=2976.79,t=0.75 maxRM=1782.86,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step7,maxR=3024.74,t=0.875 maxRM=1922.09,FINDING_ROTATION_SPURIOUS
+mitc4_corotational_rotation,P,example_rotation_step8,maxR=3053.85,t=1.0 maxRM=2126.21,FINDING_ROTATION_SPURIOUS

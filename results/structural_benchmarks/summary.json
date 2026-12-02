@@ -1,0 +1,1169 @@
+{
+  "task": "06b",
+  "canonical_examples_passed": 10,
+  "baseline_groups_passed": 15,
+  "primary_accepted": 48,
+  "primary_total": 48,
+  "primary_free_dofs": [
+    5,
+    175
+  ],
+  "all_runs": 295,
+  "criteria_passed": 53030,
+  "criteria_total": 53030,
+  "criteria_outside_predeclared_tolerance": {},
+  "rejected_runs": [
+    {
+      "run": "cost_0_M01S_MITC4_C_1x12_n4_z5",
+      "status": "rejected",
+      "rejected_at": 12,
+      "failure": "Fixed step 12 rejected at [0.0, 0.09400000000000001, -65.80000000000001, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018577802880 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[2.71141e+08,-1.35577e+08,-2.57473e+08] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[2.04415e+08,-1.02212e+08,-1.94111e+08] epsilon_zz_predictor=-1.019e+08 alpha=2.31913e+08 local_substep_depth=8"
+    },
+    {
+      "run": "cost_0_M01S_MITC4_C_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.07833333333333334, 39.06875, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018584512272 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[-5.48331e+07,4.23973e+07,-3.21184e+07] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[-2.76308e+07,2.13643e+07,-1.61847e+07] epsilon_zz_predictor=6.23871e+06 alpha=3.02067e+07 local_substep_depth=8"
+    },
+    {
+      "run": "cost_0_M01S_MITC4_P_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 15,
+      "failure": "Fixed step 15 rejected at [0.0, 0.0699404761904762, 47.29375, 0.0, 0.0, 0.0]"
+    },
+    {
+      "run": "cost_1_M01S_MITC4_C_1x12_n4_z5",
+      "status": "rejected",
+      "rejected_at": 12,
+      "failure": "Fixed step 12 rejected at [0.0, 0.09400000000000001, -65.80000000000001, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018579899920 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[2.71141e+08,-1.35577e+08,-2.57473e+08] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[2.04415e+08,-1.02212e+08,-1.94111e+08] epsilon_zz_predictor=-1.019e+08 alpha=2.31913e+08 local_substep_depth=8"
+    },
+    {
+      "run": "cost_1_M01S_MITC4_C_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.07833333333333334, 39.06875, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018582985808 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[-5.48331e+07,4.23973e+07,-3.21184e+07] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[-2.76308e+07,2.13643e+07,-1.61847e+07] epsilon_zz_predictor=6.23871e+06 alpha=3.02067e+07 local_substep_depth=8"
+    },
+    {
+      "run": "cost_1_M01S_MITC4_P_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 15,
+      "failure": "Fixed step 15 rejected at [0.0, 0.0699404761904762, 47.29375, 0.0, 0.0, 0.0]"
+    },
+    {
+      "run": "cost_2_M01S_MITC4_C_1x12_n4_z5",
+      "status": "rejected",
+      "rejected_at": 12,
+      "failure": "Fixed step 12 rejected at [0.0, 0.09400000000000001, -65.80000000000001, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018581603232 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[2.71141e+08,-1.35577e+08,-2.57473e+08] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[2.04415e+08,-1.02212e+08,-1.94111e+08] epsilon_zz_predictor=-1.019e+08 alpha=2.31913e+08 local_substep_depth=8"
+    },
+    {
+      "run": "cost_2_M01S_MITC4_C_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.07833333333333334, 39.06875, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018579676016 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[-5.48331e+07,4.23973e+07,-3.21184e+07] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[-2.76308e+07,2.13643e+07,-1.61847e+07] epsilon_zz_predictor=6.23871e+06 alpha=3.02067e+07 local_substep_depth=8"
+    },
+    {
+      "run": "cost_2_M01S_MITC4_P_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 15,
+      "failure": "Fixed step 15 rejected at [0.0, 0.0699404761904762, 47.29375, 0.0, 0.0, 0.0]"
+    },
+    {
+      "run": "cost_3_M01S_MITC4_C_1x12_n4_z5",
+      "status": "rejected",
+      "rejected_at": 12,
+      "failure": "Fixed step 12 rejected at [0.0, 0.09400000000000001, -65.80000000000001, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018581757456 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[2.71141e+08,-1.35577e+08,-2.57473e+08] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[2.04415e+08,-1.02212e+08,-1.94111e+08] epsilon_zz_predictor=-1.019e+08 alpha=2.31913e+08 local_substep_depth=8"
+    },
+    {
+      "run": "cost_3_M01S_MITC4_C_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.07833333333333334, 39.06875, 0.0, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686018583919568 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[-5.48331e+07,4.23973e+07,-3.21184e+07] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[-2.76308e+07,2.13643e+07,-1.61847e+07] epsilon_zz_predictor=6.23871e+06 alpha=3.02067e+07 local_substep_depth=8"
+    },
+    {
+      "run": "cost_3_M01S_MITC4_P_1x12_n8_z5",
+      "status": "rejected",
+      "rejected_at": 15,
+      "failure": "Fixed step 15 rejected at [0.0, 0.0699404761904762, 47.29375, 0.0, 0.0, 0.0]"
+    },
+    {
+      "run": "increments_B01_MITC4_C_4x1_n4_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.0, 0.0, 0.055681725304729854, 0.0, 0.0] | Thread #0 caught exception: Error: LOCAL_CONSTITUTIVE_INTEGRATION_FAIL geometry_id=4611686019278535552 integration_point_id=UNAVAILABLE_IN_INNER_LAW_API thickness_layer_id=UNAVAILABLE_IN_INNER_LAW_API structural_role=UNAVAILABLE_IN_INNER_LAW_API target_in_plane_strain=[6.45972e+06,1.29342e-09,6.52954e-09] failure_reason=LOCAL_SUBSTEP_DEPTH_EXCEEDED failure_reason=PLANE_STRESS_BRACKET_MAX_ITER target_in_plane_strain=[3.25509e+06,6.51763e-10,3.29027e-09] epsilon_zz_predictor=-3.24067e+06 alpha=3.72952e+06 local_substep_depth=8"
+    },
+    {
+      "run": "increments_B01_MITC4_P_4x1_n4_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.0, 0.0, 0.055681725304729854, 0.0, 0.0] | Thread #0 caught exception: Error: Projected J2 accumulated plastic strain lost incompressibility: trace=-9.31323e-10"
+    },
+    {
+      "run": "increments_B01_MITC4_S_4x1_n4_z5",
+      "status": "rejected",
+      "rejected_at": 17,
+      "failure": "Fixed step 17 rejected at [0.0, 0.0, 0.0, 0.055681725304729854, 0.0, 0.0]"
+    },
+    {
+      "run": "mesh_B01_CSDSG3_P_8x2_n16_z5",
+      "status": "rejected",
+      "rejected_at": 72,
+      "failure": "Fixed step 72 rejected at [0.0, 0.0, 0.0, 0.07607544362621527, 0.0, 0.0] | Thread #0 caught exception: Error: Projected J2 accumulated plastic strain lost incompressibility: trace=-3.72529e-09"
+    },
+    {
+      "run": "mesh_B01_MITC4_P_8x2_n16_z5",
+      "status": "rejected",
+      "rejected_at": 72,
+      "failure": "Fixed step 72 rejected at [0.0, 0.0, 0.0, 0.07607544362621527, 0.0, 0.0] | Thread #0 caught exception: Error: Projected J2 accumulated plastic strain lost incompressibility: trace=-1.86265e-09"
+    },
+    {
+      "run": "mesh_B02_CSDSG3_P_8x2_n8_z5",
+      "status": "rejected",
+      "rejected_at": 9,
+      "failure": "Fixed step 9 rejected at [734.375, 0.0, 0.0, 0.032080006348404036, 0.0, 0.0] | Thread #0 caught exception: Error: Projected J2 accumulated plastic strain lost incompressibility: trace=-3.72529e-09"
+    },
+    {
+      "run": "mesh_B02_MITC4_P_8x2_n8_z5",
+      "status": "rejected",
+      "rejected_at": 9,
+      "failure": "Fixed step 9 rejected at [734.375, 0.0, 0.0, 0.032080006348404036, 0.0, 0.0] | Thread #0 caught exception: Error: Projected J2 accumulated plastic strain lost incompressibility: trace=-7.45058e-09"
+    }
+  ],
+  "maximum_equilibrium_force_over_Fy": 1.156817768574872e-09,
+  "maximum_equilibrium_moment_over_FyL": 7.527421095143469e-10,
+  "maximum_equilibrium_absolute_force_N": 5.437043512301898e-06,
+  "maximum_equilibrium_absolute_moment_Nmm": 0.0002830310331773944,
+  "history_local_modal_max_MPa": {
+    "P": 1.2249756764504127e-10,
+    "C": 2.1747046048403718e-06
+  },
+  "benchmark_milestones": {
+    "M01F": {
+      "CSDSG3": {
+        "first_plastic_step": null,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 6110.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 4.144832625267251e-14,
+            "U_mm": 0.02909523809523809,
+            "V_mm": -0.004364285714285714,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 240
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": null,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 6110.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -7.993605777301127e-14,
+            "U_mm": 0.02909523809523812,
+            "V_mm": -0.004364285714285718,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 160
+          }
+        ]
+      }
+    },
+    "M01": {
+      "CSDSG3": {
+        "first_plastic_step": 9,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 8930.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -7.105427357601002e-14,
+            "U_mm": 0.042523809523809526,
+            "V_mm": -0.006378571428571429,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 60
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 9400.000000002106,
+            "Fz_N": 0.0,
+            "My_Nmm": 4.736951571734e-14,
+            "U_mm": 0.12533333333333335,
+            "V_mm": -0.026857142857139856,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 1.9900377642064387e-09,
+            "Fz_N": 0.0,
+            "My_Nmm": 8.077935669463161e-27,
+            "U_mm": 0.08057142857142859,
+            "V_mm": -0.020142857142854968,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": 9400.000000000384,
+            "Fz_N": 0.0,
+            "My_Nmm": 2.3684757858670007e-14,
+            "U_mm": 0.14323809523809525,
+            "V_mm": -0.031333333333331624,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": 9,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 8929.999999999996,
+            "Fz_N": 0.0,
+            "My_Nmm": 0.0,
+            "U_mm": 0.042523809523809526,
+            "V_mm": -0.006378571428571429,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 40
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 9400.000000002106,
+            "Fz_N": 0.0,
+            "My_Nmm": 3.552713678800501e-14,
+            "U_mm": 0.12533333333333335,
+            "V_mm": -0.026857142857139856,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 1.9941470696949178e-09,
+            "Fz_N": 0.0,
+            "My_Nmm": 8.077935669463161e-27,
+            "U_mm": 0.08057142857142859,
+            "V_mm": -0.02014285714285497,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": 9400.000000000384,
+            "Fz_N": 0.0,
+            "My_Nmm": 1.3831493342643105e-29,
+            "U_mm": 0.14323809523809525,
+            "V_mm": -0.03133333333333163,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          }
+        ]
+      }
+    },
+    "M01S": {
+      "CSDSG3": {
+        "first_plastic_step": 11,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 5640.000000000002,
+            "Fz_N": 0.0,
+            "My_Nmm": 4.14483262526725e-14,
+            "U_mm": 0.02685714285714286,
+            "V_mm": -0.004028571428571428,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 60
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 9231.635045493142,
+            "Fz_N": 0.0,
+            "My_Nmm": 1.1842378929335005e-14,
+            "U_mm": 0.0760952380952381,
+            "V_mm": -0.014713790127574235,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 9138.734149608124,
+            "Fz_N": 0.0,
+            "My_Nmm": 7.105427357601002e-14,
+            "U_mm": 0.09400000000000001,
+            "V_mm": -0.019256839975115583,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": 2558.734149602805,
+            "Fz_N": 0.0,
+            "My_Nmm": 7.401486830834377e-15,
+            "U_mm": 0.06266666666666668,
+            "V_mm": -0.01455683997515397,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 60,
+            "material_points": 60
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": 11,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 5640.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 3.552713678800501e-14,
+            "U_mm": 0.02685714285714286,
+            "V_mm": -0.004028571428571428,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 0,
+            "material_points": 40
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 8645.705971332216,
+            "Fz_N": 0.0,
+            "My_Nmm": 8.881784197001252e-14,
+            "U_mm": 0.0760952380952381,
+            "V_mm": -0.014906806680187352,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 8237.992596884409,
+            "Fz_N": 0.0,
+            "My_Nmm": 3.5527136788004997e-14,
+            "U_mm": 0.09400000000000001,
+            "V_mm": -0.019577146382269758,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": 1657.992596884404,
+            "Fz_N": 0.0,
+            "My_Nmm": -2.2204460492503135e-15,
+            "U_mm": 0.06266666666666668,
+            "V_mm": -0.014877146382269757,
+            "W_mm": 0.0,
+            "Ry_rad": 0.0,
+            "k_per_mm": 0.0,
+            "yielded_points": 40,
+            "material_points": 40
+          }
+        ]
+      }
+    },
+    "B01": {
+      "CSDSG3": {
+        "first_plastic_step": 17,
+        "endpoints": [
+          {
+            "step": 16,
+            "segment": 1,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1762.6377156805925,
+            "U_mm": -2.6077895948442196e-19,
+            "V_mm": 0.0,
+            "W_mm": -0.9165716089120878,
+            "Ry_rad": 0.045828580497720046,
+            "k_per_mm": 0.0011457145124430012,
+            "yielded_points": 0,
+            "material_points": 120,
+            "ref_My_Nmm": 1762.637711450771
+          },
+          {
+            "step": 32,
+            "segment": 2,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2442.122931398655,
+            "U_mm": 4.947821479101304e-19,
+            "V_mm": 0.0,
+            "W_mm": -1.6040003174207857,
+            "Ry_rad": 0.08020001587101008,
+            "k_per_mm": 0.0020050003967752522,
+            "yielded_points": 48,
+            "material_points": 120,
+            "ref_My_Nmm": 2442.1229313988306
+          },
+          {
+            "step": 48,
+            "segment": 3,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2681.964037114927,
+            "U_mm": 7.848299012234543e-18,
+            "V_mm": 0.0,
+            "W_mm": -2.199771863954285,
+            "Ry_rad": 0.10998859319452811,
+            "k_per_mm": 0.002749714829863203,
+            "yielded_points": 96,
+            "material_points": 120,
+            "ref_My_Nmm": 2681.9640371240293
+          },
+          {
+            "step": 64,
+            "segment": 4,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -191.1354325405877,
+            "U_mm": 6.5559531522781726e-18,
+            "V_mm": 0.0,
+            "W_mm": -0.70576013972741,
+            "Ry_rad": 0.03528800698324444,
+            "k_per_mm": 0.000882200174581111,
+            "yielded_points": 96,
+            "material_points": 120,
+            "ref_My_Nmm": -191.13543254072658
+          },
+          {
+            "step": 80,
+            "segment": 5,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2686.7281282699028,
+            "U_mm": 6.420450121278951e-18,
+            "V_mm": 0.0,
+            "W_mm": -2.3372576969763124,
+            "Ry_rad": 0.11686288026918612,
+            "k_per_mm": 0.002921572006729653,
+            "yielded_points": 96,
+            "material_points": 120,
+            "ref_My_Nmm": 2686.7281395694354
+          }
+        ],
+        "zero_moment_unload": {
+          "W_mm": -0.805150564648517,
+          "k_per_mm": 0.001006438205732494
+        }
+      },
+      "MITC4": {
+        "first_plastic_step": 17,
+        "endpoints": [
+          {
+            "step": 16,
+            "segment": 1,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1762.6377156805868,
+            "U_mm": 8.736625082712964e-20,
+            "V_mm": 0.0,
+            "W_mm": -0.9165716089120877,
+            "Ry_rad": 0.045828580497720046,
+            "k_per_mm": 0.0011457145124430012,
+            "yielded_points": 0,
+            "material_points": 80,
+            "ref_My_Nmm": 1762.637711450771
+          },
+          {
+            "step": 32,
+            "segment": 2,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2442.122931398676,
+            "U_mm": -4.225285286137799e-19,
+            "V_mm": 0.0,
+            "W_mm": -1.6040003174207857,
+            "Ry_rad": 0.08020001587101008,
+            "k_per_mm": 0.0020050003967752522,
+            "yielded_points": 32,
+            "material_points": 80,
+            "ref_My_Nmm": 2442.1229313988306
+          },
+          {
+            "step": 48,
+            "segment": 3,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2681.964037114965,
+            "U_mm": 1.073089098795167e-19,
+            "V_mm": 0.0,
+            "W_mm": -2.1997718639542847,
+            "Ry_rad": 0.10998859319452811,
+            "k_per_mm": 0.002749714829863203,
+            "yielded_points": 64,
+            "material_points": 80,
+            "ref_My_Nmm": 2681.9640371240293
+          },
+          {
+            "step": 64,
+            "segment": 4,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -191.13543254060318,
+            "U_mm": 1.114003637458382e-18,
+            "V_mm": 0.0,
+            "W_mm": -0.7057601397274123,
+            "Ry_rad": 0.03528800698324444,
+            "k_per_mm": 0.000882200174581111,
+            "yielded_points": 64,
+            "material_points": 80,
+            "ref_My_Nmm": -191.13543254072658
+          },
+          {
+            "step": 80,
+            "segment": 5,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2686.7281282699005,
+            "U_mm": 7.563542448661758e-18,
+            "V_mm": 0.0,
+            "W_mm": -2.337257696976313,
+            "Ry_rad": 0.11686288026918612,
+            "k_per_mm": 0.002921572006729653,
+            "yielded_points": 64,
+            "material_points": 80,
+            "ref_My_Nmm": 2686.7281395694354
+          }
+        ],
+        "zero_moment_unload": {
+          "W_mm": -0.8051505646485239,
+          "k_per_mm": 0.0010064382057325013
+        }
+      }
+    },
+    "B02": {
+      "CSDSG3": {
+        "first_plastic_step": 11,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 705.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 969.4507412979269,
+            "U_mm": 0.00611,
+            "V_mm": 0.0,
+            "W_mm": -0.5041143854749215,
+            "Ry_rad": 0.025205719273746027,
+            "k_per_mm": 0.0006301429818436506,
+            "yielded_points": 0,
+            "material_points": 120,
+            "ref_My_Nmm": 969.450741297924
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 940.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2321.7265098657435,
+            "U_mm": 0.012226593791074096,
+            "V_mm": 0.0,
+            "W_mm": -1.6040003174488109,
+            "Ry_rad": 0.08020001587101008,
+            "k_per_mm": 0.0020050003967752522,
+            "yielded_points": 72,
+            "material_points": 120,
+            "ref_My_Nmm": 2321.7265098814682
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 564.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1087.880111867924,
+            "U_mm": 0.00896792712451873,
+            "V_mm": 0.0,
+            "W_mm": -0.9624001904784234,
+            "Ry_rad": 0.048120009522606054,
+            "k_per_mm": 0.0012030002380651514,
+            "yielded_points": 72,
+            "material_points": 120,
+            "ref_My_Nmm": 1087.8801118659287
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": -564.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -1981.4198185212185,
+            "U_mm": -0.0033327199791806286,
+            "V_mm": 0.0,
+            "W_mm": 1.0082287749589462,
+            "Ry_rad": -0.05041143854749206,
+            "k_per_mm": -0.0012602859636873015,
+            "yielded_points": 72,
+            "material_points": 120,
+            "ref_My_Nmm": -1981.4198344104007
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": 11,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 705.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 969.4507412979215,
+            "U_mm": 0.006110000000000003,
+            "V_mm": 0.0,
+            "W_mm": -0.5041143854749204,
+            "Ry_rad": 0.025205719273746027,
+            "k_per_mm": 0.0006301429818436506,
+            "yielded_points": 0,
+            "material_points": 80,
+            "ref_My_Nmm": 969.450741297924
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": 940.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2321.7265098657053,
+            "U_mm": 0.012226593791074103,
+            "V_mm": 0.0,
+            "W_mm": -1.6040003174488113,
+            "Ry_rad": 0.08020001587101008,
+            "k_per_mm": 0.0020050003967752522,
+            "yielded_points": 48,
+            "material_points": 80,
+            "ref_My_Nmm": 2321.7265098814682
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 564.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1087.8801118679194,
+            "U_mm": 0.008967927124518733,
+            "V_mm": 0.0,
+            "W_mm": -0.9624001904784248,
+            "Ry_rad": 0.048120009522606054,
+            "k_per_mm": 0.0012030002380651514,
+            "yielded_points": 48,
+            "material_points": 80,
+            "ref_My_Nmm": 1087.8801118659287
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": -564.0,
+            "Fz_N": 0.0,
+            "My_Nmm": -1981.4198185212258,
+            "U_mm": -0.003332719979180625,
+            "V_mm": 0.0,
+            "W_mm": 1.0082287749589462,
+            "Ry_rad": -0.05041143854749206,
+            "k_per_mm": -0.0012602859636873015,
+            "yielded_points": 48,
+            "material_points": 80,
+            "ref_My_Nmm": -1981.4198344104007
+          }
+        ]
+      }
+    },
+    "P01": {
+      "CSDSG3": {
+        "first_plastic_step": 16,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 1.8735013540549517e-15,
+            "Fz_N": 751.5353831863109,
+            "My_Nmm": -263.5872419447003,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.1139066165698256,
+            "Ry_rad": 0.003334254890328881,
+            "k_per_mm": 5.557091483881468e-05,
+            "yielded_points": 0,
+            "material_points": 1920
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": -4.163336342344337e-15,
+            "Fz_N": 1972.780380864066,
+            "My_Nmm": -692.0949690896903,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.2992205039683615,
+            "Ry_rad": 0.00875499355864713,
+            "k_per_mm": 0.0001459165593107855,
+            "yielded_points": 12,
+            "material_points": 1920
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": 2.6229018956769323e-14,
+            "Fz_N": 2292.1829187182484,
+            "My_Nmm": -786.4801264465855,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.3569375788465205,
+            "Ry_rad": 0.010342012588542955,
+            "k_per_mm": 0.00017236687647571592,
+            "yielded_points": 144,
+            "material_points": 1920
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": 6.179952383167375e-16,
+            "Fz_N": 0.0,
+            "My_Nmm": 17.46096148412454,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.009522398308983063,
+            "Ry_rad": 0.00017253517304678093,
+            "k_per_mm": 2.8755862174463486e-06,
+            "yielded_points": 144,
+            "material_points": 1920
+          },
+          {
+            "step": 40,
+            "segment": 5,
+            "Fx_N": 1.3114509478384662e-14,
+            "Fz_N": 1127.303074779466,
+            "My_Nmm": -377.91990143292617,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.18038232316372135,
+            "Ry_rad": 0.005173917508540095,
+            "k_per_mm": 8.623195847566824e-05,
+            "yielded_points": 144,
+            "material_points": 1920
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": 16,
+        "endpoints": [
+          {
+            "step": 8,
+            "segment": 1,
+            "Fx_N": 4.267419750902944e-15,
+            "Fz_N": 751.5353831863109,
+            "My_Nmm": -251.02115379212313,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.11802608373459493,
+            "Ry_rad": 0.003443999571467816,
+            "k_per_mm": 5.739999285779693e-05,
+            "yielded_points": 0,
+            "material_points": 1280
+          },
+          {
+            "step": 16,
+            "segment": 2,
+            "Fx_N": -1.7277845820729e-14,
+            "Fz_N": 1972.780380864066,
+            "My_Nmm": -659.6606961598617,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.3106533519968973,
+            "Ry_rad": 0.009050287230542183,
+            "k_per_mm": 0.00015083812050903638,
+            "yielded_points": 24,
+            "material_points": 1280
+          },
+          {
+            "step": 24,
+            "segment": 3,
+            "Fx_N": -2.3395429181248684e-14,
+            "Fz_N": 2292.1829187182484,
+            "My_Nmm": -729.5193195279581,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.37258516985580414,
+            "Ry_rad": 0.010730700019047613,
+            "k_per_mm": 0.00017884500031746024,
+            "yielded_points": 96,
+            "material_points": 1280
+          },
+          {
+            "step": 32,
+            "segment": 4,
+            "Fx_N": -1.8806570883933563e-14,
+            "Fz_N": 0.0,
+            "My_Nmm": 36.09519953760913,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.012605614465604403,
+            "Ry_rad": 0.00022650132607652217,
+            "k_per_mm": 3.7750221012753694e-06,
+            "yielded_points": 96,
+            "material_points": 1280
+          },
+          {
+            "step": 40,
+            "segment": 5,
+            "Fx_N": -1.8526846723432293e-14,
+            "Fz_N": 1127.303074779466,
+            "My_Nmm": -340.43653115057,
+            "U_mm": 0.0,
+            "V_mm": 0.0,
+            "W_mm": 0.18964474006749452,
+            "Ry_rad": 0.005392500683278175,
+            "k_per_mm": 8.987501138796959e-05,
+            "yielded_points": 96,
+            "material_points": 1280
+          }
+        ]
+      }
+    },
+    "CRB": {
+      "CSDSG3": {
+        "first_plastic_step": 43,
+        "endpoints": [
+          {
+            "step": 16,
+            "segment": 1,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 176.2637711450771,
+            "U_mm": -0.008952203015859231,
+            "V_mm": 0.0,
+            "W_mm": -1.4664735887717275,
+            "Ry_rad": 0.018331432195127974,
+            "k_per_mm": 0.00011457145121954984,
+            "yielded_points": 0,
+            "material_points": 480,
+            "ref_My_Nmm": 176.26377113908973
+          },
+          {
+            "step": 32,
+            "segment": 2,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1145.714512443001,
+            "U_mm": -0.37796911462868577,
+            "V_mm": 0.0,
+            "W_mm": -9.521093927774643,
+            "Ry_rad": 0.11915430929407173,
+            "k_per_mm": 0.0007447144330879483,
+            "yielded_points": 0,
+            "material_points": 480,
+            "ref_My_Nmm": 1145.71451244606
+          },
+          {
+            "step": 48,
+            "segment": 3,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2115.165253740925,
+            "U_mm": -1.7129921846337928,
+            "V_mm": 0.0,
+            "W_mm": -20.20984666254501,
+            "Ry_rad": 0.2539828099993007,
+            "k_per_mm": 0.0015873925624956293,
+            "yielded_points": 192,
+            "material_points": 480,
+            "ref_My_Nmm": 2115.1652537411524
+          },
+          {
+            "step": 64,
+            "segment": 4,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 0.0,
+            "U_mm": -0.03080497375224524,
+            "V_mm": 0.0,
+            "W_mm": -2.720188254196501,
+            "Ry_rad": 0.03400562361028524,
+            "k_per_mm": 0.00021253514756428273,
+            "yielded_points": 192,
+            "material_points": 480,
+            "ref_My_Nmm": 9.109974996590608e-09
+          }
+        ]
+      },
+      "MITC4": {
+        "first_plastic_step": 43,
+        "endpoints": [
+          {
+            "step": 16,
+            "segment": 1,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 176.2637711450771,
+            "U_mm": -0.008952203016632704,
+            "V_mm": 0.0,
+            "W_mm": -1.4664735888335456,
+            "Ry_rad": 0.018331432195836727,
+            "k_per_mm": 0.00011457145122397954,
+            "yielded_points": 0,
+            "material_points": 320,
+            "ref_My_Nmm": 176.26377113908973
+          },
+          {
+            "step": 32,
+            "segment": 2,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 1145.714512443001,
+            "U_mm": -0.37796911462872324,
+            "V_mm": 0.0,
+            "W_mm": -9.521093927775123,
+            "Ry_rad": 0.11915430929407209,
+            "k_per_mm": 0.0007447144330879505,
+            "yielded_points": 0,
+            "material_points": 320,
+            "ref_My_Nmm": 1145.71451244606
+          },
+          {
+            "step": 48,
+            "segment": 3,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 2115.165253740925,
+            "U_mm": -1.7129921846341738,
+            "V_mm": 0.0,
+            "W_mm": -20.209846662547044,
+            "Ry_rad": 0.25398280999930145,
+            "k_per_mm": 0.001587392562495634,
+            "yielded_points": 128,
+            "material_points": 320,
+            "ref_My_Nmm": 2115.1652537411524
+          },
+          {
+            "step": 64,
+            "segment": 4,
+            "Fx_N": 0.0,
+            "Fz_N": 0.0,
+            "My_Nmm": 0.0,
+            "U_mm": -0.030804973749143205,
+            "V_mm": 0.0,
+            "W_mm": -2.7201882541967457,
+            "Ry_rad": 0.03400562361028581,
+            "k_per_mm": 0.00021253514756428628,
+            "yielded_points": 128,
+            "material_points": 320,
+            "ref_My_Nmm": 9.109974996590608e-09
+          }
+        ]
+      }
+    }
+  },
+  "timing": [
+    {
+      "case": "B02",
+      "law": "C",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.0015948205000313465,
+      "init_s_iqr": 6.613199911953416e-05,
+      "solve_s_median": 0.36068156399051077,
+      "solve_s_iqr": 0.004382994704428711,
+      "linear_solve_s_median": 0.022782013999999996,
+      "linear_solve_s_iqr": 0.0003731000000000047,
+      "finalize_steps_s_median": 0.008972775489382911,
+      "finalize_steps_s_iqr": 0.00011305920816084836,
+      "setup_predict_s_median": 0.08134861752114375,
+      "setup_predict_s_iqr": 0.0010019260298577137,
+      "nonlinear_total_s_median": 0.45099149397719884,
+      "nonlinear_total_s_iqr": 0.00550944296628586,
+      "output_postprocess_s_median": 8.548152254661545e-05,
+      "output_postprocess_s_iqr": 5.523268555407412e-06,
+      "linear_solver_calls_median": 235.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 1.1577369825563377
+    },
+    {
+      "case": "B02",
+      "law": "P",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.001647479999519419,
+      "init_s_iqr": 0.0001647394983592676,
+      "solve_s_median": 0.3032309414957126,
+      "solve_s_iqr": 0.0020934159783791984,
+      "linear_solve_s_median": 0.02384508399999999,
+      "linear_solve_s_iqr": 0.0001622542499999935,
+      "finalize_steps_s_median": 0.011435989006713498,
+      "finalize_steps_s_iqr": 0.0001903322754515102,
+      "setup_predict_s_median": 0.07469722750101937,
+      "setup_predict_s_iqr": 0.0007024873120826669,
+      "nonlinear_total_s_median": 0.389545726509823,
+      "nonlinear_total_s_iqr": 0.0031678040722908918,
+      "output_postprocess_s_median": 9.900650184135884e-05,
+      "output_postprocess_s_iqr": 7.331249435083009e-06,
+      "linear_solver_calls_median": 235.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 1.0
+    },
+    {
+      "case": "B02",
+      "law": "S",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.001454013996408321,
+      "init_s_iqr": 5.748550211137626e-05,
+      "solve_s_median": 0.45197913549054647,
+      "solve_s_iqr": 0.008830607472191332,
+      "linear_solve_s_median": 0.02297724050000001,
+      "linear_solve_s_iqr": 0.0005639599999999988,
+      "finalize_steps_s_median": 0.020519198009424144,
+      "finalize_steps_s_iqr": 0.0006259644796955399,
+      "setup_predict_s_median": 0.08749282301505446,
+      "setup_predict_s_iqr": 0.0026821049868885893,
+      "nonlinear_total_s_median": 0.5599911565150251,
+      "nonlinear_total_s_iqr": 0.012138676938775461,
+      "output_postprocess_s_median": 9.150500409305096e-05,
+      "output_postprocess_s_iqr": 2.4837081582518294e-06,
+      "linear_solver_calls_median": 234.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 1.4375492231228573
+    },
+    {
+      "case": "M01S",
+      "law": "C",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.0016015555011108518,
+      "init_s_iqr": 1.2579997928696685e-05,
+      "solve_s_median": 0.12375675150906318,
+      "solve_s_iqr": 0.001195931507027126,
+      "linear_solve_s_median": 0.005978776000000002,
+      "linear_solve_s_iqr": 0.00016159774999999904,
+      "finalize_steps_s_median": 0.002541345511417603,
+      "finalize_steps_s_iqr": 9.409076665178873e-05,
+      "setup_predict_s_median": 0.028715681997709908,
+      "setup_predict_s_iqr": 0.0002411524601484416,
+      "nonlinear_total_s_median": 0.155237634506193,
+      "nonlinear_total_s_iqr": 0.0017550302218296565,
+      "output_postprocess_s_median": 4.059799903188832e-05,
+      "output_postprocess_s_iqr": 1.6117373888846487e-06,
+      "linear_solver_calls_median": 126.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 1.449185775052837
+    },
+    {
+      "case": "M01S",
+      "law": "P",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.0014932334997865837,
+      "init_s_iqr": 0.00014733675379829947,
+      "solve_s_median": 0.08119592151706456,
+      "solve_s_iqr": 0.0007376867633865913,
+      "linear_solve_s_median": 0.0059495619999999985,
+      "linear_solve_s_iqr": 0.00017956300000000064,
+      "finalize_steps_s_median": 0.0033842499942693394,
+      "finalize_steps_s_iqr": 6.226095865713432e-05,
+      "setup_predict_s_median": 0.022441487992182374,
+      "setup_predict_s_iqr": 0.00043270422429486644,
+      "nonlinear_total_s_median": 0.10712058949138736,
+      "nonlinear_total_s_iqr": 0.0008178424504876602,
+      "output_postprocess_s_median": 4.082650048076175e-05,
+      "output_postprocess_s_iqr": 2.1154428395675495e-06,
+      "linear_solver_calls_median": 126.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 1.0
+    },
+    {
+      "case": "M01S",
+      "law": "S",
+      "completed": 4,
+      "attempts": 4,
+      "cpu_affinity": "0",
+      "status": "complete",
+      "init_s_median": 0.0015086105013324413,
+      "init_s_iqr": 7.21417491149623e-05,
+      "solve_s_median": 0.20117441548791248,
+      "solve_s_iqr": 0.0011556525005289586,
+      "linear_solve_s_median": 0.005956157000000001,
+      "linear_solve_s_iqr": 5.824674999999925e-05,
+      "finalize_steps_s_median": 0.006012423989886884,
+      "finalize_steps_s_iqr": 4.3917701987084e-05,
+      "setup_predict_s_median": 0.038148373998410534,
+      "setup_predict_s_iqr": 0.0007034074733383022,
+      "nonlinear_total_s_median": 0.24551462601084495,
+      "nonlinear_total_s_iqr": 0.002082390210489393,
+      "output_postprocess_s_median": 4.3352003558538854e-05,
+      "output_postprocess_s_iqr": 4.558984073810279e-06,
+      "linear_solver_calls_median": 126.0,
+      "linear_solver_calls_iqr": 0.0,
+      "time_relative_to_projected": 2.2919461811828867
+    }
+  ],
+  "external_validation": "unavailable_for_matching_structural_assumptions",
+  "production_code_changed": false
+}

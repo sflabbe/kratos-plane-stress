@@ -1,0 +1,100 @@
+[
+  {
+    "example": "csdsg3_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_elastic_patch",
+    "log": "35493fd6563aa757b4ba8613982f2c480468aea5102d2f25341a44f5e702509a"
+  },
+  {
+    "example": "csdsg3_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_projected_patch",
+    "log": "c633a9264fa50e8594f5ce118e4cacc0d916f05ceae86a1206ba079778395023"
+  },
+  {
+    "example": "csdsg3_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_constrained_patch",
+    "log": "cb9cedb39bb3b425a06d480a2d5a502cff1409dd518856a8bdfdaaf16864719a"
+  },
+  {
+    "example": "csdsg3_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_stock_patch",
+    "log": "8f64d418c5a62db6e1485c67ddea88c403145a324a65d269b36bcf9277e727cd"
+  },
+  {
+    "example": "mitc4_elastic_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_elastic_patch",
+    "log": "557f90ca014d875f8d05add0630eaf283aec0a786fb989685ffddbbb3f199c9c"
+  },
+  {
+    "example": "mitc4_projected_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_projected_patch",
+    "log": "9e21680b2c162e79cf44b17749ccecd03cf70ae8a3448fb5fc0b5912ac6c6a38"
+  },
+  {
+    "example": "mitc4_constrained_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_constrained_patch",
+    "log": "ee13653ad162e8e39c8313beaf507d9769e431b59d489ef6917bdfa1e5a19bda"
+  },
+  {
+    "example": "mitc4_stock_patch",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_stock_patch",
+    "log": "903853ced9653eb826a62ac6faf36a4d8f381ffa523836562212a8e7731e7640"
+  },
+  {
+    "example": "csdsg3_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_corotational_rigid",
+    "log": "b4d2433886c4281a58b29dede64dd99acc07e287805d74f0dcefd9a0b649a050"
+  },
+  {
+    "example": "mitc4_corotational_rigid",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_corotational_rigid",
+    "log": "4afec35d9c861b95a35a0bca712113ff6e36d1d748fe925e04361a5c2d7818bb"
+  },
+  {
+    "example": "csdsg3_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_corotational_deformation",
+    "log": "111afb0acb78ff957ec3d1f604215da6aae942b98f6691fa9b4e94e75032696f"
+  },
+  {
+    "example": "mitc4_corotational_deformation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_corotational_deformation",
+    "log": "d94652f07454e69ca43b9bca342c54d9233c53672cfa842a1ac2273e3fa04da9"
+  },
+  {
+    "example": "csdsg3_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/csdsg3_corotational_rotation",
+    "log": "7c7e5fd59e2579cc5e74d95b2f892f178cb408ea944c2f9395053382c2169cdd"
+  },
+  {
+    "example": "mitc4_corotational_rotation",
+    "exit": 0,
+    "n_vtk": 8,
+    "run_dir": "/mnt/c/Users/sflab/kratos-plane-stress/results/structural_benchmarks/regression/examples/mitc4_corotational_rotation",
+    "log": "2f19395d617224e1a48874cac60a4363208220f0a43af5f9e5a4b0ced1cb4def"
+  }
+]

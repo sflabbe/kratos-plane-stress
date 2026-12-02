@@ -1,0 +1,5 @@
+cwd=/mnt/c/Users/sflab/kratos-plane-stress
+argv=bash scripts/task06b/verify_export.sh /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/task06b-portable-evidence.zip /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b 
+canonical exit=0
+Export-only rerun verified numerical identity in all 48 primary histories.
+exit=0
