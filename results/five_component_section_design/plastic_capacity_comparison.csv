@@ -1,0 +1,5 @@
+model,gamma,q,direct,location,status
+U,0.0016798143546421969,271.3546265191241,271.3546265191241,uniform saturation,continuous analytical pure shear
+C,0.0018401444289170281,247.71175004652306,271.3546265191241,uniform saturation,continuous analytical pure shear
+P,,226.12885543260344,271.3546265191241,asymptotic interior saturation,continuous analytical pure shear
+S,,,,,elastic shear; no pure-shear yield or finite capacity

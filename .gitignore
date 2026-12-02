@@ -37,3 +37,5 @@ vtk_output/
 !results/contact_qualification/**/*.csv
 # Task 07a portable material-point qualification tables and inputs.
 !results/five_component_qualification/**/*.csv
+# Task 07b-A portable section-design evidence.
+!results/five_component_section_design/**/*.csv

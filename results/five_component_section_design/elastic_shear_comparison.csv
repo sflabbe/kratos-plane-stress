@@ -1,0 +1,5 @@
+model,stiffness,stiffness_over_Gh,direct_stiffness,source
+U,161538.46153846153,1.0,161538.46153846153,continuous analytical
+C,134615.38461538462,0.8333333333333334,147463.76548216012,continuous analytical
+P,134615.38461538462,0.8333333333333334,134615.38461538462,continuous analytical
+S,128205.12820512819,0.7936507936507936,,stock formula; native response checked in mixed campaign

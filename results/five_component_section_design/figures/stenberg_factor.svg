@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">Stenberg numerical factor</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Maximum reference edge / thickness</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Stiffness multiplier eta</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-3.48</text>
+<text x="90.00" y="394.00" text-anchor="end" >7.6e-04</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >18</text>
+<text x="90.00" y="329.60" text-anchor="end" >3.4e-03</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >39.5</text>
+<text x="90.00" y="265.20" text-anchor="end" >1.5e-02</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >61</text>
+<text x="90.00" y="200.80" text-anchor="end" >6.6e-02</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >82.5</text>
+<text x="90.00" y="136.40" text-anchor="end" >2.9e-01</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >104</text>
+<text x="90.00" y="72.00" text-anchor="end" >1.3e+00</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="123.19,79.93 126.35,82.98 132.68,93.43 151.66,133.11 183.30,182.71 246.58,239.69 436.42,318.16 752.81,378.07" stroke="#165a91" stroke-width="2" fill="none"/>
+<circle cx="123.19" cy="79.93" r="2.7" fill="#165a91"/>
+<circle cx="126.35" cy="82.98" r="2.7" fill="#165a91"/>
+<circle cx="132.68" cy="93.43" r="2.7" fill="#165a91"/>
+<circle cx="151.66" cy="133.11" r="2.7" fill="#165a91"/>
+<circle cx="183.30" cy="182.71" r="2.7" fill="#165a91"/>
+<circle cx="246.58" cy="239.69" r="2.7" fill="#165a91"/>
+<circle cx="436.42" cy="318.16" r="2.7" fill="#165a91"/>
+<circle cx="752.81" cy="378.07" r="2.7" fill="#165a91"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >eta</text>
+</g>
+</svg>

@@ -1,0 +1,438 @@
+{
+  "status": "PASS",
+  "tables": {
+    "elastic_shear_comparison": 4,
+    "first_yield_comparison": 4,
+    "plastic_capacity_comparison": 4,
+    "analytical_pure_shear": 312,
+    "direct_generalized_resultant_comparison": 312,
+    "shear_profile_normalization": 28,
+    "thickness_quadrature_refinement": 140,
+    "stabilization_scale_comparison": 648,
+    "pure_shear_histories": 81,
+    "zero_shear_subspace_comparison": 18,
+    "section_energy_dissipation": 104,
+    "mixed_loading_comparison": 104,
+    "mixed_layer_history": 1768,
+    "native_oracle_layer_comparison": 1326,
+    "native_oracle_section_comparison": 78,
+    "section_tangent_matrices": 33,
+    "section_tangent_comparison": 2673,
+    "tangent_branch_coverage": 1188,
+    "section_history_checks": 3,
+    "nonproportional_flow_angles": 3,
+    "mixed_first_yield": 12,
+    "native_stabilization_checks": 48,
+    "mixed_thickness_refinement": 63
+  },
+  "checks": {
+    "analytical_elastic": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 3,
+      "failed": 0
+    },
+    "analytical_q": {
+      "maximum_error": 1.5143288124282082e-15,
+      "maximum_fraction_of_tolerance": 0.00015143288124282083,
+      "count": 312,
+      "failed": 0
+    },
+    "analytical_direct": {
+      "maximum_error": 6.581306931239057e-16,
+      "maximum_fraction_of_tolerance": 6.581306931239057e-05,
+      "count": 312,
+      "failed": 0
+    },
+    "analytical_tangent": {
+      "maximum_error": 1.7304041117992559e-13,
+      "maximum_fraction_of_tolerance": 0.01730404111799256,
+      "count": 309,
+      "failed": 0
+    },
+    "analytical_energy": {
+      "maximum_error": 1.1934897514720433e-15,
+      "maximum_fraction_of_tolerance": 0.00011934897514720434,
+      "count": 312,
+      "failed": 0
+    },
+    "analytical_dissipation": {
+      "maximum_error": 4.152006678969761e-16,
+      "maximum_fraction_of_tolerance": 4.1520066789697615e-05,
+      "count": 312,
+      "failed": 0
+    },
+    "analytical_plastic_thickness_fraction": {
+      "maximum_error": 1.1102230246251565e-16,
+      "maximum_fraction_of_tolerance": 1.1102230246251565e-05,
+      "count": 309,
+      "failed": 0
+    },
+    "discrete_elastic": {
+      "maximum_error": 4.440892098500626e-16,
+      "maximum_fraction_of_tolerance": 0.0004440892098500626,
+      "count": 28,
+      "failed": 0
+    },
+    "force_inversion": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 0.0005684341886080801,
+      "count": 206,
+      "failed": 0
+    },
+    "native_layer_stress": {
+      "maximum_error": 1.1101519703515805e-10,
+      "maximum_fraction_of_tolerance": 1.1101519703515805e-06,
+      "count": 2703,
+      "failed": 0
+    },
+    "native_layer_tangent": {
+      "maximum_error": 4.813539209308041e-13,
+      "maximum_fraction_of_tolerance": 4.813539209308042e-07,
+      "count": 2703,
+      "failed": 0
+    },
+    "native_layer_history": {
+      "maximum_error": 3.3202607330196088e-15,
+      "maximum_fraction_of_tolerance": 0.0016601303665098044,
+      "count": 2703,
+      "failed": 0
+    },
+    "native_layer_dissipation": {
+      "maximum_error": 7.8026474170656e-13,
+      "maximum_fraction_of_tolerance": 0.00156052948341312,
+      "count": 2703,
+      "failed": 0
+    },
+    "native_resultant_N": {
+      "maximum_error": 2.0691004465334117e-11,
+      "maximum_fraction_of_tolerance": 1.0345502232667059e-07,
+      "count": 159,
+      "failed": 0
+    },
+    "native_resultant_M": {
+      "maximum_error": 1.531397231246956e-11,
+      "maximum_fraction_of_tolerance": 1.5313972312469562e-07,
+      "count": 159,
+      "failed": 0
+    },
+    "native_resultant_Q": {
+      "maximum_error": 1.3699263945454732e-11,
+      "maximum_fraction_of_tolerance": 7.503395884142777e-08,
+      "count": 159,
+      "failed": 0
+    },
+    "native_direct_Q": {
+      "maximum_error": 1.500547834136038e-11,
+      "maximum_fraction_of_tolerance": 7.50273917068019e-08,
+      "count": 159,
+      "failed": 0
+    },
+    "native_energy": {
+      "maximum_error": 3.3910374508394625e-14,
+      "maximum_fraction_of_tolerance": 3.3910374508394625e-05,
+      "count": 159,
+      "failed": 0
+    },
+    "native_dissipation": {
+      "maximum_error": 1.8913574410343393e-13,
+      "maximum_fraction_of_tolerance": 0.00018913574410343392,
+      "count": 159,
+      "failed": 0
+    },
+    "native_section_tangent": {
+      "maximum_error": 5.895794815901025e-14,
+      "maximum_fraction_of_tolerance": 5.8957948159010254e-08,
+      "count": 159,
+      "failed": 0
+    },
+    "proportional_stress": {
+      "maximum_error": 9.947598300641403e-14,
+      "maximum_fraction_of_tolerance": 9.947598300641403e-10,
+      "count": 81,
+      "failed": 0
+    },
+    "proportional_generalized_force": {
+      "maximum_error": 1.8161746607537848e-13,
+      "maximum_fraction_of_tolerance": 9.947598300641403e-10,
+      "count": 81,
+      "failed": 0
+    },
+    "proportional_radial_tangent": {
+      "maximum_error": 9.008328474703289e-17,
+      "maximum_fraction_of_tolerance": 9.00832847470329e-11,
+      "count": 81,
+      "failed": 0
+    },
+    "proportional_energy": {
+      "maximum_error": 8.326672684688674e-17,
+      "maximum_fraction_of_tolerance": 8.326672684688674e-08,
+      "count": 81,
+      "failed": 0
+    },
+    "proportional_dissipation": {
+      "maximum_error": 1.7763568394002505e-15,
+      "maximum_fraction_of_tolerance": 1.7763568394002503e-06,
+      "count": 81,
+      "failed": 0
+    },
+    "proportional_zero_force": {
+      "maximum_error": 1.8161746607537848e-13,
+      "maximum_fraction_of_tolerance": 9.080873303768923e-10,
+      "count": 9,
+      "failed": 0
+    },
+    "subspace_force_error": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 5.684341886080801e-10,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_moment_error": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 1.1368683772161603e-09,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_tangent_relative": {
+      "maximum_error": 4.105013444815883e-16,
+      "maximum_fraction_of_tolerance": 4.105013444815883e-10,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_plastic_error": {
+      "maximum_error": 4.336808689942018e-19,
+      "maximum_fraction_of_tolerance": 2.168404344971009e-07,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_alpha_error": {
+      "maximum_error": 4.87890977618477e-19,
+      "maximum_fraction_of_tolerance": 2.439454888092385e-07,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_dissipation_error": {
+      "maximum_error": 2.4286128663675296e-17,
+      "maximum_fraction_of_tolerance": 2.4286128663675296e-08,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_transverse_stress": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_transverse_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 18,
+      "failed": 0
+    },
+    "subspace_shear_tangent": {
+      "maximum_error": 2.184443964893945e-16,
+      "maximum_fraction_of_tolerance": 0.0002184443964893945,
+      "count": 18,
+      "failed": 0
+    },
+    "stock_resultant": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 2.842170943040401e-10,
+      "count": 26,
+      "failed": 0
+    },
+    "stock_tangent": {
+      "maximum_error": 2.4727214413359804e-16,
+      "maximum_fraction_of_tolerance": 2.4727214413359806e-10,
+      "count": 26,
+      "failed": 0
+    },
+    "virtual_work": {
+      "maximum_error": 2.6020852139652106e-17,
+      "maximum_fraction_of_tolerance": 2.6020852139652106e-06,
+      "count": 104,
+      "failed": 0
+    },
+    "incremental_work": {
+      "maximum_error": 8.881784197001252e-16,
+      "maximum_fraction_of_tolerance": 8.881784197001252e-05,
+      "count": 104,
+      "failed": 0
+    },
+    "BE_endpoint_work_identity": {
+      "maximum_error": 2.1083135237631723e-13,
+      "maximum_fraction_of_tolerance": 0.00021083135237631723,
+      "count": 104,
+      "failed": 0
+    },
+    "nonnegative_dissipation": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 104,
+      "failed": 0
+    },
+    "elastic_energy": {
+      "maximum_error": 5.551115123125783e-17,
+      "maximum_fraction_of_tolerance": 5.551115123125782e-08,
+      "count": 17,
+      "failed": 0
+    },
+    "tangent_symmetry": {
+      "maximum_error": 1.6541059128505318e-16,
+      "maximum_fraction_of_tolerance": 0.00016541059128505318,
+      "count": 33,
+      "failed": 0
+    },
+    "tangent_psd": {
+      "maximum_error": 2.0511245482702484e-16,
+      "maximum_fraction_of_tolerance": 0.00020511245482702484,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_mm": {
+      "maximum_error": 5.832056309556655e-14,
+      "maximum_fraction_of_tolerance": 5.832056309556655e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_mb": {
+      "maximum_error": 2.446516614686302e-13,
+      "maximum_fraction_of_tolerance": 2.446516614686302e-07,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_ms": {
+      "maximum_error": 4.046196865758309e-14,
+      "maximum_fraction_of_tolerance": 4.046196865758309e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_bm": {
+      "maximum_error": 2.447217266012231e-13,
+      "maximum_fraction_of_tolerance": 2.447217266012231e-07,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_bb": {
+      "maximum_error": 8.42366772988227e-14,
+      "maximum_fraction_of_tolerance": 8.42366772988227e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_bs": {
+      "maximum_error": 8.669500324684136e-14,
+      "maximum_fraction_of_tolerance": 8.669500324684137e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_sm": {
+      "maximum_error": 4.0444477388156166e-14,
+      "maximum_fraction_of_tolerance": 4.044447738815617e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_sb": {
+      "maximum_error": 8.670230686687271e-14,
+      "maximum_fraction_of_tolerance": 8.670230686687271e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "oracle_block_ss": {
+      "maximum_error": 6.727820967326386e-14,
+      "maximum_fraction_of_tolerance": 6.727820967326387e-08,
+      "count": 33,
+      "failed": 0
+    },
+    "native_central_fd": {
+      "maximum_error": 2.8600689150386183e-08,
+      "maximum_fraction_of_tolerance": 0.028600689150386185,
+      "count": 1188,
+      "failed": 0
+    },
+    "oracle_central_fd": {
+      "maximum_error": 2.8601582789743695e-08,
+      "maximum_fraction_of_tolerance": 0.028601582789743694,
+      "count": 1188,
+      "failed": 0
+    },
+    "central_fd_block_mm": {
+      "maximum_error": 2.397300818107823e-08,
+      "maximum_fraction_of_tolerance": 0.02397300818107823,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_mb": {
+      "maximum_error": 2.030782839941392e-08,
+      "maximum_fraction_of_tolerance": 0.020307828399413922,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_ms": {
+      "maximum_error": 1.1301194142530097e-08,
+      "maximum_fraction_of_tolerance": 0.011301194142530098,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_bm": {
+      "maximum_error": 1.9635358818071936e-08,
+      "maximum_fraction_of_tolerance": 0.01963535881807194,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_bb": {
+      "maximum_error": 4.005960148265205e-09,
+      "maximum_fraction_of_tolerance": 0.004005960148265205,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_bs": {
+      "maximum_error": 5.412591936416834e-08,
+      "maximum_fraction_of_tolerance": 0.05412591936416834,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_sm": {
+      "maximum_error": 1.607936872190403e-08,
+      "maximum_fraction_of_tolerance": 0.01607936872190403,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_sb": {
+      "maximum_error": 2.9859393927208744e-08,
+      "maximum_fraction_of_tolerance": 0.029859393927208745,
+      "count": 132,
+      "failed": 0
+    },
+    "central_fd_block_ss": {
+      "maximum_error": 1.1568665805486272e-08,
+      "maximum_fraction_of_tolerance": 0.011568665805486274,
+      "count": 132,
+      "failed": 0
+    },
+    "native_stabilized_first_yield": {
+      "maximum_error": 5.930395063913352e-13,
+      "maximum_fraction_of_tolerance": 0.5930395063913352,
+      "count": 12,
+      "failed": 0
+    },
+    "native_stabilized_scale_stress": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 5.684341886080801e-10,
+      "count": 48,
+      "failed": 0
+    },
+    "native_stabilized_scale_Q": {
+      "maximum_error": 1.7053025658242404e-13,
+      "maximum_fraction_of_tolerance": 8.526512829121202e-10,
+      "count": 48,
+      "failed": 0
+    },
+    "native_stabilized_scale_tangent": {
+      "maximum_error": 4.729372449219228e-16,
+      "maximum_fraction_of_tolerance": 4.729372449219229e-10,
+      "count": 48,
+      "failed": 0
+    }
+  }
+}

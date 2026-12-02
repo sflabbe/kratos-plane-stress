@@ -1,0 +1,20 @@
+{
+  "units": "N, mm, MPa",
+  "material": {"E_MPa": 210000, "nu": 0.3, "fy_MPa": 235, "hardening": 0},
+  "reference_thickness_mm": 2,
+  "canonical_section_order": ["exx", "eyy", "gxy", "kxx", "kyy", "kxy", "gyz", "gxz"],
+  "profiles": {
+    "U": {"f": "1", "mean_f": 1, "mean_f_squared": 1, "role": "uniform coupling control"},
+    "C": {"f": "sqrt(5/6)", "mean_f": "sqrt(5/6)", "mean_f_squared": "5/6", "role": "constant elastic energy control"},
+    "P": {"f": "(5/4)*(1-xi^2)", "mean_f": "5/6", "mean_f_squared": "5/6", "role": "primary staging model"},
+    "S": {"f": null, "elastic_shear": "(5/6)*eta*G*h", "role": "stock three-component decoupled baseline", "direct_Q": "unavailable because there is no material shear field"}
+  },
+  "stabilization": {
+    "eta": "1/(1+0.1*(L/h)^2)",
+    "S1": "sqrt(eta) factors both the local shear strain and dual transfer",
+    "S2_congruence": "outer fixed coordinate transform, algebraically S1",
+    "S2_counterterm": "study only: physical map plus negative quadratic elastic potential",
+    "S3": "physical map, no size-dependent shear correction, element interpolation retained"
+  },
+  "integration": {"rule": "odd composite Simpson", "counts": [3, 5, 9, 17, 33, 65, 257], "default_staging": 17, "normalization": "continuous"}
+}

@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "tables": {
+    "element_interface_checks": 89,
+    "structural_baseline_anchors": 4,
+    "elastic_plate_controls": 36
+  },
+  "checks": {
+    "native_kinematic_slot": {
+      "maximum_error": 3.3233304996826973e-11,
+      "maximum_fraction_of_tolerance": 3.323330499682697e-05,
+      "count": 36,
+      "failed": 0
+    },
+    "native_output_strain": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 2,
+      "failed": 0
+    },
+    "native_provided_flag": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 4,
+      "failed": 0
+    },
+    "native_finalize_strain": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 2,
+      "failed": 0
+    },
+    "native_separate_response_flags": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 4,
+      "failed": 0
+    },
+    "synthetic_assembly_and_schur": {
+      "maximum_error": 5.178286046361218e-16,
+      "maximum_fraction_of_tolerance": 5.178286046361218e-08,
+      "count": 6,
+      "failed": 0
+    },
+    "synthetic_discriminator": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 6,
+      "failed": 0
+    },
+    "synthetic_residual_fd": {
+      "maximum_error": 9.695689156170017e-14,
+      "maximum_fraction_of_tolerance": 9.695689156170017e-06,
+      "count": 6,
+      "failed": 0
+    },
+    "EAS_membrane_shear_discriminator": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0
+    },
+    "synthetic_EAS_enhanced_equilibrium": {
+      "maximum_error": 7.174031609657139e-17,
+      "maximum_fraction_of_tolerance": 7.174031609657139e-09,
+      "count": 3,
+      "failed": 0
+    },
+    "elastic_plate_equilibrium": {
+      "maximum_error": 1.4354181476450104e-09,
+      "maximum_fraction_of_tolerance": 0.14354181476450104,
+      "count": 36,
+      "failed": 0
+    },
+    "P01_historical_elastic_anchor": {
+      "maximum_error": 2.0228263508670352e-13,
+      "maximum_fraction_of_tolerance": 2.0228263508670352e-05,
+      "count": 2,
+      "failed": 0
+    }
+  }
+}

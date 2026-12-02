@@ -1,0 +1,37 @@
+{
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "build_type": "Release",
+  "source": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+  "install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "stage": "/tmp/kratos-task07a-stage",
+  "source_status": " M kratos/tests/test_exact_integration.py\n M kratos/utilities/exact_mortar_segmentation_utility.cpp\n M kratos/utilities/exact_mortar_segmentation_utility.h\n",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.2.4",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "loaded_libraries": {
+    "libKratosConstitutiveLawsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+      "sha256": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+    },
+    "libKratosCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+      "sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+    },
+    "libKratosStructuralMechanicsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+      "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+    },
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/tmp/kratos-task07a-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "a7791f165c8dc236cba22ceddb45b13dfea1613ffaed4768adae33a491649881"
+    },
+    "libKratosShellConstitutiveLawsCore.so": {
+      "path": "/tmp/kratos-task07a-stage/libKratosShellConstitutiveLawsCore.so",
+      "sha256": "70f5f1196f8df99550162c560f4052c21442a2616ef2d4005c62c3abc1cd6c13"
+    }
+  },
+  "omp_num_threads": "1",
+  "material": "S235",
+  "thickness_mm": 2,
+  "mixed_thickness_points": 17
+}

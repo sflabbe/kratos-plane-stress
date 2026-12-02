@@ -1,0 +1,24 @@
+{
+  "recommendation": {
+    "primary": "P/S3 with continuous normalization and odd Simpson, 17 points as a staging default",
+    "initial_element_scope": "MITC4 linear, S235 homogeneous small strain. Isolate drilling in nonlinear derivative tests. CSDSG3 requires the explicit slot permutation and a restricted thickness/mesh range or a separately qualified numerical formulation.",
+    "one_optional_comparison": "U/S3 as a verification-only control. Direct and generalized shear forces coincide and the uniform layer response isolates constitutive coupling.",
+    "unchanged_baseline": "S",
+    "next_gate": "Owner review before Task 07b-B"
+  },
+  "criteria": {
+    "elastic_equivalence": {"U": "Gh, 20% above P", "C": "5Gh/6 continuous and discrete", "P": "5Gh/6 continuous; positive finite Simpson error", "S": "5 eta Gh/6"},
+    "physical_shear_interpretation": {"U": "uniform assumed shear", "C": "scaled uniform material shear", "P": "elastic parabolic field and history-dependent layer stress after yield", "S": "elastic generalized shear spring, no layer shear stress"},
+    "generalized_virtual_work": {"U": "weighted by one", "C": "same constant in input and dual transfer", "P": "parabolic input and dual transfer", "S": "additive elastic spring and membrane-bending layer work"},
+    "surface_traction": {"U": "nonzero under shear", "C": "nonzero under shear", "P": "zero with zero initial shear history at the faces", "S": "no computed layer shear traction"},
+    "virgin_first_yield": {"U": "gamma_y = tau_y/G, all layers", "C": "later than U by 1/sqrt(5/6), all layers", "P": "earlier than U by factor 0.8, midplane in pure shear", "S": "pure shear remains elastic"},
+    "generalized_capacity": {"U": "tau_y h", "C": "sqrt(5/6) tau_y h", "P": "(5/6) tau_y h, asymptotic in continuous pure shear", "S": "unbounded elastic control"},
+    "mesh_dependence": {"U": "none at fixed section strain under S3", "C": "none at fixed section strain under S3", "P": "none at fixed section strain under S3", "S": "elastic shear stiffness depends on reference edge length"},
+    "thickness_quadrature": {"U": "exact pure shear for any proper rule", "C": "exact pure shear for any proper rule", "P": "resolve plastic front; preserve continuous coefficient", "S": "quadrature affects membrane and bending with uniform elastic shear"},
+    "coupled_tangent": {"U": "symmetric full consistent tangent", "C": "symmetric full consistent tangent", "P": "symmetric full consistent tangent", "S": "symmetric block-decoupled shear tangent"},
+    "energy_and_dissipation": {"U": "native layer energy and dissipation", "C": "energetic rescaling changes yielding and work in layers", "P": "physical weights with separately reported stored energy and dissipation", "S": "elastic shear energy only and in-plane plastic dissipation"},
+    "compatibility": {"U": "native cross-block assembly verified; higher elastic stiffness lacks a dedicated plate series", "C": "same virgin shear matrix as continuous P; both have same native layout requirements", "P": "MITC4 bounded plate control supports S3; CSDSG3 thin control shows locking", "S": "existing qualified elements within historical scope"},
+    "complexity": {"U": "constant map", "C": "constant map with square root", "P": "one fixed scalar per layer plus refinement policy", "S": "existing code"},
+    "scope": {"U": "optional scientific control", "C": "design comparator only", "P": "recommended small-strain staging approximation", "S": "unchanged regression baseline"}
+  }
+}

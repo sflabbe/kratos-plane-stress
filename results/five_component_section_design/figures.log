@@ -1,0 +1,4 @@
+Command: python3 -m scripts.task07ba.plot /mnt/c/Users/sflab/kratos-plane-stress/.build/task07ba/campaign-v2
+Working directory: /mnt/c/Users/sflab/kratos-plane-stress
+Generated 11 SVG figures
+Exit status: 0

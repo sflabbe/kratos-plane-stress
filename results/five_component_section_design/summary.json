@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "task": "07b-A",
+  "recommendation": "P/S3; continuous normalization; 17-point odd Simpson default; linear MITC4 first",
+  "baseline": "S",
+  "optional_verification_control": "U/S3",
+  "native_shear_order": {
+    "MITC4": [
+      "YZ",
+      "XZ"
+    ],
+    "CSDSG3": [
+      "XZ",
+      "YZ"
+    ]
+  },
+  "table_rows": {
+    "elastic_shear_comparison.csv": 4,
+    "first_yield_comparison.csv": 4,
+    "plastic_capacity_comparison.csv": 4,
+    "analytical_pure_shear.csv": 312,
+    "direct_generalized_resultant_comparison.csv": 312,
+    "shear_profile_normalization.csv": 28,
+    "thickness_quadrature_refinement.csv": 140,
+    "stabilization_scale_comparison.csv": 648,
+    "pure_shear_histories.csv": 81,
+    "zero_shear_subspace_comparison.csv": 18,
+    "section_energy_dissipation.csv": 104,
+    "mixed_loading_comparison.csv": 104,
+    "mixed_layer_history.csv": 1768,
+    "native_oracle_layer_comparison.csv": 1326,
+    "native_oracle_section_comparison.csv": 78,
+    "section_tangent_matrices.csv": 33,
+    "section_tangent_comparison.csv": 2673,
+    "tangent_branch_coverage.csv": 1188,
+    "section_history_checks.csv": 3,
+    "nonproportional_flow_angles.csv": 3,
+    "mixed_first_yield.csv": 12,
+    "native_stabilization_checks.csv": 48,
+    "mixed_thickness_refinement.csv": 63,
+    "element_interface_checks.csv": 89,
+    "structural_baseline_anchors.csv": 4,
+    "elastic_plate_controls.csv": 36
+  },
+  "total_numerical_rows": 9083,
+  "figures": 11,
+  "checks_executed": 19280,
+  "checks_failed": 0,
+  "maximum_errors": {
+    "native_layer_stress": 1.1101519703515805e-10,
+    "native_section_tangent": 5.895794815901025e-14,
+    "oracle_central_fd": 2.8601582789743695e-08,
+    "central_fd_block_bs": 5.412591936416834e-08,
+    "virtual_work": 2.6020852139652106e-17,
+    "BE_endpoint_work_identity": 2.1083135237631723e-13,
+    "synthetic_assembly_and_schur": 5.178286046361218e-16,
+    "synthetic_residual_fd": 9.695689156170017e-14
+  },
+  "fixed_history_fd": {
+    "model_case_pairs": 33,
+    "independent_columns": 8,
+    "mixed_directions": 1,
+    "sizes": 4,
+    "branch_preserved": 1188
+  },
+  "limitations": [
+    "P is a fixed assumed strain shape. Local 3D stress-divergence equilibrium is unverified.",
+    "S has no direct material shear stress integral.",
+    "CSDSG3 plate locking is material to S3 eligibility. A guarded shear permutation is also required.",
+    "MITC4 nonlinear EAS conditioning and residual linearization, drilling, and coupled corotational structural response await qualification.",
+    "The proposed production wrapper, committed state restart and global solver transactions were outside the design campaign."
+  ],
+  "baseline_repository_head": "2382b1574fb36f6f95b6451b014195330ad86ca8",
+  "production_source_changed": false,
+  "historical_evidence_changed": false,
+  "staged_files": 0,
+  "commits_created": 0,
+  "next_gate": "07b-B pending owner review; 07b-C pending 07b-B"
+}

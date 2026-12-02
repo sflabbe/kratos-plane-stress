@@ -1,0 +1,6 @@
+## main...origin/main
+ M .gitignore
+ M docs/VERIFICATION_PLAN.md
+?? docs/five_component_section_design_findings.md
+?? results/five_component_section_design/
+?? scripts/task07ba/

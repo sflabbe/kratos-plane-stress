@@ -1,0 +1,66 @@
+{
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "coordinate_conventions": {
+    "local_axes": "Right-handed. CSDSG3 uses the reference 1-to-2 edge and triangle normal by default, with a LOCAL_AXIS_1 override. MITC4 uses a central frame with normal from the diagonals and x along the projected 1-to-2 edge. Corotational variants create a moving local frame and use reference-coordinate derivatives; quaternion/rotation history is updated by nonlinear iteration callbacks. Positive thickness z points toward the local top.",
+    "membrane": ["exx", "eyy", "engineering gxy = ux,y + uy,x, with any element enhancement"],
+    "bending": ["kxx = theta_y,x", "kyy = -theta_x,y", "kxy = theta_y,y - theta_x,x (engineering twist)"],
+    "underlying_transverse": ["gyz = w,y - theta_x", "gxz = w,x + theta_y"],
+    "canonical_material_order": ["exx", "eyy", "gxy", "gyz", "gxz"],
+    "MITC4_native_strains": ["exx", "eyy", "gxy", "kxx", "kyy", "kxy", "gyz", "gxz"],
+    "CSDSG3_native_strains": ["exx", "eyy", "gxy", "kxx", "kyy", "kxy", "gxz", "gyz"],
+    "MITC4_native_resultants": ["Nxx", "Nyy", "Nxy", "Mxx", "Myy", "Mxy", "Qyz", "Qxz"],
+    "CSDSG3_native_resultants": ["Nxx", "Nyy", "Nxy", "Mxx", "Myy", "Mxy", "Qxz", "Qyz"],
+    "baseline_caveat": "The original wrapper comments and property names correspond to YZ, XZ in both cases. This matches MITC4. CSDSG3 subtriangle derivatives and both variants' native slope probes demonstrate XZ, YZ. Equal elastic shear moduli mask this distinction."
+  },
+  "CSDSG3": {
+    "registered_names": ["CSDSG3ThickShellLinearElement3D3N", "CSDSG3ThickShellCorotationalElement3D3N"],
+    "source": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/cs_dsg3_thick_shell_element_3D3N.cpp",
+    "locations": {
+      "initialization": "32–53 and 146–164. Clone the section prototype at each surface point. The InitializeMaterial shape vector is empty.",
+      "rotation": "281–331 and 771–799. Linear frame from reference coordinates. Corotational nodal inputs from ShellT3_CorotationalCoordinateTransformation.",
+      "interpolation": "440–572. Centroid subdivision, three subtriangle shear-gap maps and area-weighted smoothing. Row 6 w-coefficients are x-derivatives (signed y edge differences), row 7 w-coefficients are y-derivatives (signed x edge differences).",
+      "drilling": "579–765. Membrane B incorporates displacement and drilling rotations. The higher-order term uses beta0 = 0.5*(1 - 4*nu^2). NU is obtained from parent or first matching subproperty.",
+      "assembly": "806–1088. Full B_transpose D B and B_transpose s. No separate transverse correction or zero cross-block assumption.",
+      "callbacks": "1137–1303. Optional response initialization omits USE_ELEMENT_PROVIDED_STRAIN, even though it supplies B u. Cauchy finalization uses B u and sets provided, stress and tangent flags. Corotational history has its own callbacks.",
+      "requirements": "1310–1319 and 1330–1367. Size eight and positive parent THICKNESS. Delegates Check to the first section. Body load and mass use parent DENSITY or section GetValue(DENSITY).",
+      "clone_and_restart": "171–191 and element save/load. Element Clone passes its existing constitutive pointer vector to the clone. Fresh Initialize clones the Properties prototype; wrapper deep cloning alone does not make an already initialized element Clone independent.",
+      "output": "60–139 and header 240–332. Uses Has/GetValue when advertised and otherwise CalculateValue with B u, provided-strain true and stress only. Axis output uses the element frame."
+    },
+    "quadrature": "Three surface edge midpoints in barycentric coordinates with weight A/3 each. Header CustomTriangleAreaCoordinatesQuadrature at 514–527.",
+    "native_flags": {"local_system": [true, true, true], "lhs": [true, true, true], "rhs": [true, true, false], "finalize": [true, true, true], "surface_mises_calculate_value": [true, true, false]}
+  },
+  "MITC4": {
+    "registered_names": ["MITCThickShellElement3D4N", "MITCThickShellCorotationalElement3D4N"],
+    "source": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+    "locations": {
+      "initialization": "384–411. Base initializes transformation. Modern section clones per surface point with empty shape vector. EAS state is initialized separately.",
+      "interpolation": "26–90 and 817–920. MITC4 tying interpolates edge shear rows, transforms them with the local Jacobian and writes reversed indices through slice(7,-1,2), yielding YZ, XZ.",
+      "assembly": "926–1080. All rows and columns contribute to B_transpose D B and B_transpose s. dA multiplies both before EAS assembly.",
+      "enhancement": "204–339 and 156–168. Five modes enter only the membrane strains. H = integral G_transpose Dmm G. L = integral G_transpose [Dmm Dmb Dms] B. Enhanced residual r_a = -integral G_transpose N. For symmetric D, Kbar = K - L_transpose H_inverse L and Rbar = R - L_transpose H_inverse r_a. Dbs and Dsb enter K through full B products. They do not form a direct EAS row because G is zero outside membrane. The code assumes symmetry for the transpose and invertibility of H.",
+      "drilling": "866–879, 1040–1053, 1146–1153 and header 88. Separate B_d with spin minus nodal drilling. D_d = (default 0.1 or parent STABILIZATION_FACTOR) * 0.2 * (D00 - 2*D01 + D11 + D22) after area weighting. No derivative of D_d enters the LHS and no drilling terms enter the EAS blocks. A varying active material tangent can therefore make the full element derivative inconsistent for nonzero drilling strain.",
+      "requirements": "786–814, 1086–1130 and 1157–1230. Four full-integration surface points and strain size eight. Delegates Check to the first section. Body load and mass use parent DENSITY or section GetValue(DENSITY); parent THICKNESS is used in mass. The base CheckProperties suitability warning for Stenberg belongs to the base Check path; this modern override does not call it.",
+      "callbacks": "418–495, 502–725. Cauchy assembly, optional initialization and finalization. Finalization rebuilds B u plus current EAS membrane correction, sets provided strain, then commits EAS and transformation history.",
+      "output": "734–779 and header 347–465. Has/GetValue first. Fallback computes the same generalized strain with EAS, then builds fresh ConstitutiveLaw::Parameters without forwarding the flags or shape data. A surface-Mises query sees all three flags false, even though the eight-component target exists."
+    },
+    "quadrature": "Default full 2 x 2 surface Gauss; natural weights times determinant of the local reference Jacobian.",
+    "native_flags": {"local_system": [true, true, true], "lhs": [true, true, true], "rhs": [true, true, true], "finalize": [true, true, false], "surface_mises_calculate_value": [false, false, false]},
+    "flag_order": ["USE_ELEMENT_PROVIDED_STRAIN", "COMPUTE_STRESS", "COMPUTE_CONSTITUTIVE_TENSOR"]
+  },
+  "stock_wrapper": {
+    "source": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+    "locations": {
+      "mapping_and_stabilization": "441–575. The first six generalized entries supply membrane plus z times curvature. The two shear resultants and diagonal stiffnesses are computed separately. G defaults to E/[2(1+nu)] but subproperty SHEAR_MODULUS_YZ and SHEAR_MODULUS_XZ override their numbered slots. The (5/6)*eta factor applies once inside the section.",
+      "reference_edge": "Wrapper header 425–427 delegates to AdvancedConstitutiveLawUtilities<3>::GetMaxReferenceEdgeLengthForShell. Utility cpp 1041–1074 uses initial positions, triangle edges 12, 23, 31 and quad edges 12, 23, 34, 41. No quad diagonals or current lengths.",
+      "thickness_quadrature": "361–401. Default 5. Evenly spaced top to bottom inclusive. For odd N >= 3, weights are 1,4,2,...,4,1 normalized to h. The stock constructor accepts any positive count. Even counts and counts below three lack the proper composite-Simpson contract and are excluded from this design.",
+      "material_ownership": "53–66 and 332–355. Initialized wrapper copy shares the law pointer vector. Fresh initialization clones the first subproperty prototype per layer.",
+      "response_path": "411–778. The old wrapper offers Cauchy and forwarded PK1/PK2/Kirchhoff. It creates a 2D equivalent small-deformation F for three-component inner laws and dispatches Cauchy. It passes the selected subproperties and restores the generalized strains and requested outputs.",
+      "output": "112–180 and 222–302. Surface/middle plastic strain vector uses committed layers. Mises uses a layer trial response with membrane plus bending, and the general scalar Mises uses a combination of surface and middle values. Generic forwarded values can use an arithmetic layer average; those averages do not define an integrated section quantity."
+    }
+  },
+  "synthetic_fixture": {
+    "scope": "Native affine coupled section installed directly in Properties, with no law registry entry. All four variants tested for infinitesimal component layout, with actual corotational rotation updates. Linear triangle and distorted quad tested for complete stiffness and residual using nonzero membrane-shear and bending-shear terms and generalized shear offsets.",
+    "verification": "Independent full Schur assembly uses measured native strain basis and independently evaluated enhanced modes. A nonzero membrane-shear contribution to L discriminates missed EAS coupling. Native directional derivatives and the enhanced force after the actual callback were checked.",
+    "outstanding": "Native nonlinear coupled wrapper, finite-rotation coupled structural paths, free drilling under varying D, and singular plastic EAS blocks require later qualification."
+  },
+  "source_fingerprints": "upstream_sources.log"
+}

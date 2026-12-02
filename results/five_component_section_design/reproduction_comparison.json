@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "tables_identical": 26,
+  "data_rows_identical": 9083,
+  "figures_identical": 11,
+  "source_hashes_identical": true,
+  "loaded_library_hashes_identical": true,
+  "comparison": "canonical LF SHA-256",
+  "exact_command": "bash scripts/task07ba/reproduce.sh .build/task07ba/reproduction-v2"
+}

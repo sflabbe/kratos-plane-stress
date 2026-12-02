@@ -1,0 +1,40 @@
+Command: python3 -u -m scripts.task07ba.run material /mnt/c/Users/sflab/kratos-plane-stress/.build/task07ba/campaign-v2
+Working directory: /mnt/c/Users/sflab/kratos-plane-stress
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+analytical shear and quadrature
+native proportional shear
+native zero-shear subspace
+mixed elastic
+mixed membrane
+mixed bending
+mixed pure_shear
+mixed membrane_shear
+mixed bending_shear
+mixed asymmetric
+mixed nonproportional
+mixed unloading
+mixed reversal
+mixed reloading
+native size scaling and mixed thickness refinement
+material: PASS, 8954 rows
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+Exit status: 0

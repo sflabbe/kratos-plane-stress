@@ -1,0 +1,61 @@
+{
+  "files": {
+    "figures/shear_profiles.svg": {
+      "bytes": 7453,
+      "raw_sha256": "76cb3d483a626ade39504a05723305167c566ad4e29f31901b8e65cbcca856c2",
+      "canonical_lf_sha256": "76cb3d483a626ade39504a05723305167c566ad4e29f31901b8e65cbcca856c2"
+    },
+    "figures/pure_shear.svg": {
+      "bytes": 6683,
+      "raw_sha256": "bece2585c74800209a7f06c6489ef5ba0a2ffb7a5a1431cd69b3d972d14cc4f7",
+      "canonical_lf_sha256": "bece2585c74800209a7f06c6489ef5ba0a2ffb7a5a1431cd69b3d972d14cc4f7"
+    },
+    "figures/progressive_yield.svg": {
+      "bytes": 6617,
+      "raw_sha256": "09c0b2096994721f1266f1b82f7afd69050a679de022e8db6b55da5b02af8a73",
+      "canonical_lf_sha256": "09c0b2096994721f1266f1b82f7afd69050a679de022e8db6b55da5b02af8a73"
+    },
+    "figures/direct_and_generalized.svg": {
+      "bytes": 11551,
+      "raw_sha256": "2779da7a1f5eafe5d922e4c33c54ee52e8d123d6b9fb47a3d2142665b7462d29",
+      "canonical_lf_sha256": "2779da7a1f5eafe5d922e4c33c54ee52e8d123d6b9fb47a3d2142665b7462d29"
+    },
+    "figures/thickness_quadrature.svg": {
+      "bytes": 3183,
+      "raw_sha256": "6a0b7a675723c3b08bbc847899806972c3e44616f9a4ff58af863c1ccc740685",
+      "canonical_lf_sha256": "6a0b7a675723c3b08bbc847899806972c3e44616f9a4ff58af863c1ccc740685"
+    },
+    "figures/stenberg_factor.svg": {
+      "bytes": 2496,
+      "raw_sha256": "7166873d87f25a6245ce8b5e6b742572003b714591bcecb85a8dd5b5f0000517",
+      "canonical_lf_sha256": "7166873d87f25a6245ce8b5e6b742572003b714591bcecb85a8dd5b5f0000517"
+    },
+    "figures/first_yield_vs_size.svg": {
+      "bytes": 4115,
+      "raw_sha256": "15be9671147ede0cd1302cb1c9289ea89b43021acaeee708c04475797f5654fa",
+      "canonical_lf_sha256": "15be9671147ede0cd1302cb1c9289ea89b43021acaeee708c04475797f5654fa"
+    },
+    "figures/capacity_vs_size.svg": {
+      "bytes": 4101,
+      "raw_sha256": "4c662791256c8f237030403955d7969315546b0ee91fcbedc435fc4e64fc2809",
+      "canonical_lf_sha256": "4c662791256c8f237030403955d7969315546b0ee91fcbedc435fc4e64fc2809"
+    },
+    "figures/mixed_plasticity.svg": {
+      "bytes": 7427,
+      "raw_sha256": "5950b511e3b225c925be4c5425a60c26e0e7e12ef554b341412aea12e69b8062",
+      "canonical_lf_sha256": "5950b511e3b225c925be4c5425a60c26e0e7e12ef554b341412aea12e69b8062"
+    },
+    "figures/section_tangent_coupling.svg": {
+      "bytes": 30008,
+      "raw_sha256": "7226a21731eca56e97552ee512d4fcaf3a9b533f4e20c71dcdc5523a82be045a",
+      "canonical_lf_sha256": "7226a21731eca56e97552ee512d4fcaf3a9b533f4e20c71dcdc5523a82be045a"
+    },
+    "figures/thin_plate_controls.svg": {
+      "bytes": 3482,
+      "raw_sha256": "ff1ccee7f36614f73a2484779acadc4b95c6a9a5bb4d5216ace06621ad11f238",
+      "canonical_lf_sha256": "ff1ccee7f36614f73a2484779acadc4b95c6a9a5bb4d5216ace06621ad11f238"
+    }
+  },
+  "command": "python3 -m scripts.task07ba.plot OUT",
+  "exports": "Local portable SVGs"
+}

@@ -1,0 +1,5 @@
+case,element,deck,archived,fresh,status
+B02,CSDSG3,primary_B02_CSDSG3_P_4x1_n8_z5,"[940.0,2321.7265098657435,-745738.4594541712]",[],"historical axial force N, end moment N mm, and section derivative N mm"
+B02,MITC4,primary_B02_MITC4_P_4x1_n8_z5,"[940.0,2321.7265098657053,-745738.4594541712]",[],"historical axial force N, end moment N mm, and section derivative N mm"
+P01,CSDSG3,mesh_P01_CSDSG3_E_12x12_n8_z5,[0.11455168926470281],[0.11455168926472599],matched center deflection in mm
+P01,MITC4,mesh_P01_MITC4_E_12x12_n8_z5,[0.11633893784255694],[0.11633893784256547],matched center deflection in mm
