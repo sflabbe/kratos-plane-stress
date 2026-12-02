@@ -1,0 +1,54 @@
+=== Task 05b test.log ===
+date: 2026-12-02T00:12:41Z
+repo HEAD at start: 27307d5d938d8971da0eeb4a75f956ea06a42497 (patch applied in working tree, unstaged)
+
+########## baseline: test_baseline.log (key lines) ##########
+fused override symbol: ABSENT (baseline)
+$ python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline
+Ran 14 tests in 0.005s
+OK
+task05b_contract_tests_exit=0
+Ran 14 tests in 0.024s
+OK
+native_regression_exit=0
+Ran 22 tests in 32.224s
+OK
+qualification_regression_exit=0
+dump_exit=0
+probe_exit=127
+j2_projected_shell_patch exit=1 vtk_files=0
+j2_projected_mitc4_patch exit=1 vtk_files=0
+
+########## optimized: test_optimized.log (key lines) ##########
+fused override symbol: PRESENT
+$ python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+Ran 14 tests in 0.005s
+OK
+task05b_contract_tests_exit=0
+Ran 14 tests in 0.021s
+OK
+native_regression_exit=0
+Ran 22 tests in 32.900s
+OK
+qualification_regression_exit=0
+dump_exit=0
+probe_exit=127
+j2_projected_shell_patch exit=1 vtk_files=0
+j2_projected_mitc4_patch exit=1 vtk_files=0
+
+########## example runs ##########
+baseline j2_projected_shell_patch: run.log tail:
+  Deregistering ShellConstitutiveLawsApplication
+  Deregistering KratosMultiphysics
+baseline j2_projected_mitc4_patch: run.log tail:
+  Deregistering ShellConstitutiveLawsApplication
+  Deregistering KratosMultiphysics
+optimized j2_projected_shell_patch: run.log tail:
+  Deregistering ShellConstitutiveLawsApplication
+  Deregistering KratosMultiphysics
+optimized j2_projected_mitc4_patch: run.log tail:
+  Deregistering ShellConstitutiveLawsApplication
+  Deregistering KratosMultiphysics
+
+########## analyzer ##########
+see analyze.log; deliverables: performance_comparison.csv numerical_regression.csv response_contract_checks.csv summary.json metadata.json

@@ -1,0 +1,163 @@
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:45:8: error: redefinition of ‘struct Kratos::Point’
+   45 | struct Point
+      |        ^~~~~
+In file included from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/integration/integration_point.h:23,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/geometries/geometry_data.h:22,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/geometries/geometry.h:28,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/includes/accessor.h:22,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/includes/properties.h:26,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/includes/element.h:20,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/includes/kratos_application.h:21,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/includes/kernel.h:25,
+                 from /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:28:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/geometries/point.h:58:7: note: previous definition of ‘struct Kratos::Point’
+   58 | class Point : public array_1d<double, 3>
+      |       ^~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp: In lambda function:
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:145:31: error: ‘struct Kratos::Point’ has no member named ‘stress’
+  145 |         double q = VonMises(p.stress);
+      |                               ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:147:11: error: ‘struct Kratos::Point’ has no member named ‘law’
+  147 |         p.law->GetValue(VON_MISES_STRESS, vmm);
+      |           ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:147:25: error: ‘VON_MISES_STRESS’ was not declared in this scope
+  147 |         p.law->GetValue(VON_MISES_STRESS, vmm);
+      |                         ^~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:149:11: error: ‘struct Kratos::Point’ has no member named ‘law’
+  149 |         p.law->GetValue(SHELL_CL_PLASTIC_STRAIN_VECTOR, psv);
+      |           ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:151:11: error: ‘struct Kratos::Point’ has no member named ‘law’
+  151 |         p.law->GetValue(SHELL_CL_EQUIVALENT_PLASTIC_STRAIN, eqps);
+      |           ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:152:11: error: ‘struct Kratos::Point’ has no member named ‘law’
+  152 |         p.law->GetValue(SHELL_CL_PLASTIC_DISSIPATION, diss);
+      |           ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:157:15: error: ‘struct Kratos::Point’ has no member named ‘stress’
+  157 |             p.stress[0], p.stress[1], p.stress[2], q, vmm, eqps, psv[0], psv[1], psv[2], diss);
+      |               ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:157:28: error: ‘struct Kratos::Point’ has no member named ‘stress’
+  157 |             p.stress[0], p.stress[1], p.stress[2], q, vmm, eqps, psv[0], psv[1], psv[2], diss);
+      |                            ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:157:41: error: ‘struct Kratos::Point’ has no member named ‘stress’
+  157 |             p.stress[0], p.stress[1], p.stress[2], q, vmm, eqps, psv[0], psv[1], psv[2], diss);
+      |                                         ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp: In lambda function:
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:162:27: error: ‘struct Kratos::Point’ has no member named ‘law’
+  162 |         if (m == "PK2") p.law->CalculateMaterialResponsePK2(p.params);
+      |                           ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:162:63: error: ‘struct Kratos::Point’ has no member named ‘params’
+  162 |         if (m == "PK2") p.law->CalculateMaterialResponsePK2(p.params);
+      |                                                               ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:163:32: error: ‘struct Kratos::Point’ has no member named ‘law’
+  163 |         else if (m == "PK1") p.law->CalculateMaterialResponsePK1(p.params);
+      |                                ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:163:68: error: ‘struct Kratos::Point’ has no member named ‘params’
+  163 |         else if (m == "PK1") p.law->CalculateMaterialResponsePK1(p.params);
+      |                                                                    ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:164:38: error: ‘struct Kratos::Point’ has no member named ‘law’
+  164 |         else if (m == "Kirchhoff") p.law->CalculateMaterialResponseKirchhoff(p.params);
+      |                                      ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:164:80: error: ‘struct Kratos::Point’ has no member named ‘params’
+  164 |         else if (m == "Kirchhoff") p.law->CalculateMaterialResponseKirchhoff(p.params);
+      |                                                                                ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:165:16: error: ‘struct Kratos::Point’ has no member named ‘law’
+  165 |         else p.law->CalculateMaterialResponseCauchy(p.params);
+      |                ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:165:55: error: ‘struct Kratos::Point’ has no member named ‘params’
+  165 |         else p.law->CalculateMaterialResponseCauchy(p.params);
+      |                                                       ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp: In lambda function:
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:171:23: error: ‘struct Kratos::Point’ has no member named ‘SetOptions’
+  171 |                     p.SetOptions(element_strain, flags.first, flags.second);
+      |                       ^~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:175:27: error: ‘struct Kratos::Point’ has no member named ‘params’
+  175 |                         p.params.SetDeformationGradientF(Fm);
+      |                           ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:177:23: error: ‘struct Kratos::Point’ has no member named ‘SetStrain’
+  177 |                     p.SetStrain(t[0], t[1], t[2]);
+      |                       ^~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp: In function ‘int main(int, char**)’:
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:190:15: error: ‘struct Kratos::Point’ has no member named ‘SetOptions’
+  190 |             p.SetOptions(true, true, true);
+      |               ^~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:191:15: error: ‘struct Kratos::Point’ has no member named ‘SetStrain’
+  191 |             p.SetStrain(s[0], s[1], s[2]);
+      |               ^~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:192:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  192 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:192:51: error: ‘struct Kratos::Point’ has no member named ‘params’
+  192 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |                                                   ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:193:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  193 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:193:50: error: ‘struct Kratos::Point’ has no member named ‘params’
+  193 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |                                                  ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:201:28: error: ‘struct Kratos::Point’ has no member named ‘law’
+  201 |         SetInitialState(*p.law, eps0, zero3);
+      |                            ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:204:15: error: ‘struct Kratos::Point’ has no member named ‘SetOptions’
+  204 |             p.SetOptions(true, true, true);
+      |               ^~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:205:15: error: ‘struct Kratos::Point’ has no member named ‘SetStrain’
+  205 |             p.SetStrain(s[0], s[1], s[2]);
+      |               ^~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:206:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  206 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:206:51: error: ‘struct Kratos::Point’ has no member named ‘params’
+  206 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |                                                   ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:207:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  207 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:207:50: error: ‘struct Kratos::Point’ has no member named ‘params’
+  207 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |                                                  ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:214:28: error: ‘struct Kratos::Point’ has no member named ‘law’
+  214 |         SetInitialState(*p.law, eps0, sig0);
+      |                            ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:217:15: error: ‘struct Kratos::Point’ has no member named ‘SetOptions’
+  217 |             p.SetOptions(true, true, true);
+      |               ^~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:218:15: error: ‘struct Kratos::Point’ has no member named ‘SetStrain’
+  218 |             p.SetStrain(s[0], s[1], s[2]);
+      |               ^~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:219:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  219 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:219:51: error: ‘struct Kratos::Point’ has no member named ‘params’
+  219 |             p.law->CalculateMaterialResponsePK2(p.params);
+      |                                                   ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:220:15: error: ‘struct Kratos::Point’ has no member named ‘law’
+  220 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |               ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:220:50: error: ‘struct Kratos::Point’ has no member named ‘params’
+  220 |             p.law->FinalizeMaterialResponsePK2(p.params);
+      |                                                  ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:225:29: error: ‘struct Kratos::Point’ has no member named ‘law’
+  225 |         SetInitialState(*p2.law, eps0, sig0);
+      |                             ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:226:12: error: ‘struct Kratos::Point’ has no member named ‘SetOptions’
+  226 |         p2.SetOptions(true, true, true);
+      |            ^~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:227:12: error: ‘struct Kratos::Point’ has no member named ‘SetStrain’
+  227 |         p2.SetStrain(0.0024, 0.0006, 0.0005);
+      |            ^~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:228:12: error: ‘struct Kratos::Point’ has no member named ‘law’
+  228 |         p2.law->CalculateMaterialResponsePK2(p2.params);
+      |            ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:228:49: error: ‘struct Kratos::Point’ has no member named ‘params’
+  228 |         p2.law->CalculateMaterialResponsePK2(p2.params);
+      |                                                 ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:229:12: error: ‘struct Kratos::Point’ has no member named ‘law’
+  229 |         p2.law->FinalizeMaterialResponsePK2(p2.params);
+      |            ^~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:229:48: error: ‘struct Kratos::Point’ has no member named ‘params’
+  229 |         p2.law->FinalizeMaterialResponsePK2(p2.params);
+      |                                                ^~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/task05b_initial_state_probe.cpp:235:28: error: ‘struct Kratos::Point’ has no member named ‘law’
+  235 |         SetInitialState(*p.law, eps0, sig0);
+      |                            ^~~

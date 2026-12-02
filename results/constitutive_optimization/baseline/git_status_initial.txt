@@ -1,0 +1,15 @@
+ M .gitignore
+ M applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp
+ M applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h
+?? results/constitutive_optimization/
+?? results/constitutive_performance/workloads/A_elastic_virgin.csv
+?? results/constitutive_performance/workloads/B_elastic_after_plastic.csv
+?? results/constitutive_performance/workloads/C_plastic_virgin.csv
+?? results/constitutive_performance/workloads/D_plastic_nonvirgin.csv
+?? results/constitutive_performance/workloads/E_nonproportional_plastic.csv
+?? results/constitutive_performance/workloads/F1_near_yield_elastic.csv
+?? results/constitutive_performance/workloads/F2_near_yield_plastic.csv
+?? results/constitutive_performance/workloads/G_large_overstress.csv
+?? results/constitutive_performance/workloads/H_mixed_history.csv
+?? tests/test_projected_combined_response.py
+27307d5d938d8971da0eeb4a75f956ea06a42497

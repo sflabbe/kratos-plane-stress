@@ -1,0 +1,18 @@
+check,status,detail
+baseline: projected trial ops leave committed history unchanged (probe+snapshot),PASS,0 violating rows
+baseline: projected unrequested output buffers untouched,PASS,0 violating rows
+baseline: projected probe response bitwise identical after timed batches,PASS,0 violating rows
+baseline: repeated finalize at committed target idempotent,PASS,189/189 probe rows idempotent
+optimized: projected trial ops leave committed history unchanged (probe+snapshot),PASS,0 violating rows
+optimized: projected unrequested output buffers untouched,PASS,0 violating rows
+optimized: projected probe response bitwise identical after timed batches,PASS,0 violating rows
+optimized: repeated finalize at committed target idempotent,PASS,189/189 probe rows idempotent
+baseline: supplied test_projected_combined_response + extended 05b contracts,PASS,task05b_contract_tests_exit=0
+baseline: native baseline + canonical + reference + canonical inputs,PASS,native_regression_exit=0
+baseline: 03b / 03b.1 / 04 qualification regression,PASS,qualification_regression_exit=0
+baseline: initial-state probe and response dumps produced,PASS,
+optimized: supplied test_projected_combined_response + extended 05b contracts,PASS,task05b_contract_tests_exit=0
+optimized: native baseline + canonical + reference + canonical inputs,PASS,native_regression_exit=0
+optimized: 03b / 03b.1 / 04 qualification regression,PASS,qualification_regression_exit=0
+optimized: initial-state probe and response dumps produced,PASS,
+steady_clock per-call overhead quantified (clock op),PASS,median 19.35 ns/call baseline; optimized 19.27 ns/call

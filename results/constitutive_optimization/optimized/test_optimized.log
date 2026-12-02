@@ -1,0 +1,898 @@
+=== Task 05b test battery: optimized 2026-12-01T23:36:16Z ===
+install: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+000000000019d090 T Kratos::PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(Kratos::ConstitutiveLaw::Parameters&)
+fused override symbol: PRESENT
+
+$ python3 -u scripts/check_native_install.py /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Kratos version 10.4."3"--96bad120-Release-x86_64
+KratosMultiphysics /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/__init__.py
+Kratos /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/Kratos.cpython-313-x86_64-linux-gnu.so
+Importing    LinearSolversApplication 
+    Kratos  _     _                       ____        _
+           | |   (_)_ __   ___  __ _ _ __/ ___|  ___ | |_   _____ _ __ ___
+           | |   | | '_ \ / _ \/ _` | '__\___ \ / _ \| \ \ / / _ \ '__/ __|
+           | |___| | | | |  __/ (_| | |   ___) | (_) | |\ V /  __/ |  \__ \
+           |_____|_|_| |_|\___|\__,_|_|  |____/ \___/|_| \_/ \___|_|  |___/
+Initializing KratosLinearSolversApplication...
+KratosMultiphysics.LinearSolversApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/LinearSolversApplication/__init__.py
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+KratosMultiphysics.StructuralMechanicsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/StructuralMechanicsApplication/__init__.py
+KratosMultiphysics.ConstitutiveLawsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ConstitutiveLawsApplication/__init__.py
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+KratosMultiphysics.ContactStructuralMechanicsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ContactStructuralMechanicsApplication/__init__.py
+Importing    KratosShellConstitutiveLawsApplication 
+KratosMultiphysics.ShellConstitutiveLawsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ShellConstitutiveLawsApplication/__init__.py
+Importing    KratosShellContactApplication 
+KratosMultiphysics.ShellContactApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/KratosMultiphysics/ShellContactApplication/__init__.py
+KratosLinearSolversApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so
+KratosStructuralMechanicsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+KratosConstitutiveLawsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+KratosContactStructuralMechanicsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+KratosShellConstitutiveLawsApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+KratosShellContactApplication /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so
+Deregistering LinearSolversApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering ShellContactApplication
+Deregistering KratosMultiphysics
+
+$ python3 -u -m unittest -v tests.test_projected_combined_response tests.test_projected_task05b_contracts
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_all_measures_and_response_flags (tests.test_projected_combined_response.TestProjectedCombinedResponse.test_all_measures_and_response_flags) ... ok
+test_rejected_trial_then_finalize_different_target (tests.test_projected_combined_response.TestProjectedCombinedResponse.test_rejected_trial_then_finalize_different_target) ... ok
+test_check_requires_yield_stress (tests.test_projected_task05b_contracts.TestFailureBehavior.test_check_requires_yield_stress) ... ok
+test_invalid_material_parameters_raise (tests.test_projected_task05b_contracts.TestFailureBehavior.test_invalid_material_parameters_raise) ... ok
+test_nonfinite_strain_raises (tests.test_projected_task05b_contracts.TestFailureBehavior.test_nonfinite_strain_raises) ... ok
+test_deformation_gradient_response_matches_element_strain (tests.test_projected_task05b_contracts.TestInternallyCalculatedStrain.test_deformation_gradient_response_matches_element_strain) ... ok
+test_clone_independence (tests.test_projected_task05b_contracts.TestMaterialHistory.test_clone_independence) ... ok
+test_elastic_unloading_and_renewed_yielding (tests.test_projected_task05b_contracts.TestMaterialHistory.test_elastic_unloading_and_renewed_yielding) ... ok
+test_multiple_trials_one_finalize (tests.test_projected_task05b_contracts.TestMaterialHistory.test_multiple_trials_one_finalize) ... ok
+test_reinitialization (tests.test_projected_task05b_contracts.TestMaterialHistory.test_reinitialization) ... ok
+test_rejected_trial_then_accepted_target (tests.test_projected_task05b_contracts.TestMaterialHistory.test_rejected_trial_then_accepted_target) ... ok
+test_trial_a_then_trial_b (tests.test_projected_task05b_contracts.TestMaterialHistory.test_trial_a_then_trial_b) ... ok
+test_trial_idempotence (tests.test_projected_task05b_contracts.TestMaterialHistory.test_trial_idempotence) ... ok
+test_resize_and_untouched_buffers (tests.test_projected_task05b_contracts.TestOutputDimensions.test_resize_and_untouched_buffers) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.005s
+
+OK
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+task05b_contract_tests_exit=0
+
+$ python3 -u -m unittest -v tests.test_native tests.test_canonical_native tests.test_reference tests.test_canonical_inputs
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_biaxial_yield_and_hardening (tests.test_native.TestNative.test_biaxial_yield_and_hardening) ... ok
+test_elastic_j2 (tests.test_native.TestNative.test_elastic_j2) ... ok
+test_mitc4_shell_patch (tests.test_native.TestNative.test_mitc4_shell_patch) ... ok
+test_nent (tests.test_native.TestNative.test_nent) ... ok
+test_projected_against_3d_return (tests.test_native.TestNative.test_projected_against_3d_return) ... ok
+test_pure_shear (tests.test_native.TestNative.test_pure_shear) ... ok
+test_shell_patch (tests.test_native.TestNative.test_shell_patch) ... ok
+test_tangent_finite_difference (tests.test_native.TestNative.test_tangent_finite_difference) ... ok
+test_unload_and_trial_idempotence (tests.test_native.TestNative.test_unload_and_trial_idempotence) ... ok
+test_gallery (tests.test_canonical_native.TestCanonicalNative.test_gallery) ... ::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/tmp/tmpyfdij3au/source/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 4 nodes read]
+ModelPartIO:   [Reading Elements : 2 elements read] [Type: ShellThinElement3D3N]
+ModelPartIO:   [Total Lines Read : 41]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 2
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 4
+        Number of Properties  : 1
+        Number of Elements    : 2
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -AllNodes- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  0.125 
+ResidualBasedNewtonRaphsonStrategy: Setup Dofs Time: 4.9813e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: Setup System Time: 2.194e-06 [s]
+ResidualBasedNewtonRaphsonStrategy: System Matrix Resize Time: 2.9595e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 9.1962e-05 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.9305e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 7.945e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  0.25 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 9.11e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.4236e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.785e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  0.375 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3.9e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.3564e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.625e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  0.5 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.8e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.6769e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.325e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  0.625 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.022e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.8021e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 8.426e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  0.75 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4.01e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.6708e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.204e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  0.875 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.6698e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.134e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  1.0 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3.01e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.6107e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.004e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : Analysis -END-  
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/tmp/tmp189cel8m/source/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 4 nodes read]
+ModelPartIO:   [Reading Elements : 1 elements read] [Type: MITCThickShellElement3D4N]
+ModelPartIO:   [Total Lines Read : 39]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 2
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 4
+        Number of Properties  : 1
+        Number of Elements    : 1
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -AllNodes- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 1
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  0.125 
+ResidualBasedNewtonRaphsonStrategy: Setup Dofs Time: 1.5529e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: Setup System Time: 1.653e-06 [s]
+ResidualBasedNewtonRaphsonStrategy: System Matrix Resize Time: 2.3504e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4.7338e-05 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.2262e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.896e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  0.25 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.032e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.1841e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 3.035e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  0.375 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4.11e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0428e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.144e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  0.5 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3.5e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.181e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.084e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  0.625 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.9e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.2022e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.044e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  0.75 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.91e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 4.1959e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 3.437e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  0.875 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.052e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.8724e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 3.145e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  1.0 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.042e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.3123e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.985e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : Analysis -END-  
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/tmp/tmp623phik4/source/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 4 nodes read]
+ModelPartIO:   [Reading Elements : 2 elements read] [Type: ShellThinElement3D3N]
+ModelPartIO:   [Total Lines Read : 41]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 2
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 4
+        Number of Properties  : 1
+        Number of Elements    : 2
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -AllNodes- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  0.125 
+ResidualBasedNewtonRaphsonStrategy: Setup Dofs Time: 1.2965e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: Setup System Time: 1.343e-06 [s]
+ResidualBasedNewtonRaphsonStrategy: System Matrix Resize Time: 2.4015e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4.4674e-05 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0739e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.795e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  0.25 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.062e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0568e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.845e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  0.375 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3.61e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 1.9467e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.134e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  0.5 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.042e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.3033e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.765e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  0.625 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 1.032e-06 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.3394e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.735e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  0.75 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 3.8181e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 3.366e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  0.875 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 6.21e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.2873e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.174e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  1.0 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.61e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.2703e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 1.983e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : Analysis -END-  
+::[MechanicalSolver]:: : Construction finished 
+::[StaticMechanicalSolver]:: : Construction finished 
+::[MechanicalSolver]:: : Variables ADDED 
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+::[PythonSolver]::: Reading model part. 
+SingleImportModelPart: Reading model part from file: "/tmp/tmpgbpoi178/source/Mesh".mdpa
+ModelPartIO:   [Reading Nodes    : 4 nodes read]
+ModelPartIO:   [Reading Elements : 2 elements read] [Type: ShellThinElement3D3N]
+ModelPartIO:   [Total Lines Read : 41]
+SingleImportModelPart: Finished reading model part from mdpa file.
+ModelPart: -Structure- model part
+    Buffer Size : 1
+    Number of tables : 0
+    Number of sub model parts : 2
+    Current solution step index : 0
+    DOMAIN_SIZE : 3
+    OSS_SWITCH : 0
+    IS_RESTARTED : 0
+
+    Mesh 0 :
+        Number of Nodes       : 4
+        Number of Properties  : 1
+        Number of Elements    : 2
+        Number of Conditions  : 0
+        Number of Geometries  : 0
+        Number of Constraints : 0
+
+    -AllNodes- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 0
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+    -Shell- model part
+        Number of tables : 0
+        Number of sub model parts : 0
+
+        Mesh 0 :
+            Number of Nodes       : 4
+            Number of Properties  : 0
+            Number of Elements    : 2
+            Number of Conditions  : 0
+            Number of Geometries  : 0
+            Number of Constraints : 0
+ 
+::[PythonSolver]:: : Finished reading model part. 
+Read materials: Started
+[WARNING] ReadMaterialsUtility: WARNING:: The properties ID: 1 is already defined in model part Structure.Shell. This will overwrite the existing values
+Read materials: Finished
+::[MechanicalSolver]:: : Constitutive law was successfully imported. 
+::[MechanicalSolver]::: ModelPart prepared for Solver. 
+::[MechanicalSolver]:: : DOF's ADDED 
+::[MechanicalSolver]:: : Initializing ... 
+::[Mechanical Solver]:: : CONVERGENCE CRITERION : residual_criterion 
+Linear-Solver-Factory: Constructing a regular (non-complex) linear-solver 
+::[MechanicalSolver]:: : Finished initialization. 
+[WARNING] DEPRECATION-Warning; AnalysisStage: ModifyAfterSolverInitialize is deprecated. Please, use ModifyBeforeSolutionLoop instead. 
+::[KSM Simulation]:: : Analysis -START-  
+::[KSM Simulation]:: : STEP:  1 
+::[KSM Simulation]:: : TIME:  0.125 
+ResidualBasedNewtonRaphsonStrategy: Setup Dofs Time: 1.085e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: Setup System Time: 1.523e-06 [s]
+ResidualBasedNewtonRaphsonStrategy: System Matrix Resize Time: 2.5498e-05 [s]
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 4.5134e-05 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.1229e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 3.056e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  2 
+::[KSM Simulation]:: : TIME:  0.25 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 5.51e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.113e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.164e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  3 
+::[KSM Simulation]:: : TIME:  0.375 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 3e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0378e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.064e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  4 
+::[KSM Simulation]:: : TIME:  0.5 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.91e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0949e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.074e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  5 
+::[KSM Simulation]:: : TIME:  0.625 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.8e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0248e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.915e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  6 
+::[KSM Simulation]:: : TIME:  0.75 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.8e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 1.9927e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.104e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  7 
+::[KSM Simulation]:: : TIME:  0.875 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.61e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0137e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.034e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : STEP:  8 
+::[KSM Simulation]:: : TIME:  1.0 
+ResidualBasedNewtonRaphsonStrategy: System Construction Time: 2.6e-07 [s]
+ResidualBasedBlockBuilderAndSolver: Build time: 2.0228e-05 [s]
+[WARNING] ResidualBasedBlockBuilderAndSolver: ATTENTION! setting the RHS to zero!
+ResidualBasedBlockBuilderAndSolver: System solve time: 2.044e-06 [s]
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL DISPLACEMENT CRITERION :: Ratio = 0;  Norm = -nan
+ResidualDisplacementAndOtherDoFCriteria: RESIDUAL ROTATION CRITERION :: Ratio = 0;  Norm = 0
+ResidualDisplacementAndOtherDoFCriteria: Convergence is achieved
+ResidualBasedNewtonRaphsonStrategy: Convergence achieved after 1 / 20 iterations
+::[KSM Simulation]:: : Analysis -END-  
+BuilderAndSolver: Clear Function called
+BuilderAndSolver: Clear Function called
+ok
+test_biaxial (tests.test_reference.TestReference.test_biaxial) ... ok
+test_elastic (tests.test_reference.TestReference.test_elastic) ... ok
+test_nent (tests.test_reference.TestReference.test_nent) ... ok
+test_self_contained_cases (tests.test_canonical_inputs.TestCanonicalInputs.test_self_contained_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.021s
+
+OK
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+native_regression_exit=0
+
+$ python3 -u -m unittest -v tests.test_projected_qualification tests.test_projected_coverage_closure tests.test_scientific_qualification
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_constrained_3d_comparison (tests.test_projected_qualification.TestProjectedQualification.test_constrained_3d_comparison) ... 
+constrained H=0: 94 increments, worst max-abs error 5.6e-07 MPa at elastic_plastic_transitions inc 6; substepped increments: 0, tangent fallbacks: 0
+ok
+test_projected_stress_qualification (tests.test_projected_qualification.TestProjectedQualification.test_projected_stress_qualification) ... 
+projected stress: 94 increments, worst max-abs error 8.64e-11 MPa at large_increment inc 1
+ok
+test_s235_reference_increment (tests.test_projected_qualification.TestProjectedQualification.test_s235_reference_increment)
+Virgin increment (0.002,0,0): published projected BE values. ... ok
+test_shell_interface_audit (tests.test_projected_qualification.TestProjectedQualification.test_shell_interface_audit) ... 
+shell audit: {"CSDSG3ThickShellLinearElement3D3N": "registered (runtime CreateNewElement)", "CSDSG3ThickShellCorotationalElement3D3N": "registered (runtime CreateNewElement)", "MITCThickShellElement3D4N": "registered (runtime CreateNewElement)", "MITCThickShellCorotationalElement3D4N": "registered (runtime CreateNewElement)"}; wrapper registered: ConstitutiveLaw
+ok
+test_state_management (tests.test_projected_qualification.TestProjectedQualification.test_state_management) ... 
+state management: 12 checks, all PASS
+ok
+test_stock_comparison (tests.test_projected_qualification.TestProjectedQualification.test_stock_comparison)
+Stock law: archived-config consistency plus scheme distinction. ... stock vs exact BE, N=1: max-abs 19.0618 MPa
+stock vs exact BE, N=4: max-abs 11.2394 MPa
+stock vs exact BE, N=16: max-abs 3.37092 MPa
+stock vs exact BE, N=64: max-abs 0.876154 MPa
+stock vs exact BE, N=256: max-abs 0.221113 MPa
+ok
+test_tangent_finite_difference (tests.test_projected_qualification.TestProjectedQualification.test_tangent_finite_difference) ... 
+tangent FD (best h per state):
+  elastic_virgin             relFrob=1.97e-15 at h=1e-05, continuum relFrob=0.468
+  plastic_virgin             relFrob=2.3e-11 at h=1e-08, continuum relFrob=0.812
+  plastic_nonvirgin          relFrob=4.01e-11 at h=1e-08, continuum relFrob=0.821
+  mixed_nonproportional      relFrob=4.15e-15 at h=1e-05, continuum relFrob=0.796
+  after_unload_reload        relFrob=3.75e-11 at h=1e-08, continuum relFrob=0.235
+  near_transition_elastic    relFrob=3.78e-15 at h=1e-05, continuum relFrob=0.626
+  near_transition_plastic    relFrob=4.48e-11 at h=1e-08, continuum relFrob=0.0481
+ok
+test_tangent_negative_control (tests.test_projected_qualification.TestProjectedQualification.test_tangent_negative_control)
+Continuum tangent must be distinguishable from the FD derivative of ... negative control plastic_virgin: algorithmic best 2.3e-11 vs continuum 0.812
+negative control plastic_nonvirgin: algorithmic best 4.01e-11 vs continuum 0.821
+ok
+test_elastic_nonproportional_control (tests.test_projected_coverage_closure.TestCoverageClosure.test_elastic_nonproportional_control) ... ok
+test_native_plastic_flow_and_state (tests.test_projected_coverage_closure.TestCoverageClosure.test_native_plastic_flow_and_state) ... native plastic flow: 84 plastic increments; worst dep err 3.08e-16, worst flow residual 1.23e-15, worst kappa err 6.36e-18, worst alpha err 5.11e-15
+ok
+test_near_transition_tangent_acceptance (tests.test_projected_coverage_closure.TestCoverageClosure.test_near_transition_tangent_acceptance) ... near_transition_elastic: best relFrob=5.31e-15 at h=1e-05 (branch-preserving h: [1e-05, 1e-06, 1e-07, 1e-08, 1e-09, 1e-10]; crossing h recorded separately: [])
+near_transition_plastic: best relFrob=4.3e-11 at h=1e-08 (branch-preserving h: [1e-06, 1e-07, 1e-08, 1e-09, 1e-10]; crossing h recorded separately: [1e-05])
+ok
+test_plastic_nonproportional_tangent (tests.test_projected_coverage_closure.TestCoverageClosure.test_plastic_nonproportional_tangent) ... 
+plastic_nonproportional tangent curve (q_trial=489.169, angle=48.6 deg):
+  h=1e-05 preserved=True relFrob=1.09e-05 continuum=1.21
+  h=1e-06 preserved=True relFrob=1.09e-07 continuum=1.21
+  h=1e-07 preserved=True relFrob=1.1e-09 continuum=1.21
+  h=1e-08 preserved=True relFrob=2.76e-11 continuum=1.21
+  h=1e-09 preserved=True relFrob=2.58e-10 continuum=1.21
+  h=1e-10 preserved=True relFrob=6.46e-09 continuum=1.21
+ok
+test_random_history_genuinely_elastoplastic (tests.test_projected_coverage_closure.TestCoverageClosure.test_random_history_genuinely_elastoplastic) ... 
+random_elastoplastic coverage: {
+ "total": 80,
+ "plastic": 75,
+ "elastic": 5,
+ "transitions": 6,
+ "max_strain_magnitude": 0.003999481151635466,
+ "max_q_trial": 2012.0294067332848,
+ "max_q": 235.00000000000009,
+ "max_flow_angle_change_deg": 173.51904396153316,
+ "first_plastic_increment": 1,
+ "nonproportional_plastic": true
+}
+ok
+test_supplemental_stress_qualification (tests.test_projected_coverage_closure.TestCoverageClosure.test_supplemental_stress_qualification) ... supplemental stress: 158 increments, worst projected 3.36e-11 MPa at random_elastoplastic inc 23
+ok
+test_uniaxial_stress_incremental_condition (tests.test_projected_coverage_closure.TestCoverageClosure.test_uniaxial_stress_incremental_condition) ... uniaxial_stress_incremental: 14 increments, max |sigma_yy| native 9.24e-13 MPa, reference 5.68e-14 MPa
+ok
+test_increment_refinement (tests.test_scientific_qualification.TestScientificQualification.test_increment_refinement) ... 
+refinement at ex=0.02: route39-vs-BE {40: 82.77751084345533, 400: 82.79606475476795, 4000: 82.79771743004704}; modalBE-vs-fine {40: 0.020206586590660436, 400: 0.0016526752777679121, 4000: 0.0}
+ok
+test_incremental_campaign (tests.test_scientific_qualification.TestScientificQualification.test_incremental_campaign) ... 
+incremental: 15000 increments (6280 plastic), worst err 1.3e-10 MPa, worst yield res 4.98e-13, worst alpha err 4.34e-15, constrained3d full coverage (15000) worst 1.3e-10 MPa
+ok
+test_newton_campaign (tests.test_scientific_qualification.TestScientificQualification.test_newton_campaign) ... 
+Newton: zero-start max 20, lower-bound max 10; failures/violations zero for both starts
+Newton paired (49564 identical trials): mean lower-minus-zero -4.3927, max 0, min -10, lower worse in 0 cases, failures zero/lower 0/0
+ok
+test_rotational_covariance (tests.test_scientific_qualification.TestScientificQualification.test_rotational_covariance) ... 
+covariance: 28 evaluations; worst rel diffs: stress 4.27e-16, ep vector 6.51e-19, ep tensor 6.51e-19, alpha 8.67e-19, tangent 3.59e-16
+ok
+test_s235_literature_counterexample (tests.test_scientific_qualification.TestScientificQualification.test_s235_literature_counterexample) ... 
+S235: route39 delta vs BE = 26.073164 MPa, native delta = 7.73e-12 MPa
+ok
+test_second_counterexample_values (tests.test_scientific_qualification.TestScientificQualification.test_second_counterexample_values) ... 
+second counterexample at ex=0.02 (fine): modal BE = (399.976427, -0.047142), q=400.000000000; route39 = (352.090654, -82.844860)
+ok
+test_virgin_campaign (tests.test_scientific_qualification.TestScientificQualification.test_virgin_campaign) ... 
+virgin: 20000 states (19811 plastic), worst err 1.32e-10 MPa, constrained3d full coverage (20000 comparisons) worst 1.31e-10 MPa
+ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 32.900s
+
+OK
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+qualification_regression_exit=0
+
+$ python3 -u scripts/task05b_dump_responses.py --laws projected,j2 --out results/constitutive_optimization/optimized/responses_optimized.csv
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+dump_exit=0
+
+$ /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/task05b_probe_optimized --out results/constitutive_optimization/optimized/initial_state_optimized.csv
+/mnt/c/Users/sflab/kratos-plane-stress/scripts/run_task05b_tests.sh: line 54: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/task05b_probe_optimized: No such file or directory
+probe_exit=127
+
+--- canonical projected-law shell examples (MainKratos.py) ---
+j2_projected_shell_patch exit=1 vtk_files=0
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+j2_projected_mitc4_patch exit=1 vtk_files=0
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+=== done optimized ===

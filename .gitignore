@@ -16,6 +16,10 @@ __pycache__/
 !results/scientific_qualification/*.csv
 # Task 05 constitutive performance evidence
 !results/constitutive_performance/*.csv
+!results/constitutive_performance/workloads/*.csv
+!results/constitutive_optimization/*.csv
+!results/constitutive_optimization/baseline/*.csv
+!results/constitutive_optimization/optimized/*.csv
 WORK_PLAN.md
 .venv/
 

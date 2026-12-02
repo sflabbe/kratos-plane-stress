@@ -1,0 +1,49 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Undefined with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Initializing KratosConstitutiveLawsApplication...
+Deregistering ConstitutiveLawsApplication
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so
+Deregistering KratosMultiphysics
+timing run2 exit=0
+verify run2 exit=0
+=== Task 05b optimized run2 2026-12-01T23:26:38Z ===
+bench binary: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/constitutive_benchmark_task05b_optimized
+5d78d4d1de71b846920ae561bc2938b12a6cf389679817c1dc5486a2c765d891  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/constitutive_benchmark_task05b_optimized
+install libs dir: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs
+64186b6fc0c994a1eabadf1cba758d062b6f1f069f2e3c10718b1697b1bd3641  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+fcfd2a000da0334f2e586e7988a20a069d119ca471d89128564fdeb0c981bf7b  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+f1cbfb41933fb4873e1952da550d6bea4b9028edc067541a316b5f8340afffc8  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/Kratos.cpython-313-x86_64-linux-gnu.so
+8e6d7b6748066c9e10b2626759a04d1c47eae69bd863a2537dbc5e8f5f23331e  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+b9ae1cb82474a2ad6757efcf5f3feac17bda07cd498bec5e55a00300b7dccc5f  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so
+a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so
+1268b9b0d83fe24b6ff8fbdb9eb7e6e2a1cf8da5dec9741ece6185d0bc23dcdb  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosContactStructuralMechanicsCore.so
+fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so
+b50a94983555871feea09567a89793b4e6354c5f591f66cebc98f16b8d7e8316  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosLinearSolversCore.so
+5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so
+480876aa5d4a0f42802ad21e0f8026b18cd416357303b290f41d3aa5aec2cbf8  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellContactCore.so
+04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so
+symbol check (fused override):
+  PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2 ABSENT (baseline)
+loaded ShellConstitutiveLaws libs seen by the timing process:
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so
+   53866 results/constitutive_optimization/optimized/timing_run2.csv
+   12577 results/constitutive_optimization/optimized/verify_run2.csv
+   66443 total

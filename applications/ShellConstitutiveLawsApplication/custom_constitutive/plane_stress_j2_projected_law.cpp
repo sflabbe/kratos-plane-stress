@@ -274,6 +274,57 @@ PlaneStressJ2ProjectedLaw::IntegrationResult PlaneStressJ2ProjectedLaw::Integrat
     return result;
 }
 
+void PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(
+    ConstitutiveLaw::Parameters& rValues)
+{
+    KRATOS_TRY;
+
+    const Flags& r_options = rValues.GetOptions();
+    if (!r_options.Is(ConstitutiveLaw::COMPUTE_STRESS) ||
+        !r_options.Is(ConstitutiveLaw::COMPUTE_CONSTITUTIVE_TENSOR)) {
+        // Preserve the inherited single-output and no-output paths, including
+        // their strain preparation and output-buffer contracts.
+        BaseType::CalculateMaterialResponsePK2(rValues);
+        return;
+    }
+
+    // Match ElasticIsotropic3D::CalculateMaterialResponsePK2 on the pinned
+    // Core: prepare the caller's strain vector once, including initial strain.
+    auto& r_strain = rValues.GetStrainVector();
+    if (r_options.IsNot(ConstitutiveLaw::USE_ELEMENT_PROVIDED_STRAIN)) {
+        CalculateCauchyGreenStrain(rValues, r_strain);
+    }
+    this->template AddInitialStrainVectorContribution<ConstitutiveLaw::StrainVectorType>(r_strain);
+
+    // Integrate is a const, fixed-committed-history map. Both outputs must use
+    // this same result. No cross-call cache and no commit during trial calls.
+    const IntegrationResult result = Integrate(r_strain, rValues.GetMaterialProperties());
+    auto& r_stress = rValues.GetStressVector();
+    if (r_stress.size() != 3) {
+        r_stress.resize(3, false);
+    }
+    for (SizeType i = 0; i < 3; ++i) {
+        r_stress[i] = result.stress[i];
+        mTrialStress[i] = result.stress[i];
+    }
+    mTrialStressIsValid = true;
+    // As in the inherited path, the externally returned stress includes the
+    // initial stress, but the internal trial stress remains the return result.
+    this->template AddInitialStressVectorContribution<ConstitutiveLaw::StressVectorType>(r_stress);
+
+    auto& r_tangent = rValues.GetConstitutiveMatrix();
+    if (r_tangent.size1() != 3 || r_tangent.size2() != 3) {
+        r_tangent.resize(3, 3, false);
+    }
+    for (SizeType i = 0; i < 3; ++i) {
+        for (SizeType j = 0; j < 3; ++j) {
+            r_tangent(i, j) = result.tangent[i][j];
+        }
+    }
+
+    KRATOS_CATCH("");
+}
+
 void PlaneStressJ2ProjectedLaw::CalculatePK2Stress(
     const ConstitutiveLaw::StrainVectorType& rStrainVector,
     ConstitutiveLaw::StressVectorType& rStressVector,

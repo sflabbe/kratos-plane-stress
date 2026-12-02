@@ -54,6 +54,9 @@ public:
         const GeometryType& rElementGeometry,
         const Vector& rShapeFunctionsValues) override;
 
+    // Fuse the combined stress/tangent request into one local return.
+    void CalculateMaterialResponsePK2(ConstitutiveLaw::Parameters& rValues) override;
+
     void FinalizeMaterialResponseCauchy(ConstitutiveLaw::Parameters& rValues) override;
     void FinalizeMaterialResponsePK1(ConstitutiveLaw::Parameters& rValues) override;
     void FinalizeMaterialResponsePK2(ConstitutiveLaw::Parameters& rValues) override;

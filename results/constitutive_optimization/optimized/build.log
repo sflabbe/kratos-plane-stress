@@ -1,0 +1,16 @@
+=== incremental rebuild of ShellConstitutiveLawsApplication targets 2026-12-01T23:22:46Z ===
+58:    void CalculateMaterialResponsePK2(ConstitutiveLaw::Parameters& rValues) override;
+[1/6] Building CXX object applications/ShellConstitutiveLawsApplication/CMakeFiles/KratosShellConstitutiveLawsCore.dir/custom_constitutive/plane_stress_j2_projected_law.cpp.o
+[2/6] Building CXX object applications/ShellConstitutiveLawsApplication/CMakeFiles/KratosShellConstitutiveLawsCore.dir/shell_constitutive_laws_application.cpp.o
+[3/6] Linking CXX shared library applications/ShellConstitutiveLawsApplication/libKratosShellConstitutiveLawsCore.so
+[4/6] Building CXX object applications/ShellConstitutiveLawsApplication/CMakeFiles/KratosShellConstitutiveLawsApplication.dir/custom_python/shell_constitutive_laws_python_application.cpp.o
+[5/6] Linking CXX shared module applications/ShellConstitutiveLawsApplication/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+[5/6] Install the project...
+-- Install configuration: "Release"
+-- Set non-toolchain portion of runtime path of "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so" to "$ORIGIN"
+-- Set non-toolchain portion of runtime path of "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so" to "$ORIGIN"
+build exit=0
+=== post-build symbol/hash check ===
+000000000019d090 T Kratos::PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2(Kratos::ConstitutiveLaw::Parameters&)
+5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354  .build/install/libs/libKratosShellConstitutiveLawsCore.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  .build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so

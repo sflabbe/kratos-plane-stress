@@ -1,0 +1,202 @@
+=== Task 05b baseline preservation 2026-12-01T23:16:01Z ===
+--- Windows repo status (revision + working tree) ---
+27307d5d938d8971da0eeb4a75f956ea06a42497
+ M .gitignore
+ M .vscode/settings.json
+ M README.md
+ M applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp
+ M applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h
+ M applications/ShellContactApplication/CMakeLists.txt
+ M applications/ShellContactApplication/README.md
+ M applications/ShellContactApplication/ShellContactApplication.py
+ M applications/ShellContactApplication/custom_conditions/fixed_pair_shell_contact_condition.h
+ M applications/ShellContactApplication/custom_python/shell_contact_python_application.cpp
+ M applications/ShellContactApplication/custom_utilities/fixed_face_penalty.h
+ M applications/ShellContactApplication/python_scripts/assign_fixed_shell_contact_pairs_process.py
+ M applications/ShellContactApplication/shell_contact_application.cpp
+ M applications/ShellContactApplication/shell_contact_application.h
+ M applications/ShellContactApplication/shell_contact_application_variables.cpp
+ M applications/ShellContactApplication/shell_contact_application_variables.h
+ M applications/ShellContactApplication/tests/CMakeLists.txt
+ M applications/ShellContactApplication/tests/cpp_tests/test_fixed_face_penalty.cpp
+ M examples/README.md
+ M examples/contact_structural_mechanics/validation/friction_cycle/README.md
+ M examples/contact_structural_mechanics/validation/friction_cycle/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/friction_cycle/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/friction_cycle/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/friction_cycle/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/normal_free_dofs/README.md
+ M examples/contact_structural_mechanics/validation/normal_free_dofs/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/normal_free_dofs/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/normal_free_dofs/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/normal_free_dofs/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/normal_full_overlap/README.md
+ M examples/contact_structural_mechanics/validation/normal_full_overlap/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/normal_full_overlap/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/normal_full_overlap/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/normal_full_overlap/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/normal_no_overlap/README.md
+ M examples/contact_structural_mechanics/validation/normal_no_overlap/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/normal_no_overlap/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/normal_no_overlap/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/normal_no_overlap/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/normal_partial_overlap/README.md
+ M examples/contact_structural_mechanics/validation/normal_partial_overlap/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/normal_partial_overlap/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/normal_partial_overlap/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/normal_partial_overlap/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/a_physical_gap/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/a_physical_gap/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/a_physical_gap/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/a_physical_gap/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_midsurface_control/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_midsurface_control/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_midsurface_control/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_midsurface_control/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_physical_friction/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_physical_friction/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_physical_friction/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/b_physical_friction/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_000/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_000/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_000/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_000/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_025/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_025/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_025/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_025/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_050/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_050/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_050/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_050/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_075/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_075/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_075/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_075/source/StructuralMaterials.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_100/source/MainKratos.py
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_100/source/Mesh.mdpa
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_100/source/ProjectParameters.json
+ M examples/contact_structural_mechanics/validation/stock_shell_contact/c_overlap_100/source/StructuralMaterials.json
+ M results/mortar_geometric_membership/draft-quad4-geometry-issue.md
+ M results/mortar_geometric_membership/performance.md
+ M results/mortar_geometric_membership/proposed_pr.md
+ M results/mortar_geometric_membership/reproduction.md
+ M results/mortar_segmentation/comparison.csv
+ M results/mortar_segmentation/metadata.json
+ M results/mortar_segmentation_fixed/comparison.csv
+ M results/mortar_segmentation_fixed/curved_quad_pair.json
+ M results/mortar_segmentation_fixed/curved_quad_trace.log
+ M results/mortar_segmentation_fixed/mixed_mapper_pairs.json
+ M results/mortar_segmentation_fixed/windows_wheel_offsets.json
+ M results/mortar_segmentation_review/metadata.json
+ M results/mortar_segmentation_review/proposed_pr.md
+ M results/mortar_segmentation_review/rotation_translation_comparison.csv
+ M results/mortar_segmentation_review/rotation_translation_summary.json
+ M results/mortar_segmentation_root_cause/comparison.csv
+ M results/mortar_segmentation_root_cause/metadata.json
+ M results/mortar_segmentation_root_cause/trace.log
+ M results/mortar_segmentation_root_cause/windows_wheel_check.json
+ M results/native_baseline/metadata.json
+ M results/native_baseline/test.log
+ M results/scientific_qualification/plots/newton_iterations.svg
+ M results/scientific_qualification/plots/refinement_endpoints.svg
+ M results/scientific_qualification/plots/stress_path_sigmax_sigmay.svg
+ M results/scientific_qualification/plots/stress_vs_axial_strain.svg
+ M results/scientific_qualification/plots/virgin_errors.svg
+ M results/scientific_qualification/provenance.json
+ M results/shell_contact/portable_validation.log
+ M results/stock_replay/metadata.json
+ M results/stock_s235/metadata.json
+ M results/stock_s235/run.log
+ M results/stock_shell_contact/metadata.json
+ M scripts/build.sh
+ M tests/mortar_segmentation/run_contact_validation.py
+ M tests/mortar_segmentation/trace_experiment.py
+ M tests/test_contact_canonical_inputs.py
+ M tests/test_contact_canonical_native.py
+?? results/constitutive_optimization/
+?? results/constitutive_performance/workloads/A_elastic_virgin.csv
+?? results/constitutive_performance/workloads/B_elastic_after_plastic.csv
+?? results/constitutive_performance/workloads/C_plastic_virgin.csv
+?? results/constitutive_performance/workloads/D_plastic_nonvirgin.csv
+?? results/constitutive_performance/workloads/E_nonproportional_plastic.csv
+?? results/constitutive_performance/workloads/F1_near_yield_elastic.csv
+?? results/constitutive_performance/workloads/F2_near_yield_plastic.csv
+?? results/constitutive_performance/workloads/G_large_overstress.csv
+?? results/constitutive_performance/workloads/H_mixed_history.csv
+?? tests/test_projected_combined_response.py
+--- Kratos source revision ---
+96bad120e292818e24589cb5edc5a1237c89c550
+--- supplied patch ---
+35dd8fe677b1f6b890b3e2b8aced2c2774029d67b10dcab172502e48f123d7ac  /mnt/c/Users/sflab/Downloads/kratos-plane-stress-task05b-fused-response.patch
+--- patched working-tree source hashes (Windows repo) ---
+dcecaae7376686b43011758e8a60a98dfaab9dc70295600c78f0038127c4de23  /mnt/c/Users/sflab/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h
+bfeffd1145b4b5ed7e62a66f56c363cfa3cfbc5f169609f6ecd0613813db9b00  /mnt/c/Users/sflab/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp
+0d122e3de6e5433f78f5570e5cdace4df0f5e3ba4bbffe55d1bc6e98d738100a  /mnt/c/Users/sflab/kratos-plane-stress/tests/test_projected_combined_response.py
+bf58c0404c0725db539d20c90001730029d890c088e14374264a8941227e5bd9  /mnt/c/Users/sflab/kratos-plane-stress/.gitignore
+--- pre-optimization (HEAD) source hashes ---
+defbfcff297b3ac10f9c773181e8149a447353636a325b07adbc11e04a72c00d  applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h (HEAD)
+1fcead561197b7b4a192e7aa4b971f117748064e5d1e829d171dd6114cfc1189  applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp (HEAD)
+23c2ef94ea5cc1b172a5f0d9182211e3b54210fb866d1ec0a6cbd84b6488294d  bench/constitutive_benchmark.cpp (HEAD)
+--- installed native libraries (baseline, pre-rebuild) ---
+64186b6fc0c994a1eabadf1cba758d062b6f1f069f2e3c10718b1697b1bd3641  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+fcfd2a000da0334f2e586e7988a20a069d119ca471d89128564fdeb0c981bf7b  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+f1cbfb41933fb4873e1952da550d6bea4b9028edc067541a316b5f8340afffc8  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/Kratos.cpython-313-x86_64-linux-gnu.so
+8e6d7b6748066c9e10b2626759a04d1c47eae69bd863a2537dbc5e8f5f23331e  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+b9ae1cb82474a2ad6757efcf5f3feac17bda07cd498bec5e55a00300b7dccc5f  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so
+a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so
+1268b9b0d83fe24b6ff8fbdb9eb7e6e2a1cf8da5dec9741ece6185d0bc23dcdb  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosContactStructuralMechanicsCore.so
+fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so
+b50a94983555871feea09567a89793b4e6354c5f591f66cebc98f16b8d7e8316  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosLinearSolversCore.so
+5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so
+480876aa5d4a0f42802ad21e0f8026b18cd416357303b290f41d3aa5aec2cbf8  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellContactCore.so
+04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so
+=== Task 05b baseline preservation, part 2 2026-12-01T23:16:22Z ===
+--- Kratos source revision (WSL checkout) ---
+96bad120e292818e24589cb5edc5a1237c89c550
+--- supplied patch sha256 ---
+35dd8fe677b1f6b890b3e2b8aced2c2774029d67b10dcab172502e48f123d7ac  /mnt/c/Users/sflab/Downloads/kratos-plane-stress-task05b-fused-response.patch
+--- patched working-tree source hashes (Windows repo, Git Bash view recorded separately) ---
+dcecaae7376686b43011758e8a60a98dfaab9dc70295600c78f0038127c4de23  /mnt/c/Users/sflab/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h
+bfeffd1145b4b5ed7e62a66f56c363cfa3cfbc5f169609f6ecd0613813db9b00  /mnt/c/Users/sflab/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp
+0d122e3de6e5433f78f5570e5cdace4df0f5e3ba4bbffe55d1bc6e98d738100a  /mnt/c/Users/sflab/kratos-plane-stress/tests/test_projected_combined_response.py
+bf58c0404c0725db539d20c90001730029d890c088e14374264a8941227e5bd9  /mnt/c/Users/sflab/kratos-plane-stress/.gitignore
+23c2ef94ea5cc1b172a5f0d9182211e3b54210fb866d1ec0a6cbd84b6488294d  /mnt/c/Users/sflab/kratos-plane-stress/bench/constitutive_benchmark.cpp
+--- pre-optimization (HEAD) source hashes ---
+defbfcff297b3ac10f9c773181e8149a447353636a325b07adbc11e04a72c00d  applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h (HEAD)
+1fcead561197b7b4a192e7aa4b971f117748064e5d1e829d171dd6114cfc1189  applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp (HEAD)
+23c2ef94ea5cc1b172a5f0d9182211e3b54210fb866d1ec0a6cbd84b6488294d  bench/constitutive_benchmark.cpp (HEAD)
+--- installed native libraries (baseline, pre-rebuild) ---
+64186b6fc0c994a1eabadf1cba758d062b6f1f069f2e3c10718b1697b1bd3641  KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+fcfd2a000da0334f2e586e7988a20a069d119ca471d89128564fdeb0c981bf7b  KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+f1cbfb41933fb4873e1952da550d6bea4b9028edc067541a316b5f8340afffc8  Kratos.cpython-313-x86_64-linux-gnu.so
+8e6d7b6748066c9e10b2626759a04d1c47eae69bd863a2537dbc5e8f5f23331e  KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so
+b9ae1cb82474a2ad6757efcf5f3feac17bda07cd498bec5e55a00300b7dccc5f  KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so
+a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746  KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so
+cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905  libKratosConstitutiveLawsCore.so
+1268b9b0d83fe24b6ff8fbdb9eb7e6e2a1cf8da5dec9741ece6185d0bc23dcdb  libKratosContactStructuralMechanicsCore.so
+fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5  libKratosCore.so
+b50a94983555871feea09567a89793b4e6354c5f591f66cebc98f16b8d7e8316  libKratosLinearSolversCore.so
+5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f  libKratosShellConstitutiveLawsCore.so
+480876aa5d4a0f42802ad21e0f8026b18cd416357303b290f41d3aa5aec2cbf8  libKratosShellContactCore.so
+04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68  libKratosStructuralMechanicsCore.so
+--- projected-law override symbol in installed baseline core (expect ABSENT) ---
+ABSENT (baseline confirmed)
+--- workload input hashes ---
+569d7b2220f47e54335c1c9d5d225314425d20b259bccbe735c172eaad27d62f  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/A_elastic_virgin.csv
+14835f2f18566f40c8b0e79adc00a08a2a256449493baf980a1322af7c41439c  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/B_elastic_after_plastic.csv
+88c1df62b29ce1e3624a903e6d5b447ebe8bc86ed3578aa7b14508098614f33c  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/C_plastic_virgin.csv
+c41ee8a035dcc87a138f3bf5c332eda74cd0ee600b3ddcab0ff168ed3ee08bb7  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/D_plastic_nonvirgin.csv
+73b044913531a7a71a8ba872ebab8d0decc7e59dd08796c67427f793997c55df  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/E_nonproportional_plastic.csv
+65cc937567649733b079a320f74eb5709e583f16ea6a2f20de2e5395a4ff7499  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/F1_near_yield_elastic.csv
+5a03a13a93ed25616d3521132cee70b2373185ac20cfde46ea80427363d4125a  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/F2_near_yield_plastic.csv
+cf96e966f95e5263498aa463f2dff8bc7e747149cbdcfc8c45063fcdb368b0cd  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/G_large_overstress.csv
+76a2042cabac508ac631e15dc1977b357e509a5d4d10519260f5c69fbe666850  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/H_mixed_history.csv
+c720c99c163b0f245dcf605fbb576fcf1cc85f587b9fd3c788cae4ee08133194  /mnt/c/Users/sflab/kratos-plane-stress/results/constitutive_performance/workloads/workloads.json
+--- preserved baseline install copy ---
+240M	/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline
+5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosShellConstitutiveLawsCore.so
+9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020  /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so

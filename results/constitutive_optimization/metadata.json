@@ -1,0 +1,57 @@
+{
+  "task": "05b fused projected constitutive response + controlled performance regression",
+  "kratos_pin": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "kratos_source_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "repo_head_at_start": "27307d5d938d8971da0eeb4a75f956ea06a42497",
+  "patch": {
+    "file": "/c/Users/sflab/Downloads/kratos-plane-stress-task05b-fused-response.patch",
+    "sha256": "35dd8fe677b1f6b890b3e2b8aced2c2774029d67b10dcab172502e48f123d7ac",
+    "state": "already applied to the working tree by the owner; verified with git apply --check --reverse; tracked-file hunks identical to the patch"
+  },
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "build_type": "Release (-O3 -DNDEBUG)",
+  "benchmark_compile_flags": "g++-13 -std=c++20 -O3 -DNDEBUG -fPIC -fopenmp -funroll-loops (scripts/build_constitutive_benchmark_05b.sh)",
+  "python_version": "3.13.5",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "wsl": "6.6.87.2-microsoft-standard-WSL2",
+  "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "affinity": "taskset -c 4 for all benchmark process runs",
+    "LD_PRELOAD": "unset"
+  },
+  "schedule": "workloads sorted by name; per rep, law order and op order rotated by rep (deterministic; identical --laws/--ops/--reps for baseline and optimized); 3 interleaved process runs (optimized run1, baseline run2, optimized run2, baseline run3, optimized run3; baseline run1 first)",
+  "reps": 7,
+  "batches": 30,
+  "pool_size": 512,
+  "history_steps": 96,
+  "material": {
+    "E_MPa": 210000.0,
+    "nu": 0.3,
+    "fy_MPa": 235.0,
+    "H_MPa": 0.0
+  },
+  "workload_seed": 20261205,
+  "baseline_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline",
+  "optimized_install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "baseline_core_sha256": "5b85aad5bfb39c1a5873aad43ac2e648bc2d570b4dcf613861c275d69e8f7a1f",
+  "optimized_core_sha256": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+  "loaded_application_libraries": [
+    "Kratos.cpython-313-x86_64-linux-gnu.so",
+    "KratosConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosContactStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosLinearSolversApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosShellContactApplication.cpython-313-x86_64-linux-gnu.so",
+    "KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "libKratosConstitutiveLawsCore.so",
+    "libKratosContactStructuralMechanicsCore.so",
+    "libKratosCore.so",
+    "libKratosLinearSolversCore.so",
+    "libKratosShellConstitutiveLawsCore.so",
+    "libKratosShellContactCore.so",
+    "libKratosStructuralMechanicsCore.so"
+  ],
+  "workload_hashes": "results/constitutive_optimization/workload_input_hashes.txt",
+  "source_and_binary_hashes": "results/constitutive_optimization/baseline/source_and_binary_hashes.txt"
+}

@@ -1,0 +1,22 @@
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Undefined with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Initializing KratosConstitutiveLawsApplication...
+Deregistering ConstitutiveLawsApplication
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosStructuralMechanicsCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosConstitutiveLawsCore.so
+[loaded-lib] /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install-task05b-baseline/libs/libKratosShellConstitutiveLawsCore.so
+Deregistering KratosMultiphysics

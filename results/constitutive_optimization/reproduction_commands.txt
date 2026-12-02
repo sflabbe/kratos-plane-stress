@@ -1,0 +1,27 @@
+# Task 05b reproduction (Debian WSL2, pinned Kratos v10.4.3 96bad120e292818e24589cb5edc5a1237c89c550)
+# Windows repo: /c/Users/sflab/kratos-plane-stress ; WSL build copy: /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress
+# 0. sync working tree to the WSL build copy (excluding .git/.build):
+rsync -a --delete --exclude=.git --exclude=.build --exclude=__pycache__ --exclude='.venv*' \
+  /mnt/c/Users/sflab/kratos-plane-stress/ /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/
+# 1. baseline binaries were preserved BEFORE the rebuild:
+cp -a .build/install .build/install-task05b-baseline   # hashes in results/constitutive_optimization/baseline/source_and_binary_hashes.txt
+# 2. corrected benchmark, baseline binary (rpath to preserved baseline install):
+bash scripts/build_constitutive_benchmark_05b.sh constitutive_benchmark_task05b_baseline .build/install-task05b-baseline
+# 3. baseline process runs (interleaved with optimized; taskset -c 4, OMP_NUM_THREADS=1):
+bash scripts/run_optimization_bench_05b.sh baseline .build/install-task05b-baseline .build/constitutive_benchmark_task05b_baseline run1
+# 4. optimized build (incremental; only ShellConstitutiveLawsApplication objects recompiled):
+cmake --build .build/build --target install --parallel 8      # log: results/constitutive_optimization/optimized/build.log
+nm -DC .build/install/libs/libKratosShellConstitutiveLawsCore.so | grep 'PlaneStressJ2ProjectedLaw::CalculateMaterialResponsePK2'   # PRESENT
+bash scripts/build_constitutive_benchmark_05b.sh constitutive_benchmark_task05b_optimized .build/install
+# 5. optimized process runs:
+bash scripts/run_optimization_bench_05b.sh optimized .build/install .build/constitutive_benchmark_task05b_optimized run1
+#    (runs 2 and 3 for both implementations, interleaved, as listed in metadata.json schedule)
+# 6. workloads regenerated with the Task 05 generator/seed and verified byte-identical:
+PYTHONPATH=. python3 scripts/generate_constitutive_workloads.py
+# 7. contract + regression tests and deterministic dumps for both implementations:
+bash scripts/build_task05b_probe.sh task05b_probe_baseline .build/install-task05b-baseline
+bash scripts/build_task05b_probe.sh task05b_probe_optimized .build/install
+bash scripts/run_task05b_tests.sh baseline .build/install-task05b-baseline .build/task05b_probe_baseline
+bash scripts/run_task05b_tests.sh optimized .build/install .build/task05b_probe_optimized
+# 8. analysis:
+python3 scripts/analyze_constitutive_optimization.py

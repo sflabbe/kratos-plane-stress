@@ -1,0 +1,87 @@
+{
+  "task": "05b fused projected constitutive response",
+  "integration_call_counts (algorithmic, source-verified)": {
+    "stress-only": {
+      "baseline": 1,
+      "optimized": 1
+    },
+    "tangent-only": {
+      "baseline": 1,
+      "optimized": 1
+    },
+    "combined": {
+      "baseline": 2,
+      "optimized": 1
+    },
+    "finalize": {
+      "baseline": 1,
+      "optimized": 1
+    },
+    "combined+finalize": {
+      "baseline": 3,
+      "optimized": 2
+    }
+  },
+  "combined_median_ns": {
+    "baseline_A_elastic_virgin": 43.186,
+    "optimized_A_elastic_virgin": 22.248,
+    "baseline_C_plastic_virgin": 224.854,
+    "optimized_C_plastic_virgin": 116.762,
+    "baseline_E_nonproportional_plastic": 221.254,
+    "optimized_E_nonproportional_plastic": 114.158,
+    "baseline_F2_near_yield_plastic": 196.471,
+    "optimized_F2_near_yield_plastic": 99.669,
+    "baseline_G_large_overstress": 236.419,
+    "optimized_G_large_overstress": 123.238,
+    "baseline_H_mixed_history": 198.812,
+    "optimized_H_mixed_history": 100.917
+  },
+  "combined_speedup_plastic_workloads": 1.927,
+  "combined_speedup_elastic": 1.941,
+  "stress_only_speedup_projected": 1.0,
+  "tangent_only_speedup_projected": 1.005,
+  "increment_total_speedup_projected": 1.486,
+  "optimized_vs_stock_combined_plastic": 27.52,
+  "optimized_vs_j2_combined_plastic": 9.49,
+  "clock_overhead_ns_per_call": 19.354,
+  "numerical_regression": {
+    "verify_rows": 12576,
+    "bitwise_equal": 12576,
+    "worst": {
+      "vs_baseline": 0.0,
+      "vs_modal_be": 168.46182707286755,
+      "vs_con3d": 168.4618270728674
+    }
+  },
+  "response_dumps": [
+    {
+      "law": "projected",
+      "rows": 4192,
+      "bitwise_equal_rows": 4192,
+      "max_abs_diff": 0.0
+    },
+    {
+      "law": "j2",
+      "rows": 4192,
+      "bitwise_equal_rows": 4192,
+      "max_abs_diff": 0.0
+    },
+    {
+      "law": "projected(initial-state probe)",
+      "rows": 640,
+      "bitwise_equal_rows": 640,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "contract_checks": {
+    "total": 17,
+    "passed": 17
+  },
+  "notes": [
+    "Historical Task 05 timings (results/constitutive_performance/) used the uncorrected harness and are kept as the historical baseline; all Task 05b numbers come from the corrected harness measured fresh on both implementations.",
+    "stock law writes both output buffers regardless of request flags (untouched_ok=0 for stock stress-only/tangent-only rows) \u2014 unchanged control behavior, not a harness artifact.",
+    "j2/stock SHELL_CL_* GetValue observables are trial-state; only the projected law exposes committed values, so committed-state evidence for j2/stock is the bitwise probe response."
+  ]
+}
+wrote deliverables to /home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/results/constitutive_optimization
+analyzer exit=0

@@ -1,0 +1,8 @@
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/constitutive_benchmark.cpp: In function ‘int main(int, char**)’:
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/constitutive_benchmark.cpp:561:33: error: no match for call to ‘(main(int, char**)::<lambda(const std::string&, const std::string&, const std::string&, int, int, std::size_t, double, double, const std::string&, const std::string&, const std::string&, const std::string&, const std::string&)>) (const std::string&, const std::string&, const std::string&, int&, int&, std::vector<Kratos::Input>::size_type, double, double&, const char [3], const char [3], const std::string&, const char [6])’
+  561 |                             emit(law_name, wl.name, op, rep, b, pool.size(), t1 - t0, checksum, "na", "na", semantics, "batch");
+      |                             ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/constitutive_benchmark.cpp:483:17: note: candidate: ‘main(int, char**)::<lambda(const std::string&, const std::string&, const std::string&, int, int, std::size_t, double, double, const std::string&, const std::string&, const std::string&, const std::string&, const std::string&)>’
+  483 |     auto emit = [&](const std::string& law_name, const std::string& wl, const std::string& op, int rep, int b,
+      |                 ^
+/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/bench/constitutive_benchmark.cpp:483:17: note:   candidate expects 13 arguments, 12 provided

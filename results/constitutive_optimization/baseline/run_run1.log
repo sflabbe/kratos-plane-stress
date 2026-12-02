@@ -1,0 +1,60 @@
+law,workload,op,rep,batch,calls,seconds,ns_per_call,checksum,history_unchanged,probe_identical,untouched_ok,committed_semantics,clock_mode
+stock,A_elastic_virgin,stress,0,0,512,7.9769000876694918e-05,155.79882983729476,3080.5649446162251,na,na,na,trial,batch
+stock,A_elastic_virgin,stress,0,1,512,0,0,3080.5649446162251,1,1,0,trial,batch
+j2,A_elastic_virgin,stress,0,0,512,6.7977001890540123e-05,132.76758181746118,3080.5649446162251,na,na,na,trial,batch
+j2,A_elastic_virgin,stress,0,1,512,0,0,3080.5649446162251,1,1,1,trial,batch
+projected,A_elastic_virgin,stress,0,0,512,1.1060998076573014e-05,21.603511868306668,3080.5649446162251,na,na,na,committed,batch
+projected,A_elastic_virgin,stress,0,1,512,0,0,3080.5649446162251,1,1,1,committed,batch
+stock,B_elastic_after_plastic,stress,0,0,512,0.00010042799840448424,196.14843438375829,-259104.65377796732,na,na,na,trial,batch
+stock,B_elastic_after_plastic,stress,0,1,512,0,0,-259104.65377796732,1,1,0,trial,batch
+j2,B_elastic_after_plastic,stress,0,0,512,6.7987999500473961e-05,132.78906152436321,-266621.59945348557,na,na,na,trial,batch
+j2,B_elastic_after_plastic,stress,0,1,512,0,0,-266621.59945348557,1,1,1,trial,batch
+projected,B_elastic_after_plastic,stress,0,0,512,1.1080999684054404e-05,21.642577507918759,-266621.59945337614,na,na,na,committed,batch
+projected,B_elastic_after_plastic,stress,0,1,512,0,0,-266621.59945337614,1,1,1,committed,batch
+stock,C_plastic_virgin,stress,0,0,512,0.00022118299966678023,431.99804622418014,426.1871116423701,na,na,na,trial,batch
+stock,C_plastic_virgin,stress,0,1,512,0,0,426.1871116423701,1,1,0,trial,batch
+j2,C_plastic_virgin,stress,0,0,512,0.00057173800087184645,1116.6757829528251,438.78229082858104,na,na,na,trial,batch
+j2,C_plastic_virgin,stress,0,1,512,0,0,438.78229082858104,1,1,1,trial,batch
+projected,C_plastic_virgin,stress,0,0,512,6.2045997765380889e-05,121.18358938550955,438.78233537811855,na,na,na,committed,batch
+projected,C_plastic_virgin,stress,0,1,512,0,0,438.78233537811855,1,1,1,committed,batch
+stock,D_plastic_nonvirgin,stress,0,0,512,0.000220923000597395,431.49023554178711,-274885.97629341728,na,na,na,trial,batch
+stock,D_plastic_nonvirgin,stress,0,1,512,0,0,-274885.97629341728,1,1,0,trial,batch
+j2,D_plastic_nonvirgin,stress,0,0,512,0.00058900099975289777,1150.3925776423785,-271596.6048126191,na,na,na,trial,batch
+j2,D_plastic_nonvirgin,stress,0,1,512,0,0,-271596.6048126191,1,1,1,trial,batch
+projected,D_plastic_nonvirgin,stress,0,0,512,6.1514998378697783e-05,120.14648120839411,-271596.6047532786,na,na,na,committed,batch
+projected,D_plastic_nonvirgin,stress,0,1,512,0,0,-271596.6047532786,1,1,1,committed,batch
+stock,E_nonproportional_plastic,stress,0,0,512,0.00020932099869241938,408.8300755711316,-87939.208974865789,na,na,na,trial,batch
+stock,E_nonproportional_plastic,stress,0,1,512,0,0,-87939.208974865789,1,1,0,trial,batch
+j2,E_nonproportional_plastic,stress,0,0,512,0.0005381660012062639,1051.1054711059842,-88118.248993761692,na,na,na,trial,batch
+j2,E_nonproportional_plastic,stress,0,1,512,0,0,-88118.248993761692,1,1,1,trial,batch
+projected,E_nonproportional_plastic,stress,0,0,512,5.9470999985933304e-05,116.15429684752598,-88118.24894969046,na,na,na,committed,batch
+projected,E_nonproportional_plastic,stress,0,1,512,0,0,-88118.24894969046,1,1,1,committed,batch
+stock,F1_near_yield_elastic,stress,0,0,512,7.9418001405429095e-05,155.1132839949787,-17021.857866293387,na,na,na,trial,batch
+stock,F1_near_yield_elastic,stress,0,1,512,0,0,-17021.857866293387,1,1,0,trial,batch
+j2,F1_near_yield_elastic,stress,0,0,512,6.8778001150349155e-05,134.33203349677569,-17021.857866293391,na,na,na,trial,batch
+j2,F1_near_yield_elastic,stress,0,1,512,0,0,-17021.857866293391,1,1,1,trial,batch
+projected,F1_near_yield_elastic,stress,0,0,512,1.1080999684054404e-05,21.642577507918759,-17021.857866293387,na,na,na,committed,batch
+projected,F1_near_yield_elastic,stress,0,1,512,0,0,-17021.857866293387,1,1,1,committed,batch
+stock,F2_near_yield_plastic,stress,0,0,512,0.00015514999904553406,303.02734188580871,-14454.458647532265,na,na,na,trial,batch
+stock,F2_near_yield_plastic,stress,0,1,512,0,0,-14454.458647532265,1,1,0,trial,batch
+j2,F2_near_yield_plastic,stress,0,0,512,0.00049420399955124594,965.24218662352723,-14454.433288631075,na,na,na,trial,batch
+j2,F2_near_yield_plastic,stress,0,1,512,0,0,-14454.433288631075,1,1,1,trial,batch
+projected,F2_near_yield_plastic,stress,0,0,512,5.2118000894552097e-05,101.79297049717206,-14454.433259216854,na,na,na,committed,batch
+projected,F2_near_yield_plastic,stress,0,1,512,0,0,-14454.433259216854,1,1,1,committed,batch
+stock,G_large_overstress,stress,0,0,512,0.00029170500056352466,569.73632922563411,9241.7053109617955,na,na,na,trial,batch
+stock,G_large_overstress,stress,0,1,512,0,0,9241.7053109617955,1,1,0,trial,batch
+j2,G_large_overstress,stress,0,0,512,0.00057919299797504209,1131.2363241700041,3422.1888376487204,na,na,na,trial,batch
+j2,G_large_overstress,stress,0,1,512,0,0,3422.1888376487204,1,1,1,trial,batch
+projected,G_large_overstress,stress,0,0,512,6.4300002122763544e-05,125.58594164602255,3422.1888429973951,na,na,na,committed,batch
+projected,G_large_overstress,stress,0,1,512,0,0,3422.1888429973951,1,1,1,committed,batch
+stock,H_mixed_history,stress,0,0,96,3.978400127380155e-05,414.4166799354328,57910.79554654222,na,na,na,trial,batch
+stock,H_mixed_history,stress,0,1,96,0,0,57910.79554654222,1,1,0,trial,batch
+j2,H_mixed_history,stress,0,0,96,9.2332000349415466e-05,961.79167030641111,56400.26841494361,na,na,na,trial,batch
+j2,H_mixed_history,stress,0,1,96,0,0,56400.26841494361,1,1,1,trial,batch
+projected,H_mixed_history,stress,0,0,96,9.777999366633594e-06,101.85416006909993,56400.268411131023,na,na,na,committed,batch
+projected,H_mixed_history,stress,0,1,96,0,0,56400.268411131023,1,1,1,committed,batch
+Deregistering KratosMultiphysics
+verify run1 exit=0
+   53866 results/constitutive_optimization/baseline/timing_run1.csv
+   12577 results/constitutive_optimization/baseline/verify_run1.csv
+   66443 total
