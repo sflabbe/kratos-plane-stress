@@ -1,0 +1,261 @@
+{
+  "task": "07b-B",
+  "title": "Native thickness-integrated five-component section law acceptance metrics",
+  "status": "defined before the final native campaign",
+  "declared": "prior to executing scripts/task07bb/campaign.py all",
+  "policy": {
+    "silent_relaxation": "forbidden; any change requires a documented justification and a new declaration timestamp",
+    "near_zero_normalisation": "relative metrics use either an explicit floor or a block-norm denominator; near-zero quantities are compared with absolute metrics instead",
+    "physical_model_differences": "no metric requires agreement between different physical section models; the zero-transverse-shear subspace comparison is restricted to the retained six-component membrane-bending response"
+  },
+  "units": {
+    "membrane_resultant": "N/mm",
+    "bending_resultant": "N*mm/mm",
+    "generalized_shear_resultant": "N/mm",
+    "direct_shear_stress_integral": "N/mm",
+    "layer_stress": "MPa",
+    "layer_plastic_strain": "dimensionless",
+    "equivalent_plastic_strain": "dimensionless",
+    "plastic_dissipation_density": "N/mm^2",
+    "integrated_section_energy": "N/mm",
+    "generalized_strain": "dimensionless",
+    "curvature": "1/mm",
+    "section_tangent_blocks": "resultant unit per generalized strain unit"
+  },
+  "scaling": {
+    "strain_scale": "S = diag(1, 1, 1, h, h, h, 1, 1)",
+    "resultant_scale": "S^-T",
+    "tangent_scale": "S^-T C S^-1",
+    "note": "all relative section-tangent metrics are evaluated in the dimensionally consistent scaled space"
+  },
+  "reference_thickness_mm": 2.0,
+  "default_thickness_points": 17,
+  "material": {
+    "young_modulus_MPa": 210000.0,
+    "poisson_ratio": 0.3,
+    "yield_stress_MPa": 235.0,
+    "hardening": "perfectly plastic"
+  },
+  "resultant_N_per_mm_absolute": 0.0001,
+  "direct_shear_N_per_mm_absolute": 0.0002,
+  "layer_stress_MPa": 0.0001,
+  "layer_history_absolute": 1e-10,
+  "smooth_tangent_relative": 1e-06,
+  "symmetry_relative": 1e-08,
+  "rank_threshold_relative": 1e-09,
+  "energy_N_per_mm_absolute": 1e-06,
+  "dissipation_N_per_mm_absolute": 1e-06,
+  "virtual_work_N_per_mm_absolute": 1e-09,
+  "elastic_resultant_relative": 1e-09,
+  "elastic_tangent_relative": 1e-10,
+  "analytic_shear_stiffness_relative": 1e-12,
+  "analytical_pure_shear_relative": 1e-09,
+  "subspace_tangent_relative": 1e-08,
+  "refinement_resultant_absolute": 0.001,
+  "clone_continuation_absolute": 1e-12,
+  "quadrature_weight_sum_absolute": 1e-12,
+  "quadrature_first_moment_absolute": 1e-12,
+  "quadrature_moment_relative": 1e-12,
+  "minimum_valid_fd_sizes_per_column": 2,
+  "metric_groups": [
+    {
+      "name": "layer_stress",
+      "metric": "layer_stress_MPa",
+      "value": 0.0001,
+      "unit": "MPa",
+      "applies_to": "peak absolute layer stress difference against references A and B, every quadrature point",
+      "rationale": "retains the Task 07a/07b-A material acceptance stress tolerance"
+    },
+    {
+      "name": "layer_history",
+      "metric": "layer_history_absolute",
+      "value": 1e-10,
+      "unit": "mixed (MPa, dimensionless, N/mm^2)",
+      "applies_to": "committed layer stresses, plastic strain tensors, equivalent plastic strain, plastic dissipation per layer",
+      "rationale": "identical backward-Euler algebra must reproduce committed history to round-off; compared against reference A which shares only the material, not the section assembly"
+    },
+    {
+      "name": "generalized_resultants",
+      "metric": "resultant_N_per_mm_absolute",
+      "value": 0.0001,
+      "unit": "N/mm",
+      "applies_to": "membrane and generalized shear resultants",
+      "rationale": "material-level stress tolerance propagated through the physical Simpson weights over a 2 mm section; bending resultants are compared with the same tolerance multiplied by sum(w|z|)"
+    },
+    {
+      "name": "direct_shear_integral",
+      "metric": "direct_shear_N_per_mm_absolute",
+      "value": 0.0002,
+      "unit": "N/mm",
+      "applies_to": "sum(w_i tau_i), which must be distinguished from the generalized shear resultant",
+      "rationale": "slightly looser than the generalized metric because the direct integral sums the material shear stress without the profile weighting and therefore accumulates the full quadrature error of the reduced kinematics"
+    },
+    {
+      "name": "smooth_section_tangent",
+      "metric": "smooth_tangent_relative",
+      "value": 1e-06,
+      "unit": "dimensionless (scaled)",
+      "applies_to": "native 8x8 tangent against reference A, reference B and fixed-committed-history central differences",
+      "rationale": "retains the Task 07a smooth consistent-tangent tolerance; yield-transition perturbations are excluded and reported separately in tangent_branch_coverage.csv"
+    },
+    {
+      "name": "tangent_symmetry",
+      "metric": "symmetry_relative",
+      "value": 1e-08,
+      "unit": "dimensionless (scaled)",
+      "applies_to": "C_scaled versus its transpose",
+      "rationale": "symmetry is a property of the assembled response, not an imposed post-processing step"
+    },
+    {
+      "name": "numerical_rank",
+      "metric": "rank_threshold_relative",
+      "value": 1e-09,
+      "unit": "dimensionless",
+      "applies_to": "eigenvalue threshold relative to the scaled tangent norm",
+      "rationale": "diagnostic only; no positive definiteness requirement is imposed"
+    },
+    {
+      "name": "elastic_section",
+      "metric": "elastic_resultant_relative",
+      "value": 1e-09,
+      "unit": "dimensionless",
+      "applies_to": "virgin analytic A, B, D and generalized shear response for N = 3, 5, 9, 17, 33 and several thicknesses"
+    },
+    {
+      "name": "elastic_tangent",
+      "metric": "elastic_tangent_relative",
+      "value": 1e-10,
+      "unit": "dimensionless (scaled)",
+      "applies_to": "complete virgin 8x8 tangent against the analytic sampled section stiffness"
+    },
+    {
+      "name": "sampled_shear_stiffness",
+      "metric": "analytic_shear_stiffness_relative",
+      "value": 1e-12,
+      "unit": "dimensionless",
+      "applies_to": "K_s,N against (5/6) G h [1 + 4/(N-1)^4]",
+      "rationale": "the closed form is exact for the sampled Simpson rule; only round-off remains"
+    },
+    {
+      "name": "continuous_pure_shear",
+      "metric": "analytical_pure_shear_relative",
+      "value": 1e-09,
+      "unit": "dimensionless",
+      "applies_to": "first-yield generalized shear strain 0.00134385 and continuous limiting generalized shear resultant 226.13 N/mm at h = 2 mm",
+      "rationale": "compared against full-precision independent results, not the rounded archived values"
+    },
+    {
+      "name": "zero_shear_subspace",
+      "metric": "subspace_tangent_relative",
+      "value": 1e-08,
+      "unit": "dimensionless (scaled)",
+      "applies_to": "retained 6x6 membrane-bending tangent against the qualified three-component section under identical discrete layer histories",
+      "rationale": "the two sections share the membrane-bending material response but not the transverse-shear physics, so the complete 8x8 tangent is never required to coincide"
+    },
+    {
+      "name": "quadrature_rule",
+      "metric": "quadrature_weight_sum_absolute / quadrature_first_moment_absolute / quadrature_moment_relative",
+      "value": "1e-12 / 1e-12 / 1e-12",
+      "unit": "mm, mm^2, dimensionless",
+      "applies_to": "weight sum h, first thickness moment 0 and second thickness moment h^3/12 for every supported Simpson rule"
+    },
+    {
+      "name": "thickness_quadrature_refinement",
+      "metric": "refinement_resultant_absolute",
+      "value": 0.001,
+      "unit": "N/mm and N*mm/mm",
+      "applies_to": "native N-point response against the independent 257-point constrained reference for the same physical model",
+      "rationale": "the discrete rules sample different layer histories, so this is a quadrature-approximation metric, not an implementation-error metric; nonmonotone convergence is preserved rather than suppressed"
+    },
+    {
+      "name": "energy_and_dissipation",
+      "metric": "energy_N_per_mm_absolute / dissipation_N_per_mm_absolute",
+      "value": "1e-6 / 1e-6",
+      "unit": "N/mm",
+      "applies_to": "integrated recoverable elastic energy and accumulated plastic dissipation per midsurface area"
+    },
+    {
+      "name": "virtual_work",
+      "metric": "virtual_work_N_per_mm_absolute",
+      "value": 1e-09,
+      "unit": "N/mm",
+      "applies_to": "s_8 . delta_e versus sum(w_i sigma_i . B_i delta_e) for arbitrary generalized virtual strains",
+      "rationale": "work conjugacy of the layer map must hold to round-off"
+    },
+    {
+      "name": "clone_and_serializer_continuation",
+      "metric": "clone_continuation_absolute",
+      "value": 1e-12,
+      "unit": "N/mm",
+      "applies_to": "divergent accepted continuations after native cloning and after a serializer round trip"
+    },
+    {
+      "name": "finite_difference_branch_coverage",
+      "metric": "minimum_valid_fd_sizes_per_column",
+      "value": 2,
+      "unit": "count",
+      "applies_to": "each of the eight generalized columns and the mixed direction",
+      "rationale": "at least two perturbation sizes must preserve the active branch at every layer before a column is accepted as smooth"
+    },
+    {
+      "name": "continuous_pure_shear_identities",
+      "metric": "continuous_capacity_quadrature_relative / continuous_first_yield_relative",
+      "value": "1e-8 / 1e-5",
+      "unit": "dimensionless",
+      "applies_to": "closed-form parabolic capacity and first-yield generalized shear strain"
+    },
+    {
+      "name": "native_element_interface",
+      "metric": "resultant_absolute / work_relative / reaction_absolute",
+      "value": "1e-6 / 1e-9 / 1e-8",
+      "unit": "N/mm, dimensionless, N",
+      "applies_to": "canonical MITC4 examples E01-E05"
+    }
+  ],
+  "atomic_commit_criteria": {
+    "preservation": "all observable committed section and layer state must be bitwise identical after a propagated finalization failure",
+    "continuation": "a subsequent discriminating trial must reproduce an untouched control section to clone_continuation_absolute",
+    "partial_commit": "not permitted; a partially committed section is a test failure"
+  },
+  "serialization_criteria": {
+    "round_trip": "configuration, quadrature and committed layer histories restored exactly",
+    "continuation": "restored section matches an uninterrupted reference continuation to clone_continuation_absolute"
+  },
+  "separation_of_error_sources": {
+    "native_implementation": "reference A and reference B comparisons at identical layer locations",
+    "material_integration": "reference B constrained three-dimensional return against the native five-component law",
+    "thickness_quadrature": "N-point native response against the 257-point independent reference",
+    "reduced_shear_profile": "reported through the direct shear-stress integral and the residual unloaded direct force, not through a pass/fail metric",
+    "element_interpolation": "reported in native_element_interface_checks.csv; no pass/fail tolerance is claimed for generalized strain implied by nodal fields",
+    "solver_convergence": "reported in per-example logs; fully prescribed patches are explicitly excluded as convergence evidence"
+  },
+  "continuous_capacity_quadrature_relative": 1e-08,
+  "continuous_first_yield_relative": 1e-05,
+  "clarifications": [
+    {
+      "metric": "analytical_pure_shear_relative",
+      "clarification": "applies to analytic identities and to the archived S235 anchors only. The gap between the continuously integrated pure-shear solution and a finite Simpson rule is a thickness-quadrature approximation, not an implementation error; it is reported as continuous_to_sampled in direct_generalized_resultant_comparison.csv and is deliberately not gated by a pass/fail tolerance."
+    },
+    {
+      "metric": "continuous_capacity_quadrature_relative",
+      "clarification": "added before the pure-shear campaign was accepted; it bounds the 20001-point continuous integral of the fixed profile against the closed form tau_y (5/6) h."
+    },
+    {
+      "metric": "continuous_first_yield_relative",
+      "clarification": "added before the pure-shear campaign was accepted; the closed-form first-yield generalized shear strain tau_y / ((5/4) G) is compared with the archived Task 07b-A value 0.00134385 at the precision with which that value was reported."
+    },
+    {
+      "metric": "elastic controls",
+      "clarification": "curvature magnitudes are chosen from the yield strain so that every elastic control remains inside the elastic range; this is a property of the test input, not a change of tolerance. The elastic_state check verifies that no layer activated."
+    }
+  ],
+  "native_element_interface": {
+    "resultant_absolute": 1e-06,
+    "direct_absolute": 1e-06,
+    "work_relative": 1e-09,
+    "reaction_absolute": 1e-08,
+    "moment_absolute": 1e-08,
+    "layer_stress_absolute": 1e-06,
+    "note": "single-element fully prescribed patches: the committed generalized strain is read from the unchanged element and replayed through the independent section reference; the work metric compares the element nodal work with the section virtual work over the element area"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "probe": "/tmp/kratos-task07bb-stage/task07bb_atomic_probe",
+  "iterations_per_measurement": 2000,
+  "runs": 3,
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "cpu_affinity_min": 0,
+  "native_over_legacy_ratio": {
+    "5_accepted_update": 2.582488397873923,
+    "5_combined": 1.8417299224913877,
+    "5_finalize": 3.5326367777384493,
+    "5_resultant_only": 1.5354093427796578,
+    "5_tangent_only": 1.7945933305004265,
+    "9_accepted_update": 3.3978151368026044,
+    "9_combined": 2.1513974200575015,
+    "9_finalize": 4.210882212632491,
+    "9_resultant_only": 1.8996563039931547,
+    "9_tangent_only": 2.110143944836091,
+    "17_accepted_update": 3.4730946354390055,
+    "17_combined": 2.123639477283437,
+    "17_finalize": 4.77631339589335,
+    "17_resultant_only": 2.028997501556833,
+    "17_tangent_only": 2.4057015391083034,
+    "33_accepted_update": 3.8989214873730638,
+    "33_combined": 2.590746580948057,
+    "33_finalize": 5.4651347209225145,
+    "33_resultant_only": 2.1206906856517325,
+    "33_tangent_only": 2.4510141050527703
+  },
+  "note": "native and legacy sections do not implement identical transverse-shear physics; the ratio characterises computational cost only"
+}

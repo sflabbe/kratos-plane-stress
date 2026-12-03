@@ -1,0 +1,6 @@
+$ python3 -u -m scripts.task07a.regression contact /mnt/c/Users/sflab/kratos-plane-stress/results/five_component_section_native/logs/regression/contact /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bb/regression/contact
+contact_provenance_G: exit 0, expected 0
+C01b_n01_full_quad: exit 0, expected 0
+C01b_e03_projected: exit 0, expected 0
+C02_standard: exit 0, expected 0
+C02_guarded: exit 2, expected 2

@@ -15,6 +15,7 @@ set(KRATOS_SHELL_CONSTITUTIVE_LAWS_APPLICATION_CORE_SOURCES
     ${CMAKE_CURRENT_SOURCE_DIR}/custom_constitutive/plane_stress_j2_elastoplastic_law.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/custom_constitutive/plane_stress_j2_projected_law.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/custom_constitutive/plane_stress_j2_projected_5d_law.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/custom_constitutive/normal_elastic_no_tension_plane_stress_law.cpp
 )
 

@@ -1,0 +1,11 @@
+$ python3 -u -m scripts.task07a.regression stock /mnt/c/Users/sflab/kratos-plane-stress/results/five_component_section_native/logs/regression/stock /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bb/regression/stock
+native_3c: exit 0, expected 0
+task03b: exit 0, expected 0
+task03b_1: exit 0, expected 0
+task04: exit 0, expected 0
+task05b: exit 0, expected 0
+task05b_exact_responses: exit 0, expected 0
+task05b_native_initial_state: exit 0, expected 0
+06a1_section: exit 0, expected 0
+06a1_history: exit 0, expected 0
+06b_controls: exit 0, expected 0

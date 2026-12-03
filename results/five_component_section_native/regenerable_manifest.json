@@ -1,0 +1,38 @@
+{
+  "note": "generated evidence that may legitimately differ by floating point replay",
+  "files": {
+    "elastic_section_comparison.csv": {
+      "sha256": "40adb2a3f1c21a6d9f8b33f13197374cdce74e58932719cea1a5dc289d3e2f21",
+      "normalisation": "lf"
+    },
+    "incremental_state_comparison.csv": {
+      "sha256": "42d578fb2cb8643f84437e282999723e9b1dbe1378a0de778d634a93a9a38659",
+      "normalisation": "lf"
+    },
+    "layer_history_checks.csv": {
+      "sha256": "6cb4c593ccca565af3c8d7b1ff9bb3b49f453e2c03ea0602a7054d17b10cc410",
+      "normalisation": "lf"
+    },
+    "native_timing_raw.csv": {
+      "sha256": "644a2443e7273220969100b40eae1f55ef0e3ab3f0082e3f31684bdf50510f12",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run0.csv": {
+      "sha256": "fef66fd70365cc737994cbbf4587832431d87f5e8b0c390a910b0038b3ebdca8",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run1.csv": {
+      "sha256": "08fe3b19eb8e9d7f7f6e75327dd2c865bf7344505ea21cfd13549d362cb43ece",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run2.csv": {
+      "sha256": "a3ed70b35ac9a22de344bbc64228cb30181bdf338fb35e706166bcadeb0b0c12",
+      "normalisation": "lf"
+    },
+    "examples_raw.json": {
+      "sha256": "c1a9039c96dbe856588f90a1e992da32f6e528a80a0eb453016378d42f799c70",
+      "normalisation": "lf"
+    }
+  },
+  "count": 8
+}

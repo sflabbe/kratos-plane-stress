@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "campaign": "elastic",
+  "tables": {
+    "elastic_section_comparison": 270
+  },
+  "checks": {
+    "elastic_resultant": {
+      "maximum_error": 4.547473508864641e-13,
+      "maximum_fraction_of_tolerance": 6.158037043254201e-07,
+      "count": 240,
+      "failed": 0,
+      "tolerance": 1.153846153846154e-08
+    },
+    "elastic_tangent": {
+      "maximum_error": 3.7090239832722635e-16,
+      "maximum_fraction_of_tolerance": 3.7090239832722633e-06,
+      "count": 240,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "elastic_virtual_work": {
+      "maximum_error": 2.2737367544323206e-13,
+      "maximum_fraction_of_tolerance": 1.1368683772161603e-05,
+      "count": 240,
+      "failed": 0,
+      "tolerance": 5e-10
+    },
+    "elastic_energy": {
+      "maximum_error": 1.6653345369377348e-16,
+      "maximum_fraction_of_tolerance": 1.6653345369377348e-11,
+      "count": 240,
+      "failed": 0,
+      "tolerance": 5e-07
+    },
+    "elastic_state": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 240,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "elastic_membrane_shear_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 15,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "elastic_bending_shear_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 15,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "elastic_membrane_bending_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 15,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "elastic_shear_slot": {
+      "maximum_error": 3.3306690738754696e-16,
+      "maximum_fraction_of_tolerance": 3.3306690738754696e-06,
+      "count": 30,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "elastic_shear_isolation": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 30,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

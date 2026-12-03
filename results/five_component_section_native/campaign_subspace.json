@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "campaign": "subspace",
+  "tables": {
+    "zero_shear_subspace_comparison": 24
+  },
+  "checks": {
+    "zero_shear_membrane": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 5.684341886080801e-10,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "zero_shear_bending": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 1.1368683772161603e-09,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 6.666666666666667e-05
+    },
+    "zero_shear_tangent": {
+      "maximum_error": 4.294842613627941e-16,
+      "maximum_fraction_of_tolerance": 4.294842613627941e-08,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-08
+    },
+    "zero_shear_modal_membrane": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 5.684341886080801e-10,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "zero_shear_modal_bending": {
+      "maximum_error": 1.1368683772161603e-13,
+      "maximum_fraction_of_tolerance": 1.1368683772161603e-09,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 6.666666666666667e-05
+    },
+    "zero_shear_transverse_stress": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "zero_shear_trial_layer_stress": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 0.0005684341886080801,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "zero_shear_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "zero_shear_shear_symmetry": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "zero_shear_shear_tangent": {
+      "maximum_error": 2.9982259807560733e-16,
+      "maximum_fraction_of_tolerance": 2.998225980756073e-10,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "zero_shear_branch_agreement": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "zero_shear_committed_stress": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 0.0005684341886080801,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "zero_shear_plastic": {
+      "maximum_error": 4.336808689942018e-19,
+      "maximum_fraction_of_tolerance": 4.336808689942018e-09,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "zero_shear_alpha": {
+      "maximum_error": 4.87890977618477e-19,
+      "maximum_fraction_of_tolerance": 4.87890977618477e-09,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "zero_shear_dissipation": {
+      "maximum_error": 4.85722573273506e-17,
+      "maximum_fraction_of_tolerance": 2.42861286636753e-11,
+      "count": 24,
+      "failed": 0,
+      "tolerance": 2e-06
+    }
+  }
+}

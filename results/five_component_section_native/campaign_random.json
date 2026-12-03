@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "campaign": "random",
+  "tables": {
+    "virgin_state_comparison": 256,
+    "incremental_state_comparison": 1024,
+    "layer_history_checks": 1024,
+    "section_tangent_comparison": 64
+  },
+  "checks": {
+    "virgin_resultant": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 256,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "virgin_resultant_b": {
+      "maximum_error": 5.1443294069031253e-11,
+      "maximum_fraction_of_tolerance": 2.5721647034515627e-07,
+      "count": 256,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "virgin_tangent": {
+      "maximum_error": 8.915810456011049e-17,
+      "maximum_fraction_of_tolerance": 8.91581045601105e-11,
+      "count": 256,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "increment_membrane": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "increment_bending": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 0.001
+    },
+    "increment_shear": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 0.0001
+    },
+    "increment_layer_stress": {
+      "maximum_error": 1.332978172285948e-10,
+      "maximum_fraction_of_tolerance": 1.332978172285948e-06,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 0.0001
+    },
+    "increment_tangent": {
+      "maximum_error": 1.0178860902649068e-16,
+      "maximum_fraction_of_tolerance": 1.0178860902649069e-10,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "increment_history": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1024,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "random_tangent": {
+      "maximum_error": 6.579928804483404e-17,
+      "maximum_fraction_of_tolerance": 6.579928804483404e-11,
+      "count": 64,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "random_tangent_fd": {
+      "maximum_error": 5.436375321940275e-09,
+      "maximum_fraction_of_tolerance": 0.005436375321940276,
+      "count": 256,
+      "failed": 0,
+      "tolerance": 1e-06
+    }
+  }
+}

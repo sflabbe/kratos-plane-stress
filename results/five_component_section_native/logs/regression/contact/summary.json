@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "executions": [
+    {
+      "case": "contact_provenance_G",
+      "exit": 0,
+      "expected": 0,
+      "log": "contact_provenance_G.log"
+    },
+    {
+      "case": "C01b_n01_full_quad",
+      "exit": 0,
+      "expected": 0,
+      "log": "C01b_n01_full_quad.log"
+    },
+    {
+      "case": "C01b_e03_projected",
+      "exit": 0,
+      "expected": 0,
+      "log": "C01b_e03_projected.log"
+    },
+    {
+      "case": "C02_standard",
+      "exit": 0,
+      "expected": 0,
+      "log": "C02_standard.log"
+    },
+    {
+      "case": "C02_guarded",
+      "exit": 2,
+      "expected": 2,
+      "log": "C02_guarded.log"
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "n01_full_quad",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "e03_projected",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "C02_standard/termination",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "C02_standard/trace",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "C02_guarded/termination",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "C02_guarded/trace",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "task": "07b-B",
+  "status": "PASS",
+  "campaigns": {
+    "clone": {
+      "status": "PASS",
+      "rows": null
+    },
+    "contract": {
+      "status": "PASS",
+      "rows": null
+    },
+    "conventions": {
+      "status": "PASS",
+      "rows": null
+    },
+    "elastic": {
+      "status": "PASS",
+      "rows": null
+    },
+    "invalid": {
+      "status": "PASS",
+      "rows": null
+    },
+    "mixed": {
+      "status": "PASS",
+      "rows": null
+    },
+    "quadrature": {
+      "status": "PASS",
+      "rows": null
+    },
+    "random": {
+      "status": "PASS",
+      "rows": null
+    },
+    "refinement": {
+      "status": "PASS",
+      "rows": null
+    },
+    "shear": {
+      "status": "PASS",
+      "rows": null
+    },
+    "size": {
+      "status": "PASS",
+      "rows": null
+    },
+    "subspace": {
+      "status": "PASS",
+      "rows": null
+    },
+    "tangent": {
+      "status": "PASS",
+      "rows": null
+    }
+  },
+  "campaign_failures": {},
+  "examples": {
+    "status": "PASS",
+    "runs": 7,
+    "checks": 7,
+    "scope": "single-element fully prescribed patches; interface and constitutive assembly only",
+    "free_dofs": [
+      4
+    ]
+  },
+  "serialization": {
+    "status": "PASS",
+    "archives": [
+      "logs/section_serializer_round_trip.bin.rest"
+    ]
+  },
+  "regression": {
+    "status": "PASS",
+    "groups": {
+      "native_install": "PASS",
+      "stock": "PASS",
+      "structural": "PASS",
+      "contact": "PASS"
+    },
+    "libraries_unchanged": true
+  },
+  "timing": {
+    "status": null,
+    "note": "native and legacy sections do not implement identical transverse-shear physics; the ratio characterises computational cost only"
+  },
+  "acceptance_metrics": "25 numeric criteria declared before the final campaign",
+  "required_evidence": {
+    "declared": 30,
+    "missing": []
+  },
+  "figures": [
+    "atomic_finalization_cost.svg",
+    "generalized_vs_direct_shear.svg",
+    "mixed_asymmetric_response.svg",
+    "mixed_nonproportional_response.svg",
+    "pure_shear_xz.svg",
+    "pure_shear_yz.svg",
+    "quadrature_convergence.svg",
+    "section_computational_cost.svg",
+    "section_tangent_coupling.svg",
+    "through_thickness_activation.svg"
+  ],
+  "limitations": [
+    "corotational and CSDSG3 element families are outside the qualified scope",
+    "free-DOF elastoplastic structural response and nonlinear EAS robustness belong to 07b-C",
+    "atomicity is qualified for one section only; no global rollback is provided",
+    "section serialization does not restore element EAS or corotational history"
+  ]
+}

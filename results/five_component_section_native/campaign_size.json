@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "campaign": "size",
+  "tables": {
+    "element_size_independence": 4
+  },
+  "checks": {
+    "size_resultant": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 4,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "size_tangent": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 4,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "size_layer_stress": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 4,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

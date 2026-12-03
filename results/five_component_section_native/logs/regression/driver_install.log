@@ -1,0 +1,7 @@
+native_install: exit 0
+{
+"native_install": "PASS",
+"stock": "PASS",
+"structural": "PASS",
+"contact": "PASS"
+}

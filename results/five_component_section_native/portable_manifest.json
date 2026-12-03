@@ -1,0 +1,386 @@
+{
+  "note": "LF-normalised sha256; binary files are hashed verbatim",
+  "files": {
+    "REPRODUCE.md": {
+      "sha256": "e7e15456b96d3096395b307f7e15d0d56d7dafc48381ca9a03e80d357667f38b",
+      "normalisation": "lf"
+    },
+    "acceptance_metrics.json": {
+      "sha256": "31715127d83e7e889b6b33b888b60b25f03195ebc3e0e5b9fc798a9433882280",
+      "normalisation": "lf"
+    },
+    "atomic_commit_checks.csv": {
+      "sha256": "64d19cabc9ef860515ecb4e094c7dc60647bebf594f53ddbc348048322aaa66e",
+      "normalisation": "lf"
+    },
+    "atomic_failure_injection_checks.csv": {
+      "sha256": "840779239179746fcd190ca7a5382535c5b2c7a77fe4f70714241456bcf0fe4b",
+      "normalisation": "lf"
+    },
+    "campaign_clone.json": {
+      "sha256": "d13b0f0d3de23bc6eca2317e838022398732214a39ca7288ee5c9ba813917d54",
+      "normalisation": "lf"
+    },
+    "campaign_contract.json": {
+      "sha256": "e74c6abe7b01afff0d3b468665fc0441a0159c6c887b070a694441b0ad2909fc",
+      "normalisation": "lf"
+    },
+    "campaign_conventions.json": {
+      "sha256": "ec829439a8bd695ea68f8f1cdbfab91c9cdff705fa131a547e394b632b4ce42c",
+      "normalisation": "lf"
+    },
+    "campaign_elastic.json": {
+      "sha256": "dd29d9b0b4a5388977393ec6f4e79728f9f8c46adb179342901cf2817f4de30d",
+      "normalisation": "lf"
+    },
+    "campaign_invalid.json": {
+      "sha256": "a9a65e9e337d4b7dc743e60124a99af8eb647841695435a725400ea07f1dcb8d",
+      "normalisation": "lf"
+    },
+    "campaign_mixed.json": {
+      "sha256": "9d75d40dd5fecd58c2aa0d3d00bcab3bf9a3e98dc8f4f9c5f3b5a62524e1c4c4",
+      "normalisation": "lf"
+    },
+    "campaign_quadrature.json": {
+      "sha256": "52da0c6fc6309c10f570cfcf1cce2b381eca4530a775bc4169ebb90dbb3503a8",
+      "normalisation": "lf"
+    },
+    "campaign_random.json": {
+      "sha256": "2d5457444aba3882f529a1587c9c10a9babd0e40f4f57b8e91481fff5d698939",
+      "normalisation": "lf"
+    },
+    "campaign_refinement.json": {
+      "sha256": "73d5335b723ba42686f168e99e5234d382873d934627d7e6a228b10e3d5e51ca",
+      "normalisation": "lf"
+    },
+    "campaign_shear.json": {
+      "sha256": "9a38d7c29718c2116b1beb23249ebf1fe8bf27e040291c651bd8134214db72b2",
+      "normalisation": "lf"
+    },
+    "campaign_size.json": {
+      "sha256": "3581784ed934048282f5f2ff137fab37a86baf1f06a8c4912336bf4c70a9142b",
+      "normalisation": "lf"
+    },
+    "campaign_subspace.json": {
+      "sha256": "75c8e30434e8dd94c6b35c206eca6a98cb8245e8b1e3c43c2dde6fe9f02bf81d",
+      "normalisation": "lf"
+    },
+    "campaign_tangent.json": {
+      "sha256": "31b2fd3745e820d0637df7efa8db423672fb12f261f4d97598ef9d9fad0b5682",
+      "normalisation": "lf"
+    },
+    "clone_independence_checks.csv": {
+      "sha256": "baacfa997c59a6f3435e45b016290061201e00289fb0a04e05dd8e4ddd15351a",
+      "normalisation": "lf"
+    },
+    "component_convention_checks.csv": {
+      "sha256": "7f2cad9f0eba9e3f1a1e83cdc6e7e641ed2c191d97955c4e16dd1100c1776177",
+      "normalisation": "lf"
+    },
+    "direct_generalized_resultant_comparison.csv": {
+      "sha256": "b6049f10bb9176e285453af80972f6ea0010d44e6196ad0af835bee1c64cb8cd",
+      "normalisation": "lf"
+    },
+    "elastic_section_comparison.csv": {
+      "sha256": "40adb2a3f1c21a6d9f8b33f13197374cdce74e58932719cea1a5dc289d3e2f21",
+      "normalisation": "lf"
+    },
+    "element_size_independence.csv": {
+      "sha256": "739ab995d7016c3feecb691da957a96507f9cfc5bb20880a27b81c3188cfb2f1",
+      "normalisation": "lf"
+    },
+    "energy_dissipation_checks.csv": {
+      "sha256": "772bedfef995942121fc329078a7cfc9ec1e7bdbccde5ab0a2bd1c341a24facc",
+      "normalisation": "lf"
+    },
+    "examples_raw.json": {
+      "sha256": "c1a9039c96dbe856588f90a1e992da32f6e528a80a0eb453016378d42f799c70",
+      "normalisation": "lf"
+    },
+    "examples_summary.json": {
+      "sha256": "59cf8825d40f8d48f8e33d0b94ea3f2d893a9ef5163468e5f015ecdd997a5577",
+      "normalisation": "lf"
+    },
+    "figures/atomic_finalization_cost.svg": {
+      "sha256": "caf9d08b012a9103434548a0296b935e4efe887d0d947b933f97d9ff847619fd",
+      "normalisation": "lf"
+    },
+    "figures/generalized_vs_direct_shear.svg": {
+      "sha256": "c825743fcaf4cce4958367e28885d873bd470e443ce8d1e6d1b804694f8821a8",
+      "normalisation": "lf"
+    },
+    "figures/mixed_asymmetric_response.svg": {
+      "sha256": "bc395a3e440d86ae45ab88ea00f3af7693778539211968dc0d1d9b302b4279de",
+      "normalisation": "lf"
+    },
+    "figures/mixed_nonproportional_response.svg": {
+      "sha256": "ca7e310fb017a515e3411611c5631c08f6a9f4b3954b1c936f549d64663948e8",
+      "normalisation": "lf"
+    },
+    "figures/pure_shear_xz.svg": {
+      "sha256": "bcfcbe8a2f3d15029ce913c4a9be487069390409edbaddbf540dd88ec9937278",
+      "normalisation": "lf"
+    },
+    "figures/pure_shear_yz.svg": {
+      "sha256": "02d01138fdc4911ce23f90d871743c635175980775e04c4cb5834fde056da570",
+      "normalisation": "lf"
+    },
+    "figures/quadrature_convergence.svg": {
+      "sha256": "6ce31c90334d1126c5babf6b749b30858fbab5c3da1141ec860be900bc54aee9",
+      "normalisation": "lf"
+    },
+    "figures/section_computational_cost.svg": {
+      "sha256": "ff79006d06aff6ed27107b528e4db3591f798d60a42fd78120305e15a4b51233",
+      "normalisation": "lf"
+    },
+    "figures/section_tangent_coupling.svg": {
+      "sha256": "fefd09b54d0a01a5ff486c23849e2062bd655b883915d1747269a82ac008593f",
+      "normalisation": "lf"
+    },
+    "figures/through_thickness_activation.svg": {
+      "sha256": "83a018d1dda5d8caef58db0da7a296a3678d7d2c6a22d80e6c4b4f5d58eb5f22",
+      "normalisation": "lf"
+    },
+    "implementation_design.md": {
+      "sha256": "70f7350427d7a3135951b13a01ead7141d991cca9876714c7ee1040dfc7357fa",
+      "normalisation": "lf"
+    },
+    "incremental_state_comparison.csv": {
+      "sha256": "42d578fb2cb8643f84437e282999723e9b1dbe1378a0de778d634a93a9a38659",
+      "normalisation": "lf"
+    },
+    "interface_audit.json": {
+      "sha256": "d851dc2eecc8c07257be57000133315fc4ce964042e62a34ac662bb65ca35da2",
+      "normalisation": "lf"
+    },
+    "invalid_input_checks.csv": {
+      "sha256": "7b7cdd3b88e55d0e1cb7b4fa0f5bbf580d7bac30b11b9740f5ea59226d3718df",
+      "normalisation": "lf"
+    },
+    "layer_history_checks.csv": {
+      "sha256": "6cb4c593ccca565af3c8d7b1ff9bb3b49f453e2c03ea0602a7054d17b10cc410",
+      "normalisation": "lf"
+    },
+    "logs/E01_elastic_membrane_patch_run1.log": {
+      "sha256": "95938f165259b2b9496eb01f4225f0eb09f58c5daf41addbe29cf1b47069af63",
+      "normalisation": "lf"
+    },
+    "logs/E02_elastic_shear_patches_run1.log": {
+      "sha256": "3958ced2b49adb334ef73ca8a2619133a6c4fe9f5033b349996f96a13af52784",
+      "normalisation": "lf"
+    },
+    "logs/E02_elastic_shear_patches_run2.log": {
+      "sha256": "700d81aa71e38aa599f86db152ae451c88c1e64a626a7b2863c4d5e7d12ed93a",
+      "normalisation": "lf"
+    },
+    "logs/E02_elastic_shear_patches_run3.log": {
+      "sha256": "2d5d1ae8268b16caa8ff720eab05e7f263ba8929dc0d423ba6581dbd68fb49a9",
+      "normalisation": "lf"
+    },
+    "logs/E03_mixed_elastic_section_patch_run1.log": {
+      "sha256": "8408e93d6c728bdb364f15b9ee48eed0e3b0ea4df8ef7c7b645f556265a5eb86",
+      "normalisation": "lf"
+    },
+    "logs/E04_prescribed_elastoplastic_path_run1.log": {
+      "sha256": "c7dc0b800a7168a45fafac5ef7ce0386dd1e14adfc0215216446e16809726bd7",
+      "normalisation": "lf"
+    },
+    "logs/E05_native_committed_material_output_run1.log": {
+      "sha256": "fd283edf820dc5858548d5c6e62230c370236d88ebb850f99ffa6f884a24f574",
+      "normalisation": "lf"
+    },
+    "logs/campaign_all.log": {
+      "sha256": "8f3ab9ceac901f2f5dc5bef7a077f1434013a9fba0e880997f3f4f93504cb464",
+      "normalisation": "lf"
+    },
+    "logs/campaign_clone.log": {
+      "sha256": "482e6fc229ae7810dde5122828b5cb6c710514cf00bf92df5090842dd702070e",
+      "normalisation": "lf"
+    },
+    "logs/campaign_contract.log": {
+      "sha256": "12c1f90f36791e53bdfd1da04e9995562b043f7d2f23800533e39dbec360692f",
+      "normalisation": "lf"
+    },
+    "logs/campaign_conventions.log": {
+      "sha256": "e2ef916613d8399b5885536c124f0fa06f03462d0c2d518f19c05a5c7cc344b7",
+      "normalisation": "lf"
+    },
+    "logs/campaign_elastic.log": {
+      "sha256": "326c237a790a558b1d87ecf24902ff3509d0bca2eced65cf3b6b4422822cc1a4",
+      "normalisation": "lf"
+    },
+    "logs/campaign_invalid.log": {
+      "sha256": "aba218a3032b8cd3d80bfbaef2923a0e5ed1cf5058964cfc761255611ad3693d",
+      "normalisation": "lf"
+    },
+    "logs/campaign_mixed.log": {
+      "sha256": "14724d5f9b7a62833cc91b9cf86c96894c8ce586e376c6a959b75673aca5bb2a",
+      "normalisation": "lf"
+    },
+    "logs/campaign_quadrature.log": {
+      "sha256": "59257405bf60588ecdb086b874a760c8a0814403a1c672c5d5482dcce780f679",
+      "normalisation": "lf"
+    },
+    "logs/campaign_random.log": {
+      "sha256": "a0a9d4b66b950cfeb0ff7141c0c9fd7893771025049e5d3d5fa9c34025b077cd",
+      "normalisation": "lf"
+    },
+    "logs/campaign_refinement.log": {
+      "sha256": "74dc38ba6df764d21bf1e4c95d5f51a405d28bc946b41d100f5902e004ba5f75",
+      "normalisation": "lf"
+    },
+    "logs/campaign_shear.log": {
+      "sha256": "fbb95a10465cd52ea06e54c3de2e9a8d9a7e01c83b09d5a0513487a3165fccbd",
+      "normalisation": "lf"
+    },
+    "logs/campaign_size.log": {
+      "sha256": "0c80b19f2f3fb56e472cdb18dbf8ebd1f18d4e230bd1135ee2261189319e8bc5",
+      "normalisation": "lf"
+    },
+    "logs/campaign_subspace.log": {
+      "sha256": "dc9a9b3e08d7dd5c03f0115ef52167c52aa8129d4e40bc2b12039f469dcbcc4b",
+      "normalisation": "lf"
+    },
+    "logs/campaign_tangent.log": {
+      "sha256": "622ae26a74e64dfd4e390b6b49ebf81a54e6b55ab6c69705981f1387d9fc6dc4",
+      "normalisation": "lf"
+    },
+    "logs/native_atomic_probe.log": {
+      "sha256": "2ac7c8386f0f25d6854137a2ea007a7656e0f5186ea9614e6ff84aa64d9903c5",
+      "normalisation": "lf"
+    },
+    "logs/native_timing.log": {
+      "sha256": "f01bca264f094d0dc735fb68b3354ffb6744c8a778a79b1776bab05617d599f1",
+      "normalisation": "lf"
+    },
+    "logs/package.log": {
+      "sha256": "cff4d30a0e1b28b93b4613b4a7daceb94c050e6927c906bb604df4f6b6093076",
+      "normalisation": "lf"
+    },
+    "logs/section_serializer_round_trip.bin.rest": {
+      "sha256": "e0d6713ba17f814cbf40e0ffca18d3fc350924572c5b98a026ee3d0fc5a9b202",
+      "normalisation": "binary"
+    },
+    "logs/serialization.log": {
+      "sha256": "410d3a84cf2693ce9126c10f7c1b7d47eeb593a957dc84bd5f46b2cb1b2f8e4c",
+      "normalisation": "lf"
+    },
+    "metadata.json": {
+      "sha256": "9d331207e94a3c4f6f5d9ad2efe35117781d8337f04abb256795766880b47b4f",
+      "normalisation": "lf"
+    },
+    "mixed_loading_comparison.csv": {
+      "sha256": "b321793277d229dc2103ea880ea9872b54242d21de4c84037c61b4d26bdf12fd",
+      "normalisation": "lf"
+    },
+    "native_call_counts.csv": {
+      "sha256": "86ea3fa6faf63650167a1b318bc51463c714ec6a6428d97217eab86133215099",
+      "normalisation": "lf"
+    },
+    "native_element_interface_checks.csv": {
+      "sha256": "0852b6a5102cbc8c0d2b4c8d6703930921fb87b35783849986d385af244e7367",
+      "normalisation": "lf"
+    },
+    "native_timing_metadata.json": {
+      "sha256": "629f1a05af1ea74b864c96902daff88bad463ad4ba98780af611a23fc78c13f5",
+      "normalisation": "lf"
+    },
+    "native_timing_raw.csv": {
+      "sha256": "644a2443e7273220969100b40eae1f55ef0e3ab3f0082e3f31684bdf50510f12",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run0.csv": {
+      "sha256": "fef66fd70365cc737994cbbf4587832431d87f5e8b0c390a910b0038b3ebdca8",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run1.csv": {
+      "sha256": "08fe3b19eb8e9d7f7f6e75327dd2c865bf7344505ea21cfd13549d362cb43ece",
+      "normalisation": "lf"
+    },
+    "native_timing_raw_run2.csv": {
+      "sha256": "a3ed70b35ac9a22de344bbc64228cb30181bdf338fb35e706166bcadeb0b0c12",
+      "normalisation": "lf"
+    },
+    "native_timing_summary.csv": {
+      "sha256": "ac54b8a68690f3831059507defa7078f8bd573a5daa8085922e9f3d7dec8a96b",
+      "normalisation": "lf"
+    },
+    "output_semantics_checks.csv": {
+      "sha256": "f2079e5b74d67671206e6928dc023af8eb6997146f9836c9a13df4da6a0700ec",
+      "normalisation": "lf"
+    },
+    "portable_manifest.json": {
+      "sha256": "c19a95aa09a23b16147297626f91ec8fd27e09e3b6c8d77ad567418c4adfd610",
+      "normalisation": "lf"
+    },
+    "pure_shear_comparison.csv": {
+      "sha256": "d322039ca981b81b9f1b6d98ca258b00cb4866f28bc58226ee6efe44b9edd60e",
+      "normalisation": "lf"
+    },
+    "quadrature_checks.csv": {
+      "sha256": "e29019af1eef42f08670e4d969784f8707ee56741c79862fc1c9495e0a2f67ff",
+      "normalisation": "lf"
+    },
+    "random_campaign.json": {
+      "sha256": "8d7e0f0c5ec8d2058bc7ac5da781abc93d2fc047400e8c73020abb3357105f69",
+      "normalisation": "lf"
+    },
+    "regenerable_manifest.json": {
+      "sha256": "7b6e725adc00728c21cf302516693449c8378bd33da8f0949daebaf92292b930",
+      "normalisation": "lf"
+    },
+    "regression_checks.csv": {
+      "sha256": "9b30f6bd6c1d088274b545e3b4d99fc77f110547cfc93869ba020a81b6fa5af9",
+      "normalisation": "lf"
+    },
+    "regression_metadata.json": {
+      "sha256": "9a2c7d65635eebbf535082a6c77b2ac7bf42b67923379c9c6346437765bf8cfa",
+      "normalisation": "lf"
+    },
+    "response_contract_checks.csv": {
+      "sha256": "467abdfa8b46f6ecf0832a07813e5d30eda97d2dab84702f7ebd65ec8a805177",
+      "normalisation": "lf"
+    },
+    "section_tangent_comparison.csv": {
+      "sha256": "7c0ea404861a7f4b450bc3273fe1f76456a84822d7ae73de88042a34900453da",
+      "normalisation": "lf"
+    },
+    "serialization_checks.csv": {
+      "sha256": "4675ccef4005086a0c95a91b679a41b2a8b2a97f1dc3f26dabd222cfc514a6b6",
+      "normalisation": "lf"
+    },
+    "serialization_summary.json": {
+      "sha256": "eed552f643af63bf38a3f6d760f8924e5085dee5e3a870a13b9558f43662ffa1",
+      "normalisation": "lf"
+    },
+    "summary.json": {
+      "sha256": "d85b7d7a97b3f06b86b305214c235b72d19a11043fbf5944a610b60859e7a01a",
+      "normalisation": "lf"
+    },
+    "tangent_branch_coverage.csv": {
+      "sha256": "9cb071d0b360a73cb55ff3a4405e135c024c740d5e856a490e5e07eb610e7743",
+      "normalisation": "lf"
+    },
+    "thickness_constraint_checks.csv": {
+      "sha256": "cfc0d3e61dc2494646f7b0c255f6698f91a0c04b8d8127b49f1c93be25f5b577",
+      "normalisation": "lf"
+    },
+    "thickness_quadrature_refinement.csv": {
+      "sha256": "4ba670f6d393b31b91d7d47e5aeedb443ea90cc838444ab53740a27a73243775",
+      "normalisation": "lf"
+    },
+    "virgin_state_comparison.csv": {
+      "sha256": "ade6fb8735ca45476ed8db8001f1f5ed3b2c49d8b2d5e6bfb816808064454405",
+      "normalisation": "lf"
+    },
+    "virtual_work_checks.csv": {
+      "sha256": "71a68be46a94a4896507864348e2da6ffd021ad4bb23aa4be650175e04013952",
+      "normalisation": "lf"
+    },
+    "zero_shear_subspace_comparison.csv": {
+      "sha256": "f5fede171212f4ab9bfa99a5771cbb16518715d50da8cf3c9a1e79755f4b0817",
+      "normalisation": "lf"
+    }
+  },
+  "count": 95
+}

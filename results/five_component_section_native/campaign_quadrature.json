@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "campaign": "quadrature",
+  "tables": {
+    "quadrature_checks": 21
+  },
+  "checks": {
+    "quadrature_weight_sum": {
+      "maximum_error": 1.7763568394002505e-15,
+      "maximum_fraction_of_tolerance": 0.0002220446049250313,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 5e-13
+    },
+    "quadrature_first_moment": {
+      "maximum_error": 9.159339953157541e-16,
+      "maximum_fraction_of_tolerance": 9.159339953157541e-06,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 2.5e-13
+    },
+    "quadrature_second_moment": {
+      "maximum_error": 1.7053025658242405e-16,
+      "maximum_fraction_of_tolerance": 0.00017053025658242404,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "quadrature_symmetry": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "quadrature_surface_profile": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "quadrature_middle_coordinate": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "quadrature_native_layout": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "quadrature_analytic_stiffness": {
+      "maximum_error": 4.440892098500626e-16,
+      "maximum_fraction_of_tolerance": 0.0004440892098500626,
+      "count": 21,
+      "failed": 0,
+      "tolerance": 1e-12
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "task": "07b-B",
+  "title": "Native fully coupled five-component shell section",
+  "law": "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw",
+  "inner_law": "PlaneStressJ2Projected5DLaw",
+  "git_revision_source": {
+    "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "build_type": "Release",
+    "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+    "optimization": "-O3 -DNDEBUG -std=c++20 -fPIC -fopenmp",
+    "source": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+    "install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+    "stage": "/tmp/kratos-task07bb-stage",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.2.4",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "cpu": "unknown",
+    "threads": "1",
+    "loaded_libraries": {
+      "libKratosConstitutiveLawsCore.so": {
+        "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+        "sha256": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+      },
+      "libKratosCore.so": {
+        "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+        "sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+      },
+      "libKratosStructuralMechanicsCore.so": {
+        "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+        "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+      },
+      "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+        "path": "/tmp/kratos-task07bb-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+        "sha256": "4ffb7c9b6f1f03228fa12e76e50d01dd956c1a392c24b7b0563bbdda469197fd"
+      },
+      "libKratosShellConstitutiveLawsCore.so": {
+        "path": "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so",
+        "sha256": "b60303e19d21fafaf128e6c23f2cade64dbe2332b76d99384693c2ca2ba06cef"
+      }
+    },
+    "section_law": "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw",
+    "inner_law": "PlaneStressJ2Projected5DLaw",
+    "material": {
+      "E": 210000.0,
+      "nu": 0.3,
+      "fy": 235.0
+    },
+    "default_thickness_points": 17
+  },
+  "environment": {
+    "build_policy": "incremental staging build against the pinned stock install",
+    "staged_library": "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so",
+    "protected_sources": {
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.cpp": {
+        "identical": true,
+        "sha256": "89061018df401308d6616da42f5b82a50fde5fb8ace1e2ec27e813d862f360df"
+      },
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.h": {
+        "identical": true,
+        "sha256": "7c054430990dd8918d68089bf1b6acb37d9e4f009859cd3e0d69056151e64519"
+      },
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp": {
+        "identical": true,
+        "sha256": "46a61d0f8325eba17933114c4e064f8cefa560b08cb12b2074eea66c7536d1a1"
+      },
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h": {
+        "identical": true,
+        "sha256": "da6835ad3cf6565ba55eb470d55dfd9dc2878fd6c167e680f1bdef4d2c1d6d12"
+      },
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.cpp": {
+        "identical": true,
+        "sha256": "9f9d68dda305b06b60b396683a177d3641546e97dfcae6b046f9944dc019cd99"
+      },
+      "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.h": {
+        "identical": true,
+        "sha256": "40334d45fe079dd0af01973ad79afc09224212a5687e6f9a6ba0fd24fd5db97f"
+      }
+    },
+    "upstream": {
+      "revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+      "dirty_paths": [
+        "kratos/tests/test_exact_integration.py",
+        "kratos/utilities/exact_mortar_segmentation_utility.cpp",
+        "kratos/utilities/exact_mortar_segmentation_utility.h"
+      ],
+      "mitc4_shell_element.cpp": "absent",
+      "mitc4_shell_element.h": "absent",
+      "thickness_integrated_isotropic_constitutive_law.cpp": "absent"
+    }
+  },
+  "acceptance_metrics": "acceptance_metrics.json (25 numeric criteria)",
+  "required_evidence": 30,
+  "missing_required": [],
+  "figures": [
+    "atomic_finalization_cost.svg",
+    "generalized_vs_direct_shear.svg",
+    "mixed_asymmetric_response.svg",
+    "mixed_nonproportional_response.svg",
+    "pure_shear_xz.svg",
+    "pure_shear_yz.svg",
+    "quadrature_convergence.svg",
+    "section_computational_cost.svg",
+    "section_tangent_coupling.svg",
+    "through_thickness_activation.svg"
+  ],
+  "git": {
+    "initial_status": "clean",
+    "final_head": "84a3f103953251a8371e29f2910146b3400526b7",
+    "final_status": [
+      " M applications/ShellConstitutiveLawsApplication/CMakeLists.txt",
+      " M applications/ShellConstitutiveLawsApplication/custom_python/shell_constitutive_laws_python_application.cpp",
+      " M applications/ShellConstitutiveLawsApplication/shell_constitutive_laws_application.cpp",
+      " M applications/ShellConstitutiveLawsApplication/shell_constitutive_laws_application_variables.cpp",
+      " M applications/ShellConstitutiveLawsApplication/shell_constitutive_laws_application_variables.h",
+      " M docs/VERIFICATION_PLAN.md",
+      "?? applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp",
+      "?? applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.h",
+      "?? bench/task07bb_atomic_probe.cpp",
+      "?? docs/five_component_section_native_findings.md",
+      "?? examples/structural_mechanics/five_component_section_validation/",
+      "?? results/five_component_section_native/",
+      "?? scripts/task07bb/"
+    ],
+    "staged": "",
+    "note": "no staging, commit, tag, merge, rebase, push or configuration change was performed"
+  },
+  "not_available": {
+    "matplotlib": "the repository chart style is a self-contained SVG writer",
+    "inner material evaluation share": "the layer law is not instrumented in production"
+  }
+}

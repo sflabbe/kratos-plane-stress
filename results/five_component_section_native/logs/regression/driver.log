@@ -1,0 +1,10 @@
+native_install: exit 1
+stock: exit 0
+structural: exit 1
+contact: exit 0
+{
+"native_install": "FAIL",
+"stock": "PASS",
+"structural": "FAIL",
+"contact": "PASS"
+}

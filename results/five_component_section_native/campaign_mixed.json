@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "campaign": "mixed",
+  "tables": {
+    "mixed_loading_comparison": 92,
+    "virtual_work_checks": 23,
+    "thickness_constraint_checks": 23,
+    "layer_history_checks": 23,
+    "energy_dissipation_checks": 14
+  },
+  "checks": {
+    "mixed_membrane": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "mixed_membrane_b": {
+      "maximum_error": 1.9269918993813917e-11,
+      "maximum_fraction_of_tolerance": 9.634959496906959e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "mixed_bending": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 9.999999999999999e-05
+    },
+    "mixed_bending_b": {
+      "maximum_error": 1.531397231246956e-11,
+      "maximum_fraction_of_tolerance": 1.5313972312469562e-07,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 9.999999999999999e-05
+    },
+    "mixed_shear": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0001
+    },
+    "mixed_shear_b": {
+      "maximum_error": 6.139089236967266e-12,
+      "maximum_fraction_of_tolerance": 6.139089236967266e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0001
+    },
+    "mixed_layer_stress": {
+      "maximum_error": 9.256950761482585e-11,
+      "maximum_fraction_of_tolerance": 9.256950761482585e-07,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0001
+    },
+    "mixed_tangent": {
+      "maximum_error": 5.801150951189021e-17,
+      "maximum_fraction_of_tolerance": 5.8011509511890215e-11,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "mixed_tangent_b": {
+      "maximum_error": 3.659507146082291e-14,
+      "maximum_fraction_of_tolerance": 3.659507146082291e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "mixed_direct": {
+      "maximum_error": 5.6843418860808015e-12,
+      "maximum_fraction_of_tolerance": 2.8421709430404007e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 0.0002
+    },
+    "mixed_symmetry": {
+      "maximum_error": 1.1404481864285158e-16,
+      "maximum_fraction_of_tolerance": 1.1404481864285157e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 1e-08
+    },
+    "mixed_energy": {
+      "maximum_error": 2.6756374893466273e-14,
+      "maximum_fraction_of_tolerance": 1.3378187446733136e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 2e-06
+    },
+    "mixed_dissipation": {
+      "maximum_error": 1.8074430840897548e-13,
+      "maximum_fraction_of_tolerance": 9.037215420448774e-08,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 2e-06
+    },
+    "virtual_work": {
+      "maximum_error": 5.684341886080802e-14,
+      "maximum_fraction_of_tolerance": 5.684341886080801e-05,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 1e-09
+    },
+    "mixed_layer_history": {
+      "maximum_error": 4.440892098500626e-16,
+      "maximum_fraction_of_tolerance": 4.440892098500626e-06,
+      "count": 23,
+      "failed": 0,
+      "tolerance": 1e-10
+    },
+    "incremental_work": {
+      "maximum_error": 2.220446049250313e-16,
+      "maximum_fraction_of_tolerance": 2.2204460492503128e-07,
+      "count": 14,
+      "failed": 0,
+      "tolerance": 1e-09
+    },
+    "endpoint_work": {
+      "maximum_error": 1.7341683644644945e-13,
+      "maximum_fraction_of_tolerance": 8.670841822322473e-08,
+      "count": 14,
+      "failed": 0,
+      "tolerance": 2e-06
+    },
+    "nonnegative_dissipation": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 14,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "mixed_membrane_bending_present": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "mixed_coupling_present": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 10,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

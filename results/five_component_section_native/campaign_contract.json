@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "campaign": "contract",
+  "tables": {
+    "response_contract_checks": 1
+  },
+  "checks": {
+    "repeated_trial": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "trial_b_then_a": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "trials_do_not_commit": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "commit_at_target": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "commit_not_last_trial": {
+      "maximum_error": 1.0,
+      "maximum_fraction_of_tolerance": 1.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1.0
+    },
+    "commit_without_trial": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "multiple_trials_single_commit": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "stress_only_matches": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "tangent_only_matches": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "tangent_only_preserves_stress": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "stress_only_preserves_tangent": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "no_output_leaves_buffers": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "caller_strain_preserved": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "caller_flags_preserved": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "trial_differs_from_committed": {
+      "maximum_error": 1.0,
+      "maximum_fraction_of_tolerance": 1.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1.0
+    },
+    "committed_after_trial_query": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "reinitialize_resets": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "campaign": "conventions",
+  "tables": {
+    "component_convention_checks": 14
+  },
+  "checks": {
+    "convention_slot": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 3,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "convention_middle_zero": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 3,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "convention_bending": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 3,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "convention_shear": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 2,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "convention_surface_zero": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 2,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "engineering_shear_factor": {
+      "maximum_error": 3.3306690738754696e-16,
+      "maximum_fraction_of_tolerance": 0.00033306690738754696,
+      "count": 6,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "engineering_twist_factor": {
+      "maximum_error": 2.220446049250313e-16,
+      "maximum_fraction_of_tolerance": 0.0002220446049250313,
+      "count": 6,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "engineering_twist_coupling": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 6,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

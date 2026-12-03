@@ -1,0 +1,10 @@
+{
+  "seed": 20261202,
+  "generator": "numpy PCG64",
+  "virgin_states": 256,
+  "accepted_increments": 1024,
+  "tangent_targets": 64,
+  "tangent_targets_with_valid_column": 64,
+  "paths": 16,
+  "increments_per_path": 64
+}

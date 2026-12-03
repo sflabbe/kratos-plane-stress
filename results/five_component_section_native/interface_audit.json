@@ -1,0 +1,126 @@
+{
+  "task": "07b-B",
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "law": "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw",
+  "inner_law": "PlaneStressJ2Projected5DLaw",
+  "public_contract": {
+    "base": "ConstitutiveLaw",
+    "strain_size": 8,
+    "working_space_dimension": 3,
+    "infinitesimal": true,
+    "incremental": true,
+    "finite_strain": false,
+    "requires_initialize_material_response": false,
+    "requires_finalize_material_response": true,
+    "uses_element_provided_strain": "set to true for every inner evaluation",
+    "primary_entry_point": "CalculateMaterialResponseCauchy",
+    "aliased_entry_points": {
+      "PK1": "same generalized section resultants, no finite-deformation transformation",
+      "PK2": "same generalized section resultants, no finite-deformation transformation",
+      "Kirchhoff": "same generalized section resultants, no finite-deformation transformation"
+    },
+    "elastic_shear_spring": "absent; the transverse-shear block is integrated from the layer map",
+    "stenberg_scaling": "absent; no eta, no sqrt(eta), no additional 5/6 correction",
+    "element_edge_length_dependence": "none for identical thickness, strain, material, quadrature and layer history"
+  },
+  "component_conventions": {
+    "generalized_strain": ["exx", "eyy", "gxy", "kxx", "kyy", "kxy", "gyz", "gxz"],
+    "generalized_resultant": ["Nxx", "Nyy", "Nxy", "Mxx", "Myy", "Mxy", "Qyz", "Qxz"],
+    "inner_strain": ["exx", "eyy", "gxy", "gyz", "gxz"],
+    "shear_strain": "engineering (gamma = 2 epsilon_xy)",
+    "twist": "engineering twisting curvature kxy = theta_y,y - theta_x,x",
+    "positive_thickness": "toward the local top surface",
+    "layer_map": "epsilon_5(z) = [exx + z kxx, eyy + z kyy, gxy + z kxy, f(z) gyz, f(z) gxz], f(xi) = 1.25 (1 - xi^2), xi = 2z/h",
+    "resultant_assembly": "s8 = sum_i w_i B_i^T sigma_i ; C8 = sum_i w_i B_i^T C5_i B_i",
+    "block_layout": {
+      "C_mm": "3x3", "C_mb": "3x3", "C_ms": "3x2",
+      "C_bm": "3x3", "C_bb": "3x3", "C_bs": "3x2",
+      "C_sm": "2x3", "C_sb": "2x3", "C_ss": "2x2"
+    },
+    "resultant_units": {
+      "N": "N/mm", "M": "N*mm/mm", "Q": "N/mm",
+      "layer_stress": "MPa", "direct_shear_integral": "N/mm",
+      "layer_energy_density": "N/mm^2", "integrated_energy": "N/mm"
+    }
+  },
+  "properties_contract": {
+    "parent": {
+      "CONSTITUTIVE_LAW": "section prototype",
+      "THICKNESS": "positive finite reference thickness",
+      "DENSITY": "optional; falls back to the homogeneous sub-property",
+      "SHELL_CL_SECTION_THICKNESS_POINTS": "optional odd integer >= 3, default 17"
+    },
+    "homogeneous_sub_property": {
+      "count": "exactly one",
+      "CONSTITUTIVE_LAW": "PlaneStressJ2Projected5DLaw only",
+      "YOUNG_MODULUS": "> 0",
+      "POISSON_RATIO": "(-1, 0.5) exclusive",
+      "YIELD_STRESS": "> 0",
+      "DENSITY": "used when the parent omits it"
+    },
+    "rejected": [
+      "multiple or heterogeneous sub-properties",
+      "inner law of another type or another strain size",
+      "nonpositive or nonfinite THICKNESS",
+      "even, below-three or noninteger thickness point counts",
+      "unsupported offsets",
+      "orthotropic shear-modulus overrides",
+      "external InitialState on the section or the inner law",
+      "nonzero hardening parameters",
+      "Poisson ratio exactly 0.5",
+      "physical-profile overrides",
+      "Stenberg scaling options"
+    ]
+  },
+  "observable_variables": {
+    "SHELL_CL_SECTION_STRAIN": {"type": "Vector", "size": 8, "meaning": "committed generalized strain or explicit trial target"},
+    "SHELL_CL_SECTION_RESULTANT": {"type": "Vector", "size": 8, "unit": "N/mm, N*mm/mm", "meaning": "generalized section resultants"},
+    "SHELL_CL_SECTION_DIRECT_SHEAR_RESULTANT": {"type": "Vector", "size": 2, "unit": "N/mm", "meaning": "sum_i w_i tau_i, not the equilibrium shear force"},
+    "SHELL_CL_SECTION_LAYER_COORDINATE": {"type": "Vector", "size": "N", "unit": "mm", "meaning": "fixed reference thickness coordinates, top to bottom"},
+    "SHELL_CL_SECTION_LAYER_WEIGHT": {"type": "Vector", "size": "N", "unit": "mm", "meaning": "physical composite Simpson weights"},
+    "SHELL_CL_SECTION_LAYER_PROFILE": {"type": "Vector", "size": "N", "meaning": "fixed shear profile amplitude f(xi)"},
+    "SHELL_CL_SECTION_LAYER_STRESS": {"type": "Matrix", "size": "N x 5", "unit": "MPa", "meaning": "committed layer stress, [sxx, syy, sxy, syz, sxz]"},
+    "SHELL_CL_SECTION_LAYER_PLASTIC_STRAIN": {"type": "Matrix", "size": "N x 6", "unit": "-", "meaning": "complete committed plastic strain tensors, [xx, yy, zz, xy, yz, zx]"},
+    "SHELL_CL_SECTION_LAYER_EQUIVALENT_PLASTIC_STRAIN": {"type": "Vector", "size": "N", "unit": "-", "meaning": "committed equivalent plastic strain"},
+    "SHELL_CL_SECTION_LAYER_PLASTIC_DISSIPATION": {"type": "Vector", "size": "N", "unit": "MPa", "meaning": "committed plastic dissipation density"},
+    "SHELL_CL_SECTION_LAYER_THICKNESS_STRAIN": {"type": "Vector", "size": "N", "unit": "-", "meaning": "reconstructed intrinsic total thickness strain"},
+    "SHELL_CL_SECTION_ELASTIC_ENERGY": {"type": "double", "unit": "N/mm", "meaning": "integrated recoverable energy per midsurface area"},
+    "SHELL_CL_SECTION_PLASTIC_DISSIPATION": {"type": "double", "unit": "N/mm", "meaning": "integrated accumulated plastic dissipation per midsurface area"},
+    "SHELL_CL_SECTION_THICKNESS_STRAIN_MEAN": {"type": "double", "unit": "-", "meaning": "thickness-weighted mean reconstructed epsilon_zz"},
+    "SHELL_CL_SECTION_TOP_VON_MISES_STRESS": {"type": "double", "unit": "MPa", "meaning": "committed top layer von Mises stress"},
+    "SHELL_CL_SECTION_MIDDLE_VON_MISES_STRESS": {"type": "double", "unit": "MPa", "meaning": "committed middle layer von Mises stress"},
+    "SHELL_CL_SECTION_BOTTOM_VON_MISES_STRESS": {"type": "double", "unit": "MPa", "meaning": "committed bottom layer von Mises stress"},
+    "SHELL_CL_SECTION_THICKNESS_POINTS": {"type": "int", "meaning": "quadrature configuration, odd N >= 3, default 17"}
+  },
+  "output_semantics": {
+    "Has_GetValue": "returns committed state only; never mutates it",
+    "CalculateValue": "trial diagnostic; requires an explicit generalized strain and USE_ELEMENT_PROVIDED_STRAIN",
+    "flagless_trial": "rejected with an actionable error",
+    "legacy_scalar_mises": "not fabricated; MITC4 surface outputs are served through the committed top/middle/bottom variables",
+    "trial_as_committed": "never implicit; a trial is not a source of committed output"
+  },
+  "element_family_identification": {
+    "Check": "receives Properties only; no element identity, no geometry",
+    "InitializeMaterial": "receives Properties, a Geometry and shape-function values; MITC4 passes empty shape-function values",
+    "available_information": "node count and reference coordinates only",
+    "limitation": "the law does not infer the element family from geometry and does not branch on it; a four-node geometry alone does not identify MITC4",
+    "enforcement": "canonical examples and input validation restrict the qualified scope to MITCThickShellElement3D4N",
+    "CSDSG3": "not supported; its XZ/YZ slot permutation is not implemented"
+  },
+  "history_ownership": {
+    "layer_instances": "one independent cloned inner law per thickness point per initialized section",
+    "surface_points": "each freshly initialized surface integration point owns an independent section",
+    "shared_properties": "instances sharing one Properties prototype do not share layer state",
+    "element_cloning": "the pinned element clone path shares existing section pointers; stateful element cloning is out of scope"
+  },
+  "atomic_commit": {
+    "mechanism": "candidate copy of every committed layer, candidate finalization, candidate diagnostics, validation, nonthrowing swap",
+    "failure": "the committed state, histories and diagnostics are preserved and an actionable error is propagated",
+    "scope": "one section only; no element, surface-point, solver or contact rollback"
+  },
+  "serialization": {
+    "type": "registered through the application serializer mechanism",
+    "content": "base state, quadrature count, reference thickness, layer-law identities and histories, fixed configuration, committed section observables",
+    "not_supported": "element EAS, corotational and contact state; transactional rollback"
+  }
+}

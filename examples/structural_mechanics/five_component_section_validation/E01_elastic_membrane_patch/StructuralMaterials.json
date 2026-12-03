@@ -1,0 +1,36 @@
+{
+    "properties": [
+        {
+            "model_part_name": "Structure.Shell",
+            "properties_id": 1,
+            "Material": {
+                "constitutive_law": {
+                    "name": "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw"
+                },
+                "Variables": {
+                    "THICKNESS": 2.0,
+                    "DENSITY": 7.85e-09,
+                    "SHELL_CL_SECTION_THICKNESS_POINTS": 17
+                },
+                "Tables": {}
+            },
+            "sub_properties": [
+                {
+                    "properties_id": 11,
+                    "Material": {
+                        "constitutive_law": {
+                            "name": "PlaneStressJ2Projected5DLaw"
+                        },
+                        "Variables": {
+                            "YOUNG_MODULUS": 210000.0,
+                            "POISSON_RATIO": 0.3,
+                            "DENSITY": 7.85e-09,
+                            "YIELD_STRESS": 235.0
+                        },
+                        "Tables": {}
+                    }
+                }
+            ]
+        }
+    ]
+}

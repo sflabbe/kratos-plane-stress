@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "campaign": "refinement",
+  "tables": {
+    "thickness_quadrature_refinement": 18
+  },
+  "checks": {
+    "refinement_membrane": {
+      "maximum_error": 2.2225776774575934e-11,
+      "maximum_fraction_of_tolerance": 1.1112888387287967e-08,
+      "count": 18,
+      "failed": 0,
+      "tolerance": 0.002
+    },
+    "refinement_bending": {
+      "maximum_error": 2.2154722500999924e-11,
+      "maximum_fraction_of_tolerance": 2.2154722500999924e-08,
+      "count": 18,
+      "failed": 0,
+      "tolerance": 0.001
+    },
+    "refinement_shear": {
+      "maximum_error": 6.139089236967266e-12,
+      "maximum_fraction_of_tolerance": 6.139089236967266e-09,
+      "count": 18,
+      "failed": 0,
+      "tolerance": 0.001
+    }
+  }
+}
