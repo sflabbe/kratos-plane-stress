@@ -1,0 +1,23 @@
+factor,check,status,coordinate_delta,reason,old_generation,new_generation,old_step,new_step
+0.0,one representable increment,PASS,3.469446951953614e-18,"Error: MITC4 local EAS requires pre-finalization authorization at the actual target, element 1FinalizeSolutionStep
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1794: void MITCThickShellElement3D4N<TKinematics>::FinalizeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:920: void MITCThickShellElement3D4N<TKinematics>::FinalizeSolutionStep(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,,,
+0.0,new generation at identical target,PASS,,,0,1,1,2
+0.0,configuration change,PASS,,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1MITCThickShellElement3D4N::CalculateOnIntegrationPoints
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:991: void MITCThickShellElement3D4N<TKinematics>::CalculateOnIntegrationPoints(const Variable<boost::numeric::ublas::vector<double> >&, vector<boost::numeric::ublas::vector<double> >&, const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,,,
+0.1,one representable increment,PASS,3.469446951953614e-18,"Error: MITC4 local EAS requires pre-finalization authorization at the actual target, element 1FinalizeSolutionStep
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1794: void MITCThickShellElement3D4N<TKinematics>::FinalizeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:920: void MITCThickShellElement3D4N<TKinematics>::FinalizeSolutionStep(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,,,
+0.1,new generation at identical target,PASS,,,0,1,1,2
+0.1,configuration change,PASS,,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1MITCThickShellElement3D4N::CalculateOnIntegrationPoints
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:991: void MITCThickShellElement3D4N<TKinematics>::CalculateOnIntegrationPoints(const Variable<boost::numeric::ublas::vector<double> >&, vector<boost::numeric::ublas::vector<double> >&, const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,,,

@@ -1,0 +1,783 @@
+{
+  "input_factor_interval": [
+    0.0,
+    0.2
+  ],
+  "recommended_experimental_factor": 0.02,
+  "scope": "Geometrically linear, fixed planar convex MITC4, centered homogeneous isotropic sections, serial static steps with direct DOF constraints and the B acceptance guard. Recommend freely varying normal rotations and no applied drilling moments.",
+  "mathematical": "Finite nonnegative frozen coefficients define a quadratic potential. The activation range is [0, 0.2].",
+  "numerical": "Positive tested factors restore rank four to the appropriate drilling block. The complete restricted condition depends on the physical stiffness, geometry, mesh and factor.",
+  "mechanical": "Recommendation is for the tested physical boundary and loading families only. The mesh checks cover regular and moderately distorted 2x2, 3x3 and 4x4 membrane meshes with h=1 and 2 mm. Mixed plastic, asymmetric and nonproportional controls use an isolated regular element.",
+  "screens": {
+    "free": [
+      {
+        "factor": 0.001,
+        "rotations": "free",
+        "max_peak_work_screen": 6.626840138382548e-07,
+        "max_physical_mode_shift": 6.627896371390958e-07,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.005,
+        "rotations": "free",
+        "max_peak_work_screen": 2.5588818516506004e-35,
+        "max_physical_mode_shift": 9.694600475311096e-19,
+        "accepted_increments": 15,
+        "tested_increments": 15,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C07"
+        ],
+        "tested_meshes": [],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.02,
+        "rotations": "free",
+        "max_peak_work_screen": 1.3213638939022447e-05,
+        "max_physical_mode_shift": 1.3255792742781829e-05,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.1,
+        "rotations": "free",
+        "max_peak_work_screen": 6.523506880054731e-05,
+        "max_physical_mode_shift": 6.627896371391044e-05,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.2,
+        "rotations": "free",
+        "max_peak_work_screen": 0.00012843116972978798,
+        "max_physical_mode_shift": 0.00013255792742782087,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      }
+    ],
+    "constrained": [
+      {
+        "factor": 0.0,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.0,
+        "max_physical_mode_shift": 0.0,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.001,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.000202217141994334,
+        "max_physical_mode_shift": 0.0011451852189302428,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.005,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.0010110857099716699,
+        "max_physical_mode_shift": 0.005725926094651211,
+        "accepted_increments": 15,
+        "tested_increments": 15,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C07"
+        ],
+        "tested_meshes": [],
+        "screen_pass": true
+      },
+      {
+        "factor": 0.02,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.0040443428398866796,
+        "max_physical_mode_shift": 0.022903704378604842,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": false
+      },
+      {
+        "factor": 0.1,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.0202217141994334,
+        "max_physical_mode_shift": 0.11451852189302422,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": false
+      },
+      {
+        "factor": 0.2,
+        "rotations": "constrained",
+        "max_peak_work_screen": 0.0404434283988668,
+        "max_physical_mode_shift": 0.22903704378604844,
+        "accepted_increments": 39,
+        "tested_increments": 39,
+        "tested_controls": [
+          "S-C01",
+          "S-C02",
+          "S-C03",
+          "S-C04",
+          "S-C05",
+          "S-C06",
+          "S-C07"
+        ],
+        "tested_meshes": [
+          [
+            "moderately_distorted",
+            "2",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "2",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "3",
+            "2.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "1.0"
+          ],
+          [
+            "moderately_distorted",
+            "4",
+            "2.0"
+          ],
+          [
+            "regular",
+            "2",
+            "1.0"
+          ],
+          [
+            "regular",
+            "2",
+            "2.0"
+          ],
+          [
+            "regular",
+            "3",
+            "1.0"
+          ],
+          [
+            "regular",
+            "3",
+            "2.0"
+          ],
+          [
+            "regular",
+            "4",
+            "1.0"
+          ],
+          [
+            "regular",
+            "4",
+            "2.0"
+          ]
+        ],
+        "screen_pass": false
+      }
+    ]
+  },
+  "excluded": [
+    "original distorted S03 fixtures",
+    "general constrained/imposed drilling and externally applied normal moments",
+    "arbitrary extensive plastic mechanisms",
+    "mesh-independent locking conclusions",
+    "corotational experimental path",
+    "structural restart and initialized cloning",
+    "global rollback"
+  ],
+  "recommend_D": "Ready for separate owner review and authorization of the D diagnosis. C2 remains blocked."
+}

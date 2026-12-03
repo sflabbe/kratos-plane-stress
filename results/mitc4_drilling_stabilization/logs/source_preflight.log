@@ -1,0 +1,4 @@
+$ python3 -m scripts.task07bc1c.provenance before /mnt/c/Users/sflab/kratos-plane-stress/results/mitc4_drilling_stabilization /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/candidate
+Verified exact pinned and B blobs, B patch and protected sources
+
+exit_status=0

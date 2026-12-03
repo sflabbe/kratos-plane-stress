@@ -1,0 +1,4 @@
+case,step,iteration,residual_solver_l2,translation_increment,rotation_increment,criterion_converged,solver_accepted
+prescribed_only_positive,1,0,0.0,0.0,0.0,False,True
+fail_fast_positive,1,0,6490.1820185736005,0.0,0.0,False,False
+fail_fast_positive,1,1,32107.798251324843,0.08966511384487505,0.043881681705103814,False,False

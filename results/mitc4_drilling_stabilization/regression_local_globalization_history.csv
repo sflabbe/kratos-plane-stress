@@ -1,0 +1,7 @@
+factor,case,stage,iteration,step_length,residual,accepted,condition,step
+0.0,two_elements,acceptance,0,1.0,0.7033831320282109,True,1.6367297118258717,1
+0.0,two_elements,acceptance,1,1.0,0.00013078296381406786,True,1.6365935449897515,1
+0.0,two_elements,acceptance,2,1.0,4.0761162064520185e-12,True,1.6365935543125654,1
+0.1,two_elements,acceptance,0,1.0,0.7033831320282109,True,1.6367297118258717,1
+0.1,two_elements,acceptance,1,1.0,0.00013078296381406786,True,1.6365935449897515,1
+0.1,two_elements,acceptance,2,1.0,4.0761162064520185e-12,True,1.6365935543125654,1

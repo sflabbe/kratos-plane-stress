@@ -1,0 +1,184 @@
+{
+  "pinned_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "host": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "python": "3.13.5",
+  "git_project_head": "5cd3272fb31c9e0fcf1c41648fe65963774f9b9e",
+  "stock_core_sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "runtime_inventories": [
+    "A.json",
+    "C_link.json",
+    "b_cost.json",
+    "b_libraries.json",
+    "b_p05.json",
+    "b_p06.json",
+    "b_solver.json",
+    "c_cost.json",
+    "c_element.json",
+    "c_option_off.json",
+    "c_rejection.json",
+    "c_stock_d04.json",
+    "c_structure.json",
+    "c_zero_p05.json",
+    "c_zero_p06.json",
+    "c_zero_rank.json",
+    "c_zero_solver.json"
+  ],
+  "executions": [
+    {
+      "execution": "a_d04",
+      "exit_status": "0",
+      "log": "logs/a_d04.log"
+    },
+    {
+      "execution": "a_S03_coupled_bending_shear",
+      "exit_status": "0",
+      "log": "logs/a_S03_coupled_bending_shear.log"
+    },
+    {
+      "execution": "a_S03_subdivided",
+      "exit_status": "0",
+      "log": "logs/a_S03_subdivided.log"
+    },
+    {
+      "execution": "b_solver",
+      "exit_status": "0",
+      "log": "logs/b_solver.log"
+    },
+    {
+      "execution": "b_p05",
+      "exit_status": "0",
+      "log": "logs/b_p05.log"
+    },
+    {
+      "execution": "b_p06",
+      "exit_status": "0",
+      "log": "logs/b_p06.log"
+    },
+    {
+      "execution": "original_drilling_replica",
+      "exit_status": "0",
+      "log": "logs/original_drilling_replica.log"
+    },
+    {
+      "execution": "patch_equivalence",
+      "exit_status": "0",
+      "log": "logs/patch_equivalence.log"
+    },
+    {
+      "execution": "candidate_build",
+      "exit_status": "0",
+      "log": "logs/candidate_build.log"
+    },
+    {
+      "execution": "c_element",
+      "exit_status": "0",
+      "log": "logs/c_element.log"
+    },
+    {
+      "execution": "b_cost",
+      "exit_status": "0",
+      "log": "logs/b_cost.log"
+    },
+    {
+      "execution": "c_cost",
+      "exit_status": "0",
+      "log": "logs/c_cost.log"
+    },
+    {
+      "execution": "source_verification",
+      "exit_status": "0",
+      "log": "logs/source_verification.log"
+    },
+    {
+      "execution": "source_preflight",
+      "exit_status": "0",
+      "log": "logs/source_preflight.log"
+    },
+    {
+      "execution": "stock_libraries",
+      "exit_status": "0",
+      "log": "logs/stock_libraries.log"
+    },
+    {
+      "execution": "b_libraries",
+      "exit_status": "0",
+      "log": "logs/b_libraries.log"
+    },
+    {
+      "execution": "c_zero_solver",
+      "exit_status": "0",
+      "log": "logs/c_zero_solver.log"
+    },
+    {
+      "execution": "c_zero_p05",
+      "exit_status": "0",
+      "log": "logs/c_zero_p05.log"
+    },
+    {
+      "execution": "c_zero_p06",
+      "exit_status": "0",
+      "log": "logs/c_zero_p06.log"
+    },
+    {
+      "execution": "c_zero_rank",
+      "exit_status": "0",
+      "log": "logs/c_zero_rank.log"
+    },
+    {
+      "execution": "c_rejection",
+      "exit_status": "0",
+      "log": "logs/c_rejection.log"
+    },
+    {
+      "execution": "c_option_off",
+      "exit_status": "0",
+      "log": "logs/c_option_off.log"
+    },
+    {
+      "execution": "material_tangent",
+      "exit_status": "0",
+      "log": "logs/material_tangent.log"
+    },
+    {
+      "execution": "section_tangent",
+      "exit_status": "0",
+      "log": "logs/section_tangent.log"
+    },
+    {
+      "execution": "section_atomic",
+      "exit_status": "0",
+      "log": "logs/section_atomic.log"
+    },
+    {
+      "execution": "section_serialization",
+      "exit_status": "0",
+      "log": "logs/section_serialization.log"
+    },
+    {
+      "execution": "historical_C02_C",
+      "exit_status": "0",
+      "log": "logs/historical_C02_C.log"
+    },
+    {
+      "execution": "corotational_control",
+      "exit_status": "0",
+      "log": "logs/corotational_control.log"
+    },
+    {
+      "execution": "c_stock_d04",
+      "exit_status": "0",
+      "log": "logs/c_stock_d04.log"
+    },
+    {
+      "execution": "c_structure",
+      "exit_status": "0",
+      "log": "logs/c_structure.log"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "S03_coupled_bending_shear": {
+    "original_A": {
+      "status": "UNACCEPTED_STEP",
+      "finalizations": 0
+    },
+    "corrected_B_zero_drilling": {
+      "status": "REJECTED",
+      "accepted_finalizations": 0,
+      "outputs": 0
+    },
+    "qualification": "UNQUALIFIED",
+    "equilibrium_existence": "UNRESOLVED",
+    "assigned_to": "C1.1-D",
+    "positive_drilling_replay": "not used"
+  },
+  "S03_subdivided": {
+    "original_A": {
+      "status": "UNACCEPTED_STEP",
+      "finalizations": 0
+    },
+    "corrected_B_zero_drilling": {
+      "status": "REJECTED",
+      "accepted_finalizations": 0,
+      "outputs": 0
+    },
+    "qualification": "UNQUALIFIED",
+    "equilibrium_existence": "UNRESOLVED",
+    "assigned_to": "C1.1-D",
+    "positive_drilling_replay": "not used"
+  }
+}

@@ -1,0 +1,4 @@
+execution,exit_status,log
+source_preflight,0,logs/source_preflight.log
+stock_libraries,0,logs/stock_libraries.log
+b_libraries,0,logs/b_libraries.log

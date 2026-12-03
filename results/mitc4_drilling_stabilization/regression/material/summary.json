@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "counts": {
+    "nvirgin": 100,
+    "npaths": 2,
+    "nsteps": 20,
+    "nroots": 200,
+    "maximum_corrections": 6,
+    "histogram": {
+      "0": 2,
+      "2": 4,
+      "3": 35,
+      "4": 61,
+      "5": 78,
+      "6": 20
+    }
+  },
+  "tables": {
+    "component_convention_checks": {
+      "rows": 55,
+      "failed": 0
+    },
+    "elastic_comparison": {
+      "rows": 6,
+      "failed": 0
+    },
+    "thickness_constraint_checks": {
+      "rows": 259,
+      "failed": 0
+    },
+    "plastic_flow_checks": {
+      "rows": 259,
+      "failed": 0
+    },
+    "energy_dissipation_checks": {
+      "rows": 259,
+      "failed": 0
+    },
+    "tangent_schur_comparison": {
+      "rows": 63,
+      "failed": 0
+    },
+    "tangent_branch_coverage": {
+      "rows": 1768,
+      "failed": 0
+    },
+    "tangent_fd_comparison": {
+      "rows": 252,
+      "failed": 0
+    },
+    "smooth_tangent_acceptance": {
+      "rows": 63,
+      "failed": 0
+    },
+    "gallery_checks": {
+      "rows": 107,
+      "failed": 0
+    },
+    "pure_shear_comparison": {
+      "rows": 28,
+      "failed": 0
+    },
+    "history_lifecycle_checks": {
+      "rows": 120,
+      "failed": 0
+    },
+    "mixed_loading_comparison": {
+      "rows": 57,
+      "failed": 0
+    },
+    "nonproportional_checks": {
+      "rows": 6,
+      "failed": 0
+    },
+    "covariance_checks": {
+      "rows": 36,
+      "failed": 0
+    },
+    "three_component_subspace_comparison": {
+      "rows": 9,
+      "failed": 0
+    },
+    "parameter_comparison": {
+      "rows": 28,
+      "failed": 0
+    },
+    "parameter_sweep": {
+      "rows": 29,
+      "failed": 0
+    },
+    "virgin_state_comparison": {
+      "rows": 100,
+      "failed": 0
+    },
+    "incremental_state_comparison": {
+      "rows": 40,
+      "failed": 0
+    },
+    "root_bracket_checks": {
+      "rows": 200,
+      "failed": 0
+    },
+    "root_iteration_statistics": {
+      "rows": 6,
+      "failed": 0
+    }
+  }
+}

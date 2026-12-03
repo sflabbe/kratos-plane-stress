@@ -1,0 +1,9 @@
+case,inner_integrations,expected_inner_integrations,buffer_difference,status
+"combined_resultant_and_tangent","17","17","0","PASS"
+"resultant_only","17","17","0","PASS"
+"tangent_only","17","17","0","PASS"
+"neither_output","0","0","0","PASS"
+"tangent_only_preserves_stress","17","17","0","PASS"
+"resultant_only_preserves_tangent","17","17","0","PASS"
+"no_output_preserves_buffers","0","0","0","PASS"
+"caller_strain_preserved","n/a","n/a","0","PASS"

@@ -1,0 +1,13 @@
+execution,exit_status,log
+c_zero_solver,0,logs/c_zero_solver.log
+c_zero_p05,0,logs/c_zero_p05.log
+c_zero_p06,0,logs/c_zero_p06.log
+c_zero_rank,0,logs/c_zero_rank.log
+c_rejection,0,logs/c_rejection.log
+c_option_off,0,logs/c_option_off.log
+material_tangent,0,logs/material_tangent.log
+section_tangent,0,logs/section_tangent.log
+section_atomic,0,logs/section_atomic.log
+section_serialization,0,logs/section_serialization.log
+historical_C02_C,0,logs/historical_C02_C.log
+corotational_control,0,logs/corotational_control.log

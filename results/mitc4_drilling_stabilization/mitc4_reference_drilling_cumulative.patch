@@ -1,0 +1,976 @@
+diff --git a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
+--- a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
++++ b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
+@@ -12,12 +12,166 @@
+ 
+ #include "mitc_thick_shell_element_3D4N.hpp"
+ #include "custom_utilities/structural_mechanics_element_utilities.h"
++#include "includes/parallel_environment.h"
++#include "utilities/parallel_utilities.h"
++#include <Eigen/Eigenvalues>
++#include <Eigen/SVD>
++
++#include <algorithm>
++#include <cmath>
++#include <limits>
++#include <sstream>
+ 
+ #include <string>
+ #include <iomanip>
+ 
+ namespace Kratos
+ {
++
++namespace
++{
++const Variable<double> MITC4_EAS_REFERENCE_RESULTANT("MITC4_EAS_REFERENCE_RESULTANT");
++const Variable<Vector> MITC4_EAS_ACCEPTANCE("MITC4_EAS_ACCEPTANCE");
++
++constexpr double EASRankTolerance = 1.0e-10;
++constexpr double EASBackwardTolerance = 1.0e-12;
++constexpr int EASMaxCorrections = 32;
++constexpr int EASMaxTrials = 17;
++
++bool IsFinite(const Vector& rVector)
++{
++    return std::all_of(rVector.begin(), rVector.end(), [](double Value) { return std::isfinite(Value); });
++}
++
++bool IsFinite(const Matrix& rMatrix)
++{
++    for (std::size_t i = 0; i < rMatrix.size1(); ++i) {
++        for (std::size_t j = 0; j < rMatrix.size2(); ++j) {
++            if (!std::isfinite(rMatrix(i, j))) {
++                return false;
++            }
++        }
++    }
++    return true;
++}
++
++bool IsRegisteredLaw(const ConstitutiveLaw& rLaw, const std::string& rName)
++{
++    return KratosComponents<ConstitutiveLaw>::Has(rName) &&
++        typeid(rLaw) == typeid(KratosComponents<ConstitutiveLaw>::Get(rName));
++}
++
++// Analyze and factor the scaled block once. Reuse its factors for all RHSs at this state.
++class EnhancedSystem
++{
++public:
++    bool Factor(const Matrix& rH, const Vector& rScale)
++    {
++        if (!IsFinite(rH) || !IsFinite(rScale)) {
++            Reason = "nonfinite enhanced block or elastic scale";
++            return false;
++        }
++        for (std::size_t i = 0; i < 5; ++i) {
++            for (std::size_t j = 0; j < 5; ++j) {
++                mScaled(i, j) = rScale[i] * rH(i, j) * rScale[j];
++            }
++        }
++        if (!IsFinite(mScaled)) {
++            Reason = "nonfinite scaled enhanced block";
++            return false;
++        }
++        Eigen::Matrix<double, 5, 5> spectral_input;
++        for (std::size_t i = 0; i < 5; ++i) {
++            for (std::size_t j = 0; j < 5; ++j) {
++                spectral_input(i, j) = mScaled(i, j);
++            }
++        }
++        const double eps = std::numeric_limits<double>::epsilon();
++        const Eigen::JacobiSVD<Eigen::Matrix<double, 5, 5>> svd(spectral_input);
++        if (svd.info() != Eigen::Success || !svd.singularValues().allFinite()) {
++            Reason = "enhanced SVD failed";
++            return false;
++        }
++        for (std::size_t i = 0; i < 5; ++i) {
++            SingularValues[i] = svd.singularValues()[i];
++        }
++        const double largest = SingularValues[0];
++        Rank = std::count_if(SingularValues.begin(), SingularValues.end(),
++            [largest](double Value) { return Value > EASRankTolerance * largest; });
++        if (SingularValues[4] > 0.0) {
++            Condition = largest / SingularValues[4];
++        }
++
++        Matrix skew = mScaled - trans(mScaled);
++        if (norm_frobenius(skew) > EASBackwardTolerance * largest) {
++            Reason = "nonsymmetric enhanced block";
++            return false;
++        }
++        // Use the symmetric part only for the sign diagnostic, never for the solve.
++        const Eigen::SelfAdjointEigenSolver<Eigen::Matrix<double, 5, 5>> sign_check(
++            0.5 * (spectral_input + spectral_input.transpose()), Eigen::EigenvaluesOnly);
++        if (sign_check.info() != Eigen::Success || !sign_check.eigenvalues().allFinite()) {
++            Reason = "enhanced eigenvalue diagnostic failed";
++            return false;
++        }
++        if (sign_check.eigenvalues()[0] < -EASRankTolerance * largest) {
++            Reason = "negative enhanced stiffness mode";
++            return false;
++        }
++        if (Rank != 5 || 5.0 * eps * Condition > 1.0e-7) {
++            Reason = "unsupported enhanced rank or condition";
++            return false;
++        }
++        mLU = mScaled;
++        if (lu_factorize(mLU, mPivots) != 0 || !IsFinite(mLU)) {
++            Reason = "enhanced factorization failed";
++            return false;
++        }
++        Factored = true;
++        return true;
++    }
++
++    bool Solve(const Vector& rB, const Vector& rScale, Vector& rX)
++    {
++        const Vector scaled_rhs = element_prod(rScale, rB);
++        if (!Factored || !IsFinite(scaled_rhs)) {
++            Reason = "invalid enhanced solve RHS or factorization";
++            return false;
++        }
++        Vector y = scaled_rhs;
++        lu_substitute(mLU, mPivots, y);
++        rX = element_prod(rScale, y);
++        const double residual = norm_2(prod(mScaled, y) - scaled_rhs);
++        const double denominator = SingularValues[0] * norm_2(y) + norm_2(scaled_rhs);
++        const double error = denominator == 0.0 && residual == 0.0 ? 0.0 : residual / denominator;
++        BackwardErrors.push_back(error);
++        if (!IsFinite(y) || !IsFinite(rX) || !std::isfinite(denominator) ||
++            !std::isfinite(error) || error > EASBackwardTolerance) {
++            Reason = "enhanced solve failed backward-error test";
++            return false;
++        }
++        return true;
++    }
++
++    Vector SingularValues = ZeroVector(5);
++    std::vector<double> BackwardErrors;
++    double Condition = std::numeric_limits<double>::infinity();
++    std::size_t Rank = 0;
++    bool Factored = false;
++    const char* Reason = "";
++
++private:
++    Matrix mScaled{5, 5};
++    Matrix mLU{5, 5};
++    permutation_matrix<Matrix::size_type> mPivots{5};
++};
++} // namespace
++
++void RegisterMITC4LocalEASVariables()
++{
++    KRATOS_REGISTER_VARIABLE(MITC4_EAS_REFERENCE_RESULTANT);
++    KRATOS_REGISTER_VARIABLE(MITC4_EAS_ACCEPTANCE);
++}
+ 
+ /***********************************************************************************/
+ /***********************************************************************************/
+@@ -256,12 +410,8 @@
+ /***********************************************************************************/
+ 
+ template <ShellKinematics TKinematics>
+-void MITCThickShellElement3D4N<TKinematics>::EASOperator::GaussPointComputation_Step1(
+-    double xi,
+-    double eta,
+-    const ShellUtilities::JacobianOperator& jac,
+-    Vector& generalizedStrains,
+-    EASOperatorStorage& storage)
++const Matrix& MITCThickShellElement3D4N<TKinematics>::EASOperator::CalculateInterpolation(
++    double xi, double eta, const ShellUtilities::JacobianOperator& jac)
+ {
+     // construct the interpolation matrix in natural coordinate system
+     Matrix E(3, 5, 0.0);
+@@ -276,6 +426,15 @@
+     // construct the interpolation matrix in local coordinate system
+     noalias(mG) = mJ0 / jac.Determinant() * prod(mF0inv, E);
+ 
++    return mG;
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::EASOperator::GaussPointComputation_Step1(
++    double xi, double eta, const ShellUtilities::JacobianOperator& jac,
++    Vector& generalizedStrains, EASOperatorStorage& storage)
++{
++    CalculateInterpolation(xi, eta, jac);
+     // Assuming that the input generalized strains has been already calculated on this
+     // integration point, we just need to add the contribution of the enhanced strains
+     noalias(mEnhancedStrains) = prod(mG, storage.alpha);
+@@ -385,6 +544,13 @@
+ {
+     KRATOS_TRY
+ 
++    if (mpLocalEAS) {
++        mpLocalEAS->Trial.reset();
++        KRATOS_ERROR << "MITC4 local EAS cannot reinitialize an element with material state. Recreate it.";
++    }
++    const bool local_eas = UsesLocalEAS();
++    KRATOS_ERROR_IF(local_eas && rCurrentProcessInfo[IS_RESTARTED])
++        << "MITC4 local EAS does not support structural restart.";
+     BaseType::Initialize(rCurrentProcessInfo);
+ 
+     // Initialization should not be done again in a restart!
+@@ -408,6 +574,10 @@
+         }
+     }
+ 
++    if (local_eas) {
++        InitializeLocalEAS(rCurrentProcessInfo);
++    }
++
+     KRATOS_CATCH("Initialize")
+ }
+ 
+@@ -504,6 +674,15 @@
+ {
+     KRATOS_TRY
+     BaseType::FinalizeNonLinearIteration(rCurrentProcessInfo);
++    if (UsesLocalEAS()) {
++        KRATOS_ERROR_IF_NOT(mpLocalEAS) << "Initialize MITC4 local EAS before nonlinear iteration.";
++        if (!IsCurrentLocalEASTrial(rCurrentProcessInfo)) {
++            mpLocalEAS->Trial.reset();
++        } else {
++            mpLocalEAS->Trial->Authorized = false;
++        }
++        return;
++    }
+ 
+     ShellQ4_LocalCoordinateSystem LCS(this->mpCoordinateTransformation->CreateLocalCoordinateSystem());
+     Vector globalDisplacementVector(24);
+@@ -522,6 +701,16 @@
+     const ProcessInfo& rCurrentProcessInfo)
+ {
+     KRATOS_TRY
++    if (UsesLocalEAS()) {
++        KRATOS_ERROR_IF_NOT(mpLocalEAS) << "Initialize MITC4 local EAS before step entry.";
++        KRATOS_ERROR_IF(mpLocalEAS->Rejected) << "Recreate the model after rejected MITC4 local EAS step.";
++        mpLocalEAS->Trial.reset();
++        CheckLocalEASConfiguration();
++        BaseType::InitializeSolutionStep(rCurrentProcessInfo);
++        mpLocalEAS->Step = rCurrentProcessInfo[STEP];
++        mpLocalEAS->StepOpen = true;
++        return;
++    }
+     bool required = false;
+     for (IndexType point_number = 0; point_number < mConstitutiveLawVector.size(); ++point_number) {
+         if (mConstitutiveLawVector[point_number]->RequiresInitializeMaterialResponse()) {
+@@ -625,6 +814,10 @@
+     const ProcessInfo& rCurrentProcessInfo)
+ {
+     KRATOS_TRY
++    if (UsesLocalEAS()) {
++        FinalizeLocalEAS(rCurrentProcessInfo);
++        return;
++    }
+     bool required = false;
+     for (IndexType point_number = 0; point_number < mConstitutiveLawVector.size(); ++point_number) {
+         if (mConstitutiveLawVector[point_number]->RequiresFinalizeMaterialResponse()) {
+@@ -767,6 +960,25 @@
+     const auto& r_integration_points = GetGeometry().IntegrationPoints();
+     const SizeType number_of_integration_points = r_integration_points.size();
+ 
++    if (rVariable == MITC4_EAS_ACCEPTANCE) {
++        rOutput.clear();
++        if (IsCurrentLocalEASTrial(rCurrentProcessInfo)) {
++            try {
++                CheckLocalEASConfiguration();
++            } catch (...) {
++                mpLocalEAS->Trial.reset();
++                throw;
++            }
++            const auto& r_trial = *mpLocalEAS->Trial;
++            rOutput.push_back(r_trial.Diagnostics);
++            rOutput.push_back(r_trial.Alpha);
++            rOutput.insert(rOutput.end(), r_trial.Strains.begin(), r_trial.Strains.end());
++            rOutput.insert(rOutput.end(), r_trial.Stresses.begin(), r_trial.Stresses.end());
++            rOutput.insert(rOutput.end(), r_trial.NewtonHistory.begin(), r_trial.NewtonHistory.end());
++            rOutput.insert(rOutput.end(), r_trial.GlobalizationHistory.begin(), r_trial.GlobalizationHistory.end());
++        }
++        return;
++    }
+     // Provide a default empty implementation: resize and set zeros
+     rOutput.assign(number_of_integration_points, ZeroVector(3)); // plane stress components
+ 
+@@ -932,6 +1144,12 @@
+ {
+     KRATOS_TRY
+ 
++    if (UsesLocalEAS()) {
++        CalculateLocalEAS(rLeftHandSideMatrix, rRightHandSideVector, rCurrentProcessInfo,
++                          CalculateStiffnessMatrixFlag, CalculateResidualVectorFlag);
++        return;
++    }
++
+     if ((rLeftHandSideMatrix.size1() != 24) || (rLeftHandSideMatrix.size2() != 24)) {
+         rLeftHandSideMatrix.resize(24, 24, false);
+     }
+@@ -1083,6 +1301,524 @@
+ /***********************************************************************************/
+ 
+ template <ShellKinematics TKinematics>
++bool MITCThickShellElement3D4N<TKinematics>::UsesLocalEAS() const
++{
++    return mpLocalEAS || GetProperties().Has(MITC4_EAS_REFERENCE_RESULTANT);
++}
++
++template <ShellKinematics TKinematics>
++std::array<double, 12> MITCThickShellElement3D4N<TKinematics>::GetLocalEASReferenceCoordinates() const
++{
++    std::array<double, 12> coordinates;
++    for (std::size_t i = 0; i < 4; ++i) {
++        const auto& r_position = GetGeometry()[i].GetInitialPosition();
++        std::copy(r_position.begin(), r_position.end(), coordinates.begin() + 3*i);
++    }
++    return coordinates;
++}
++
++template <ShellKinematics TKinematics>
++std::array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const
++{
++    const auto& r_properties = GetProperties();
++    KRATOS_ERROR_IF_NOT(r_properties.Has(MITC4_EAS_REFERENCE_RESULTANT) &&
++        r_properties.Has(STABILIZATION_FACTOR) &&
++        r_properties.GetSubProperties().size() == 1)
++        << "MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR"
++        << " and exactly one homogeneous sub-property, element " << this->Id();
++    const double stabilization = r_properties[STABILIZATION_FACTOR];
++    KRATOS_ERROR_IF_NOT(std::isfinite(stabilization) && stabilization >= 0.0 && stabilization <= 0.2)
++        << "MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element " << this->Id();
++    const auto& r_layer = *r_properties.GetSubProperties().begin();
++    KRATOS_ERROR_IF((r_properties.Has(SHELL_OFFSET) && r_properties[SHELL_OFFSET] != 0.0) ||
++        (r_layer.Has(SHELL_OFFSET) && r_layer[SHELL_OFFSET] != 0.0))
++        << "MITC4 local EAS requires a centered section, element " << this->Id();
++    KRATOS_ERROR_IF(r_properties.Has(SHEAR_MODULUS_YZ) || r_properties.Has(SHEAR_MODULUS_XZ) ||
++                    r_layer.Has(SHEAR_MODULUS_YZ) || r_layer.Has(SHEAR_MODULUS_XZ))
++        << "MITC4 local EAS requires isotropic shear moduli, element " << this->Id();
++    const auto& r_double_variables = KratosComponents<Variable<double>>::GetComponents();
++    const auto hardening = r_double_variables.find("SHELL_CL_ISOTROPIC_HARDENING_MODULUS");
++    KRATOS_ERROR_IF(hardening != r_double_variables.end() &&
++        r_layer.Has(*hardening->second) && r_layer[*hardening->second] != 0.0)
++        << "MITC4 local EAS requires zero isotropic hardening in the qualified material scope, element "
++        << this->Id();
++    const auto value_or_zero = [](const Properties& rProps, const Variable<double>& rVariable) {
++        return rProps.Has(rVariable) ? rProps[rVariable] : 0.0;
++    };
++    const auto& r_int_variables = KratosComponents<Variable<int>>::GetComponents();
++    const auto points = r_int_variables.find("SHELL_CL_SECTION_THICKNESS_POINTS");
++    const double thickness_points = points != r_int_variables.end() && r_properties.Has(*points->second)
++        ? r_properties[*points->second] : 0.0;
++    return {r_layer[YOUNG_MODULUS], r_layer[POISSON_RATIO], r_properties[THICKNESS],
++        r_properties[MITC4_EAS_REFERENCE_RESULTANT], value_or_zero(r_layer, YIELD_STRESS),
++        value_or_zero(r_properties, DENSITY), value_or_zero(r_layer, DENSITY),
++        value_or_zero(r_properties, YOUNG_MODULUS), value_or_zero(r_properties, POISSON_RATIO),
++        value_or_zero(r_properties, SHEAR_MODULUS_YZ), value_or_zero(r_properties, SHEAR_MODULUS_XZ),
++        value_or_zero(r_layer, SHEAR_MODULUS_YZ), value_or_zero(r_layer, SHEAR_MODULUS_XZ),
++        value_or_zero(r_properties, YIELD_STRESS), thickness_points, stabilization};
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo& rProcessInfo)
++{
++    KRATOS_ERROR_IF(TKinematics != ShellKinematics::LINEAR)
++        << "MITC4 local EAS is supported only with linear kinematics, element " << this->Id();
++    KRATOS_ERROR_IF(ParallelEnvironment::GetDefaultDataCommunicator().IsDistributed() ||
++                    ParallelUtilities::GetNumThreads() != 1)
++        << "MITC4 local EAS requires a single serial rank and thread, element " << this->Id();
++
++    const auto& r_geometry = GetGeometry();
++    KRATOS_ERROR_IF(r_geometry.PointsNumber() != 4 || r_geometry.IntegrationPointsNumber() != 4)
++        << "MITC4 local EAS requires four nodes and four Gauss points, element " << this->Id();
++    auto p_state = std::make_unique<LocalEASState>();
++    p_state->Coordinates = GetLocalEASReferenceCoordinates();
++    p_state->Configuration = GetLocalEASConfiguration();
++    p_state->pProperties = this->pGetProperties();
++    p_state->pSection = GetProperties()[CONSTITUTIVE_LAW];
++    const auto& r_layer = *GetProperties().GetSubProperties().begin();
++    p_state->pLayer = r_layer[CONSTITUTIVE_LAW];
++    KRATOS_ERROR_IF_NOT(p_state->pSection && p_state->pLayer)
++        << "MITC4 local EAS requires registered section and layer laws, element " << this->Id();
++
++    const auto& r_section = *p_state->pSection;
++    const auto& r_material = *p_state->pLayer;
++    const bool five_component = IsRegisteredLaw(r_section, "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw") &&
++        IsRegisteredLaw(r_material, "PlaneStressJ2Projected5DLaw");
++    const bool elastic = IsRegisteredLaw(r_material, "LinearElasticPlaneStress2DLaw");
++    const bool legacy = IsRegisteredLaw(r_section, "ThicknessIntegratedIsotropicConstitutiveLaw") &&
++        (elastic || IsRegisteredLaw(r_material, "PlaneStressJ2ProjectedLaw") ||
++         IsRegisteredLaw(r_material, "PlaneStressJ2ElastoPlasticLaw"));
++    KRATOS_ERROR_IF_NOT(five_component || legacy)
++        << "MITC4 local EAS requires the qualified five-component or supported legacy isotropic section, "
++        << "element " << this->Id() << ", section " << r_section.Info() << ", layer " << r_material.Info();
++    for (const auto& p_law : mConstitutiveLawVector) {
++        KRATOS_ERROR_IF(p_law->RequiresInitializeMaterialResponse() || p_law->GetStrainSize() != 8)
++            << "MITC4 local EAS requires an eight-component section with stateless trial response, element "
++            << this->Id();
++        p_law->Check(GetProperties(), r_geometry, rProcessInfo);
++    }
++
++    const auto& r_config = p_state->Configuration;
++    const double young = r_config[0];
++    const double poisson = r_config[1];
++    const double thickness = r_config[2];
++    const double resultant = r_config[3];
++    const double yield_stress = r_config[4];
++    const double stabilization = r_config.back();
++    KRATOS_ERROR_IF_NOT(std::all_of(r_config.begin(), r_config.end(), [](double Value) {
++            return std::isfinite(Value);
++        }) && young > 0.0 && poisson > -1.0 && poisson < 0.5 && thickness > 0.0 && resultant > 0.0)
++        << "MITC4 local EAS requires finite reference elastic data and a positive reference resultant, element "
++        << this->Id();
++    KRATOS_ERROR_IF(!elastic && (yield_stress <= 0.0 ||
++        std::abs(resultant - yield_stress*thickness) > 1e-14 * resultant))
++        << "MITC4_EAS_REFERENCE_RESULTANT must equal YIELD_STRESS * THICKNESS, element " << this->Id();
++
++    // Check convexity and coplanarity before constructing the reference shell frame.
++    std::array<array_1d<double, 3>, 4> edges;
++    double length = 0.0;
++    for (std::size_t i = 0; i < edges.size(); ++i) {
++        edges[i] = r_geometry[(i+1)%4].GetInitialPosition() - r_geometry[i].GetInitialPosition();
++        length = std::max(length, norm_2(edges[i]));
++    }
++    array_1d<double, 3> normal;
++    MathUtils<double>::CrossProduct(normal, edges[0], edges[1]);
++    const double normal_length = norm_2(normal);
++    KRATOS_ERROR_IF_NOT(std::isfinite(length) && normal_length > 1e-12*length*length)
++        << "MITC4 local EAS requires a nondegenerate planar quadrilateral, element " << this->Id();
++    normal /= normal_length;
++    for (std::size_t i = 0; i < edges.size(); ++i) {
++        array_1d<double, 3> corner;
++        MathUtils<double>::CrossProduct(corner, edges[i], edges[(i+1)%4]);
++        KRATOS_ERROR_IF_NOT(inner_prod(normal, corner) > 1e-12*length*length &&
++            std::abs(inner_prod(normal, edges[i])) <= 1e-12*length)
++            << "MITC4 local EAS requires a convex planar quadrilateral, element " << this->Id();
++    }
++
++    const auto frame = this->mpCoordinateTransformation->CreateReferenceCoordinateSystem();
++    KRATOS_ERROR_IF(frame.IsWarped()) << "MITC4 local EAS excludes warped geometry, element " << this->Id();
++    const MITC4Params shear_parameters(frame);
++    EASOperatorStorage scratch;
++    EASOperator eas(frame, scratch);
++    Matrix elastic_membrane = ZeroMatrix(3, 3);
++    const double axial = young * thickness / (1.0 - poisson*poisson);
++    elastic_membrane(0, 0) = elastic_membrane(1, 1) = axial;
++    elastic_membrane(0, 1) = elastic_membrane(1, 0) = poisson * axial;
++    elastic_membrane(2, 2) = 0.5 * (1.0 - poisson) * axial;
++    Vector elastic_diagonal = ZeroVector(5);
++    double weight_squared = 0.0;
++    double interpolation_squared = 0.0;
++    for (std::size_t i = 0; i < p_state->Points.size(); ++i) {
++        auto& r_point = p_state->Points[i];
++        const auto& r_gp = r_geometry.IntegrationPoints()[i];
++        ShellUtilities::JacobianOperator jacobian;
++        jacobian.Calculate(frame, r_geometry.ShapeFunctionLocalGradient(i));
++        r_point.Weight = r_gp.Weight() * jacobian.Determinant();
++        KRATOS_ERROR_IF_NOT(std::isfinite(r_point.Weight) && r_point.Weight > 0.0)
++            << "MITC4 local EAS requires positive Gauss weights, element " << this->Id();
++        r_point.B.clear();
++        r_point.DrillingRow.clear();
++        const Vector shape = row(r_geometry.ShapeFunctionsValues(), i);
++        CalculateBMatrix(r_gp.X(), r_gp.Y(), jacobian, shear_parameters, shape, r_point.B, r_point.DrillingRow);
++        if (stabilization > 0.0) {
++            // For a centered isotropic section the stock elastic combination
++            // 0.2*(C00 - 2*C01 + C11 + C22) reduces to the membrane C22 = G*h.
++            r_point.DrillingCoefficient = stabilization * r_point.Weight * elastic_membrane(2, 2);
++            KRATOS_ERROR_IF_NOT(IsFinite(r_point.DrillingRow) &&
++                std::isfinite(r_point.DrillingCoefficient) && r_point.DrillingCoefficient > 0.0)
++                << "MITC4 local EAS has invalid reference drilling data, element " << this->Id();
++        }
++        const Matrix& r_g = eas.CalculateInterpolation(r_gp.X(), r_gp.Y(), jacobian);
++        r_point.G.clear();
++        noalias(project(r_point.G, range(0, 3), range::all())) = r_g;
++        KRATOS_ERROR_IF_NOT(IsFinite(r_point.B) && IsFinite(r_point.G))
++            << "MITC4 local EAS has nonfinite interpolation, element " << this->Id();
++        weight_squared += r_point.Weight*r_point.Weight;
++        const double g_norm = norm_frobenius(r_g);
++        interpolation_squared += g_norm*g_norm;
++        const Matrix cg = prod(elastic_membrane, r_g);
++        for (std::size_t j = 0; j < 5; ++j) {
++            elastic_diagonal[j] += r_point.Weight * inner_prod(column(r_g, j), column(cg, j));
++        }
++    }
++    for (std::size_t i = 0; i < 5; ++i) {
++        KRATOS_ERROR_IF_NOT(std::isfinite(elastic_diagonal[i]) && elastic_diagonal[i] > 0.0)
++            << "MITC4 local EAS has an invalid elastic scale, element " << this->Id();
++        p_state->Scaling[i] = 1.0 / std::sqrt(elastic_diagonal[i]);
++    }
++    p_state->ReferenceScale = std::max(1.0, resultant * std::sqrt(weight_squared) * std::sqrt(interpolation_squared));
++    KRATOS_ERROR_IF_NOT(std::isfinite(p_state->ReferenceScale) && IsFinite(p_state->Scaling))
++        << "MITC4 local EAS has a nonfinite residual or elastic scale, element " << this->Id();
++    mEASStorage.residual.clear();
++    mEASStorage.Hinv.clear();
++    mEASStorage.L.clear();
++    mpLocalEAS = std::move(p_state);
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const
++{
++    const auto& r_properties = GetProperties();
++    KRATOS_ERROR_IF_NOT(mpLocalEAS && mpLocalEAS->pProperties.get() == &r_properties &&
++        GetLocalEASConfiguration() == mpLocalEAS->Configuration &&
++        r_properties[CONSTITUTIVE_LAW] == mpLocalEAS->pSection &&
++        (*r_properties.GetSubProperties().begin())[CONSTITUTIVE_LAW] == mpLocalEAS->pLayer &&
++        GetLocalEASReferenceCoordinates() == mpLocalEAS->Coordinates)
++        << "MITC4 local EAS reference geometry or section configuration changed. Recreate element " << this->Id();
++}
++
++template <ShellKinematics TKinematics>
++bool MITCThickShellElement3D4N<TKinematics>::IsCurrentLocalEASTrial(const ProcessInfo& rProcessInfo) const
++{
++    if (!mpLocalEAS || !mpLocalEAS->StepOpen || !mpLocalEAS->Trial) {
++        return false;
++    }
++    const auto& r_trial = *mpLocalEAS->Trial;
++    Vector target(24);
++    this->GetValuesVector(target, 0);
++    return r_trial.Step == rProcessInfo[STEP] && r_trial.Generation == mpLocalEAS->Generation &&
++        std::equal(target.begin(), target.end(), r_trial.Target.begin(), r_trial.Target.end());
++}
++
++template <ShellKinematics TKinematics>
++Element::Pointer MITCThickShellElement3D4N<TKinematics>::Clone(
++    IndexType NewId, const NodesArrayType& rNodes) const
++{
++    KRATOS_ERROR_IF(UsesLocalEAS()) << "MITC4 local EAS does not support initialized element cloning.";
++    return Element::Clone(NewId, rNodes);
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::ResetConstitutiveLaw()
++{
++    if (mpLocalEAS) {
++        mpLocalEAS->Trial.reset();
++    }
++    KRATOS_ERROR_IF(UsesLocalEAS()) << "MITC4 local EAS material reset requires a fresh element.";
++    BaseType::ResetConstitutiveLaw();
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::Calculate(
++    const Variable<Vector>& rVariable, Vector& rOutput, const ProcessInfo& rProcessInfo)
++{
++    if (rVariable != MITC4_EAS_ACCEPTANCE) {
++        Element::Calculate(rVariable, rOutput, rProcessInfo);
++        return;
++    }
++    KRATOS_ERROR_IF_NOT(mpLocalEAS && mpLocalEAS->StepOpen)
++        << "MITC4 local EAS acceptance requires an initialized open step, element " << this->Id();
++    if (!IsCurrentLocalEASTrial(rProcessInfo)) {
++        Matrix lhs;
++        Vector rhs;
++        CalculateLocalEAS(lhs, rhs, rProcessInfo, false, true);
++    }
++    // Move the candidate out so any validation or output failure invalidates the slot.
++    auto trial = std::move(*mpLocalEAS->Trial);
++    mpLocalEAS->Trial.reset();
++    CheckLocalEASConfiguration();
++    rOutput = trial.Diagnostics;
++    trial.Authorized = true;
++    mpLocalEAS->Trial.emplace(std::move(trial));
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::SetValuesOnIntegrationPoints(
++    const Variable<Vector>& rVariable, const std::vector<Vector>& rValues,
++    const ProcessInfo& rProcessInfo)
++{
++    if (rVariable != MITC4_EAS_ACCEPTANCE) {
++        BaseType::SetValuesOnIntegrationPoints(rVariable, rValues, rProcessInfo);
++        return;
++    }
++    KRATOS_ERROR_IF_NOT(std::all_of(rValues.begin(), rValues.end(),
++        [](const Vector& rValue) { return rValue.empty(); }))
++        << "MITC4 local EAS rejection takes empty values.";
++    if (mpLocalEAS) {
++        mpLocalEAS->Trial.reset();
++        mpLocalEAS->StepOpen = false;
++        mpLocalEAS->Rejected = true;
++    }
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::CalculateLocalEAS(
++    Matrix& rLHS, Vector& rRHS, const ProcessInfo& rProcessInfo, bool CalculateStiffness, bool CalculateResidual)
++{
++    KRATOS_ERROR_IF_NOT(mpLocalEAS) << "Initialize MITC4 local EAS before assembly, element " << this->Id();
++    auto& r_state = *mpLocalEAS;
++    r_state.Trial.reset();
++    CheckLocalEASConfiguration();
++    KRATOS_ERROR_IF_NOT(r_state.StepOpen && r_state.Step == rProcessInfo[STEP])
++        << "MITC4 local EAS assembly requires the current step to be open, element " << this->Id();
++
++    LocalEASTrial trial;
++    trial.Step = r_state.Step;
++    trial.Generation = r_state.Generation;
++    this->GetValuesVector(trial.Target, 0);
++    trial.Alpha = mEASStorage.alpha_converged;
++    const auto frame = this->mpCoordinateTransformation->CreateLocalCoordinateSystem();
++    const Vector local_target = this->mpCoordinateTransformation->CalculateLocalDisplacements(frame, trial.Target);
++    const double tolerance = 1.0e-9 + 5.0e-13*r_state.ReferenceScale;
++    int corrections = 0;
++    int integrations = 0;
++    int evaluations = 0;
++    double residual_norm = std::numeric_limits<double>::quiet_NaN();
++
++    const auto context = [&](const EnhancedSystem& rSystem) {
++        std::ostringstream message;
++        message << std::setprecision(std::numeric_limits<double>::max_digits10);
++        message << "MITC4 local EAS, element " << this->Id() << ", step " << trial.Step
++            << ", global iteration " << rProcessInfo[NL_ITERATION_NUMBER] << ", corrections " << corrections
++            << ", target " << trial.Target << ", residual " << residual_norm << ", tolerance " << tolerance
++            << ", singular values " << rSystem.SingularValues << ", rank " << rSystem.Rank
++            << ", condition " << rSystem.Condition << ", factored " << rSystem.Factored;
++        for (const double error : rSystem.BackwardErrors) {
++            message << ", backward error " << error;
++        }
++        return message.str();
++    };
++
++    std::array<Vector, 4> physical_strains;
++    for (std::size_t i = 0; i < r_state.Points.size(); ++i) {
++        physical_strains[i] = prod(r_state.Points[i].B, local_target);
++    }
++    auto& r_geometry = GetGeometry();
++    ShellCrossSection::SectionParameters parameters(r_geometry, GetProperties(), rProcessInfo);
++    Vector ra(5);
++    Matrix h(5, 5);
++    EnhancedSystem system;
++    const auto evaluate = [&](const Vector& rAlpha) {
++        ++evaluations;
++        ra.clear();
++        h.clear();
++        residual_norm = std::numeric_limits<double>::quiet_NaN();
++        system = EnhancedSystem{};
++        KRATOS_ERROR_IF_NOT(IsFinite(rAlpha) && IsFinite(trial.Target))
++            << context(system) << ": nonfinite nodal target or enhanced candidate.";
++        for (std::size_t i = 0; i < r_state.Points.size(); ++i) {
++            const auto& r_point = r_state.Points[i];
++            auto& r_strain = trial.Strains[i];
++            auto& r_stress = trial.Stresses[i];
++            auto& r_tangent = trial.Tangents[i];
++            r_strain = physical_strains[i] + prod(r_point.G, rAlpha);
++            r_stress = ScalarVector(8, std::numeric_limits<double>::quiet_NaN());
++            r_tangent = ScalarMatrix(8, 8, std::numeric_limits<double>::quiet_NaN());
++            KRATOS_ERROR_IF_NOT(IsFinite(r_strain)) << context(system) << ": nonfinite strain at surface point " << i;
++            parameters.SetGeneralizedStrainVector(r_strain);
++            parameters.SetGeneralizedStressVector(r_stress);
++            parameters.SetConstitutiveMatrix(r_tangent);
++            ++integrations;
++            try {
++                CalculateMaterialResponse(parameters, i, true, true, rProcessInfo);
++            } catch (const std::exception& rError) {
++                KRATOS_ERROR << context(system) << ": invalid response at surface point " << i << ": " << rError.what();
++            }
++            KRATOS_ERROR_IF_NOT(r_stress.size() == 8 && r_tangent.size1() == 8 && r_tangent.size2() == 8 &&
++                IsFinite(r_stress) && IsFinite(r_tangent))
++                << context(system) << ": nonfinite or invalid section output at surface point " << i;
++            const Matrix gtc = prod(trans(r_point.G), r_tangent);
++            noalias(h) += r_point.Weight * prod(gtc, r_point.G);
++            noalias(ra) += r_point.Weight * prod(trans(r_point.G), r_stress);
++        }
++        residual_norm = norm_2(ra);
++        KRATOS_ERROR_IF_NOT(std::isfinite(residual_norm)) << context(system) << ": nonfinite enhanced residual.";
++        KRATOS_ERROR_IF_NOT(system.Factor(h, r_state.Scaling)) << context(system) << ": " << system.Reason;
++    };
++
++    evaluate(trial.Alpha);
++    while (true) {
++        Vector entry(20, 0.0);
++        entry[0] = corrections;
++        entry[1] = residual_norm;
++        entry[2] = system.Condition;
++        for (std::size_t i = 0; i < 5; ++i) {
++            entry[3+i] = trial.Alpha[i];
++            entry[8+i] = system.SingularValues[i];
++        }
++        if (residual_norm <= tolerance) {
++            trial.NewtonHistory.push_back(std::move(entry));
++            break;
++        }
++        KRATOS_ERROR_IF(corrections == EASMaxCorrections)
++            << context(system) << ": local Newton correction limit reached.";
++        Vector correction;
++        const Vector rhs = -ra;
++        KRATOS_ERROR_IF_NOT(system.Solve(rhs, r_state.Scaling, correction))
++            << context(system) << ": " << system.Reason;
++        entry[13] = system.BackwardErrors.back();
++        const double previous_norm = residual_norm;
++        const Vector seed = trial.Alpha;
++        bool decreased = false;
++        for (int cut = 0; cut < EASMaxTrials; ++cut) {
++            const double fraction = std::ldexp(1.0, -cut);
++            const Vector candidate = seed + fraction * correction;
++            evaluate(candidate);
++            decreased = residual_norm < previous_norm;
++            Vector attempt(5);
++            attempt[0] = corrections;
++            attempt[1] = fraction;
++            attempt[2] = residual_norm;
++            attempt[3] = decreased;
++            attempt[4] = system.Condition;
++            trial.GlobalizationHistory.push_back(std::move(attempt));
++            if (decreased) {
++                trial.Alpha = candidate;
++                entry[14] = fraction;
++                break;
++            }
++        }
++        KRATOS_ERROR_IF_NOT(decreased) << context(system) << ": local globalization exhausted.";
++        for (std::size_t i = 0; i < 5; ++i) {
++            entry[15+i] = correction[i];
++        }
++        trial.NewtonHistory.push_back(std::move(entry));
++        ++corrections;
++    }
++
++    Matrix lhs = ZeroMatrix(24, 24);
++    Matrix kua = ZeroMatrix(24, 5);
++    Matrix kau = ZeroMatrix(5, 24);
++    Vector rhs = ZeroVector(24);
++    array_1d<double, 4> weights;
++    for (std::size_t i = 0; i < r_state.Points.size(); ++i) {
++        const auto& r_point = r_state.Points[i];
++        const Matrix btc = prod(trans(r_point.B), trial.Tangents[i]);
++        const Matrix gtc = prod(trans(r_point.G), trial.Tangents[i]);
++        weights[i] = r_point.Weight;
++        noalias(lhs) += weights[i] * prod(btc, r_point.B);
++        noalias(kua) += weights[i] * prod(btc, r_point.G);
++        noalias(kau) += weights[i] * prod(gtc, r_point.B);
++        noalias(rhs) -= weights[i] * prod(trans(r_point.B), trial.Stresses[i]);
++    }
++    Matrix sensitivity(5, 24);
++    for (std::size_t j = 0; j < 24; ++j) {
++        Vector x;
++        const Vector b = column(kau, j);
++        KRATOS_ERROR_IF_NOT(system.Solve(b, r_state.Scaling, x))
++            << context(system) << ": coupling column " << j << ": " << system.Reason;
++        noalias(column(sensitivity, j)) = x;
++    }
++    noalias(lhs) -= prod(kua, sensitivity);
++    if (r_state.Configuration.back() > 0.0) {
++        for (const auto& r_point : r_state.Points) {
++            const auto& r_b = r_point.DrillingRow;
++            const double k = r_point.DrillingCoefficient;
++            // First and second derivatives of 0.5*k*(b*u)^2. RHS is external minus internal force.
++            if (CalculateResidual) {
++                noalias(rhs) -= (k * inner_prod(r_b, local_target)) * r_b;
++            }
++            if (CalculateStiffness) {
++                noalias(lhs) += outer_prod(k * r_b, r_b);
++            }
++        }
++    }
++    this->mpCoordinateTransformation->FinalizeCalculations(frame, trial.Target, local_target, lhs, rhs, true, true);
++    AddBodyForces(weights, rhs);
++    KRATOS_ERROR_IF_NOT(IsFinite(lhs) && IsFinite(rhs)) << context(system) << ": nonfinite condensed response.";
++
++    auto& r_diagnostics = trial.Diagnostics;
++    r_diagnostics.resize(43, false);
++    r_diagnostics[0] = residual_norm;
++    r_diagnostics[1] = r_state.ReferenceScale;
++    r_diagnostics[2] = tolerance;
++    r_diagnostics[3] = residual_norm / tolerance;
++    r_diagnostics[4] = corrections;
++    r_diagnostics[5] = integrations;
++    r_diagnostics[6] = evaluations;
++    r_diagnostics[7] = system.Rank;
++    r_diagnostics[8] = system.Condition;
++    r_diagnostics[9] = system.Factored;
++    r_diagnostics[10] = trial.Step;
++    r_diagnostics[11] = trial.Generation;
++    r_diagnostics[12] = r_state.AcceptedStep;
++    r_diagnostics[13] = trial.NewtonHistory.size();
++    std::copy(system.SingularValues.begin(), system.SingularValues.end(), r_diagnostics.begin()+14);
++    std::copy(system.BackwardErrors.begin(), system.BackwardErrors.end(), r_diagnostics.begin()+19);
++    if (CalculateStiffness) {
++        rLHS.swap(lhs);
++    }
++    if (CalculateResidual) {
++        rRHS.swap(rhs);
++    }
++    r_state.Trial.emplace(std::move(trial));
++}
++
++template <ShellKinematics TKinematics>
++void MITCThickShellElement3D4N<TKinematics>::FinalizeLocalEAS(const ProcessInfo& rProcessInfo)
++{
++    KRATOS_ERROR_IF_NOT(mpLocalEAS) << "Initialize MITC4 local EAS before finalization, element " << this->Id();
++    const bool valid = IsCurrentLocalEASTrial(rProcessInfo) && mpLocalEAS->Trial->Authorized;
++    if (!valid) {
++        mpLocalEAS->Trial.reset();
++        KRATOS_ERROR << "MITC4 local EAS requires pre-finalization authorization at the actual target, element "
++            << this->Id();
++    }
++    auto trial = std::move(*mpLocalEAS->Trial);
++    mpLocalEAS->Trial.reset();
++    mpLocalEAS->StepOpen = false;
++    CheckLocalEASConfiguration();
++    ShellCrossSection::SectionParameters parameters(GetGeometry(), GetProperties(), rProcessInfo);
++    for (std::size_t i = 0; i < trial.Strains.size(); ++i) {
++        if (mConstitutiveLawVector[i]->RequiresFinalizeMaterialResponse()) {
++            parameters.SetGeneralizedStrainVector(trial.Strains[i]);
++            parameters.SetGeneralizedStressVector(trial.Stresses[i]);
++            parameters.SetConstitutiveMatrix(trial.Tangents[i]);
++            FinalizeMaterialResponse(parameters, i, rProcessInfo);
++        }
++    }
++    BaseType::FinalizeSolutionStep(rProcessInfo);
++    noalias(mEASStorage.alpha_converged) = trial.Alpha;
++    const auto frame = this->mpCoordinateTransformation->CreateReferenceCoordinateSystem();
++    noalias(mEASStorage.displ_converged) =
++        this->mpCoordinateTransformation->CalculateLocalDisplacements(frame, trial.Target);
++    noalias(mEASStorage.alpha) = mEASStorage.alpha_converged;
++    noalias(mEASStorage.displ) = mEASStorage.displ_converged;
++    mpLocalEAS->AcceptedStep = trial.Step;
++    ++mpLocalEAS->Generation;
++}
++
++template <ShellKinematics TKinematics>
+ void MITCThickShellElement3D4N<TKinematics>::AddBodyForces(const array_1d<double,4>& dA, VectorType& rRightHandSideVector)
+ {
+     KRATOS_TRY
+@@ -1249,7 +1985,9 @@
+ template <ShellKinematics TKinematics>
+ void MITCThickShellElement3D4N<TKinematics>::load(Serializer& rSerializer)
+ {
++    mpLocalEAS.reset();
+     KRATOS_SERIALIZE_LOAD_BASE_CLASS(rSerializer, BaseType);
++    KRATOS_ERROR_IF(UsesLocalEAS()) << "MITC4 local EAS does not support structural restart.";
+     rSerializer.load("EAS", mEASStorage);
+     rSerializer.load("ConstitutiveLawVector", mConstitutiveLawVector);
+ }
+diff --git a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
+--- a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
++++ b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
+@@ -14,6 +14,9 @@
+ 
+ 
+ // System includes
++#include <array>
++#include <memory>
++#include <optional>
+ #include <type_traits>
+ 
+ // External includes
+@@ -26,6 +29,9 @@
+ 
+ namespace Kratos
+ {
++
++/// Register the experimental activation and pre-finalization diagnostic.
++void RegisterMITC4LocalEASVariables();
+ 
+ ///@name Kratos Globals
+ ///@{
+@@ -134,6 +140,7 @@
+     public:
+ 
+         friend class EASOperator;
++        friend class MITCThickShellElement3D4N;
+ 
+         typedef Element::GeometryType GeometryType;
+ 
+@@ -201,6 +208,9 @@
+          * after the standard strain-displacement matrix has been computed, as well as the standard
+          * generalized strains, but before the computation of the constitutive laws.
+          */
++        const Matrix& CalculateInterpolation(double Xi, double Eta,
++            const ShellUtilities::JacobianOperator& rJacobian);
++
+         inline void GaussPointComputation_Step1(double xi, double eta, const ShellUtilities::JacobianOperator& jac,
+                                                 Vector& generalizedStrains,
+                                                 EASOperatorStorage& storage);
+@@ -308,6 +318,18 @@
+      */
+     void FinalizeSolutionStep(const ProcessInfo& rCurrentProcessInfo) override;
+ 
++    Element::Pointer Clone(IndexType NewId, const NodesArrayType& rNodes) const override;
++
++    void ResetConstitutiveLaw() override;
++
++    using BaseType::Calculate;
++    void Calculate(const Variable<Vector>& rVariable, Vector& rOutput,
++                   const ProcessInfo& rCurrentProcessInfo) override;
++
++    using BaseType::SetValuesOnIntegrationPoints;
++    void SetValuesOnIntegrationPoints(const Variable<Vector>& rVariable,
++        const std::vector<Vector>& rValues, const ProcessInfo& rCurrentProcessInfo) override;
++
+     // More results calculation on integration points to interface with python
+ 
+     using BaseType::CalculateOnIntegrationPoints;
+@@ -572,6 +594,59 @@
+     ///@name Member Variables
+     ///@{
+ 
++    struct LocalEASPoint
++    {
++        Matrix B{8, 24};
++        Matrix G{8, 5};
++        Vector DrillingRow{24};
++        double DrillingCoefficient = 0.0;
++        double Weight = 0.0;
++    };
++
++    struct LocalEASTrial
++    {
++        Vector Target{24};
++        Vector Alpha{5};
++        std::array<Vector, 4> Strains;
++        std::array<Vector, 4> Stresses;
++        std::array<Matrix, 4> Tangents;
++        std::vector<Vector> NewtonHistory;
++        std::vector<Vector> GlobalizationHistory;
++        Vector Diagnostics;
++        int Step = 0;
++        std::size_t Generation = 0;
++        bool Authorized = false;
++    };
++
++    struct LocalEASState
++    {
++        PropertiesType::Pointer pProperties;
++        ConstitutiveLaw::Pointer pSection;
++        ConstitutiveLaw::Pointer pLayer;
++        std::array<double, 12> Coordinates;
++        std::array<double, 16> Configuration;
++        std::array<LocalEASPoint, 4> Points;
++        Vector Scaling{5};
++        double ReferenceScale = 0.0;
++        int Step = 0;
++        int AcceptedStep = 0;
++        std::size_t Generation = 0;
++        bool StepOpen = false;
++        bool Rejected = false;
++        std::optional<LocalEASTrial> Trial;
++    };
++
++    bool UsesLocalEAS() const;
++    std::array<double, 12> GetLocalEASReferenceCoordinates() const;
++    std::array<double, 16> GetLocalEASConfiguration() const;
++    void InitializeLocalEAS(const ProcessInfo& rProcessInfo);
++    void CheckLocalEASConfiguration() const;
++    bool IsCurrentLocalEASTrial(const ProcessInfo& rProcessInfo) const;
++    void CalculateLocalEAS(Matrix& rLHS, Vector& rRHS, const ProcessInfo& rProcessInfo,
++                           bool CalculateStiffness, bool CalculateResidual);
++    void FinalizeLocalEAS(const ProcessInfo& rProcessInfo);
++
++    std::unique_ptr<LocalEASState> mpLocalEAS;
+     EASOperatorStorage mEASStorage; /// The storage instance for the EAS Operator
+     std::vector<ConstitutiveLaw::Pointer> mConstitutiveLawVector; /// The vector containing the constitutive laws
+ 
+diff --git a/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp b/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp
+--- a/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp
++++ b/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp
+@@ -314,6 +314,8 @@
+                     << "Initializing KratosStructuralMechanicsApplication..." << std::endl;
+ 
+     // General pourpose
++    RegisterMITC4LocalEASVariables();
++
+     KRATOS_REGISTER_VARIABLE(INTEGRATION_ORDER); // The integration order considered on the element
+     KRATOS_REGISTER_VARIABLE(LOCAL_MATERIAL_AXIS_1);
+     KRATOS_REGISTER_VARIABLE(LOCAL_MATERIAL_AXIS_2);

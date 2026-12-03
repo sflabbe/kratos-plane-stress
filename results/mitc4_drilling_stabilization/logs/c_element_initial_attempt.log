@@ -1,0 +1,5 @@
+$ overlay /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay scripts.task07bc1c.campaign /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/data/c_element
+Verified 14 mapped libraries for scripts.task07bc1c.campaign in /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay
+scripts/task07bc1c/run.sh: line 14: 77147 Segmentation fault      ( local library="$1" module="$2" data="$3"; shift 3; export TASK07BC1B_OVERLAY="$library" TASK07BC1B_BASELINE_MAP="$out/runtime/A.json"; export PYTHONPATH="$library:$PYTHONPATH" LD_LIBRARY_PATH="$library:$LD_LIBRARY_PATH"; python3 -m scripts.task07bc1b.runtime "$module" "$data" "$@" )
+
+exit_status=139

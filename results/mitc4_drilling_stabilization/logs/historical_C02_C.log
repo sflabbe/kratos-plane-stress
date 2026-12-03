@@ -1,0 +1,3 @@
+$ bash scripts/task07bc1a/run_lifecycle.sh /mnt/c/Users/sflab/kratos-plane-stress/results/mitc4_drilling_stabilization /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/contact_guard
+
+exit_status=0

@@ -174,7 +174,7 @@ def evaluate(ev, geom, case, prefix=None, target=None, fd=True):
     return status
 
 
-def rank_controls(ev):
+def rank_controls(ev, stabilization=0.0):
     xy = nodes("square")
     ops = Operators(xy)
     ref = Reference(ops)
@@ -186,7 +186,7 @@ def rank_controls(ev):
         block = ref.assemble(target, np.zeros(5))
         singular = np.linalg.svd(block.haa*np.outer(scale, scale), compute_uv=False)
         rank = int(np.sum(singular > 1e-10*singular[0]))
-        native = LocalElement(xy)
+        native = LocalElement(xy, stabilization)
         native.begin()
         native.set_target(target)
         eligible = rank == 5 and 5*np.finfo(float).eps*singular[0]/singular[-1] <= 1e-7

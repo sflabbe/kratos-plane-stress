@@ -1,0 +1,70 @@
+$ python3 -m scripts.task07bc1.solver_controls /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/baseline/S03_coupled_bending_shear --case S03_coupled_bending_shear
+S03_coupled_bending_shear, step 1, solver exception:
+Error: The following errors occured in a parallel region!
+Thread #0 caught exception: Error: Projected J2 plastic strain lost incompressibility.
+CalculateMaterialResponse
+CalculateAll
+
+
+in applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.cpp:238: PlaneStressJ2Projected5DLaw::State PlaneStressJ2Projected5DLaw::Integrate(ConstitutiveLaw::Parameters&, const Material&, Tangent*) const
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:441: void MITCThickShellElement3D4N<TKinematics>::CalculateMaterialResponse(ShellCrossSection::SectionParameters&, const SizeType&, bool, bool, const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR; SizeType = long unsigned int]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1079: void MITCThickShellElement3D4N<TKinematics>::CalculateAll(MatrixType&, VectorType&, const ProcessInfo&, bool, bool) [with ShellKinematics TKinematics = ShellKinematics::LINEAR; MatrixType = boost::numeric::ublas::matrix<double>; VectorType = boost::numeric::ublas::vector<double>]
+   kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h:258: void ResidualBasedIncrementalUpdateStaticScheme<TSparseSpace, TDenseSpace>::CalculateRHSContribution(Element&, LocalSystemVectorType&, EquationIdVectorType&, const ProcessInfo&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; LocalSystemVectorType = boost::numeric::ublas::vector<double>; EquationIdVectorType = vector<long unsigned int>]
+
+
+
+
+in kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h:1247: void ResidualBasedBlockBuilderAndSolver<TSparseSpace,...>::BuildRHSNoDirichlet(typename BaseType::TSchemeType::Pointer, ModelPart&, TSystemVectorType&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; typename BaseType::TSchemeType::Pointer = shared_ptr<Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > > >; TSchemeType = Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; TSystemVectorType = boost::numeric::ublas::vector<double>]
+   kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h:1249: void ResidualBasedBlockBuilderAndSolver<TSparseSpace,...>::BuildRHSNoDirichlet(typename BaseType::TSchemeType::Pointer, ModelPart&, TSystemVectorType&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; typename BaseType::TSchemeType::Pointer = shared_ptr<Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > > >; TSchemeType = Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; TSystemVectorType = boost::numeric::ublas::vector<double>]
+   kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h:722: void ResidualBasedBlockBuilderAndSolver<TSparseSpace,...>::BuildRHS(typename BaseType::TSchemeType::Pointer, ModelPart&, TSystemVectorType&) [with TSparseSpace = UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >; TDenseSpace = UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> >; TLinearSolver = LinearSolver<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; typename BaseType::TSchemeType::Pointer = shared_ptr<Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > > >; TSchemeType = Scheme<UblasSpace<double, boost::numeric::ublas::compressed_matrix<...>, boost::numeric::ublas::vector<double> >, UblasSpace<double, boost::numeric::ublas::matrix<double>, boost::numeric::ublas::vector<double> > >; TSystemVectorType = boost::numeric::ublas::vector<double>]
+
+S03_coupled_bending_shear: UNACCEPTED_STEP step=1 time=1.0 solver_result=False
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1/solver_controls.py", line 260, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1/solver_controls.py", line 255, in main
+    ev.flush(args.out)
+    ~~~~~~~~^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1/campaign.py", line 38, in flush
+    with (out / f"{name}.csv").open("w", newline="", encoding="utf-8") as file:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/baseline/S03_coupled_bending_shear/solver_inputs.csv'
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering ShellContactApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=1

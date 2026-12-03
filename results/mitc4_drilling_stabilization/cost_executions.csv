@@ -1,0 +1,3 @@
+execution,exit_status,log
+b_cost,0,logs/b_cost.log
+c_cost,0,logs/c_cost.log

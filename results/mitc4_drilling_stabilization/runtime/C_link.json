@@ -1,0 +1,18 @@
+[
+  {
+    "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+    "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  {
+    "path": "/mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay/libKratosStructuralMechanicsCore.so",
+    "sha256": "935f123fd8424bd7040348533a45dc6f886525dc1744c3785ee9c367b41e9ce9"
+  },
+  {
+    "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "sha256": "a84ed5a49d5000d998e431677208b90367a1bd1dcce88c362f7cd75f1c02b746"
+  },
+  {
+    "path": "/mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay/KratosStructuralMechanicsApplication.cpython-313-x86_64-linux-gnu.so",
+    "sha256": "d51a2d55615e744e3cdece5bc56fd6f3c9b6918029065419038b58adce000d8e"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "smooth_scaled_relative_limit": 1e-06,
+  "physical_work_ratio_limit": 0.01,
+  "physical_mode_stiffness_shift_limit": 0.02,
+  "rotation_nodal_scale": "sqrt(reference area) per element; sqrt(total area) per mesh",
+  "physical_work_scale": "max(accumulated absolute physical trapezoidal work, 1e-8 E h A)",
+  "drilling_work_screen": "max(current stored drilling energy, accumulated absolute drilling work)/physical work scale",
+  "enhanced_policy": "Exact B screens and tolerances",
+  "required_positive_drilling_rank": 4,
+  "near_zero_stiffness_threshold": "1e-10 times the scaled physical matrix norm",
+  "factor_input": "Explicit finite [0, 0.2]",
+  "normal_row_floor_N_per_mm": 0.42
+}

@@ -1,0 +1,2 @@
+case,step,status,committed_unchanged,accepted_alpha,output_count
+fail_fast_positive,1,PASS,True,"[0.0, 0.0, 0.0, 0.0, 0.0]",0

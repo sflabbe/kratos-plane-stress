@@ -1,0 +1,4 @@
+$ python3 -m scripts.task07bc1c.provenance patches /mnt/c/Users/sflab/kratos-plane-stress/results/mitc4_drilling_stabilization /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/candidate
+Both patches apply and produce identical source bytes
+
+exit_status=0

@@ -1,0 +1,4 @@
+$ gdb --batch -ex set\ pagination\ off -ex run -ex bt\ 24 --args python3 -m scripts.task07bc1b.runtime scripts.task07bc1c.campaign /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/data/c_debug --group virgin
+scripts/task07bc1c/run.sh: line 27: gdb: command not found
+
+exit_status=127

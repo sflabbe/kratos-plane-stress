@@ -28,10 +28,10 @@ def failure(action, message):
     raise AssertionError(f"Expected {message}")
 
 
-def order(ev):
+def order(ev, stabilization=0.0, configuration_error="STABILIZATION_FACTOR"):
     xy = nodes("distorted")
     ops = Operators(xy)
-    native = LocalElement(xy)
+    native = LocalElement(xy, stabilization)
     _, a = targets(ops, "P05")
     _, b = targets(ops, "P04")
     native.begin()
@@ -92,9 +92,9 @@ def order(ev):
            old_generation=int(snapshot["status"][11]), new_generation=int(accepted_trial["status"][11]),
            old_step=int(snapshot["status"][10]), new_step=int(accepted_trial["status"][10]))
 
-    native.props.SetValue(STABILIZATION, .1)
-    reason = failure(native.trial, "STABILIZATION_FACTOR")
-    native.props.SetValue(STABILIZATION, 0.0)
+    native.props.SetValue(STABILIZATION, .2 if stabilization == .1 else .1)
+    reason = failure(native.trial, configuration_error)
+    native.props.SetValue(STABILIZATION, stabilization)
     assert native.trial() is None
     ev.add("cache_identity_checks", check="configuration change", status="PASS", reason=reason)
     native.system()
@@ -106,7 +106,7 @@ def order(ev):
     assert native.trial() is None
     fresh_rhs = native.rhs()
     assert fingerprint(native) == accepted_history
-    control = LocalElement(xy)
+    control = LocalElement(xy, stabilization)
     control.begin()
     control.set_target(a)
     control.authorize()
@@ -175,8 +175,8 @@ def scope(ev, out):
 
 
 class MultiElementFixture(GuardedFixture):
-    def __init__(self, ev):
-        super().__init__(ev, ("two_elements", "square", "P05", (), 0., 0., 20, 1), observe=False)
+    def __init__(self, ev, stabilization=0.0):
+        super().__init__(ev, ("two_elements", "square", "P05", (), stabilization, 0., 20, 1), observe=False)
         self.steps.append(self.steps[-1].copy())
         # A separate parent property permits a failure on the second element.
         original = self.native.props
@@ -188,7 +188,7 @@ class MultiElementFixture(GuardedFixture):
         self.extra_props.SetValue(KM.CONSTITUTIVE_LAW,
             KM.KratosGlobals.GetConstitutiveLaw(N.SECTION_NAME).Clone())
         self.extra_props.SetValue(variables()[0], N.FY*N.THICKNESS)
-        self.extra_props.SetValue(STABILIZATION, 0.)
+        self.extra_props.SetValue(STABILIZATION, stabilization)
         for i, point in enumerate(nodes("square") + (30, 0, 0), 5):
             node = self.part.CreateNewNode(i, *point)
             for dof, reaction in zip(DOFS, REACTIONS, strict=True):
@@ -206,7 +206,7 @@ class MultiElementFixture(GuardedFixture):
         if self.step == 2:
             self.native.system()
             assert self.native.trial() is not None
-            self.extra_props.SetValue(STABILIZATION, .1)
+            self.extra_props.SetValue(STABILIZATION, .2 if self.factor == .1 else .1)
 
     def FinalizeSolutionStep(self):
         self.strategy.FinalizeSolutionStep()
@@ -217,8 +217,8 @@ class MultiElementFixture(GuardedFixture):
         self.process_finalizations += 1
 
 
-def aggregation(ev):
-    stage = MultiElementFixture(ev)
+def aggregation(ev, stabilization=0.0):
+    stage = MultiElementFixture(ev, stabilization)
     try:
         stage.RunSolutionLoop()
     except UnacceptedStep as error:

@@ -1,0 +1,32 @@
+$ overlay /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay scripts.task07bc1c.structure /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/data/c_structure
+Verified 14 mapped libraries for scripts.task07bc1c.structure in /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1b/runtime.py", line 51, in <module>
+    runpy.run_module(module, run_name="__main__")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 229, in run_module
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1c/structure.py", line 378, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1c/structure.py", line 364, in main
+    stage.RunSolutionLoop()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/taskc02/fail_fast.py", line 25, in RunSolutionLoop
+    self.FinalizeSolutionStep()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1c/structure.py", line 242, in FinalizeSolutionStep
+    layer_delta = layer - self.previous_layer
+                  ~~~~~~^~~~~~~~~~~~~~~~~~~~~
+ValueError: operands could not be broadcast together with shapes (1,0) (1,4,17,5) 
+Fatal Python error: Segmentation fault
+
+Current thread 0x000075bb59bae780 (most recent call first):
+  <no Python frame>
+
+Extension modules: numpy._core._multiarray_umath, numpy.linalg._umath_linalg (total: 2)
+scripts/task07bc1c/run.sh: line 16: 77324 Segmentation fault      ( local library="$1" module="$2" data="$3"; shift 3; export TASK07BC1B_OVERLAY="$library" TASK07BC1B_BASELINE_MAP="$out/runtime/A.json"; export PYTHONPATH="$library:$PYTHONPATH" LD_LIBRARY_PATH="$library:$LD_LIBRARY_PATH"; python3 -m scripts.task07bc1b.runtime "$module" "$data" "$@" )
+
+exit_status=139

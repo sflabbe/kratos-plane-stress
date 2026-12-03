@@ -1,0 +1,62 @@
+case,status,reason,factor,committed_unchanged
+implicit,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR and exactly one homogeneous sub-property, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1324: array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+negative,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1330: array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+NaN,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1330: array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+infinite,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1330: array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+out_of_range,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1330: array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+valid_explicit,PASS,,0.0,
+valid_explicit,PASS,,0.1,
+valid_explicit,PASS,,0.2,
+nonconvex,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires a convex planar quadrilateral, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1433: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+warped,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires a convex planar quadrilateral, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1433: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,
+corotational_experimental,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS is supported only with linear kinematics, element 2Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1364: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::NONLINEAR_COROTATIONAL]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::NONLINEAR_COROTATIONAL]
+",,
+committed_change_factor,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,True
+committed_change_thickness,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,True
+committed_change_modulus,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,True
+committed_change_poisson,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,True
+committed_change_reference_geometry,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS reference geometry or section configuration changed. Recreate element 1
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1502: void MITCThickShellElement3D4N<TKinematics>::CheckLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,True
+initialized_restart,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS does not support structural restart.
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1990: void MITCThickShellElement3D4N<TKinematics>::load(Serializer&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",,

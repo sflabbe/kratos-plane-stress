@@ -1,0 +1,209 @@
+$ overlay /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay scripts.task07bc1c.structure /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/data/c_structure
+Verified 14 mapped libraries for scripts.task07bc1c.structure in /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay
+S-C01/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C01/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C01/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C01/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C01/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C01/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C02/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C02/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C02/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C02/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C02/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C02/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C03/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C03/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C03/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C03/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C03/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C03/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C04/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C04/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C04/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C04/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C04/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C04/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C05/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C05/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C05/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C05/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C05/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C05/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C07/square/1/2.0 factor=0, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.001, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.001, rotations=free: accepted
+S-C07/square/1/2.0 factor=0.005, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.005, rotations=free: accepted
+S-C07/square/1/2.0 factor=0.02, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.02, rotations=free: accepted
+S-C07/square/1/2.0 factor=0.1, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.1, rotations=free: accepted
+S-C07/square/1/2.0 factor=0.2, rotations=constrained: accepted
+S-C07/square/1/2.0 factor=0.2, rotations=free: accepted
+S-C06/regular/2/1.0 factor=0, rotations=constrained: accepted
+S-C06/regular/2/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/2/1.0 factor=0.001, rotations=free: accepted
+S-C06/regular/2/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/2/1.0 factor=0.02, rotations=free: accepted
+S-C06/regular/2/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/2/1.0 factor=0.1, rotations=free: accepted
+S-C06/regular/2/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/2/1.0 factor=0.2, rotations=free: accepted
+S-C06/regular/2/2.0 factor=0, rotations=constrained: accepted
+S-C06/regular/2/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/2/2.0 factor=0.001, rotations=free: accepted
+S-C06/regular/2/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/2/2.0 factor=0.02, rotations=free: accepted
+S-C06/regular/2/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/2/2.0 factor=0.1, rotations=free: accepted
+S-C06/regular/2/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/2/2.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/2/1.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/2/1.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/2/2.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/2/2.0 factor=0.2, rotations=free: accepted
+S-C06/regular/3/1.0 factor=0, rotations=constrained: accepted
+S-C06/regular/3/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/3/1.0 factor=0.001, rotations=free: accepted
+S-C06/regular/3/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/3/1.0 factor=0.02, rotations=free: accepted
+S-C06/regular/3/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/3/1.0 factor=0.1, rotations=free: accepted
+S-C06/regular/3/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/3/1.0 factor=0.2, rotations=free: accepted
+S-C06/regular/3/2.0 factor=0, rotations=constrained: accepted
+S-C06/regular/3/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/3/2.0 factor=0.001, rotations=free: accepted
+S-C06/regular/3/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/3/2.0 factor=0.02, rotations=free: accepted
+S-C06/regular/3/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/3/2.0 factor=0.1, rotations=free: accepted
+S-C06/regular/3/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/3/2.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/3/1.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/3/1.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/3/2.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/3/2.0 factor=0.2, rotations=free: accepted
+S-C06/regular/4/1.0 factor=0, rotations=constrained: accepted
+S-C06/regular/4/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/4/1.0 factor=0.001, rotations=free: accepted
+S-C06/regular/4/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/4/1.0 factor=0.02, rotations=free: accepted
+S-C06/regular/4/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/4/1.0 factor=0.1, rotations=free: accepted
+S-C06/regular/4/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/4/1.0 factor=0.2, rotations=free: accepted
+S-C06/regular/4/2.0 factor=0, rotations=constrained: accepted
+S-C06/regular/4/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/regular/4/2.0 factor=0.001, rotations=free: accepted
+S-C06/regular/4/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/regular/4/2.0 factor=0.02, rotations=free: accepted
+S-C06/regular/4/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/regular/4/2.0 factor=0.1, rotations=free: accepted
+S-C06/regular/4/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/regular/4/2.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/4/1.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/4/1.0 factor=0.2, rotations=free: accepted
+S-C06/moderately_distorted/4/2.0 factor=0, rotations=constrained: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.001, rotations=constrained: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.001, rotations=free: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.02, rotations=constrained: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.02, rotations=free: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.1, rotations=constrained: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.1, rotations=free: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.2, rotations=constrained: accepted
+S-C06/moderately_distorted/4/2.0 factor=0.2, rotations=free: accepted
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering ShellContactApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

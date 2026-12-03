@@ -1,0 +1,4 @@
+## bugfix/exact-mortar-segmentation
+ M kratos/tests/test_exact_integration.py
+ M kratos/utilities/exact_mortar_segmentation_utility.cpp
+ M kratos/utilities/exact_mortar_segmentation_utility.h

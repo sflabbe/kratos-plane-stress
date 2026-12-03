@@ -1,0 +1,8 @@
+execution,exit_status,log
+a_d04,0,logs/a_d04.log
+a_S03_coupled_bending_shear,0,logs/a_S03_coupled_bending_shear.log
+a_S03_subdivided,0,logs/a_S03_subdivided.log
+b_solver,0,logs/b_solver.log
+b_p05,0,logs/b_p05.log
+b_p06,0,logs/b_p06.log
+original_drilling_replica,0,logs/original_drilling_replica.log

@@ -1,0 +1,3 @@
+execution,exit_status,log
+evidence_assembly,0,logs/evidence_assembly.log
+figures,0,logs/figures.log

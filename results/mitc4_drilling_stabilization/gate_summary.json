@@ -1,0 +1,26 @@
+{
+  "C0": {
+    "status": "PASS",
+    "evidence": "baseline_reproduction.csv"
+  },
+  "C1": {
+    "status": "PASS",
+    "evidence": "logs/candidate_build.log"
+  },
+  "C2": {
+    "status": "PASS WITH DOCUMENTED LIMITATIONS",
+    "evidence": "complete_tangent_comparison.csv",
+    "limitation": "Classical derivatives apply on smooth branches. D06 brackets activation."
+  },
+  "C3": {
+    "status": "PASS WITH DOCUMENTED LIMITATIONS",
+    "evidence": "supported_envelope.json",
+    "limitation": "The general constrained-drilling scope fails the mechanical screens."
+  },
+  "C4": {
+    "status": "PASS WITH DOCUMENTED LIMITATIONS",
+    "evidence": "regressions_executions.csv",
+    "limitation": "Timing reports net path cost. S03 and global robustness require D owner review."
+  },
+  "07b-C2": "BLOCKED"
+}

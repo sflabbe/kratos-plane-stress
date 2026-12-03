@@ -1,0 +1,214 @@
+$ overlay /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay scripts.task07bc1c.campaign /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/data/c_element
+Verified 14 mapped libraries for scripts.task07bc1c.campaign in /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1c/overlay
+Virgin coefficient: square, stock=True, factor=0
+Virgin coefficient: square, stock=True, factor=0.1
+Virgin coefficient: square, stock=False, factor=0
+Virgin coefficient: square, stock=False, factor=0.1
+Virgin coefficient: rectangle, stock=True, factor=0
+Virgin coefficient: rectangle, stock=True, factor=0.01
+Virgin coefficient: rectangle, stock=False, factor=0
+Virgin coefficient: rectangle, stock=False, factor=0.01
+Virgin coefficient: distorted, stock=True, factor=0
+Virgin coefficient: distorted, stock=True, factor=0.2
+Virgin coefficient: distorted, stock=False, factor=0
+Virgin coefficient: distorted, stock=False, factor=0.2
+Virgin coefficient: parallelogram, stock=True, factor=0
+Virgin coefficient: parallelogram, stock=True, factor=0.005
+Virgin coefficient: parallelogram, stock=False, factor=0
+Virgin coefficient: parallelogram, stock=False, factor=0.005
+square/D01 factor=0.1: candidate tangent 4.57e-16, FD (2.5636524677911375e-11, 5.543306014750892e-12)
+square/D02 factor=0.1: candidate tangent 2.03e-14, FD (1.3860025414156151e-10, 1.3400211543907208e-12)
+square/D03 factor=0.1: candidate tangent 1.15e-14, FD (6.301052890630543e-11, 9.088764084609891e-12)
+square/D04 factor=0.1: candidate tangent 2.16e-14, FD (7.554933681022327e-11, 2.3205216398544567e-11)
+square/D05 factor=0.1: candidate tangent 4.22e-14, FD (9.653919194984072e-11, 8.006394269343028e-12)
+square/E01 factor=0.1: candidate tangent 4.57e-16, FD (2.115397045136958e-11, 3.2194941497269892e-12)
+square/E02 factor=0.1: candidate tangent 4.57e-16, FD (3.703157403530299e-11, 6.046708279100697e-12)
+square/P02 factor=0.1: candidate tangent 1.04e-14, FD (4.46708680763107e-11, 2.5742842776535467e-11)
+square/P04 factor=0.1: candidate tangent 1.34e-13, FD (9.607070796784074e-11, 1.8810736597177685e-11)
+square/U01 factor=0.1: candidate tangent 4.57e-16, FD (5.0942007262646604e-11, 2.5326210799614527e-12)
+square/reversal factor=0.1: candidate tangent 2.82e-14, FD (6.796757048139831e-11, 1.7313217505820388e-11)
+rectangle/D04 factor=0.1: candidate tangent 5.55e-14, FD (8.402689795334754e-11, 1.4255912009503675e-11)
+parallelogram/D04 factor=0.1: candidate tangent 3.69e-14, FD (9.01452388058342e-11, 1.652232586444536e-11)
+skew/D04 factor=0.1: candidate tangent 3.42e-14, FD (8.442968851889518e-11, 1.5875358922193104e-11)
+trapezoid/D04 factor=0.1: candidate tangent 2.2e-14, FD (6.634263379783272e-11, 1.5386022328024455e-11)
+distorted/D04 factor=0.1: candidate tangent 3.63e-14, FD (8.95578418822269e-11, 1.4118195226646849e-11)
+slender/D04 factor=0.1: candidate tangent 8.99e-14, FD (5.631819509905753e-11, 2.640780014854788e-11)
+square/D06_below factor=0.1: candidate tangent 4.37e-16, FD (None, None)
+square/D06_above factor=0.1: candidate tangent 5.53e-16, FD (None, None)
+square/E03 factor=0: candidate tangent 3.65e-16, FD (1.247345828305172e-11, 0.0)
+square/E03 factor=0.0001: candidate tangent 4.34e-16, FD (1.2365132214490604e-11, 5.7365933031158575e-12)
+square/E03 factor=0.001: candidate tangent 3.02e-16, FD (1.2861080614800008e-11, 5.703213789334491e-12)
+square/E03 factor=0.005: candidate tangent 4.17e-16, FD (1.1664648518733385e-11, 8.550432995826053e-12)
+square/E03 factor=0.01: candidate tangent 3.69e-16, FD (1.4357773531191713e-11, 8.550432995826053e-12)
+square/E03 factor=0.02: candidate tangent 4.45e-16, FD (1.2543878259015883e-11, 8.550432995826053e-12)
+square/E03 factor=0.05: candidate tangent 3.75e-16, FD (1.1171319351436571e-11, 5.522320261376073e-12)
+square/E03 factor=0.1: candidate tangent 4.37e-16, FD (1.3359916515424729e-11, 5.522320261376073e-12)
+square/E03 factor=0.2: candidate tangent 4.17e-16, FD (1.1291523989214547e-11, 5.522320261376073e-12)
+square/P05 factor=0: candidate tangent 3.65e-16, FD (1.162031322052161e-10, 0.0)
+square/P05 factor=0.0001: candidate tangent 3.98e-16, FD (1.1640451543598256e-10, 5.943206896416931e-12)
+square/P05 factor=0.001: candidate tangent 4.24e-16, FD (1.1574846080967568e-10, 6.841720283285508e-12)
+square/P05 factor=0.005: candidate tangent 3.3e-16, FD (1.1752942221178731e-10, 5.378733975915369e-12)
+square/P05 factor=0.01: candidate tangent 4.34e-16, FD (1.1561165836098836e-10, 5.378733975915369e-12)
+square/P05 factor=0.02: candidate tangent 3.71e-16, FD (1.2193332768536125e-10, 5.378733975915369e-12)
+square/P05 factor=0.05: candidate tangent 5.09e-16, FD (1.1878523023601085e-10, 8.094857563703592e-12)
+square/P05 factor=0.1: candidate tangent 3.92e-16, FD (1.1356187674295852e-10, 8.094857563703592e-12)
+square/P05 factor=0.2: candidate tangent 3.11e-16, FD (1.2624952971483099e-10, 8.094857563703592e-12)
+rectangle/E03 factor=0: candidate tangent 3.62e-16, FD (1.1961770476378489e-11, 0.0)
+rectangle/E03 factor=0.0001: candidate tangent 3.36e-16, FD (1.2301957150167014e-11, 9.277999779263175e-12)
+rectangle/E03 factor=0.001: candidate tangent 3.35e-16, FD (1.2680690760733623e-11, 9.549359309817763e-12)
+rectangle/E03 factor=0.005: candidate tangent 4.09e-16, FD (1.2459728312213003e-11, 3.644531226804404e-12)
+rectangle/E03 factor=0.01: candidate tangent 3.84e-16, FD (1.1963763290059174e-11, 3.644531226804404e-12)
+rectangle/E03 factor=0.02: candidate tangent 4.47e-16, FD (1.2128688764091781e-11, 3.644531226804404e-12)
+rectangle/E03 factor=0.05: candidate tangent 3.95e-16, FD (1.201419761396516e-11, 8.965979290404036e-12)
+rectangle/E03 factor=0.1: candidate tangent 4.51e-16, FD (1.1877571086449483e-11, 8.965979290404036e-12)
+rectangle/E03 factor=0.2: candidate tangent 4.01e-16, FD (1.2211411331405603e-11, 8.965979290404036e-12)
+rectangle/P05 factor=0: candidate tangent 2.82e-16, FD (5.1755350430295447e-11, 0.0)
+rectangle/P05 factor=0.0001: candidate tangent 3.4e-16, FD (9.399589297930596e-11, 4.763690148952143e-12)
+rectangle/P05 factor=0.001: candidate tangent 3.47e-16, FD (5.5883260540347664e-11, 7.752869391545105e-12)
+rectangle/P05 factor=0.005: candidate tangent 3.07e-16, FD (5.0526603700344533e-11, 3.395338815174948e-12)
+rectangle/P05 factor=0.01: candidate tangent 3.33e-16, FD (5.92352858463824e-11, 3.395338815174948e-12)
+rectangle/P05 factor=0.02: candidate tangent 2.8e-16, FD (6.615011582764725e-11, 3.395338815174948e-12)
+rectangle/P05 factor=0.05: candidate tangent 3.39e-16, FD (5.235596028251068e-11, 5.287408894017125e-12)
+rectangle/P05 factor=0.1: candidate tangent 3.37e-16, FD (6.862448715095584e-11, 5.287408894017125e-12)
+rectangle/P05 factor=0.2: candidate tangent 2.93e-16, FD (4.303855563939264e-11, 5.287408894017125e-12)
+parallelogram/E03 factor=0: candidate tangent 3.71e-16, FD (1.883026668570689e-11, 0.0)
+parallelogram/E03 factor=0.0001: candidate tangent 4.42e-16, FD (1.8565686550974974e-11, 5.42647598526071e-12)
+parallelogram/E03 factor=0.001: candidate tangent 4.53e-16, FD (1.8734982265371812e-11, 5.1263550258733e-12)
+parallelogram/E03 factor=0.005: candidate tangent 3.77e-16, FD (1.8588936915368535e-11, 8.368361801928725e-12)
+parallelogram/E03 factor=0.01: candidate tangent 3.97e-16, FD (1.849374729974504e-11, 8.368361801928725e-12)
+parallelogram/E03 factor=0.02: candidate tangent 3.91e-16, FD (1.924339468786316e-11, 8.368361801928725e-12)
+parallelogram/E03 factor=0.05: candidate tangent 5.01e-16, FD (1.861139180587786e-11, 4.283023827789478e-12)
+parallelogram/E03 factor=0.1: candidate tangent 3.46e-16, FD (1.8575440552198195e-11, 4.283023827789478e-12)
+parallelogram/E03 factor=0.2: candidate tangent 4e-16, FD (1.912395983703815e-11, 4.283023827789478e-12)
+parallelogram/P05 factor=0: candidate tangent 3.21e-16, FD (7.119287928984169e-11, 0.0)
+parallelogram/P05 factor=0.0001: candidate tangent 3.41e-16, FD (6.45870818506278e-11, 6.068004925662244e-12)
+parallelogram/P05 factor=0.001: candidate tangent 3.99e-16, FD (4.752857982227399e-11, 7.686927879035106e-12)
+parallelogram/P05 factor=0.005: candidate tangent 3.07e-16, FD (6.818731440573292e-11, 6.281071001752133e-12)
+parallelogram/P05 factor=0.01: candidate tangent 3.54e-16, FD (5.8181623109522803e-11, 6.281071001752133e-12)
+parallelogram/P05 factor=0.02: candidate tangent 3.47e-16, FD (7.752880680075112e-11, 6.281071001752133e-12)
+parallelogram/P05 factor=0.05: candidate tangent 4.16e-16, FD (6.014823336287862e-11, 3.659231435647008e-12)
+parallelogram/P05 factor=0.1: candidate tangent 3.18e-16, FD (8.791621112678233e-11, 3.659231435647008e-12)
+parallelogram/P05 factor=0.2: candidate tangent 3.04e-16, FD (7.221230068851933e-11, 3.659231435647008e-12)
+skew/E03 factor=0: candidate tangent 2.48e-16, FD (1.5139639536076627e-11, 0.0)
+skew/E03 factor=0.0001: candidate tangent 2.74e-16, FD (1.5270905454291488e-11, 3.867296002097408e-12)
+skew/E03 factor=0.001: candidate tangent 2.96e-16, FD (1.5384943274116342e-11, 4.286675570985455e-12)
+skew/E03 factor=0.005: candidate tangent 2.81e-16, FD (1.5655682659253315e-11, 6.1185267377775146e-12)
+skew/E03 factor=0.01: candidate tangent 3.01e-16, FD (1.5445022153081777e-11, 6.1185267377775146e-12)
+skew/E03 factor=0.02: candidate tangent 2.82e-16, FD (1.5323685170153107e-11, 6.1185267377775146e-12)
+skew/E03 factor=0.05: candidate tangent 2.86e-16, FD (1.5031050813001578e-11, 2.4395865083129847e-12)
+skew/E03 factor=0.1: candidate tangent 2.26e-16, FD (1.492426795451979e-11, 2.4395865083129847e-12)
+skew/E03 factor=0.2: candidate tangent 3.02e-16, FD (1.535707831378511e-11, 2.4395865083129847e-12)
+skew/P05 factor=0: candidate tangent 2.16e-16, FD (4.442936970555907e-11, 0.0)
+skew/P05 factor=0.0001: candidate tangent 2.23e-16, FD (4.64140438503491e-11, 5.418962542750935e-12)
+skew/P05 factor=0.001: candidate tangent 2.81e-16, FD (5.7677404540132334e-11, 9.216425618036634e-12)
+skew/P05 factor=0.005: candidate tangent 2.68e-16, FD (5.6682396783725195e-11, 4.243963791234549e-12)
+skew/P05 factor=0.01: candidate tangent 2.23e-16, FD (6.485510064849172e-11, 4.243963791234549e-12)
+skew/P05 factor=0.02: candidate tangent 2.51e-16, FD (5.864720119748326e-11, 4.243963791234549e-12)
+skew/P05 factor=0.05: candidate tangent 2.28e-16, FD (4.141725808637296e-11, 5.630265667791749e-12)
+skew/P05 factor=0.1: candidate tangent 2.56e-16, FD (5.439894039848902e-11, 5.630265667791749e-12)
+skew/P05 factor=0.2: candidate tangent 2.69e-16, FD (3.546283455005905e-11, 5.630265667791749e-12)
+trapezoid/E03 factor=0: candidate tangent 5.96e-16, FD (1.8480251645281605e-11, 0.0)
+trapezoid/E03 factor=0.0001: candidate tangent 6.27e-16, FD (1.8675131989185856e-11, 1.3695760840772103e-12)
+trapezoid/E03 factor=0.001: candidate tangent 6.21e-16, FD (1.832732077122042e-11, 3.3322646825434228e-12)
+trapezoid/E03 factor=0.005: candidate tangent 6.29e-16, FD (1.827382576981547e-11, 2.2819882481327624e-12)
+trapezoid/E03 factor=0.01: candidate tangent 6.25e-16, FD (1.9666713929907518e-11, 2.2819882481327624e-12)
+trapezoid/E03 factor=0.02: candidate tangent 6.82e-16, FD (1.8346789725249567e-11, 2.2819882481327624e-12)
+trapezoid/E03 factor=0.05: candidate tangent 5.84e-16, FD (1.9218773809513516e-11, 2.330793917283209e-12)
+trapezoid/E03 factor=0.1: candidate tangent 6.37e-16, FD (1.844332173655532e-11, 2.330793917283209e-12)
+trapezoid/E03 factor=0.2: candidate tangent 5.81e-16, FD (1.8525070490650226e-11, 2.330793917283209e-12)
+trapezoid/P05 factor=0: candidate tangent 9.09e-16, FD (4.5245455350747145e-11, 0.0)
+trapezoid/P05 factor=0.0001: candidate tangent 8.81e-16, FD (7.868840141832385e-11, 1.6551646999618064e-12)
+trapezoid/P05 factor=0.001: candidate tangent 9.49e-16, FD (4.139997723594544e-11, 4.172987524722679e-12)
+trapezoid/P05 factor=0.005: candidate tangent 8.95e-16, FD (5.994710104615772e-11, 2.729677207598038e-12)
+trapezoid/P05 factor=0.01: candidate tangent 9.36e-16, FD (4.6236787493831446e-11, 2.729677207598038e-12)
+trapezoid/P05 factor=0.02: candidate tangent 8.92e-16, FD (7.666562215666328e-11, 2.729677207598038e-12)
+trapezoid/P05 factor=0.05: candidate tangent 9.12e-16, FD (6.205593743077052e-11, 2.941666529019468e-12)
+trapezoid/P05 factor=0.1: candidate tangent 9.15e-16, FD (6.405530529754729e-11, 2.941666529019468e-12)
+trapezoid/P05 factor=0.2: candidate tangent 8.95e-16, FD (3.282172794504889e-11, 2.941666529019468e-12)
+distorted/E03 factor=0: candidate tangent 2.85e-16, FD (4.836995455702955e-12, 0.0)
+distorted/E03 factor=0.0001: candidate tangent 2.82e-16, FD (4.8869806780752845e-12, 1.7146948789563076e-12)
+distorted/E03 factor=0.001: candidate tangent 2.83e-16, FD (5.177594674184772e-12, 1.8876283610117635e-12)
+distorted/E03 factor=0.005: candidate tangent 2.54e-16, FD (4.776639403862284e-12, 3.4735211348001473e-12)
+distorted/E03 factor=0.01: candidate tangent 3.1e-16, FD (4.9187262283913176e-12, 3.4735211348001473e-12)
+distorted/E03 factor=0.02: candidate tangent 2.95e-16, FD (5.797641779782929e-12, 3.4735211348001473e-12)
+distorted/E03 factor=0.05: candidate tangent 2.77e-16, FD (6.696685435635591e-12, 2.189617405252293e-12)
+distorted/E03 factor=0.1: candidate tangent 3.01e-16, FD (4.705862427660134e-12, 2.189617405252293e-12)
+distorted/E03 factor=0.2: candidate tangent 2.89e-16, FD (4.909734196735466e-12, 2.189617405252293e-12)
+distorted/P05 factor=0: candidate tangent 3.72e-16, FD (7.031277417418291e-11, 0.0)
+distorted/P05 factor=0.0001: candidate tangent 3.7e-16, FD (8.103108641864603e-11, 5.615595320879251e-12)
+distorted/P05 factor=0.001: candidate tangent 3.82e-16, FD (9.033275856576505e-11, 7.76158867831745e-12)
+distorted/P05 factor=0.005: candidate tangent 3.77e-16, FD (8.03309141448945e-11, 5.839624092035877e-12)
+distorted/P05 factor=0.01: candidate tangent 3.47e-16, FD (8.579110560032511e-11, 5.839624092035877e-12)
+distorted/P05 factor=0.02: candidate tangent 3.74e-16, FD (7.578228169910625e-11, 5.839624092035877e-12)
+distorted/P05 factor=0.05: candidate tangent 3.48e-16, FD (7.764746425092456e-11, 5.326462400885977e-12)
+distorted/P05 factor=0.1: candidate tangent 3.58e-16, FD (8.251580458266572e-11, 5.326462400885977e-12)
+distorted/P05 factor=0.2: candidate tangent 3.08e-16, FD (7.333008115780212e-11, 5.326462400885977e-12)
+slender/E03 factor=0: candidate tangent 1.71e-16, FD (1.432924351054662e-11, 0.0)
+slender/E03 factor=0.0001: candidate tangent 2.68e-16, FD (1.4356781025329045e-11, 2.435489084357936e-12)
+slender/E03 factor=0.001: candidate tangent 1.97e-16, FD (1.4310655477649986e-11, 1.6409920300027447e-12)
+slender/E03 factor=0.005: candidate tangent 2.65e-16, FD (1.4332806665148994e-11, 1.669002224107253e-12)
+slender/E03 factor=0.01: candidate tangent 2.09e-16, FD (1.4238192431073388e-11, 1.669002224107253e-12)
+slender/E03 factor=0.02: candidate tangent 3.07e-16, FD (1.4275608570211177e-11, 1.669002224107253e-12)
+slender/E03 factor=0.05: candidate tangent 2.7e-16, FD (1.4188702877679332e-11, 1.5359150065688764e-12)
+slender/E03 factor=0.1: candidate tangent 3.42e-16, FD (1.4087048473994042e-11, 1.5359150065688764e-12)
+slender/E03 factor=0.2: candidate tangent 2e-16, FD (1.3935456367562387e-11, 1.5359150065688764e-12)
+slender/P05 factor=0: candidate tangent 1.37e-15, FD (1.545415992059943e-10, 0.0)
+slender/P05 factor=0.0001: candidate tangent 1.48e-15, FD (1.5515960346398243e-10, 2.4476575600395205e-12)
+slender/P05 factor=0.001: candidate tangent 1.38e-15, FD (1.549228978197721e-10, 4.316590104884793e-12)
+slender/P05 factor=0.005: candidate tangent 1.39e-15, FD (1.5374158078654915e-10, 2.2587795742867473e-12)
+slender/P05 factor=0.01: candidate tangent 1.53e-15, FD (1.5448464831878182e-10, 2.2587795742867473e-12)
+slender/P05 factor=0.02: candidate tangent 1.31e-15, FD (1.5347201700099301e-10, 2.2587795742867473e-12)
+slender/P05 factor=0.05: candidate tangent 1.48e-15, FD (1.5035231352175393e-10, 1.436451568417294e-12)
+slender/P05 factor=0.1: candidate tangent 1.25e-15, FD (1.4711356465300133e-10, 1.436451568417294e-12)
+slender/P05 factor=0.2: candidate tangent 1.41e-15, FD (1.4110110816764687e-10, 1.436451568417294e-12)
+square/P06 factor=0: candidate tangent 4.23e-16, FD (7.024324660548144e-11, 0.0)
+square/P06 factor=0.0001: candidate tangent 5.03e-16, FD (1.4254728615674627e-10, 5.6201048169509185e-12)
+square/P06 factor=0.001: candidate tangent 4.82e-16, FD (7.742550014721798e-11, 5.445549489404091e-12)
+square/P06 factor=0.005: candidate tangent 4.64e-16, FD (6.166885653764893e-11, 5.441271124450139e-12)
+square/P06 factor=0.01: candidate tangent 4.54e-16, FD (7.731638203776721e-11, 5.441271124450139e-12)
+square/P06 factor=0.02: candidate tangent 3.77e-16, FD (9.540834470236534e-11, 5.441271124450139e-12)
+square/P06 factor=0.05: candidate tangent 4.65e-16, FD (6.602236932901197e-11, 4.467415920524497e-12)
+square/P06 factor=0.1: candidate tangent 4.68e-16, FD (1.0576581748743213e-10, 4.467415920524497e-12)
+square/P06 factor=0.2: candidate tangent 4.48e-16, FD (5.764771855863646e-11, 4.467415920524497e-12)
+distorted/P06 factor=0: candidate tangent 8.2e-16, FD (4.717901284727828e-11, 0.0)
+distorted/P06 factor=0.0001: candidate tangent 8.4e-16, FD (6.016795812737892e-11, 4.545657944591563e-12)
+distorted/P06 factor=0.001: candidate tangent 8.35e-16, FD (6.31639042308437e-11, 4.085735815898151e-12)
+distorted/P06 factor=0.005: candidate tangent 8.13e-16, FD (3.544174500788345e-11, 3.1374096523373263e-12)
+distorted/P06 factor=0.01: candidate tangent 8.63e-16, FD (5.547400835313637e-11, 3.1374096523373263e-12)
+distorted/P06 factor=0.02: candidate tangent 8.32e-16, FD (6.162580809000597e-11, 3.1374096523373263e-12)
+distorted/P06 factor=0.05: candidate tangent 8.25e-16, FD (4.372832655698616e-11, 2.5532554159788706e-12)
+distorted/P06 factor=0.1: candidate tangent 7.9e-16, FD (5.365778066603503e-11, 2.5532554159788706e-12)
+distorted/P06 factor=0.2: candidate tangent 8.14e-16, FD (3.8363983333668195e-11, 2.5532554159788706e-12)
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering ShellContactApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

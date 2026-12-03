@@ -1,0 +1,113 @@
+{
+  "pinned_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "baseline_comparisons": 36,
+  "smooth_full_cases": 17,
+  "smooth_full_directions": 442,
+  "relative_errors": {
+    "complete_matrix": 4.813837899928684e-11,
+    "normal_rows": 4.889643743640992e-11,
+    "any_complete_sweep_or_full_direction": 1.5515960346398243e-10,
+    "any_normal_sweep_or_full_direction": 2.640780014854788e-11
+  },
+  "D04": {
+    "factor": 0.1,
+    "perturbation_case_amplitude_rad": 0.004,
+    "stock_matrix": 0.014517099238789709,
+    "stock_normal_rows": 1.1641207479780946,
+    "corrected_matrix": 2.8336838108961836e-11,
+    "corrected_normal_rows": 3.9060069924031726e-11
+  },
+  "largest_drilling_force_absolute_scaled_error_N": 1.5448020316896227e-12,
+  "largest_drilling_tangent_relative_error": 3.4512865580016226e-11,
+  "largest_artificial_incremental_work_identity_error_Nmm": 1.7763568394002505e-15,
+  "accepted_structural_increments": 381,
+  "rejected_structural_increments": 0,
+  "maximum_native_structural_enhanced_residual_N_per_mm": 6.352194534072678e-10,
+  "max_structural_physical_backward_euler_error_Nmm": 2.2737367544323206e-11,
+  "factor_diagnostics": 144,
+  "recommended_mechanical_screen": {
+    "factor": 0.02,
+    "rotations": "free",
+    "max_peak_work_screen": 1.3213638939022447e-05,
+    "max_physical_mode_shift": 1.3255792742781829e-05,
+    "accepted_increments": 39,
+    "tested_increments": 39,
+    "tested_controls": [
+      "S-C01",
+      "S-C02",
+      "S-C03",
+      "S-C04",
+      "S-C05",
+      "S-C06",
+      "S-C07"
+    ],
+    "tested_meshes": [
+      [
+        "moderately_distorted",
+        "2",
+        "1.0"
+      ],
+      [
+        "moderately_distorted",
+        "2",
+        "2.0"
+      ],
+      [
+        "moderately_distorted",
+        "3",
+        "1.0"
+      ],
+      [
+        "moderately_distorted",
+        "3",
+        "2.0"
+      ],
+      [
+        "moderately_distorted",
+        "4",
+        "1.0"
+      ],
+      [
+        "moderately_distorted",
+        "4",
+        "2.0"
+      ],
+      [
+        "regular",
+        "2",
+        "1.0"
+      ],
+      [
+        "regular",
+        "2",
+        "2.0"
+      ],
+      [
+        "regular",
+        "3",
+        "1.0"
+      ],
+      [
+        "regular",
+        "3",
+        "2.0"
+      ],
+      [
+        "regular",
+        "4",
+        "1.0"
+      ],
+      [
+        "regular",
+        "4",
+        "2.0"
+      ]
+    ],
+    "screen_pass": true
+  },
+  "stock_and_b_preserved": true,
+  "qualified_material_and_section_sources_unchanged": true,
+  "commits_created": false,
+  "scope_expansion_authorized": false,
+  "S03": "Both original variants rejected in A and B zero drilling and remain unqualified."
+}

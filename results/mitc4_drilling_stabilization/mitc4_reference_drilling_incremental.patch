@@ -1,0 +1,111 @@
+diff --git a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
+--- a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
++++ b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp
+@@ -1318,14 +1318,17 @@
+ }
+ 
+ template <ShellKinematics TKinematics>
+-std::array<double, 15> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const
++std::array<double, 16> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const
+ {
+     const auto& r_properties = GetProperties();
+     KRATOS_ERROR_IF_NOT(r_properties.Has(MITC4_EAS_REFERENCE_RESULTANT) &&
+-        r_properties.Has(STABILIZATION_FACTOR) && r_properties[STABILIZATION_FACTOR] == 0.0 &&
++        r_properties.Has(STABILIZATION_FACTOR) &&
+         r_properties.GetSubProperties().size() == 1)
+-        << "MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR = 0"
++        << "MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR"
+         << " and exactly one homogeneous sub-property, element " << this->Id();
++    const double stabilization = r_properties[STABILIZATION_FACTOR];
++    KRATOS_ERROR_IF_NOT(std::isfinite(stabilization) && stabilization >= 0.0 && stabilization <= 0.2)
++        << "MITC4 local EAS requires STABILIZATION_FACTOR in [0, 0.2], element " << this->Id();
+     const auto& r_layer = *r_properties.GetSubProperties().begin();
+     KRATOS_ERROR_IF((r_properties.Has(SHELL_OFFSET) && r_properties[SHELL_OFFSET] != 0.0) ||
+         (r_layer.Has(SHELL_OFFSET) && r_layer[SHELL_OFFSET] != 0.0))
+@@ -1352,7 +1355,7 @@
+         value_or_zero(r_properties, YOUNG_MODULUS), value_or_zero(r_properties, POISSON_RATIO),
+         value_or_zero(r_properties, SHEAR_MODULUS_YZ), value_or_zero(r_properties, SHEAR_MODULUS_XZ),
+         value_or_zero(r_layer, SHEAR_MODULUS_YZ), value_or_zero(r_layer, SHEAR_MODULUS_XZ),
+-        value_or_zero(r_properties, YIELD_STRESS), thickness_points};
++        value_or_zero(r_properties, YIELD_STRESS), thickness_points, stabilization};
+ }
+ 
+ template <ShellKinematics TKinematics>
+@@ -1401,6 +1404,7 @@
+     const double thickness = r_config[2];
+     const double resultant = r_config[3];
+     const double yield_stress = r_config[4];
++    const double stabilization = r_config.back();
+     KRATOS_ERROR_IF_NOT(std::all_of(r_config.begin(), r_config.end(), [](double Value) {
+             return std::isfinite(Value);
+         }) && young > 0.0 && poisson > -1.0 && poisson < 0.5 && thickness > 0.0 && resultant > 0.0)
+@@ -1453,9 +1457,17 @@
+         KRATOS_ERROR_IF_NOT(std::isfinite(r_point.Weight) && r_point.Weight > 0.0)
+             << "MITC4 local EAS requires positive Gauss weights, element " << this->Id();
+         r_point.B.clear();
+-        Vector drilling(24);
++        r_point.DrillingRow.clear();
+         const Vector shape = row(r_geometry.ShapeFunctionsValues(), i);
+-        CalculateBMatrix(r_gp.X(), r_gp.Y(), jacobian, shear_parameters, shape, r_point.B, drilling);
++        CalculateBMatrix(r_gp.X(), r_gp.Y(), jacobian, shear_parameters, shape, r_point.B, r_point.DrillingRow);
++        if (stabilization > 0.0) {
++            // For a centered isotropic section the stock elastic combination
++            // 0.2*(C00 - 2*C01 + C11 + C22) reduces to the membrane C22 = G*h.
++            r_point.DrillingCoefficient = stabilization * r_point.Weight * elastic_membrane(2, 2);
++            KRATOS_ERROR_IF_NOT(IsFinite(r_point.DrillingRow) &&
++                std::isfinite(r_point.DrillingCoefficient) && r_point.DrillingCoefficient > 0.0)
++                << "MITC4 local EAS has invalid reference drilling data, element " << this->Id();
++        }
+         const Matrix& r_g = eas.CalculateInterpolation(r_gp.X(), r_gp.Y(), jacobian);
+         r_point.G.clear();
+         noalias(project(r_point.G, range(0, 3), range::all())) = r_g;
+@@ -1728,6 +1740,19 @@
+         noalias(column(sensitivity, j)) = x;
+     }
+     noalias(lhs) -= prod(kua, sensitivity);
++    if (r_state.Configuration.back() > 0.0) {
++        for (const auto& r_point : r_state.Points) {
++            const auto& r_b = r_point.DrillingRow;
++            const double k = r_point.DrillingCoefficient;
++            // First and second derivatives of 0.5*k*(b*u)^2. RHS is external minus internal force.
++            if (CalculateResidual) {
++                noalias(rhs) -= (k * inner_prod(r_b, local_target)) * r_b;
++            }
++            if (CalculateStiffness) {
++                noalias(lhs) += outer_prod(k * r_b, r_b);
++            }
++        }
++    }
+     this->mpCoordinateTransformation->FinalizeCalculations(frame, trial.Target, local_target, lhs, rhs, true, true);
+     AddBodyForces(weights, rhs);
+     KRATOS_ERROR_IF_NOT(IsFinite(lhs) && IsFinite(rhs)) << context(system) << ": nonfinite condensed response.";
+diff --git a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
+--- a/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
++++ b/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp
+@@ -598,6 +598,8 @@
+     {
+         Matrix B{8, 24};
+         Matrix G{8, 5};
++        Vector DrillingRow{24};
++        double DrillingCoefficient = 0.0;
+         double Weight = 0.0;
+     };
+ 
+@@ -622,7 +624,7 @@
+         ConstitutiveLaw::Pointer pSection;
+         ConstitutiveLaw::Pointer pLayer;
+         std::array<double, 12> Coordinates;
+-        std::array<double, 15> Configuration;
++        std::array<double, 16> Configuration;
+         std::array<LocalEASPoint, 4> Points;
+         Vector Scaling{5};
+         double ReferenceScale = 0.0;
+@@ -636,7 +638,7 @@
+ 
+     bool UsesLocalEAS() const;
+     std::array<double, 12> GetLocalEASReferenceCoordinates() const;
+-    std::array<double, 15> GetLocalEASConfiguration() const;
++    std::array<double, 16> GetLocalEASConfiguration() const;
+     void InitializeLocalEAS(const ProcessInfo& rProcessInfo);
+     void CheckLocalEASConfiguration() const;
+     bool IsCurrentLocalEASTrial(const ProcessInfo& rProcessInfo) const;

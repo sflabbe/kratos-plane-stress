@@ -1,0 +1,3 @@
+case,step,status,strategy_accepted,final_free_residual,free_dof_count,rho,previous_finalizations,reason
+prescribed_only_positive,1,AUTHORIZED,True,0.0,0,0.0018763314814896495,0,
+fail_fast_positive,1,REJECTED,False,,,,0,stock strategy did not converge

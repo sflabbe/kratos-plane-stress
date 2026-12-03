@@ -11,7 +11,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 MANIFEST = "portable_manifest.json"
 OPTIONAL = "regenerable_manifest.json"
 ENVELOPES = {MANIFEST, OPTIONAL, "logs/package.log", "logs/manifest_verification.log"}
-TEXT_SUFFIXES = {".csv", ".json", ".log", ".md", ".mdpa", ".py", ".sh", ".svg", ".txt"}
+TEXT_SUFFIXES = {".csv", ".json", ".log", ".md", ".mdpa", ".patch", ".py", ".sh", ".svg", ".txt"}
 
 
 def digests(path):

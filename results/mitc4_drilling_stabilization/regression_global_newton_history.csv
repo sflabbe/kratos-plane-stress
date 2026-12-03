@@ -1,0 +1,5 @@
+factor,case,step,iteration,residual_solver_l2,translation_increment,rotation_increment,criterion_converged,solver_accepted
+0.0,two_elements,1,0,0.0,0.0,0.0,False,True
+0.0,two_elements,2,0,0.0,0.0,0.0,False,True
+0.1,two_elements,1,0,0.0,0.0,0.0,False,True
+0.1,two_elements,2,0,0.0,0.0,0.0,False,True

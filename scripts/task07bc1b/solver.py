@@ -123,6 +123,8 @@ class GuardedFixture(Fixture):
                                      self.name, f"step_{self.step}", self.alpha_star, finalize=False)
         self.design.commit_strains(self.design.ops.strain(self.target, self.design_alpha))
         rhs = -np.einsum("j,jik,ji->k", self.ops.weights, self.ops.B, self.trial["stresses"])
+        if self.factor:
+            rhs -= self.drill(self.current_u, self.equilibrated)[0]
         reactions = np.array([node.GetSolutionStepValue(v) for node in self.native.nodes for v in REACTIONS])
         target_error = N.absmax(self.target-self.current_u)
         self.ev.add("accepted_target_checks", case=self.name, step=self.step, actual_target=self.current_u,
