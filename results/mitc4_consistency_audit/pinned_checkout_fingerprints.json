@@ -1,0 +1,254 @@
+{
+  "head": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "git_status": [
+    "## bugfix/exact-mortar-segmentation",
+    " M kratos/tests/test_exact_integration.py",
+    " M kratos/utilities/exact_mortar_segmentation_utility.cpp",
+    " M kratos/utilities/exact_mortar_segmentation_utility.h"
+  ],
+  "files": {
+    "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp": {
+      "expected_raw_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+      "working_tree": {
+        "raw_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+        "bytes": 36437,
+        "canonical_lf_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde"
+      },
+      "raw_match": true
+    },
+    "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h": {
+      "expected_raw_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+      "working_tree": {
+        "raw_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "bytes": 19872,
+        "canonical_lf_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d"
+      },
+      "raw_match": true
+    },
+    "applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp": {
+      "expected_raw_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3",
+      "working_tree": {
+        "raw_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3",
+        "bytes": 5296,
+        "canonical_lf_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3"
+      },
+      "raw_match": true
+    },
+    "applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp": {
+      "expected_raw_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed",
+      "working_tree": {
+        "raw_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed",
+        "bytes": 19478,
+        "canonical_lf_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp": {
+      "expected_raw_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77",
+      "working_tree": {
+        "raw_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77",
+        "bytes": 36249,
+        "canonical_lf_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h": {
+      "expected_raw_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6",
+      "working_tree": {
+        "raw_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6",
+        "bytes": 10191,
+        "canonical_lf_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp": {
+      "expected_raw_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+      "working_tree": {
+        "raw_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+        "bytes": 52881,
+        "canonical_lf_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp": {
+      "expected_raw_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+      "working_tree": {
+        "raw_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+        "bytes": 20616,
+        "canonical_lf_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h": {
+      "expected_raw_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1",
+      "working_tree": {
+        "raw_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1",
+        "bytes": 9931,
+        "canonical_lf_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp": {
+      "expected_raw_sha256": "11fd1e550eb2de4774ca676e8a3f269b979128c4db2541ae02901e4695e5bef6",
+      "working_tree": {
+        "raw_sha256": "11fd1e550eb2de4774ca676e8a3f269b979128c4db2541ae02901e4695e5bef6",
+        "bytes": 5303,
+        "canonical_lf_sha256": "847f1011830ba648f548c0a1a3e25578a3ca3e9299b5246c4935fca6127162ea"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp": {
+      "expected_raw_sha256": "a160c9f9923491dd32585a08c5e0a14e621ec592820b1a5f8f124f454380420d",
+      "working_tree": {
+        "raw_sha256": "a160c9f9923491dd32585a08c5e0a14e621ec592820b1a5f8f124f454380420d",
+        "bytes": 20939,
+        "canonical_lf_sha256": "de3fa7f5ecc0b6291be791c0980d8cfe9eba2568dfdeb6bf33c0a210499c301e"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/license.txt": {
+      "expected_raw_sha256": "d51f016e9882793b9241d71de1f6700b9db32c5f0bd025054764af28a5f6c07a",
+      "working_tree": {
+        "raw_sha256": "d51f016e9882793b9241d71de1f6700b9db32c5f0bd025054764af28a5f6c07a",
+        "bytes": 1778,
+        "canonical_lf_sha256": "e082d06c3d74bee113f1d90a76d766b3a0de88ad7ea426f585008c27388df9f8"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py": {
+      "expected_raw_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4",
+      "working_tree": {
+        "raw_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4",
+        "bytes": 7256,
+        "canonical_lf_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/structural_mechanics_application.cpp": {
+      "expected_raw_sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58",
+      "working_tree": {
+        "raw_sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58",
+        "bytes": 66357,
+        "canonical_lf_sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58"
+      },
+      "raw_match": true
+    },
+    "applications/StructuralMechanicsApplication/structural_mechanics_application.h": {
+      "expected_raw_sha256": "32f1e430e5f9b65b2f39049bfb94cc4fae031ff83977889e2cbb611fff9fa260",
+      "working_tree": {
+        "raw_sha256": "32f1e430e5f9b65b2f39049bfb94cc4fae031ff83977889e2cbb611fff9fa260",
+        "bytes": 26899,
+        "canonical_lf_sha256": "32f1e430e5f9b65b2f39049bfb94cc4fae031ff83977889e2cbb611fff9fa260"
+      },
+      "raw_match": true
+    },
+    "kratos/license.txt": {
+      "expected_raw_sha256": "e520ff62b6d69cfa07da0015d3d1da7f8f07a784cde495e5469d4b4784d3861f",
+      "working_tree": {
+        "raw_sha256": "e520ff62b6d69cfa07da0015d3d1da7f8f07a784cde495e5469d4b4784d3861f",
+        "bytes": 1747,
+        "canonical_lf_sha256": "f86156a74291f10db6006e974aa6902697d3bbec69dbe18c08fae6e509213559"
+      },
+      "raw_match": true
+    },
+    "kratos/python_scripts/analysis_stage.py": {
+      "expected_raw_sha256": "9f5a88d232e03fd05daac218a1f2a75b7d8cd8e24fccef000b7d5940a09a7f6c",
+      "working_tree": {
+        "raw_sha256": "9f5a88d232e03fd05daac218a1f2a75b7d8cd8e24fccef000b7d5940a09a7f6c",
+        "bytes": 20816,
+        "canonical_lf_sha256": "38afa1dd2a8388ef2f76aaeda5b0343b7b9e5427aad59c85d1aaf415f7c9e33f"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h": {
+      "expected_raw_sha256": "f3dd47ed58551a3633f2657c6c603f5dde27bf82f5baa6e3fd077d5c285523ec",
+      "working_tree": {
+        "raw_sha256": "f3dd47ed58551a3633f2657c6c603f5dde27bf82f5baa6e3fd077d5c285523ec",
+        "bytes": 68678,
+        "canonical_lf_sha256": "3f1baa0df0854401431be686796c49e8864149d62d179ad59fdb0df2368677d8"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/convergencecriterias/convergence_criteria.h": {
+      "expected_raw_sha256": "a63f3c535feaf397dcf991ac2a72281cf10eaaeab56b0c2a352d3cf5ca116aee",
+      "working_tree": {
+        "raw_sha256": "a63f3c535feaf397dcf991ac2a72281cf10eaaeab56b0c2a352d3cf5ca116aee",
+        "bytes": 15342,
+        "canonical_lf_sha256": "a63f3c535feaf397dcf991ac2a72281cf10eaaeab56b0c2a352d3cf5ca116aee"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/convergencecriterias/displacement_criteria.h": {
+      "expected_raw_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470",
+      "working_tree": {
+        "raw_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470",
+        "bytes": 16143,
+        "canonical_lf_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/convergencecriterias/residual_criteria.h": {
+      "expected_raw_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27",
+      "working_tree": {
+        "raw_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27",
+        "bytes": 16896,
+        "canonical_lf_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h": {
+      "expected_raw_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3",
+      "working_tree": {
+        "raw_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3",
+        "bytes": 12606,
+        "canonical_lf_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/schemes/scheme.h": {
+      "expected_raw_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173",
+      "working_tree": {
+        "raw_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173",
+        "bytes": 26076,
+        "canonical_lf_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173"
+      },
+      "raw_match": true
+    },
+    "kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h": {
+      "expected_raw_sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462",
+      "working_tree": {
+        "raw_sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462",
+        "bytes": 56400,
+        "canonical_lf_sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462"
+      },
+      "raw_match": true
+    },
+    "kratos/utilities/math_utils.cpp": {
+      "expected_raw_sha256": "b7e6e77df881458f688fbd03ea6c97bbefe887341a85fe4af981af27d499e91d",
+      "working_tree": {
+        "raw_sha256": "b7e6e77df881458f688fbd03ea6c97bbefe887341a85fe4af981af27d499e91d",
+        "bytes": 1086,
+        "canonical_lf_sha256": "ede387aec28d412979044b58a49fd6ef524626cd45c69c00c80d04d9edfebfdf"
+      },
+      "raw_match": true
+    },
+    "kratos/utilities/math_utils.h": {
+      "expected_raw_sha256": "c5bb9621aae60ad30c671a7d9cec8e45c30550afd0d9248ee507177a8b8e9c8a",
+      "working_tree": {
+        "raw_sha256": "c5bb9621aae60ad30c671a7d9cec8e45c30550afd0d9248ee507177a8b8e9c8a",
+        "bytes": 78954,
+        "canonical_lf_sha256": "c5bb9621aae60ad30c671a7d9cec8e45c30550afd0d9248ee507177a8b8e9c8a"
+      },
+      "raw_match": true
+    },
+    "license.txt": {
+      "expected_raw_sha256": "50ec04aff6bf04de3c2710ec576c39e9a113af80b3e53dd72986eb7e97aac7ab",
+      "working_tree": {
+        "raw_sha256": "50ec04aff6bf04de3c2710ec576c39e9a113af80b3e53dd72986eb7e97aac7ab",
+        "bytes": 381,
+        "canonical_lf_sha256": "b510d840a800c8ac426d250d251b87f9a6e8f37cb712c5b9ea4c57594186fb5e"
+      },
+      "raw_match": true
+    }
+  }
+}

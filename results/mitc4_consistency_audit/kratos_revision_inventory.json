@@ -1,0 +1,617 @@
+[
+  {
+    "label": "v10.4.3",
+    "repo": "KratosMultiphysics/Kratos",
+    "revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "commit_url": "https://github.com/KratosMultiphysics/Kratos/commit/96bad120e292818e24589cb5edc5a1237c89c550",
+    "files": [
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "git_blob": "46c62e375cd625d7cda6ddb13dcb6e9dd604a5e6",
+        "sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "canonical_lf_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde"
+      },
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "git_blob": "dd71817a04b764f089fbadac8042dc3b32252a2a",
+        "sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "canonical_lf_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "7a86f24897ede690f8b2a1e1fddf1541e20db884",
+        "sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "81f02305f1e7745a22259ecccf8244688aef311b",
+        "sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "git_blob": "adff96e2d8f457364d9322d1101b7c5219d581b7",
+        "sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "canonical_lf_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "git_blob": "829ca51f4ff414ff2b9d2461435b9914941478d3",
+        "sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "canonical_lf_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "git_blob": "28e7e31aee618bf9120ddae86cbf8955c7d81cde",
+        "sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "canonical_lf_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "git_blob": "8e6e388992eba243ffd015543309ec692dc939fd",
+        "sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "canonical_lf_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "git_blob": "208a9c877842a5d9615621637d7d3ec535b2d711",
+        "sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "canonical_lf_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "e087b7191934658e14eb4a6a812d3b78a5d7fff8",
+        "sha256": "11fd1e550eb2de4774ca676e8a3f269b979128c4db2541ae02901e4695e5bef6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "847f1011830ba648f548c0a1a3e25578a3ca3e9299b5246c4935fca6127162ea"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "90b2c4c156d0e7d74971253579551cf6c5d6fec5",
+        "sha256": "a160c9f9923491dd32585a08c5e0a14e621ec592820b1a5f8f124f454380420d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "de3fa7f5ecc0b6291be791c0980d8cfe9eba2568dfdeb6bf33c0a210499c301e"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/license.txt",
+        "git_blob": "265d854a13bfa5631031e6eeed118fd88f3c05f4",
+        "sha256": "d51f016e9882793b9241d71de1f6700b9db32c5f0bd025054764af28a5f6c07a",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/license.txt",
+        "canonical_lf_sha256": "e082d06c3d74bee113f1d90a76d766b3a0de88ad7ea426f585008c27388df9f8"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "git_blob": "19785aba9ad4a180e0cc2b333b5cca77c444f107",
+        "sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "canonical_lf_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "git_blob": "23dc47a488bd600255db2e84ddfdddea95cae9e3",
+        "sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "canonical_lf_sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "git_blob": "d6ea8031331256caba7bec06cb05890976aaad44",
+        "sha256": "32f1e430e5f9b65b2f39049bfb94cc4fae031ff83977889e2cbb611fff9fa260",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "canonical_lf_sha256": "32f1e430e5f9b65b2f39049bfb94cc4fae031ff83977889e2cbb611fff9fa260"
+      },
+      {
+        "path": "kratos/license.txt",
+        "git_blob": "7c47ab7b4665f0d55192b038c9d3f1e75fe8b54b",
+        "sha256": "e520ff62b6d69cfa07da0015d3d1da7f8f07a784cde495e5469d4b4784d3861f",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/license.txt",
+        "canonical_lf_sha256": "f86156a74291f10db6006e974aa6902697d3bbec69dbe18c08fae6e509213559"
+      },
+      {
+        "path": "kratos/python_scripts/analysis_stage.py",
+        "git_blob": "554ecd2da0a8570a4a4a7cd63887cc3936c50f51",
+        "sha256": "9f5a88d232e03fd05daac218a1f2a75b7d8cd8e24fccef000b7d5940a09a7f6c",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/python_scripts/analysis_stage.py",
+        "canonical_lf_sha256": "38afa1dd2a8388ef2f76aaeda5b0343b7b9e5427aad59c85d1aaf415f7c9e33f"
+      },
+      {
+        "path": "kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "git_blob": "79626a12ba22f5a528223955d2f60c81da324291",
+        "sha256": "f3dd47ed58551a3633f2657c6c603f5dde27bf82f5baa6e3fd077d5c285523ec",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "canonical_lf_sha256": "3f1baa0df0854401431be686796c49e8864149d62d179ad59fdb0df2368677d8"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "git_blob": "a682a45d6eb98c96fb8b4172783cb6d9491b4240",
+        "sha256": "a63f3c535feaf397dcf991ac2a72281cf10eaaeab56b0c2a352d3cf5ca116aee",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "canonical_lf_sha256": "a63f3c535feaf397dcf991ac2a72281cf10eaaeab56b0c2a352d3cf5ca116aee"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "git_blob": "74d863cfa1f47ef1fd312beb2bb8d1d53b07a724",
+        "sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "canonical_lf_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "git_blob": "a193e521d2fd024a1f25d10162f1505989341084",
+        "sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "canonical_lf_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "git_blob": "2e9a3ee2ddb5b8bd1b3d255329247c100303a12d",
+        "sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "canonical_lf_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/scheme.h",
+        "git_blob": "b9f259a164c47c157716b72637db57290881414e",
+        "sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/schemes/scheme.h",
+        "canonical_lf_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173"
+      },
+      {
+        "path": "kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "git_blob": "cfd57e7adae62f44e964e28053fc72fdf4ddfb98",
+        "sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "canonical_lf_sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462"
+      },
+      {
+        "path": "kratos/utilities/math_utils.cpp",
+        "git_blob": "7bf903ce45bb70d703d62d00704e47b1ca2b459f",
+        "sha256": "b7e6e77df881458f688fbd03ea6c97bbefe887341a85fe4af981af27d499e91d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/utilities/math_utils.cpp",
+        "canonical_lf_sha256": "ede387aec28d412979044b58a49fd6ef524626cd45c69c00c80d04d9edfebfdf"
+      },
+      {
+        "path": "kratos/utilities/math_utils.h",
+        "git_blob": "bb2c68319d44886f2a3598d641f0461791261abf",
+        "sha256": "c5bb9621aae60ad30c671a7d9cec8e45c30550afd0d9248ee507177a8b8e9c8a",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/kratos/utilities/math_utils.h",
+        "canonical_lf_sha256": "c5bb9621aae60ad30c671a7d9cec8e45c30550afd0d9248ee507177a8b8e9c8a"
+      },
+      {
+        "path": "license.txt",
+        "git_blob": "af7d8f7e6dda5a6f44d0e300dd2e03d43bf4f0ec",
+        "sha256": "50ec04aff6bf04de3c2710ec576c39e9a113af80b3e53dd72986eb7e97aac7ab",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/96bad120e292818e24589cb5edc5a1237c89c550/license.txt",
+        "canonical_lf_sha256": "b510d840a800c8ac426d250d251b87f9a6e8f37cb712c5b9ea4c57594186fb5e"
+      }
+    ],
+    "retrieval_date": "2026-12-03",
+    "commit_date": "2026-07-03T08:34:57Z",
+    "role": "pinned native",
+    "latest_release_check": {
+      "tag_name": "v10.4.4",
+      "published_at": "2026-10-06T21:33:56Z",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/releases/tag/v10.4.4"
+    }
+  },
+  {
+    "label": "v10.4.4",
+    "repo": "KratosMultiphysics/Kratos",
+    "revision": "4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32",
+    "commit_url": "https://github.com/KratosMultiphysics/Kratos/commit/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32",
+    "files": [
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "git_blob": "46c62e375cd625d7cda6ddb13dcb6e9dd604a5e6",
+        "sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "canonical_lf_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde"
+      },
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "git_blob": "dd71817a04b764f089fbadac8042dc3b32252a2a",
+        "sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "canonical_lf_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "7a86f24897ede690f8b2a1e1fddf1541e20db884",
+        "sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "81f02305f1e7745a22259ecccf8244688aef311b",
+        "sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "git_blob": "adff96e2d8f457364d9322d1101b7c5219d581b7",
+        "sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "canonical_lf_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "git_blob": "829ca51f4ff414ff2b9d2461435b9914941478d3",
+        "sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "canonical_lf_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "git_blob": "637028e3438a81b687f9f7052cd691f49e0da5a2",
+        "sha256": "8cbf38cccfa2e16262c0373d817f9faefb2fe8af1064f2c2a4c4f41bdbca64d6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "canonical_lf_sha256": "8cbf38cccfa2e16262c0373d817f9faefb2fe8af1064f2c2a4c4f41bdbca64d6"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "git_blob": "8e6e388992eba243ffd015543309ec692dc939fd",
+        "sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "canonical_lf_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "git_blob": "208a9c877842a5d9615621637d7d3ec535b2d711",
+        "sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "canonical_lf_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "e087b7191934658e14eb4a6a812d3b78a5d7fff8",
+        "sha256": "11fd1e550eb2de4774ca676e8a3f269b979128c4db2541ae02901e4695e5bef6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "847f1011830ba648f548c0a1a3e25578a3ca3e9299b5246c4935fca6127162ea"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "90b2c4c156d0e7d74971253579551cf6c5d6fec5",
+        "sha256": "a160c9f9923491dd32585a08c5e0a14e621ec592820b1a5f8f124f454380420d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "de3fa7f5ecc0b6291be791c0980d8cfe9eba2568dfdeb6bf33c0a210499c301e"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/license.txt",
+        "git_blob": "265d854a13bfa5631031e6eeed118fd88f3c05f4",
+        "sha256": "d51f016e9882793b9241d71de1f6700b9db32c5f0bd025054764af28a5f6c07a",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/license.txt",
+        "canonical_lf_sha256": "e082d06c3d74bee113f1d90a76d766b3a0de88ad7ea426f585008c27388df9f8"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "git_blob": "19785aba9ad4a180e0cc2b333b5cca77c444f107",
+        "sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "canonical_lf_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "git_blob": "0da0287b506a41ac530f2d12418c469abe167a47",
+        "sha256": "085dd42b3ab57db3db215e91a0b15cc66b0118fb931e8eeb2c7df52691ec3583",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "canonical_lf_sha256": "085dd42b3ab57db3db215e91a0b15cc66b0118fb931e8eeb2c7df52691ec3583"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "git_blob": "832ffebccf7099498ce5ad4e7d9dbca2c948e622",
+        "sha256": "0c8d14219c69bd2c1cf9ae4d54588399a746a69a508b36f5ba6305ab125ccc1e",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "canonical_lf_sha256": "0c8d14219c69bd2c1cf9ae4d54588399a746a69a508b36f5ba6305ab125ccc1e"
+      },
+      {
+        "path": "kratos/license.txt",
+        "git_blob": "7c47ab7b4665f0d55192b038c9d3f1e75fe8b54b",
+        "sha256": "e520ff62b6d69cfa07da0015d3d1da7f8f07a784cde495e5469d4b4784d3861f",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/license.txt",
+        "canonical_lf_sha256": "f86156a74291f10db6006e974aa6902697d3bbec69dbe18c08fae6e509213559"
+      },
+      {
+        "path": "kratos/python_scripts/analysis_stage.py",
+        "git_blob": "554ecd2da0a8570a4a4a7cd63887cc3936c50f51",
+        "sha256": "9f5a88d232e03fd05daac218a1f2a75b7d8cd8e24fccef000b7d5940a09a7f6c",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/python_scripts/analysis_stage.py",
+        "canonical_lf_sha256": "38afa1dd2a8388ef2f76aaeda5b0343b7b9e5427aad59c85d1aaf415f7c9e33f"
+      },
+      {
+        "path": "kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "git_blob": "177ea838626fc7e5c567dd7b763940c1b798d963",
+        "sha256": "0b835615e5caabf9ae568434bc1bb34b64b379b8c6cbb7e11f51bfdaab5c83da",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "canonical_lf_sha256": "6b65788a7a0e7d735fa5c4f819371587670f8c96fff04814efe7ec15948738d0"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "git_blob": "f7d6157dfb3680b472f3b7d6dad105914bea9a0a",
+        "sha256": "33ccba50935dd02a60b7f90e8edf7a808e7ba11822678618a285d6077e78c106",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "canonical_lf_sha256": "33ccba50935dd02a60b7f90e8edf7a808e7ba11822678618a285d6077e78c106"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "git_blob": "74d863cfa1f47ef1fd312beb2bb8d1d53b07a724",
+        "sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "canonical_lf_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "git_blob": "a193e521d2fd024a1f25d10162f1505989341084",
+        "sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "canonical_lf_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "git_blob": "2e9a3ee2ddb5b8bd1b3d255329247c100303a12d",
+        "sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "canonical_lf_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/scheme.h",
+        "git_blob": "b9f259a164c47c157716b72637db57290881414e",
+        "sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/schemes/scheme.h",
+        "canonical_lf_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173"
+      },
+      {
+        "path": "kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "git_blob": "cfd57e7adae62f44e964e28053fc72fdf4ddfb98",
+        "sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "canonical_lf_sha256": "1f05db46ee2f7cb325a37b260af75d10d9d55168958297bcf199de7e62df7462"
+      },
+      {
+        "path": "kratos/utilities/math_utils.cpp",
+        "git_blob": "7bf903ce45bb70d703d62d00704e47b1ca2b459f",
+        "sha256": "b7e6e77df881458f688fbd03ea6c97bbefe887341a85fe4af981af27d499e91d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/utilities/math_utils.cpp",
+        "canonical_lf_sha256": "ede387aec28d412979044b58a49fd6ef524626cd45c69c00c80d04d9edfebfdf"
+      },
+      {
+        "path": "kratos/utilities/math_utils.h",
+        "git_blob": "d31d1a36bf85df940a644882b57c6a67d650845f",
+        "sha256": "9940fa1560ad4c14c28d17a3b96a9f92d200a47084d6029b438de3fc25afe338",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/kratos/utilities/math_utils.h",
+        "canonical_lf_sha256": "9940fa1560ad4c14c28d17a3b96a9f92d200a47084d6029b438de3fc25afe338"
+      },
+      {
+        "path": "license.txt",
+        "git_blob": "af7d8f7e6dda5a6f44d0e300dd2e03d43bf4f0ec",
+        "sha256": "50ec04aff6bf04de3c2710ec576c39e9a113af80b3e53dd72986eb7e97aac7ab",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32/license.txt",
+        "canonical_lf_sha256": "b510d840a800c8ac426d250d251b87f9a6e8f37cb712c5b9ea4c57594186fb5e"
+      }
+    ],
+    "retrieval_date": "2026-12-03",
+    "commit_date": "2026-09-28T07:21:28Z",
+    "role": "latest public release",
+    "latest_release_check": {
+      "tag_name": "v10.4.4",
+      "published_at": "2026-10-06T21:33:56Z",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/releases/tag/v10.4.4"
+    }
+  },
+  {
+    "label": "kratos-master",
+    "repo": "KratosMultiphysics/Kratos",
+    "revision": "8bf80e7600d5ecfd625fa0b58722907a9de439da",
+    "commit_url": "https://github.com/KratosMultiphysics/Kratos/commit/8bf80e7600d5ecfd625fa0b58722907a9de439da",
+    "files": [
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "git_blob": "c75880f9d7cd7280f763385231935527032c87cf",
+        "sha256": "acfc07c9aed21c9c60a1267640199ef8e877961c9d4e4f1f30b6784bff6ab8d8",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "canonical_lf_sha256": "acfc07c9aed21c9c60a1267640199ef8e877961c9d4e4f1f30b6784bff6ab8d8"
+      },
+      {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "git_blob": "dd71817a04b764f089fbadac8042dc3b32252a2a",
+        "sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "canonical_lf_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "7a86f24897ede690f8b2a1e1fddf1541e20db884",
+        "sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/SolidMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "a2b9bfdb1e709be40b1e8dd7ff1a2faaa6358318bbb2a783613c07d614bd4ca3"
+      },
+      {
+        "path": "applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "81f02305f1e7745a22259ecccf8244688aef311b",
+        "sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/SolidMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "00bca641728f4faa72a9989a57ffbed576ec17750aab7daeebddbc86215a55ed"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "git_blob": "adff96e2d8f457364d9322d1101b7c5219d581b7",
+        "sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.cpp",
+        "canonical_lf_sha256": "4dfc2300723ad7999f697fac3988c47019340f6236f8f10313c90151d85e7a77"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "git_blob": "829ca51f4ff414ff2b9d2461435b9914941478d3",
+        "sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_elements/shell_elements/base_shell_element.h",
+        "canonical_lf_sha256": "b65a91f77ecb80939f4939ba3f225d59fe5fd43a66542010a33375d3c84ecbe6"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "git_blob": "55d2f90f1d63dbda7b5f997d2e6fd2acb87173dd",
+        "sha256": "2a4b31c3b3fcb823f587821f88cf73a2733fad37b34908158653f6c0cfbe68c3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "canonical_lf_sha256": "2a4b31c3b3fcb823f587821f88cf73a2733fad37b34908158653f6c0cfbe68c3"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "git_blob": "39e5c6309a521a0c6cd17d539750a00479b09925",
+        "sha256": "3f804c1cd114e5e0ed103c1ca6520f108eadfb4cbf58ee71e9447943fc7170ce",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "canonical_lf_sha256": "3f804c1cd114e5e0ed103c1ca6520f108eadfb4cbf58ee71e9447943fc7170ce"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "git_blob": "208a9c877842a5d9615621637d7d3ec535b2d711",
+        "sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h",
+        "canonical_lf_sha256": "9764da972b469e452b5c9fcda1c2a8bd119a7b13232012317f491081889493b1"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "git_blob": "e087b7191934658e14eb4a6a812d3b78a5d7fff8",
+        "sha256": "11fd1e550eb2de4774ca676e8a3f269b979128c4db2541ae02901e4695e5bef6",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_utilities/shellq4_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "847f1011830ba648f548c0a1a3e25578a3ca3e9299b5246c4935fca6127162ea"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "git_blob": "90b2c4c156d0e7d74971253579551cf6c5d6fec5",
+        "sha256": "a160c9f9923491dd32585a08c5e0a14e621ec592820b1a5f8f124f454380420d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/custom_utilities/shellq4_corotational_coordinate_transformation.hpp",
+        "canonical_lf_sha256": "de3fa7f5ecc0b6291be791c0980d8cfe9eba2568dfdeb6bf33c0a210499c301e"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/license.txt",
+        "git_blob": "265d854a13bfa5631031e6eeed118fd88f3c05f4",
+        "sha256": "d51f016e9882793b9241d71de1f6700b9db32c5f0bd025054764af28a5f6c07a",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/license.txt",
+        "canonical_lf_sha256": "e082d06c3d74bee113f1d90a76d766b3a0de88ad7ea426f585008c27388df9f8"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "git_blob": "19785aba9ad4a180e0cc2b333b5cca77c444f107",
+        "sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/python_scripts/structural_mechanics_analysis.py",
+        "canonical_lf_sha256": "31bfdef4c56649ec86d124126b8f46a032d0936463b725122d3a50c2b3292eb4"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "git_blob": "589d4608f0363699af605b9d5ce3634e49101370",
+        "sha256": "3ddeba347cc6921fdcc8610b1b70c91c3857f334c709224c8ec6f636a36bcc42",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/structural_mechanics_application.cpp",
+        "canonical_lf_sha256": "3ddeba347cc6921fdcc8610b1b70c91c3857f334c709224c8ec6f636a36bcc42"
+      },
+      {
+        "path": "applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "git_blob": "f7f3e67d0117a94935e2b02da6e9689fdbd0a98b",
+        "sha256": "3df3935196c268c6bc9366fb96e5bb441a9e4d70f95f7f00d3c1ac819be5064b",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/structural_mechanics_application.h",
+        "canonical_lf_sha256": "3df3935196c268c6bc9366fb96e5bb441a9e4d70f95f7f00d3c1ac819be5064b"
+      },
+      {
+        "path": "kratos/license.txt",
+        "git_blob": "7c47ab7b4665f0d55192b038c9d3f1e75fe8b54b",
+        "sha256": "e520ff62b6d69cfa07da0015d3d1da7f8f07a784cde495e5469d4b4784d3861f",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/license.txt",
+        "canonical_lf_sha256": "f86156a74291f10db6006e974aa6902697d3bbec69dbe18c08fae6e509213559"
+      },
+      {
+        "path": "kratos/python_scripts/analysis_stage.py",
+        "git_blob": "554ecd2da0a8570a4a4a7cd63887cc3936c50f51",
+        "sha256": "9f5a88d232e03fd05daac218a1f2a75b7d8cd8e24fccef000b7d5940a09a7f6c",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/python_scripts/analysis_stage.py",
+        "canonical_lf_sha256": "38afa1dd2a8388ef2f76aaeda5b0343b7b9e5427aad59c85d1aaf415f7c9e33f"
+      },
+      {
+        "path": "kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "git_blob": "b1998cb000251e2ed63d7fe8468b8e1931b6ae99",
+        "sha256": "a8df76bae1e758c841a83291fe7d93364d24894c4794ba8d43d79bf95080aeda",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/builder_and_solvers/residualbased_block_builder_and_solver.h",
+        "canonical_lf_sha256": "515176958f9ec5ec384128f7b086ce72700276189c0db6796d6b479fb15a8ecb"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "git_blob": "f7d6157dfb3680b472f3b7d6dad105914bea9a0a",
+        "sha256": "33ccba50935dd02a60b7f90e8edf7a808e7ba11822678618a285d6077e78c106",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/convergencecriterias/convergence_criteria.h",
+        "canonical_lf_sha256": "33ccba50935dd02a60b7f90e8edf7a808e7ba11822678618a285d6077e78c106"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "git_blob": "74d863cfa1f47ef1fd312beb2bb8d1d53b07a724",
+        "sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/convergencecriterias/displacement_criteria.h",
+        "canonical_lf_sha256": "8a699c516a90c420d2b0d5b621e81edb73cd8a0209bf0508e4ded709d4173470"
+      },
+      {
+        "path": "kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "git_blob": "a193e521d2fd024a1f25d10162f1505989341084",
+        "sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/convergencecriterias/residual_criteria.h",
+        "canonical_lf_sha256": "29a233757f07e4a28ca9d96f1409fe5b448513b0bca9c2775624b32a859d7e27"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "git_blob": "2e9a3ee2ddb5b8bd1b3d255329247c100303a12d",
+        "sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h",
+        "canonical_lf_sha256": "e4cc94831a59589f1002f4913b2c52f8e45f7b84293dac5447b4e95b08e516d3"
+      },
+      {
+        "path": "kratos/solving_strategies/schemes/scheme.h",
+        "git_blob": "b9f259a164c47c157716b72637db57290881414e",
+        "sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/schemes/scheme.h",
+        "canonical_lf_sha256": "7aef501663fd14e37ddbb53b74055c15fcd9c467725981d24983422b00433173"
+      },
+      {
+        "path": "kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "git_blob": "2c81091dc6ff33cc9af443693681baa5ac099f2c",
+        "sha256": "da40605abe9c796a6f10649e23091a8bbf2856d3999727efba534fb408585695",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/solving_strategies/strategies/residualbased_newton_raphson_strategy.h",
+        "canonical_lf_sha256": "da40605abe9c796a6f10649e23091a8bbf2856d3999727efba534fb408585695"
+      },
+      {
+        "path": "kratos/utilities/math_utils.cpp",
+        "git_blob": "7bf903ce45bb70d703d62d00704e47b1ca2b459f",
+        "sha256": "b7e6e77df881458f688fbd03ea6c97bbefe887341a85fe4af981af27d499e91d",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/utilities/math_utils.cpp",
+        "canonical_lf_sha256": "ede387aec28d412979044b58a49fd6ef524626cd45c69c00c80d04d9edfebfdf"
+      },
+      {
+        "path": "kratos/utilities/math_utils.h",
+        "git_blob": "344f7b6f26df3cd185b74aae08b5f21e8fa816fd",
+        "sha256": "fd9d5cee63c04ab8b6fbe0de3199a5bc924cff769d97c13e463d9cfb3ad72142",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/utilities/math_utils.h",
+        "canonical_lf_sha256": "fd9d5cee63c04ab8b6fbe0de3199a5bc924cff769d97c13e463d9cfb3ad72142"
+      },
+      {
+        "path": "license.txt",
+        "git_blob": "af7d8f7e6dda5a6f44d0e300dd2e03d43bf4f0ec",
+        "sha256": "50ec04aff6bf04de3c2710ec576c39e9a113af80b3e53dd72986eb7e97aac7ab",
+        "url": "https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/license.txt",
+        "canonical_lf_sha256": "b510d840a800c8ac426d250d251b87f9a6e8f37cb712c5b9ea4c57594186fb5e"
+      }
+    ],
+    "retrieval_date": "2026-12-03",
+    "commit_date": "2026-12-03T11:02:39Z",
+    "role": "public default branch",
+    "latest_release_check": {
+      "tag_name": "v10.4.4",
+      "published_at": "2026-10-06T21:33:56Z",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/releases/tag/v10.4.4"
+    }
+  }
+]

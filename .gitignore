@@ -42,3 +42,5 @@ vtk_output/
 # Tasks 07b-B and 07b-C1 portable qualification evidence.
 !results/five_component_section_native/**/*.csv
 !results/five_component_element_qualification/**/*.csv
+# Task 07b-C1.1-A portable investigation evidence.
+!results/mitc4_consistency_audit/**/*.csv

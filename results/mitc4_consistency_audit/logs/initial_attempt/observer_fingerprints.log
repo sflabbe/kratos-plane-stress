@@ -1,0 +1,7 @@
+$ sha256sum /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1/probe/task07bc1_trace.cpython-313-x86_64-linux-gnu.so /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer/task06b_newton.cpython-313-x86_64-linux-gnu.so scripts/task07bc1/native_trace.cpp scripts/task06b/build_observer.sh
+44693e51125e631a8357248bd3ff3054b62b3f23cbdc7efa37a77ed864074f98  /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1/probe/task07bc1_trace.cpython-313-x86_64-linux-gnu.so
+0c13b8469ed5350d86924fe9d8fb1844d5986be980719c120fb7841a0d161a62  /mnt/c/Users/sflab/kratos-plane-stress/.build/task06b/observer/task06b_newton.cpython-313-x86_64-linux-gnu.so
+5ad0e0770b9b455345ace8be3313dc7877f389371687970312d8e6e7dfdc726a  scripts/task07bc1/native_trace.cpp
+9004141b3e5551d673b779ade53468c348101b2fc9a3cc54bc57f26e9f05efc5  scripts/task06b/build_observer.sh
+
+exit_status=0

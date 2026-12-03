@@ -1,0 +1,171 @@
+{
+  "status": "PASS",
+  "campaign": "tangent",
+  "tables": {
+    "section_tangent_comparison": 561,
+    "tangent_branch_coverage": 396
+  },
+  "checks": {
+    "tangent_reference_a": {
+      "maximum_error": 5.801150951189021e-17,
+      "maximum_fraction_of_tolerance": 5.8011509511890215e-11,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_mm": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_mb": {
+      "maximum_error": 1.1575982040750857e-11,
+      "maximum_fraction_of_tolerance": 1.1575982040750856e-05,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_ms": {
+      "maximum_error": 4.095026140542725e-12,
+      "maximum_fraction_of_tolerance": 4.0950261405427255e-06,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_bm": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_bb": {
+      "maximum_error": 1.7631070694204987e-16,
+      "maximum_fraction_of_tolerance": 1.7631070694204988e-10,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_bs": {
+      "maximum_error": 4.587267423962934e-13,
+      "maximum_fraction_of_tolerance": 4.5872674239629344e-07,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_sm": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_sb": {
+      "maximum_error": 5.716778871901576e-13,
+      "maximum_fraction_of_tolerance": 5.716778871901576e-07,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_a_ss": {
+      "maximum_error": 2.0231575000039766e-16,
+      "maximum_fraction_of_tolerance": 2.0231575000039766e-10,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_reference_b": {
+      "maximum_error": 3.659507146082291e-14,
+      "maximum_fraction_of_tolerance": 3.659507146082291e-08,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_mm": {
+      "maximum_error": 3.1254122815497786e-14,
+      "maximum_fraction_of_tolerance": 3.125412281549779e-08,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_mb": {
+      "maximum_error": 9.12898935888949e-12,
+      "maximum_fraction_of_tolerance": 9.128989358889491e-06,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_ms": {
+      "maximum_error": 9.726912229921027e-13,
+      "maximum_fraction_of_tolerance": 9.726912229921027e-07,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_bm": {
+      "maximum_error": 1.2386942684682852e-11,
+      "maximum_fraction_of_tolerance": 1.2386942684682854e-05,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_bb": {
+      "maximum_error": 7.444041418770281e-14,
+      "maximum_fraction_of_tolerance": 7.444041418770281e-08,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_bs": {
+      "maximum_error": 6.325426871983402e-13,
+      "maximum_fraction_of_tolerance": 6.325426871983402e-07,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_sm": {
+      "maximum_error": 1.3993408145088485e-12,
+      "maximum_fraction_of_tolerance": 1.3993408145088486e-06,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_sb": {
+      "maximum_error": 1.275048101975717e-12,
+      "maximum_fraction_of_tolerance": 1.2750481019757171e-06,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_block_reference_b_ss": {
+      "maximum_error": 4.653703420371413e-14,
+      "maximum_fraction_of_tolerance": 4.653703420371413e-08,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_symmetry": {
+      "maximum_error": 1.1404481864285158e-16,
+      "maximum_fraction_of_tolerance": 1.1404481864285157e-08,
+      "count": 11,
+      "failed": 0,
+      "tolerance": 1e-08
+    },
+    "tangent_fd": {
+      "maximum_error": 2.1942938694393957e-08,
+      "maximum_fraction_of_tolerance": 0.021942938694393958,
+      "count": 352,
+      "failed": 0,
+      "tolerance": 1e-06
+    },
+    "tangent_fd_coverage": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 88,
+      "failed": 0,
+      "tolerance": 0.0
+    }
+  }
+}

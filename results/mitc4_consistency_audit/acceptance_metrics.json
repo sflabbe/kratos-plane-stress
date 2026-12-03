@@ -1,0 +1,18 @@
+{
+  "reproduction": {
+    "comparison_relative": 2e-08,
+    "comparison_absolute": 5e-12,
+    "expected_failures_count_as_reproduced": true
+  },
+  "smooth_condensed_derivative_relative": 1e-06,
+  "archived_reference_enhanced_equilibrium_relative": 5e-13,
+  "proposed_enhanced_equilibrium": {
+    "absolute_N_per_mm": 1e-09,
+    "relative": 5e-13
+  },
+  "proposed_rank_policy": {
+    "relative_svd_rank": 1e-10,
+    "roundoff_budget": 1e-07,
+    "normwise_backward_error": 1e-12
+  }
+}

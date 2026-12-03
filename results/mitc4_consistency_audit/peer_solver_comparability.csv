@@ -1,0 +1,15 @@
+topic,kratos_mitc4,opensees_asdshellq4,comparison_scope
+architecture,Modern QUAD4 with eight-component constitutive law,QUAD4 with four cloned eight-component section objects,Exchange strategy and section conventions differ
+membrane,Bilinear physical gradients,Area-coordinate AGQ6-I by default and compatible with -noeas,Keep same C1 operator in mechanism replicas
+enhanced modes,Five reference-mapped modes,Four area-coordinate modes with quadrature mean subtraction,Compare equations and lifecycle only
+bending,Rotation gradients with C1 sign convention,Opposite trial bending signs and test-row flip,Map direct and dual signs before material comparison
+shear,MITC ties and YZ then XZ,MITC ties and XZ then YZ,Engineering shear and work conjugacy require explicit slot mapping
+surface quadrature,2x2 at reference surface,2x2 at reference surface,Reference frames and ordering may differ
+section history,Fixed parabolic 5D J2 and 17-point composite Simpson or archived legacy wrapper,SectionForceDeformation with selected plate sections and private trial state,No native material equivalence asserted
+corotation,Quaternion rotations with trial and committed state,Optional EICR transform and quaternion updates,Separately qualify geometric derivatives and rejected-state lifecycle
+EAS update,Finalize nonlinear iteration using previous callback nodal vector,Update callback before new section trial with prior cached blocks,Relevant with adaptation to assembly and section-trial ownership
+EAS convergence,Global nodal test after condensation,Global SOE test after condensation,Similar lack of independent enhanced acceptance
+drilling,Fixed-frame spin row and state-dependent coefficient,Blended Hughes-Brezzi rows and initial shear coefficient,Directly relevant constant-coefficient concept with different row and normalization
+drilling nonlinear,Derivative of state-dependent coefficient missing,Committed damage scales total drilling force,Incompatible as a direct tangent correction
+rank handling,Unchecked pivoted uBLAS LU and inverse,Unchecked LAPACK inversion status at element call site,Similar limitation
+formulation switching,No automatic EAS switch,User may specify -noeas before construction,No fallback evidence

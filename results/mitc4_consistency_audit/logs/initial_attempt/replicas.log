@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1a/replicas.py", line 8, in <module>
+    from scripts.task07bb import native as section
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bb/native.py", line 22, in <module>
+    import KratosMultiphysics as KM
+ModuleNotFoundError: No module named 'KratosMultiphysics'

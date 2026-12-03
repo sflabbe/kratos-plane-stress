@@ -1,0 +1,74 @@
+[
+  {
+    "commit": "0dbae877a2f83cc72d54e1520553564783577565",
+    "date": "2026-11-30T09:44:46Z",
+    "summary": "typo fix",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/0dbae877a2f83cc72d54e1520553564783577565"
+  },
+  {
+    "commit": "9e7c145e14b82d2d7b1c391181ca48b9b406fcab",
+    "date": "2026-11-30T08:42:22Z",
+    "summary": "adding local axes for mitc quad",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/9e7c145e14b82d2d7b1c391181ca48b9b406fcab"
+  },
+  {
+    "commit": "47654bfede7102e3d88dac9141b707579d702231",
+    "date": "2026-11-30T08:34:51Z",
+    "summary": ".",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/47654bfede7102e3d88dac9141b707579d702231"
+  },
+  {
+    "commit": "7d94a249b1810c124823d6603d79dd473e968ffd",
+    "date": "2026-09-25T13:22:29Z",
+    "summary": "[StructuralMechanicsApplication] Refactor matrix handling and update to Eigen backend in structural mechanics elements",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/7d94a249b1810c124823d6603d79dd473e968ffd"
+  },
+  {
+    "commit": "5ce2595ad18a50f2dc8cfdef97d1199328ec409a",
+    "date": "2026-08-05T15:47:29Z",
+    "summary": "Refactor matrix type usage to BoundedMatrix for consistency and improved clarity in calculations",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/5ce2595ad18a50f2dc8cfdef97d1199328ec409a"
+  },
+  {
+    "commit": "af5b9d70c6b906383a3261c7cd0ef960ff789a1d",
+    "date": "2026-04-23T10:12:13Z",
+    "summary": "better error message",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/af5b9d70c6b906383a3261c7cd0ef960ff789a1d"
+  },
+  {
+    "commit": "0b8dc76212e795260516bea05a0fb48463ad65cf",
+    "date": "2026-04-22T14:44:37Z",
+    "summary": "adding a comprehensive explanation for the MITC shell",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/0b8dc76212e795260516bea05a0fb48463ad65cf"
+  },
+  {
+    "commit": "afa13179d11791cb3e7e95cf233f4bb0a0fc2510",
+    "date": "2026-04-14T12:09:31Z",
+    "summary": "updating some tests",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/afa13179d11791cb3e7e95cf233f4bb0a0fc2510"
+  },
+  {
+    "commit": "6dd7c80d943e86e42c0f53803a44e1f2fcedf03e",
+    "date": "2026-04-10T10:15:36Z",
+    "summary": "adding mass matrix in Q4",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/6dd7c80d943e86e42c0f53803a44e1f2fcedf03e"
+  },
+  {
+    "commit": "49d4e4e55e5ffe78e08668a603fb1fa0ab4a30b9",
+    "date": "2026-03-27T07:32:47Z",
+    "summary": "remove unused t",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/49d4e4e55e5ffe78e08668a603fb1fa0ab4a30b9"
+  },
+  {
+    "commit": "5e990c797e2525d1a32989ff5674d36526d02e85",
+    "date": "2026-03-12T12:57:16Z",
+    "summary": "equivalent G if aniso",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/5e990c797e2525d1a32989ff5674d36526d02e85"
+  },
+  {
+    "commit": "2c2586440ca457c0f84f07bdf5cd7eb9df378d03",
+    "date": "2026-03-09T14:27:21Z",
+    "summary": "renaming shell quad element",
+    "url": "https://github.com/KratosMultiphysics/Kratos/commit/2c2586440ca457c0f84f07bdf5cd7eb9df378d03"
+  }
+]

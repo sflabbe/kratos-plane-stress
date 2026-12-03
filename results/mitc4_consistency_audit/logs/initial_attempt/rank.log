@@ -1,0 +1,36 @@
+$ python3 -c from\ pathlib\ import\ Path\;\ import\ sys\;\ from\ scripts.task07bc1.diagnostics\ import\ Evidence\,\ near_singular\;\ e=Evidence\(\)\;\ near_singular\(e\)\;\ e.flush\(Path\(sys.argv\[1\]\)\) /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1a/native/rank
+Native LU behavior recorded across four approaches to rank loss
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from pathlib import Path; import sys; from scripts.task07bc1.diagnostics import Evidence, near_singular; e=Evidence(); near_singular(e); e.flush(Path(sys.argv[1]))
+                                                                                                                                             ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/mnt/c/Users/sflab/kratos-plane-stress/scripts/task07bc1/campaign.py", line 38, in flush
+    with (out / f"{name}.csv").open("w", newline="", encoding="utf-8") as file:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1a/native/rank/enhanced_near_singular_native.csv'
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=1

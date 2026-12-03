@@ -1,0 +1,17 @@
+execution,exit_status,log
+environment_before,0,logs/environment_before.log
+observer_fingerprints,0,logs/observer_fingerprints.log
+observer_resolution,0,logs/observer_resolution.log
+S01_elastic,1,logs/S01_elastic.log
+S01_plain,1,logs/S01_plain.log
+S01_legacy,1,logs/S01_legacy.log
+S03_coupled_bending_shear,1,logs/S03_coupled_bending_shear.log
+S03_subdivided,1,logs/S03_subdivided.log
+D04,1,logs/D04.log
+rank,1,logs/rank.log
+material_tangent,0,logs/material_tangent.log
+section_tangent,1,logs/section_tangent.log
+section_atomic,0,logs/section_atomic.log
+P05,1,logs/P05.log
+environment_after,0,logs/environment_after.log
+production_integrity,0,logs/production_integrity.log

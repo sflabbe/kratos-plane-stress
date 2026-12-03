@@ -1,0 +1,66 @@
+{
+  "baseline_comparisons": 204,
+  "baseline_disagreements": [],
+  "eas_replica_rows": 91,
+  "peer_cache_schedule_rows": 7,
+  "drilling_fixture_candidate_pairs": 60,
+  "C1_worst_smooth_column_relative_error": 5.970915409916617e-10,
+  "C1_smooth_columns_per_fixture_minimum": 24,
+  "regressions": {
+    "material_07a": "PASS",
+    "section_tangent": "PASS",
+    "section_atomic_injection_rows": 6,
+    "section_atomic": true,
+    "P05": {
+      "case": "square/P05",
+      "columns_with_smooth_step": "26",
+      "required": "26",
+      "reference_status": "PASS",
+      "native_status": "PASS",
+      "max_reference_best_error": "7.094324624842484e-11",
+      "max_native_best_error": "7.09431314947222e-11",
+      "native_schur_error": "1.2878295028830497e-15"
+    },
+    "S05": {
+      "S05_fail_fast": {
+        "status": "UNACCEPTED_STEP",
+        "finalizations": 0
+      }
+    },
+    "original_C02_C_material_guard": {
+      "termination": "unaccepted_step",
+      "accepted_count": 7,
+      "rejected_finalized": false,
+      "rejected_output": false,
+      "status_control_pass": true,
+      "accepted_history_equals_local_archive": true
+    }
+  },
+  "native_execution_status": {
+    "environment_before": 0,
+    "build_trace": 0,
+    "observer_fingerprints": 0,
+    "observer_resolution": 0,
+    "loaded_libraries_before": 0,
+    "S01_elastic": 0,
+    "S01_plain": 0,
+    "S01_legacy": 0,
+    "S03_coupled_bending_shear": 0,
+    "S03_subdivided": 0,
+    "S05_fail_fast": 0,
+    "D04": 0,
+    "rank": 0,
+    "material_tangent": 0,
+    "section_tangent": 0,
+    "section_atomic": 0,
+    "P05": 0,
+    "loaded_libraries_after": 0,
+    "mapped_library_integrity": 0,
+    "environment_after": 0,
+    "production_integrity": 0
+  },
+  "external_native": {
+    "status": "NOT_EXECUTED",
+    "reason": "OpenSees and OpenSeesPy absent in Debian. Optional installation omitted."
+  }
+}

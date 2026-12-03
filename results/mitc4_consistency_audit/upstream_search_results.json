@@ -1,0 +1,384 @@
+{
+  "MITC4": [],
+  "\"enhanced assumed strain\"": [],
+  "\"prescribed displacement\"": [
+    {
+      "number": 11392,
+      "title": "How to compute the residual for Structural Mechanics case ?",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/11392",
+      "state": "open",
+      "created_at": "2023-07-17T14:07:02Z",
+      "closed_at": null
+    },
+    {
+      "number": 6000,
+      "title": "[ParticleMechanics] fix dof embedded dirichlet bc",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/6000",
+      "state": "open",
+      "created_at": "2019-11-28T08:54:43Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/6000",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/6000",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/6000.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/6000.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 12921,
+      "title": "[MPM] Assistance with Inhomogeneous Dirichlet Boundary Conditions in Kratos MPM",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/12921",
+      "state": "open",
+      "created_at": "2024-12-10T23:34:47Z",
+      "closed_at": null
+    },
+    {
+      "number": 15022,
+      "title": "[GeoMechanicsApplication] Conditional nodal position update in adaptive time stepping",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/15022",
+      "state": "closed",
+      "created_at": "2026-11-25T10:59:12Z",
+      "closed_at": "2026-11-30T10:22:41Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/15022",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/15022",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/15022.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/15022.patch",
+        "merged_at": "2026-11-30T10:22:41Z"
+      }
+    },
+    {
+      "number": 4479,
+      "title": "Failing Example in release",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/4479",
+      "state": "open",
+      "created_at": "2019-03-18T16:06:16Z",
+      "closed_at": null
+    },
+    {
+      "number": 14765,
+      "title": "[SMApp] - RBE2",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14765",
+      "state": "closed",
+      "created_at": "2026-09-14T14:39:34Z",
+      "closed_at": "2026-11-12T08:53:13Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14765",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14765",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14765.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14765.patch",
+        "merged_at": "2026-11-12T08:53:13Z"
+      }
+    },
+    {
+      "number": 12479,
+      "title": "[GeomechanicsApplication] Geo/linear elastic strategy",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12479",
+      "state": "open",
+      "created_at": "2024-06-25T13:16:38Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/12479",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12479",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/12479.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/12479.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 14400,
+      "title": "[Structural] Add system for generic pre-tensioning",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14400",
+      "state": "open",
+      "created_at": "2026-04-23T13:27:03Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14400",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14400",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14400.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14400.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 14874,
+      "title": "[ConstitutiveLawsApplication] Incorrect Almansi strain output with HyperElastic3DLaw",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/14874",
+      "state": "closed",
+      "created_at": "2026-10-14T18:40:28Z",
+      "closed_at": "2026-10-15T07:32:09Z"
+    },
+    {
+      "number": 14963,
+      "title": "[DamApplication] Fix initial stress preservation and nodal stress transfer",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14963",
+      "state": "closed",
+      "created_at": "2026-10-30T10:44:59Z",
+      "closed_at": "2026-11-02T16:12:31Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14963",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14963",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14963.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14963.patch",
+        "merged_at": "2026-11-02T16:12:31Z"
+      }
+    },
+    {
+      "number": 14873,
+      "title": "[StructuralMechanicsApplication] Incorrect stress output after UpdatedLagrangian step finalization",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/14873",
+      "state": "closed",
+      "created_at": "2026-10-14T17:56:00Z",
+      "closed_at": "2026-10-15T09:37:51Z"
+    },
+    {
+      "number": 14354,
+      "title": "[GeoMechanicsApplication] setup a test for the triaxial experiment",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14354",
+      "state": "closed",
+      "created_at": "2026-04-10T13:24:16Z",
+      "closed_at": "2026-04-17T12:39:57Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14354",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14354",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14354.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14354.patch",
+        "merged_at": "2026-04-17T12:39:57Z"
+      }
+    }
+  ],
+  "\"nonlinear iteration\" shell": [
+    {
+      "number": 8375,
+      "title": "[StructMech][Sensitivity] Finite differencing of structural element matrices and vectors",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/8375",
+      "state": "closed",
+      "created_at": "2021-02-26T09:15:01Z",
+      "closed_at": "2021-03-03T09:47:39Z"
+    }
+  ],
+  "\"enhanced residual\"": [
+    {
+      "number": 14784,
+      "title": "[RomApp] Generate residuals projected for ANN Enhanced ROMs",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14784",
+      "state": "closed",
+      "created_at": "2026-09-22T11:48:17Z",
+      "closed_at": "2026-09-29T14:34:01Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14784",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14784",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14784.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14784.patch",
+        "merged_at": "2026-09-29T14:34:01Z"
+      }
+    }
+  ],
+  "\"static condensation\" shell": [
+    {
+      "number": 1452,
+      "title": "Struct mech/feature static condensation",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/1452",
+      "state": "closed",
+      "created_at": "2018-02-05T19:55:33Z",
+      "closed_at": "2018-02-21T15:00:29Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/1452",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/1452",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/1452.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/1452.patch",
+        "merged_at": "2018-02-21T15:00:29Z"
+      }
+    },
+    {
+      "number": 434,
+      "title": "How to prescribe hinges on a beam  (was FollowerPointLoad and Realisation of MPC)",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/434",
+      "state": "closed",
+      "created_at": "2017-05-25T08:58:13Z",
+      "closed_at": "2018-02-21T15:00:29Z"
+    }
+  ],
+  "\"drilling stabilization\"": [
+    {
+      "number": 14975,
+      "title": "Iga local refinement (THB spline) master thesis",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14975",
+      "state": "open",
+      "created_at": "2026-11-06T15:10:21Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14975",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14975",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14975.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14975.patch",
+        "merged_at": null
+      }
+    }
+  ],
+  "\"equivalent shear modulus\"": [],
+  "\"enhanced stiffness\"": [],
+  "shell convergence": [
+    {
+      "number": 14921,
+      "title": "[OptApp] Native MMA/GCMMA algorithm",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14921",
+      "state": "open",
+      "created_at": "2026-10-23T07:25:08Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14921",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14921",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14921.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14921.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 14879,
+      "title": "DRAFT [Optapp] Restart Capability",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14879",
+      "state": "open",
+      "created_at": "2026-10-15T10:56:52Z",
+      "closed_at": null,
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14879",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14879",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14879.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14879.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 12394,
+      "title": "[CoSim] Incorrect residuals in `ConvergenceCriteria` ",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/12394",
+      "state": "open",
+      "created_at": "2024-05-21T15:18:37Z",
+      "closed_at": null
+    },
+    {
+      "number": 3868,
+      "title": "[MPI][AMGCL] MPI version of AMGCL solver not performing as expected",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/3868",
+      "state": "open",
+      "created_at": "2019-01-17T13:56:34Z",
+      "closed_at": null
+    },
+    {
+      "number": 4479,
+      "title": "Failing Example in release",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/4479",
+      "state": "open",
+      "created_at": "2019-03-18T16:06:16Z",
+      "closed_at": null
+    },
+    {
+      "number": 14770,
+      "title": "[Opt App] Add native MMA/GCMMA optimization algorithm to OptimizationApplication",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14770",
+      "state": "closed",
+      "created_at": "2026-09-15T13:47:33Z",
+      "closed_at": "2026-10-23T07:15:54Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14770",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14770",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14770.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14770.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 14576,
+      "title": "WIP [Optapp] Restart Optimization Process",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14576",
+      "state": "closed",
+      "created_at": "2026-07-14T09:07:59Z",
+      "closed_at": "2026-10-09T23:34:31Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/14576",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/14576",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/14576.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/14576.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 12844,
+      "title": "[OptApp] Small fixes to RGP, Conv Crit, NLOPT test",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12844",
+      "state": "closed",
+      "created_at": "2024-11-12T12:44:08Z",
+      "closed_at": "2025-01-30T15:24:24Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/12844",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12844",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/12844.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/12844.patch",
+        "merged_at": "2025-01-30T15:24:24Z"
+      }
+    },
+    {
+      "number": 12168,
+      "title": "[OptApp] Update Filters",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12168",
+      "state": "closed",
+      "created_at": "2024-03-11T13:34:42Z",
+      "closed_at": "2024-03-18T13:00:43Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/12168",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/12168",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/12168.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/12168.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 10049,
+      "title": "[Discussion] Speed up compilation of C++ tests",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/issues/10049",
+      "state": "closed",
+      "created_at": "2022-07-19T14:17:39Z",
+      "closed_at": "2024-07-01T09:56:08Z"
+    },
+    {
+      "number": 11150,
+      "title": "[OptApp] Restructuring 22: Adding new Steepest Descent",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/11150",
+      "state": "closed",
+      "created_at": "2023-05-17T14:22:31Z",
+      "closed_at": "2023-06-07T08:59:49Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/11150",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/11150",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/11150.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/11150.patch",
+        "merged_at": "2023-06-07T08:59:49Z"
+      }
+    },
+    {
+      "number": 8712,
+      "title": "[PotentialFlow] Penalty approach to enforce Kutta condition in incomp. and compr.",
+      "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/8712",
+      "state": "closed",
+      "created_at": "2021-05-04T11:04:03Z",
+      "closed_at": "2021-05-05T12:37:46Z",
+      "pull_request": {
+        "url": "https://api.github.com/repos/KratosMultiphysics/Kratos/pulls/8712",
+        "html_url": "https://github.com/KratosMultiphysics/Kratos/pull/8712",
+        "diff_url": "https://github.com/KratosMultiphysics/Kratos/pull/8712.diff",
+        "patch_url": "https://github.com/KratosMultiphysics/Kratos/pull/8712.patch",
+        "merged_at": "2021-05-05T12:37:46Z"
+      }
+    }
+  ],
+  "corotational shell": {
+    "status": "UNAVAILABLE",
+    "http_status": 403
+  },
+  "EAS shell": {
+    "status": "UNAVAILABLE",
+    "http_status": 403
+  }
+}

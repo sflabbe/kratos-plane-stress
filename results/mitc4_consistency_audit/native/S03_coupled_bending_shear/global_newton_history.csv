@@ -1,0 +1,5 @@
+case,step,iteration,residual_solver_l2,translation_increment,rotation_increment,criterion_converged,solver_accepted
+S03_coupled_bending_shear,1,0,6551.705502262265,0.0,0.0,False,False
+S03_coupled_bending_shear,1,1,32055.399845324147,0.11968345089396532,0.044268235473403875,False,False
+S03_coupled_bending_shear,1,2,8687.678724757094,3.081998829099117,0.6782553519055335,False,False
+S03_coupled_bending_shear,1,3,32909.85959697645,7345.399192006127,1616.5007266858427,False,False

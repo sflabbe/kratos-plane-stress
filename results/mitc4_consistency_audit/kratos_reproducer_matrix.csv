@@ -1,0 +1,5 @@
+issue,pinned_native,v10_4_4,master,consequence,later_native
+EAS state/interpolation,EXECUTED,same five modes and callbacks,same five modes and callbacks,S01 double-counting mechanism persists at source level,UNVERIFIED
+Drilling,EXECUTED,same trial coefficient and frozen derivative,same trial coefficient and frozen derivative,D04 missing coefficient derivative persists at source level,UNVERIFIED
+Enhanced inversion,EXECUTED,dynamic uBLAS copy then explicit inverse,same v10.4.4 path,Unchecked LU status and unguarded substitution persist,UNVERIFIED
+Distorted Newton,EXECUTED,same ordering and EAS/drilling mechanisms,resize flag on stored DOF snapshot,"Cause unresolved, no inference of numerical equivalence",UNVERIFIED

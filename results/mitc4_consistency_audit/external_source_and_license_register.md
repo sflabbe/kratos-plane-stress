@@ -1,0 +1,13 @@
+# External sources and rights register
+
+| Source | Revision and usage |
+|---|---|
+| Kratos v10.4.3 | `96bad120e292818e24589cb5edc5a1237c89c550`. Pinned native and matching public reference source |
+| Kratos v10.4.4 | `4f78f8a4a9dc3d92d5e1405ed3e7d10d05ec5b32`. Latest released version at retrieval. Source comparison |
+| Kratos public master | `8bf80e7600d5ecfd625fa0b58722907a9de439da`. Source comparison |
+| OpenSees public master | `72bb3211fbb8acbae2dd7725c2bfcfbc9bf7bb42`. Source comparison of ASDShellQ4, transforms, sections, solver lifecycle and matrix layer |
+| OpenSees documentation | Public ASDShellQ4 user manual retrieved 2026-12-03. Used for terminology and discovery. Actual semantics checked at the pinned source |
+
+Retrieval used public Git references, API trees and commit-pinned raw files on 2026-12-03. Each file was verified against its public Git blob ID and SHA-256. [Kratos register](kratos_revision_inventory.json) · [OpenSees register](opensees_source_inventory.json) · [OpenSees user manual](https://openseesdocumentation.readthedocs.io/en/latest/user/manual/model/elements/ASDShellQ4.html)
+
+The Kratos repository license locator points to the application's license where present and the Core BSD terms otherwise. StructuralMechanicsApplication has its own license file. The OpenSees ASDShellQ4 source and header carry Regents copyright notices referring to the repository `COPYRIGHT`. That document grants distinct permissions for noncommercial distribution by specified entities and internal use by other entities. Commercial redistribution requires separate permission under its terms. GitHub does not identify an SPDX license for this OpenSees tree. The audit uses citations and independently expressed equations and replicas. Scratch copies of public sources live under the ignored research directory and are outside the evidence archive. Redistribution or implementation-code reuse requires an owner-controlled rights review. [Kratos license locator](https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/license.txt) · [StructuralMechanicsApplication license](https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/applications/StructuralMechanicsApplication/license.txt) · [Kratos Core license](https://github.com/KratosMultiphysics/Kratos/blob/8bf80e7600d5ecfd625fa0b58722907a9de439da/kratos/license.txt) · [OpenSees source notice](https://github.com/OpenSees/OpenSees/blob/72bb3211fbb8acbae2dd7725c2bfcfbc9bf7bb42/SRC/element/shell/ASDShellQ4.cpp#L1-L28) · [OpenSees COPYRIGHT](https://github.com/OpenSees/OpenSees/blob/72bb3211fbb8acbae2dd7725c2bfcfbc9bf7bb42/COPYRIGHT)

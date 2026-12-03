@@ -1,0 +1,49 @@
+$ python3 -m scripts.task07bc1a.replicas <out> --native .build/task07bc1a/native
+EAS virgin: local equilibrium after 0 corrections
+EAS prescribed_before_assembly: local equilibrium after 1 corrections
+EAS prescribed_only: local equilibrium after 1 corrections
+EAS mixed_fixed_free: local equilibrium after 1 corrections
+EAS repeat_assembly: local equilibrium after 4 corrections
+EAS lhs_then_rhs: local equilibrium after 4 corrections
+EAS rhs_then_lhs: local equilibrium after 4 corrections
+EAS repeat_update_then_refresh: local equilibrium after 4 corrections
+EAS nonaffine: local equilibrium after 1 corrections
+EAS partial_membrane_plastic: local equilibrium after 4 corrections
+EAS mixed_membrane_shear_plastic: local equilibrium after 4 corrections
+EAS nonproportional: local equilibrium after 3 corrections
+EAS unloading: local equilibrium after 1 corrections
+Drilling square/E03: 24/24 smooth columns
+Drilling square/P02: 24/24 smooth columns
+Drilling square/P03: 24/24 smooth columns
+Drilling square/P05: 24/24 smooth columns
+Drilling square/P06: 24/24 smooth columns
+Drilling square/U01: 24/24 smooth columns
+Drilling distorted/E03: 24/24 smooth columns
+Drilling distorted/P02: 24/24 smooth columns
+Drilling distorted/P03: 24/24 smooth columns
+Drilling distorted/P05: 24/24 smooth columns
+Drilling distorted/P06: 24/24 smooth columns
+Drilling distorted/U01: 24/24 smooth columns
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0
