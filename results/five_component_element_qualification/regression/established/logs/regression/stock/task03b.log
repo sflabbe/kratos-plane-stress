@@ -1,0 +1,64 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -u -m unittest -v tests.test_projected_qualification
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_constrained_3d_comparison (tests.test_projected_qualification.TestProjectedQualification.test_constrained_3d_comparison) ... 
+constrained H=0: 94 increments, worst max-abs error 5.6e-07 MPa at elastic_plastic_transitions inc 6; substepped increments: 0, tangent fallbacks: 0
+ok
+test_projected_stress_qualification (tests.test_projected_qualification.TestProjectedQualification.test_projected_stress_qualification) ... 
+projected stress: 94 increments, worst max-abs error 8.64e-11 MPa at large_increment inc 1
+ok
+test_s235_reference_increment (tests.test_projected_qualification.TestProjectedQualification.test_s235_reference_increment)
+Virgin increment (0.002,0,0): published projected BE values. ... ok
+test_shell_interface_audit (tests.test_projected_qualification.TestProjectedQualification.test_shell_interface_audit) ... 
+shell audit: {"CSDSG3ThickShellLinearElement3D3N": "registered (runtime CreateNewElement)", "CSDSG3ThickShellCorotationalElement3D3N": "registered (runtime CreateNewElement)", "MITCThickShellElement3D4N": "registered (runtime CreateNewElement)", "MITCThickShellCorotationalElement3D4N": "registered (runtime CreateNewElement)"}; wrapper registered: ConstitutiveLaw
+ok
+test_state_management (tests.test_projected_qualification.TestProjectedQualification.test_state_management) ... 
+state management: 12 checks, all PASS
+ok
+test_stock_comparison (tests.test_projected_qualification.TestProjectedQualification.test_stock_comparison)
+Stock law: archived-config consistency plus scheme distinction. ... stock vs exact BE, N=1: max-abs 19.0618 MPa
+stock vs exact BE, N=4: max-abs 11.2394 MPa
+stock vs exact BE, N=16: max-abs 3.37092 MPa
+stock vs exact BE, N=64: max-abs 0.876154 MPa
+stock vs exact BE, N=256: max-abs 0.221113 MPa
+ok
+test_tangent_finite_difference (tests.test_projected_qualification.TestProjectedQualification.test_tangent_finite_difference) ... 
+tangent FD (best h per state):
+  elastic_virgin             relFrob=1.97e-15 at h=1e-05, continuum relFrob=0.468
+  plastic_virgin             relFrob=2.3e-11 at h=1e-08, continuum relFrob=0.812
+  plastic_nonvirgin          relFrob=4.01e-11 at h=1e-08, continuum relFrob=0.821
+  mixed_nonproportional      relFrob=4.15e-15 at h=1e-05, continuum relFrob=0.796
+  after_unload_reload        relFrob=3.75e-11 at h=1e-08, continuum relFrob=0.235
+  near_transition_elastic    relFrob=3.78e-15 at h=1e-05, continuum relFrob=0.626
+  near_transition_plastic    relFrob=4.48e-11 at h=1e-08, continuum relFrob=0.0481
+ok
+test_tangent_negative_control (tests.test_projected_qualification.TestProjectedQualification.test_tangent_negative_control)
+Continuum tangent must be distinguishable from the FD derivative of ... negative control plastic_virgin: algorithmic best 2.3e-11 vs continuum 0.812
+negative control plastic_nonvirgin: algorithmic best 4.01e-11 vs continuum 0.821
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.148s
+
+OK
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+Exit status: 0, expected: 0

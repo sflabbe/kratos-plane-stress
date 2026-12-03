@@ -87,12 +87,18 @@ committed revision.
 ## Packaging
 
 ```bash
-python3 scripts/task07bb/package.py results/five_component_section_native
+python3 -m scripts.task07bb.package results/five_component_section_native
+python3 -m scripts.task07bb.portable export results/five_component_section_native \
+  --repository . --archive .build/task07bb-portable.zip
 ```
 
 Regenerates `metadata.json`, `summary.json`, `figures/*.svg`,
-`portable_manifest.json` and `regenerable_manifest.json`. Manifests record
-LF-normalised SHA-256 digests; binary files are hashed verbatim.
+`portable_manifest.json` and `regenerable_manifest.json`. Close all campaign
+logs before packaging. The manifest includes raw SHA-256 and canonical LF
+SHA-256 for text, and raw SHA-256 for binaries. Packaging and verification
+logs are external to the hash list. The local export selects tracked and
+eligible untracked files, then checks the exact bytes in a fresh extraction.
+Use a separate output directory to reproduce numerical campaigns and timing.
 
 ## Notes
 

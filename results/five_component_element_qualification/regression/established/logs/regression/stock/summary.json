@@ -1,0 +1,145 @@
+{
+  "status": "PASS",
+  "executions": [
+    {
+      "case": "native_3c",
+      "exit": 0,
+      "expected": 0,
+      "log": "native_3c.log"
+    },
+    {
+      "case": "task03b",
+      "exit": 0,
+      "expected": 0,
+      "log": "task03b.log"
+    },
+    {
+      "case": "task03b_1",
+      "exit": 0,
+      "expected": 0,
+      "log": "task03b_1.log"
+    },
+    {
+      "case": "task04",
+      "exit": 0,
+      "expected": 0,
+      "log": "task04.log"
+    },
+    {
+      "case": "task05b",
+      "exit": 0,
+      "expected": 0,
+      "log": "task05b.log"
+    },
+    {
+      "case": "task05b_exact_responses",
+      "exit": 0,
+      "expected": 0,
+      "log": "task05b_exact_responses.log"
+    },
+    {
+      "case": "task05b_native_initial_state",
+      "exit": 0,
+      "expected": 0,
+      "log": "task05b_native_initial_state.log"
+    },
+    {
+      "case": "06a1_section",
+      "exit": 0,
+      "expected": 0,
+      "log": "06a1_section.log"
+    },
+    {
+      "case": "06a1_history",
+      "exit": 0,
+      "expected": 0,
+      "log": "06a1_history.log"
+    },
+    {
+      "case": "06b_controls",
+      "exit": 0,
+      "expected": 0,
+      "log": "06b_controls.log"
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "05b_deterministic_responses",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "05b_native_initial_state",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/section_tangent_branch_coverage.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/section_tangent_comparison.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/section_tangent_matrices.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/section_tangent_transition_checks.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/shared_properties_history_checks.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/shared_properties_layer_checks.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "06a1/surface_gp_history_checks.csv",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "primary_B02_CSDSG3_P_4x1_n8_z5",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "primary_B02_MITC4_P_4x1_n8_z5",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "primary_P01_CSDSG3_P_8x8_n8_z5",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    },
+    {
+      "case": "primary_P01_MITC4_P_8x8_n8_z5",
+      "maximum_absolute": 0.0,
+      "tolerance": 0.0,
+      "status": "PASS"
+    }
+  ]
+}

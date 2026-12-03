@@ -1,0 +1,26 @@
+case,status,message
+thickness_missing,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw: the parent section Properties must define THICKNESS.
+thickness_zero,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires a positive finite reference THICKNESS; got 0 mm.
+thickness_negative,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires a positive finite reference THICKNESS; got -2 mm.
+thickness_nan,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires a positive finite reference THICKNESS; got nan mm.
+quadrature_even,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw uses composite Simpson integration and requires an odd thickness-point count; got 16.
+quadrature_small,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires at least 3 thickness points; got 1.
+quadrature_large,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw bounds the thickness-point allocation at 1001 points; got 2001.
+inner_law,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw supports only PlaneStressJ2Projected5DLaw in the homogeneous material sub-property; got PlaneStressJ2ProjectedLaw.
+no_subproperty,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires exactly one homogeneous material sub-property; found 0. Heterogeneous layer stacks are not supported by this section law.
+two_subproperties,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires exactly one homogeneous material sub-property; found 2. Heterogeneous layer stacks are not supported by this section law.
+shear_modulus_override,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw derives both transverse shear components from the five-component layer law; the homogeneous material Properties must not define SHEAR_MODULUS_YZ or SHEAR_MODUL
+shear_modulus_xz_override,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw derives both transverse shear components from the five-component layer law; the homogeneous material Properties must not define SHEAR_MODULUS_YZ or SHEAR_MODUL
+offset,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw supports only a centered section; the parent section Properties define SHELL_OFFSET = 0.5 mm.
+hardening,rejected,Error: PlaneStressJ2Projected5DLaw requires zero SHELL_CL_ISOTROPIC_HARDENING_MODULUS
+poisson_half,rejected,Error: The homogeneous material POISSON_RATIO must satisfy -1 < nu < 0.5.
+poisson_mismatch,rejected,"Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw found an ambiguous POISSON_RATIO: the parent section defines 0.25 while the homogeneous material defines 0.3. Supply the homogeneous value only, or make both e"
+yield_zero,rejected,Error: The homogeneous material YIELD_STRESS must be positive and finite.
+young_zero,rejected,Error: The homogeneous material YOUNG_MODULUS must be positive and finite.
+density_missing,rejected,"Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw: neither the parent section Properties nor the homogeneous material sub-property defines DENSITY, and the shell element requires a density for mass and body lo"
+strain_size,rejected,"Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires an eight-component generalized strain [exx, eyy, gxy, kxx, kyy, kxy, gyz, gxz]; got 7 components."
+strain_nonfinite,rejected,Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw requires finite generalized strain components.
+flagless_response,rejected,"Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw cannot reconstruct the generalized section strain from a deformation gradient, shape functions or a three-dimensional point history; a section constitutive res"
+flagless_finalize,rejected,"Error: ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw cannot reconstruct the generalized section strain from a deformation gradient, shape functions or a three-dimensional point history; section finalization requi"
+unsupported_variable,not advertised,"Has() is false, so elements never request the unsupported variable through CalculateValue; unsupported variables are delegated to ConstitutiveLaw"
+density_configured,supported,parent and homogeneous sub-property density are both accepted

@@ -1,0 +1,75 @@
+++ python3-config --includes
+++ python3-config --extension-suffix
++ g++-13 -std=c++20 -O2 -DNDEBUG -shared -fPIC -fopenmp -I/usr/include/python3.13 -I/usr/include/python3.13 -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries/pybind11/include -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication scripts/task07bc1/native_trace.cpp -L/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs -lKratosStructuralMechanicsCore -lKratosCore -o /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1/solver_probe/task07bc1_trace.cpython-313-x86_64-linux-gnu.so
+In file included from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/solving_strategies/schemes/scheme.h:21,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/solving_strategies/schemes/residualbased_incrementalupdate_static_scheme.h:21,
+                 from /home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h:22,
+                 from scripts/task07bc1/native_trace.cpp:7:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static int Kratos::OpenMPUtils::GetCurrentNumberOfThreads()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:76:16: error: ‘omp_get_num_threads’ was not declared in this scope
+   76 |         return omp_get_num_threads();
+      |                ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static int Kratos::OpenMPUtils::IsDynamic()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:98:16: error: ‘omp_get_dynamic’ was not declared in this scope
+   98 |         return omp_get_dynamic();
+      |                ^~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static int Kratos::OpenMPUtils::ThisThread()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:111:16: error: ‘omp_get_thread_num’ was not declared in this scope
+  111 |         return omp_get_thread_num();
+      |                ^~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static int Kratos::OpenMPUtils::IsInParallel()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:125:16: error: ‘omp_in_parallel’ was not declared in this scope
+  125 |         return omp_in_parallel();
+      |                ^~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static double Kratos::OpenMPUtils::GetCurrentTime()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:142:17: error: ‘omp_get_wtime’ was not declared in this scope
+  142 |         return  omp_get_wtime();
+      |                 ^~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static void Kratos::OpenMPUtils::PartitionedIterators(TVector&, typename TVector::iterator&, typename TVector::iterator&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:185:25: error: there are no arguments to ‘omp_get_thread_num’ that depend on a template parameter, so a declaration of ‘omp_get_thread_num’ must be available [-fpermissive]
+  185 |         int ThreadNum = omp_get_thread_num();
+      |                         ^~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:185:25: note: (if you use ‘-fpermissive’, G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:186:26: error: there are no arguments to ‘omp_get_max_threads’ that depend on a template parameter, so a declaration of ‘omp_get_max_threads’ must be available [-fpermissive]
+  186 |         int NumThreads = omp_get_max_threads();
+      |                          ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h: In static member function ‘static void Kratos::OpenMPUtils::PrintOMPInfo()’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:228:15: error: ‘omp_get_thread_num’ was not declared in this scope
+  228 |         tid = omp_get_thread_num();
+      |               ^~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:236:24: error: ‘omp_get_num_procs’ was not declared in this scope
+  236 |             procs    = omp_get_num_procs();
+      |                        ^~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:237:24: error: ‘omp_get_num_threads’ was not declared in this scope
+  237 |             nthreads = omp_get_num_threads();
+      |                        ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:238:24: error: ‘omp_get_max_threads’ was not declared in this scope
+  238 |             maxt     = omp_get_max_threads();
+      |                        ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:239:24: error: ‘omp_in_parallel’ was not declared in this scope
+  239 |             inpar    = omp_in_parallel();
+      |                        ^~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:241:24: error: ‘omp_get_dynamic’ was not declared in this scope
+  241 |             dynamic  = omp_get_dynamic();
+      |                        ^~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/utilities/openmp_utils.h:243:24: error: ‘omp_get_nested’ was not declared in this scope
+  243 |             nested   = omp_get_nested();
+      |                        ^~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h: In member function ‘void Kratos::StructuralMechanicsStaticScheme<TSparseSpace, TDenseSpace>::Initialize(Kratos::ModelPart&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h:119:52: error: ‘OSS_SWITCH’ was not declared in this scope; did you mean ‘NODAL_SWITCH’?
+  119 |         const bool oss_switch = r_process_info.Has(OSS_SWITCH) ? r_process_info[OSS_SWITCH] : false;
+      |                                                    ^~~~~~~~~~
+      |                                                    NODAL_SWITCH
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h: In member function ‘void Kratos::StructuralMechanicsStaticScheme<TSparseSpace, TDenseSpace>::FinalizeNonLinIteration(Kratos::ModelPart&, TSystemMatrixType&, TSystemVectorType&, TSystemVectorType&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h:151:52: error: ‘OSS_SWITCH’ was not declared in this scope; did you mean ‘NODAL_SWITCH’?
+  151 |         const bool oss_switch = r_process_info.Has(OSS_SWITCH) ? r_process_info[OSS_SWITCH] : false;
+      |                                                    ^~~~~~~~~~
+      |                                                    NODAL_SWITCH
+In file included from scripts/task07bc1/native_trace.cpp:10:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h: In static member function ‘static void Kratos::UblasSpace<TDataType, TMatrixType, TVectorType>::ParallelProductNoAdd(const MatrixType&, const VectorType&, VectorType&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h:1029:42: error: there are no arguments to ‘omp_get_max_threads’ that depend on a template parameter, so a declaration of ‘omp_get_max_threads’ must be available [-fpermissive]
+ 1029 |         unsigned int number_of_threads = omp_get_max_threads();
+      |                                          ^~~~~~~~~~~~~~~~~~~
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos/spaces/ublas_space.h:1035:29: error: there are no arguments to ‘omp_get_thread_num’ that depend on a template parameter, so a declaration of ‘omp_get_thread_num’ must be available [-fpermissive]
+ 1035 |             int thread_id = omp_get_thread_num();
+      |                             ^~~~~~~~~~~~~~~~~~

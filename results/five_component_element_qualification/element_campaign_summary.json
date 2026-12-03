@@ -1,0 +1,117 @@
+{
+  "square/E01": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/E02": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P01": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P02": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P04": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/P06": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/U01": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "square/SHEAR": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "rectangle/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "rectangle/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "parallelogram/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "parallelogram/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "skew/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "skew/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "trapezoid/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "trapezoid/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "distorted/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "distorted/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "slender/E03": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  },
+  "slender/P05": {
+    "reference": true,
+    "native": true,
+    "synchronized": true
+  }
+}

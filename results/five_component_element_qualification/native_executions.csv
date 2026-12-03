@@ -1,0 +1,10 @@
+execution,exit_status,log
+environment,0,logs/environment.log
+build_final_trace,0,logs/build_final_trace.log
+probe_library_resolution,0,logs/probe_library_resolution.log
+element_campaign,0,logs/element_campaign.log
+diagnostics,0,logs/diagnostics.log
+drilling_campaign,0,logs/drilling_campaign.log
+solver_controls,0,logs/solver_controls.log
+environment_final,0,logs/environment_final.log
+production_integrity,0,logs/production_integrity.log

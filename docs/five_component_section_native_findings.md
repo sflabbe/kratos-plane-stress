@@ -64,10 +64,11 @@ f(xi)        = (5/4)(1 - xi^2)
 
 with engineering shear and twist, positive thickness toward the local top
 surface, and the reference thickness fixed for the whole stateful run. The
-fourteen convention checks confirm slot assignment, the zero middle-layer shear
-amplitude, `f = 1` at mid-surface, exact zero amplitude at both outer surfaces,
+fourteen convention checks include slot assignment, zero transverse shear for
+pure membrane inputs, exact zero profile amplitude at both outer surfaces,
 the engineering shear factor (error 3.3e-16) and the engineering twist factor
-(2.2e-16), and no unintended twist coupling.
+(2.2e-16), and no unintended twist coupling. The parabolic profile has
+`f(0) = 1.25` at the midsurface.
 
 ## Quadrature and absence of Stenberg scaling
 
@@ -285,13 +286,19 @@ input hashes are archived.
 
 ## Thickness-quadrature reproduction
 
-Eighteen refinement rows reproduce `N = 3, 5, 9, 17, 33, 65` against the
-independent 257-point reference with fixed physical profile and per-resolution
-independent histories. Membrane, bending and shear differences are at most
-`2.2e-11`, `2.2e-11` and `6.1e-12` respectively for the reported bending and
-asymmetric cases; nonmonotone entries are preserved. The 17-point default is a
-staging choice, not a universal accuracy guarantee, and must be refined for new
-structural loading regimes.
+At identical Simpson order and loading history, the maximum native-wrapper
+differences from the independent constrained 3D assembly were
+`2.23e-11 N/mm` (membrane), `2.22e-11 N` (bending) and `6.14e-12 N/mm`
+(shear) over 18 rows. These values come from `campaign_refinement.json`.
+
+The separate thickness-integration comparison uses an independent 257-point
+reference with the same physical profile and a history integrated at that
+resolution. At 17 points, the bending-only fixture differed by `0.55623 N`
+in bending. The asymmetric fixture differed by `0.25524 N/mm` in membrane,
+`0.19459 N` in bending and `0.15439 N/mm` in generalized shear. See
+`thickness_quadrature_refinement.csv` for all six Simpson orders and the
+reversal and reloading case. Errors vary nonmonotonically as plastic fronts
+move. A new loading regime requires its own quadrature check.
 
 ## Existing regressions
 

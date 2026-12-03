@@ -1,0 +1,8 @@
+check,observed,expected,difference,tolerance,status,note
+committed_top,235.00000000001063,235.00000000001063,0.0,1e-06,PASS,committed layer von Mises of the independent five-component reference
+committed_middle,235.0,235.0,0.0,1e-06,PASS,committed layer von Mises of the independent five-component reference
+committed_bottom,205.11217886112897,205.11217886112897,0.0,1e-06,PASS,committed layer von Mises of the independent five-component reference
+committed_generalized_strain,0.0,0.0,0.0,0.0,PASS,"the element supplies the committed generalized strain, no reconstruction"
+committed_plastic_layers,16.0,17.0,0.0,0.0,PASS,equivalent plastic strain exceeds zero at the outer layers
+committed_dissipation,4.193500058721379,0.0,0.0,0.0,PASS,integrated plastic dissipation of the committed plastic path
+committed_thickness_strain,-0.0009052571237519195,0.0,0.0,0.0,PASS,"reconstructed mean thickness strain, no geometric thickness update"

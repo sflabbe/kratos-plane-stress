@@ -39,3 +39,6 @@ vtk_output/
 !results/five_component_qualification/**/*.csv
 # Task 07b-A portable section-design evidence.
 !results/five_component_section_design/**/*.csv
+# Tasks 07b-B and 07b-C1 portable qualification evidence.
+!results/five_component_section_native/**/*.csv
+!results/five_component_element_qualification/**/*.csv

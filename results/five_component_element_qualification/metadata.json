@@ -1,0 +1,158 @@
+{
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "build_type": "Release",
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "optimization": "-O3 -DNDEBUG -std=c++20 -fPIC -fopenmp",
+  "source": "/home/sebastian/task03a-kratos-v10.4.3/Kratos",
+  "install": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install",
+  "stage": "/tmp/kratos-task07bb-stage",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.2.4",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "cpu": "unknown",
+  "threads": "1",
+  "loaded_libraries": {
+    "libKratosConstitutiveLawsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+      "sha256": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+    },
+    "libKratosCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+      "sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+    },
+    "libKratosStructuralMechanicsCore.so": {
+      "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+      "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+    },
+    "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+      "path": "/tmp/kratos-task07bb-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+      "sha256": "4ffb7c9b6f1f03228fa12e76e50d01dd956c1a392c24b7b0563bbdda469197fd"
+    },
+    "libKratosShellConstitutiveLawsCore.so": {
+      "path": "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so",
+      "sha256": "b60303e19d21fafaf128e6c23f2cade64dbe2332b76d99384693c2ca2ba06cef"
+    }
+  },
+  "section_law": "ThicknessIntegratedPlaneStressJ2Projected5DSectionLaw",
+  "inner_law": "PlaneStressJ2Projected5DLaw",
+  "material": {
+    "E": 210000.0,
+    "nu": 0.3,
+    "fy": 235.0
+  },
+  "default_thickness_points": 17,
+  "protected_sources": {
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.cpp": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "89061018df401308d6616da42f5b82a50fde5fb8ace1e2ec27e813d862f360df",
+      "baseline_sha256": "89061018df401308d6616da42f5b82a50fde5fb8ace1e2ec27e813d862f360df"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.h": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "7c054430990dd8918d68089bf1b6acb37d9e4f009859cd3e0d69056151e64519",
+      "baseline_sha256": "7c054430990dd8918d68089bf1b6acb37d9e4f009859cd3e0d69056151e64519"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "bfeffd1145b4b5ed7e62a66f56c363cfa3cfbc5f169609f6ecd0613813db9b00",
+      "baseline_sha256": "46a61d0f8325eba17933114c4e064f8cefa560b08cb12b2074eea66c7536d1a1"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "dcecaae7376686b43011758e8a60a98dfaab9dc70295600c78f0038127c4de23",
+      "baseline_sha256": "da6835ad3cf6565ba55eb470d55dfd9dc2878fd6c167e680f1bdef4d2c1d6d12"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.cpp": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "9f9d68dda305b06b60b396683a177d3641546e97dfcae6b046f9944dc019cd99",
+      "baseline_sha256": "9f9d68dda305b06b60b396683a177d3641546e97dfcae6b046f9944dc019cd99"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.h": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "40334d45fe079dd0af01973ad79afc09224212a5687e6f9a6ba0fd24fd5db97f",
+      "baseline_sha256": "40334d45fe079dd0af01973ad79afc09224212a5687e6f9a6ba0fd24fd5db97f"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "769cfd574d98f1d70e3dd017f59b27687b1254cd9c1dbe0d592084360a3c4fd6",
+      "baseline_sha256": "94463380baf9ad952222b589cbc40099bb3756c80addd64707745186c1647d95"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.h": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "9c2a1806d21e89ed6be15065c7ae26f827fefb4a5d0150942a22b9e8daa17d48",
+      "baseline_sha256": "cf130c857b0c5a816c1fb7d1ba4e94d79cb92717f2cce6728916ee9ae8ae5ddd"
+    }
+  },
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "cpu_model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "compile_database_flags": {
+    "mitc_thick_shell_element_3D4N.cpp": {
+      "compiler": "/usr/bin/g++-13",
+      "flags": [
+        "-funroll-loops",
+        "-fopenmp",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c++20",
+        "-fPIC",
+        "-fPIC"
+      ],
+      "recipe_file": "/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+      "provenance": "stock compile database"
+    },
+    "thickness_integrated_isotropic_constitutive_law.cpp": {
+      "compiler": "/usr/bin/g++-13",
+      "flags": [
+        "-funroll-loops",
+        "-fopenmp",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c++20",
+        "-fPIC",
+        "-fPIC"
+      ],
+      "recipe_file": "/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+      "provenance": "stock compile database"
+    },
+    "thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp": {
+      "compiler": "/usr/bin/g++-13",
+      "flags": [
+        "-funroll-loops",
+        "-fopenmp",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c++20",
+        "-fPIC",
+        "-fPIC"
+      ],
+      "recipe_file": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp",
+      "provenance": "07b-B staging recipe"
+    },
+    "plane_stress_j2_projected_5d_law.cpp": {
+      "compiler": "/usr/bin/g++-13",
+      "flags": [
+        "-funroll-loops",
+        "-fopenmp",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c++20",
+        "-fPIC",
+        "-fPIC"
+      ],
+      "recipe_file": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp",
+      "provenance": "07b-B staging recipe"
+    }
+  }
+}

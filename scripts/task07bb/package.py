@@ -8,7 +8,6 @@ read back from an archived artefact; nothing is inferred.
 
 import argparse
 import csv
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -16,7 +15,8 @@ import sys
 
 from scripts.task06b.plot import chart
 from scripts.task07bb import campaign as C
-from scripts.task07a.package import digest, json_file
+from scripts.task07a.package import json_file
+from scripts.task07bb.portable import seal
 
 FIGURES = (
     "pure_shear_yz", "pure_shear_xz", "through_thickness_activation",
@@ -40,10 +40,6 @@ REQUIRED = (
     "native_element_interface_checks.csv", "invalid_input_checks.csv", "native_timing_raw.csv",
     "native_timing_summary.csv",
 )
-REGENERABLE = ("elastic_section_comparison.csv", "incremental_state_comparison.csv",
-               "layer_history_checks.csv", "native_timing_raw.csv",
-               "native_timing_raw_run0.csv", "native_timing_raw_run1.csv",
-               "native_timing_raw_run2.csv", "examples_raw.json")
 
 
 def rows(path):
@@ -59,13 +55,6 @@ def series(records, x, y):
         except (TypeError, ValueError):
             continue
     return points
-
-
-def normalised(path):
-    data = Path(path).read_bytes()
-    if b"\x00" in data:
-        return None
-    return hashlib.sha256(data.replace(b"\r\n", b"\n")).hexdigest()
 
 
 def figures(root):
@@ -189,7 +178,7 @@ def main():
     declared = [name for name, value in limits.items() if isinstance(value, (int, float))]
     import subprocess
     repository = Path(__file__).resolve().parents[2]
-    status = subprocess.run(['git', '-c', 'core.autocrlf=true', '-C', str(repository), 'status', '--porcelain'],
+    status = subprocess.run(['git', '-C', str(repository), 'status', '--porcelain'],
                             capture_output=True, text=True, check=True).stdout.splitlines()
     head = subprocess.check_output(['git', '-C', str(repository), 'rev-parse', 'HEAD'],
                                    text=True).strip()
@@ -213,26 +202,6 @@ def main():
             "inner material evaluation share": "the layer law is not instrumented in production",
         }))
 
-    portable = {}
-    for path in sorted(root.rglob("*")):
-        if not path.is_file() or path.name.startswith("."):
-            continue
-        relative = path.relative_to(root).as_posix()
-        if relative.startswith(("logs/regression/",)):
-            continue
-        value = normalised(path)
-        if value is None:
-            portable[relative] = dict(sha256=digest(path), normalisation="binary")
-        else:
-            portable[relative] = dict(sha256=value, normalisation="lf")
-    json_file(root / "portable_manifest.json", dict(
-        note="LF-normalised sha256; binary files are hashed verbatim",
-        files=portable, count=len(portable)))
-    json_file(root / "regenerable_manifest.json", dict(
-        note="generated evidence that may legitimately differ by floating point replay",
-        files={name: portable[name] for name in REGENERABLE if name in portable},
-        count=sum(name in portable for name in REGENERABLE)))
-
     summary = dict(
         task="07b-B", status="PASS" if not failures and not missing else "FAIL",
         campaigns=campaigns, campaign_failures=failures,
@@ -251,9 +220,10 @@ def main():
             "section serialization does not restore element EAS or corotational history",
         ])
     json_file(root / "summary.json", summary)
+    count = seal(root)
     print(json.dumps({"status": summary["status"], "campaigns": len(campaigns),
                       "failures": sorted(failures), "missing": missing,
-                      "figures": len(produced), "portable": len(portable)}, indent=2))
+                      "figures": len(produced), "portable": count}, indent=2))
     if summary["status"] != "PASS":
         sys.exit(1)
 

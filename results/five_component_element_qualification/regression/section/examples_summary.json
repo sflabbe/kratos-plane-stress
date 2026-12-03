@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "runs": 7,
+  "checks": 7,
+  "scope": "single-element fully prescribed patches; interface and constitutive assembly only",
+  "free_dofs": [
+    4
+  ]
+}

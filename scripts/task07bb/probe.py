@@ -46,6 +46,7 @@ def compile_command(entry, repository, probe, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
+    parser.add_argument("--work", type=Path)
     args = parser.parse_args()
     repository = Path(__file__).resolve().parents[2]
     stage = Path(os.environ["TASK07BB_STAGE"])
@@ -57,8 +58,10 @@ def main():
     entry = next(item for item in entries
                  if Path(item["file"]).name == SOURCE
                  and "/applications/ShellConstitutiveLawsApplication/" in item["file"])
-    output = stage / "task07bb_atomic_probe.o"
-    binary = stage / "task07bb_atomic_probe"
+    work = args.work.resolve() if args.work else stage
+    work.mkdir(parents=True, exist_ok=True)
+    output = work / "task07bb_atomic_probe.o"
+    binary = work / "task07bb_atomic_probe"
     log_path = out / "logs/native_atomic_probe.log"
     with log_path.open("w", encoding="utf-8") as log:
         run(compile_command(entry, repository, repository / "bench" / PROBE, output), log)

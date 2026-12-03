@@ -1,0 +1,38 @@
+{
+  "S01_elastic": {
+    "status": "ACCEPTED",
+    "finalizations": 1
+  },
+  "S02_membrane_shear": {
+    "status": "ACCEPTED",
+    "finalizations": 1
+  },
+  "S03_coupled_bending_shear": {
+    "status": "UNACCEPTED_STEP",
+    "finalizations": 0
+  },
+  "S03_subdivided": {
+    "status": "UNACCEPTED_STEP",
+    "finalizations": 0
+  },
+  "S03_regular_asymmetric": {
+    "status": "ACCEPTED",
+    "finalizations": 1
+  },
+  "S04_default_drilling": {
+    "status": "ACCEPTED",
+    "finalizations": 2
+  },
+  "S05_fail_fast": {
+    "status": "UNACCEPTED_STEP",
+    "finalizations": 0
+  },
+  "S01_plain": {
+    "status": "ACCEPTED",
+    "finalizations": 1
+  },
+  "S01_legacy": {
+    "status": "ACCEPTED",
+    "finalizations": 1
+  }
+}

@@ -1,0 +1,41 @@
+$ python3 -m scripts.task07bc1.drilling /mnt/c/Users/sflab/kratos-plane-stress/results/five_component_element_qualification
+D01: max k=1615384.6, drilling strain=0.0035251478
+D02: max k=793235.78, drilling strain=5.5050626e-20
+D03: max k=279029.35, drilling strain=0.0035251478
+D04: max k=1101784.4, drilling strain=0.0035251478
+D05: max k=508475.98, drilling strain=0.0035251478
+D04_a0.0002: max k=1101784.4, drilling strain=0.00017625739
+D04_a0.001: max k=1101784.4, drilling strain=0.00088128694
+D04_a0.002: max k=1101784.4, drilling strain=0.0017625739
+D04_a0.008: max k=1101784.4, drilling strain=0.0070502955
+D04_a0.016: max k=1101784.4, drilling strain=0.014100591
+D04_rectangle: max k=1022098.2, drilling strain=0.0035251478
+D04_parallelogram: max k=986978.35, drilling strain=0.0035251478
+D04_skew: max k=1024696.3, drilling strain=0.0035251478
+D04_trapezoid: max k=1008225.2, drilling strain=0.0035251478
+D04_distorted: max k=905165.47, drilling strain=0.0035251478
+D04_slender: max k=449979.42, drilling strain=0.0035251478
+Legacy three-component paired derivative evaluated
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

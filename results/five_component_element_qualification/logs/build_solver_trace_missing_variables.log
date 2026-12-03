@@ -1,0 +1,14 @@
+++ python3-config --includes
+++ python3-config --extension-suffix
++ g++-13 -std=c++20 -O2 -DNDEBUG -shared -fPIC -fopenmp -I/usr/include/python3.13 -I/usr/include/python3.13 -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/kratos -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/external_libraries/pybind11/include -I/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication scripts/task07bc1/native_trace.cpp -L/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs -lKratosStructuralMechanicsCore -lKratosCore -o /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1/solver_probe/task07bc1_trace.cpython-313-x86_64-linux-gnu.so
+In file included from scripts/task07bc1/native_trace.cpp:8:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h: In member function ‘void Kratos::StructuralMechanicsStaticScheme<TSparseSpace, TDenseSpace>::Initialize(Kratos::ModelPart&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h:119:52: error: ‘OSS_SWITCH’ was not declared in this scope; did you mean ‘NODAL_SWITCH’?
+  119 |         const bool oss_switch = r_process_info.Has(OSS_SWITCH) ? r_process_info[OSS_SWITCH] : false;
+      |                                                    ^~~~~~~~~~
+      |                                                    NODAL_SWITCH
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h: In member function ‘void Kratos::StructuralMechanicsStaticScheme<TSparseSpace, TDenseSpace>::FinalizeNonLinIteration(Kratos::ModelPart&, TSystemMatrixType&, TSystemVectorType&, TSystemVectorType&)’:
+/home/sebastian/task03a-kratos-v10.4.3/Kratos/applications/StructuralMechanicsApplication/custom_strategies/custom_schemes/structural_mechanics_static_scheme.h:151:52: error: ‘OSS_SWITCH’ was not declared in this scope; did you mean ‘NODAL_SWITCH’?
+  151 |         const bool oss_switch = r_process_info.Has(OSS_SWITCH) ? r_process_info[OSS_SWITCH] : false;
+      |                                                    ^~~~~~~~~~
+      |                                                    NODAL_SWITCH

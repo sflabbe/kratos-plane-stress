@@ -1,0 +1,28 @@
+{
+  "0_baseline_evidence": {
+    "status": "PASS"
+  },
+  "1_enhanced_equilibrium": {
+    "status": "PASS WITH DOCUMENTED LIMITATIONS",
+    "native_automatic_enhanced_acceptance": "FAIL",
+    "accepted_without_enhanced_equilibrium": [
+      "S01_elastic/1",
+      "S01_plain/1",
+      "S01_legacy/1"
+    ]
+  },
+  "2_isolated_condensed_tangent": {
+    "status": "PASS",
+    "mathematical_reference": "PASS",
+    "unchanged_native_at_synchronized_state": "PASS"
+  },
+  "3_drilling_distortion_and_conditioning": {
+    "status": "PASS WITH DOCUMENTED LIMITATIONS",
+    "unchanged_default_drilling_derivative": "FAIL",
+    "rejected_solver_steps": [
+      "S03_coupled_bending_shear/1",
+      "S03_subdivided/1",
+      "S05_fail_fast/1"
+    ]
+  }
+}

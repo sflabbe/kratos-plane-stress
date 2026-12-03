@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "smooth_rows": 48,
+  "worst_remaining_scaled_relative": 1.1850550639232351e-08,
+  "selection_rule": "No max. One area-weighted linear combination per integration point.",
+  "physical_fd_rows": 5
+}

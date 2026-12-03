@@ -28,12 +28,18 @@ PROTECTED = (
     "custom_constitutive/plane_stress_j2_projected_law.h",
     "custom_constitutive/plane_stress_j2_elastoplastic_law.cpp",
     "custom_constitutive/plane_stress_j2_elastoplastic_law.h",
+    "custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp",
+    "custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.h",
 )
 UPSTREAM = (
-    "kratos/structural_mechanics_application/custom_elements/mitc4_shell_element.cpp",
-    "kratos/structural_mechanics_application/custom_elements/mitc4_shell_element.h",
-    "kratos/structural_mechanics_application/custom_constitutive/"
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/"
+    "mitc_thick_shell_element_3D4N.cpp",
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/"
+    "mitc_thick_shell_element_3D4N.hpp",
+    "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/"
     "thickness_integrated_isotropic_constitutive_law.cpp",
+    "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/"
+    "thickness_integrated_isotropic_constitutive_law.h",
 )
 GROUPS = {
     "stock": "previously qualified native material, section and response-contract suites",
@@ -66,11 +72,13 @@ def source_state(repository):
     state = {}
     for relative in PROTECTED:
         name = "applications/ShellConstitutiveLawsApplication/" + relative
-        committed = subprocess.check_output(["git", "-C", str(repository), "show", f"HEAD:{name}"],
-                                            text=True)
-        current = (repository / name).read_text(encoding="utf-8")
-        state[name] = dict(identical=committed == current,
-                           sha256=hashlib.sha256(current.encode("utf-8")).hexdigest())
+        committed = subprocess.check_output(["git", "-C", str(repository), "cat-file", "blob",
+                                             f"HEAD:{name}"])
+        current = (repository / name).read_bytes()
+        state[name] = dict(
+            identical=committed == current or committed == current.replace(b"\r\n", b"\n"),
+            raw_identical=committed == current, sha256=hashlib.sha256(current).hexdigest(),
+            baseline_sha256=hashlib.sha256(committed).hexdigest())
     return state
 
 
@@ -81,9 +89,20 @@ def upstream_state(source):
     status = subprocess.run(["git", "-C", str(source), "status", "--porcelain"], capture_output=True,
                             text=True, check=True).stdout.splitlines()
     state["dirty_paths"] = [line[3:] for line in status]
+    tree = subprocess.check_output(["git", "-C", str(source), "ls-tree", "-r", "--name-only",
+                                    REVISION], text=True).splitlines()
+    files = {}
     for name in UPSTREAM:
-        path = source / name
-        state[path.name] = digest(path) if path.is_file() else "absent"
+        if name not in tree:
+            raise RuntimeError(f"Missing pinned upstream path: {name}")
+        baseline = subprocess.check_output(["git", "-C", str(source), "cat-file", "blob",
+                                            f"{REVISION}:{name}"])
+        expected = hashlib.sha256(baseline).hexdigest()
+        current = digest(source / name) if (source / name).is_file() else None
+        files[name] = dict(path=name, baseline_revision=REVISION, baseline_sha256=expected,
+                           current_sha256=current, identical=current == expected)
+    state["files"] = files
+    state["identical"] = state["revision"] == REVISION and all(r["identical"] for r in files.values())
     return state
 
 
@@ -92,16 +111,20 @@ def main():
     parser.add_argument("out", type=Path)
     parser.add_argument("--groups", default="stock,structural,contact")
     parser.add_argument("--time-cap", type=float, default=5400.0)
+    parser.add_argument("--work", type=Path)
     args = parser.parse_args()
     repository = Path(__file__).resolve().parents[2]
     out = (args.out if args.out.is_absolute() else repository / args.out).resolve()
     logs = out / "logs" / "regression"
     logs.mkdir(parents=True, exist_ok=True)
-    work = repository / ".build/task07bb/regression"
+    work = args.work.resolve() if args.work else repository / ".build/task07bb/regression"
     before = libraries()
     sources = source_state(repository)
     if not all(item["identical"] for item in sources.values()):
         raise SystemExit("a protected production source differs from the committed revision")
+    upstream = upstream_state(Path(os.environ["KRATOS_SOURCE"]))
+    if not upstream["identical"]:
+        raise SystemExit("the upstream source differs from pinned Kratos")
     rows = []
     names = [name.strip() for name in args.groups.split(",") if name.strip()]
     for name in ("native_install", *names):
@@ -147,20 +170,27 @@ def main():
         writer.writerows(merged)
     metadata_path = out / "regression_metadata.json"
     metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.is_file() else {}
+    libraries_unchanged = metadata.get("libraries_before", before) == after
+    upstream_after = upstream_state(Path(os.environ["KRATOS_SOURCE"]))
+    passed = (all(row["status"] == "PASS" for row in merged)
+              and libraries_unchanged and upstream_after["identical"]
+              and source_state(repository) == sources)
     metadata.update(
-        status="PASS" if all(row["status"] == "PASS" for row in merged) else "FAIL",
+        status="PASS" if passed else "FAIL",
         kratos_revision=REVISION, stock_core_sha256=STOCK_CORE,
         driver="scripts/task07a/regression.py (unchanged established driver)",
         groups={row["group"]: row["status"] for row in merged},
         libraries_before=metadata.get("libraries_before", before), libraries_after=after,
-        libraries_unchanged=metadata.get("libraries_before", before) == after,
-        protected_sources=sources, upstream=upstream_state(Path(os.environ["KRATOS_SOURCE"])),
+        libraries_unchanged=libraries_unchanged,
+        protected_sources=sources, upstream=upstream_after,
         not_repeated=["historical performance campaigns", "Task 05b optimization campaign",
                       "full Task 07b-A structural campaign"],
         python_version=sys.version.split()[0],
         compiler=os.environ.get("TASK07BB_COMPILER", "g++ 13.3.0"))
     json_file(metadata_path, metadata)
     print(json.dumps({row["group"]: row["status"] for row in merged}, indent=0))
+    if not passed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

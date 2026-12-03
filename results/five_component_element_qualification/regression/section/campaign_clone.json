@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "campaign": "clone",
+  "tables": {
+    "clone_independence_checks": 1
+  },
+  "checks": {
+    "clone_state_stress": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "clone_state_configuration": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "clone_divergence": {
+      "maximum_error": 1.0,
+      "maximum_fraction_of_tolerance": 1.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1.0
+    },
+    "clone_source_untouched": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 0.0
+    },
+    "clone_continuation": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "clone_control": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "divergent_continuations": {
+      "maximum_error": 1.0,
+      "maximum_fraction_of_tolerance": 1.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1.0
+    },
+    "independent_instances": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    },
+    "independent_instance_layers": {
+      "maximum_error": 0.0,
+      "maximum_fraction_of_tolerance": 0.0,
+      "count": 1,
+      "failed": 0,
+      "tolerance": 1e-12
+    }
+  }
+}

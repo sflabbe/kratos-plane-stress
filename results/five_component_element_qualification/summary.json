@@ -1,0 +1,154 @@
+{
+  "task": "07b-C1",
+  "investigation_status": "COMPLETE",
+  "unchanged_native_general_derivative_and_acceptance": "FAIL",
+  "readiness_07b_C2": "BLOCKED pending owner review of native EAS acceptance, default drilling and conditioning",
+  "gates": {
+    "0_baseline_evidence": {
+      "status": "PASS"
+    },
+    "1_enhanced_equilibrium": {
+      "status": "PASS WITH DOCUMENTED LIMITATIONS",
+      "native_automatic_enhanced_acceptance": "FAIL",
+      "accepted_without_enhanced_equilibrium": [
+        "S01_elastic/1",
+        "S01_plain/1",
+        "S01_legacy/1"
+      ]
+    },
+    "2_isolated_condensed_tangent": {
+      "status": "PASS",
+      "mathematical_reference": "PASS",
+      "unchanged_native_at_synchronized_state": "PASS"
+    },
+    "3_drilling_distortion_and_conditioning": {
+      "status": "PASS WITH DOCUMENTED LIMITATIONS",
+      "unchanged_default_drilling_derivative": "FAIL",
+      "rejected_solver_steps": [
+        "S03_coupled_bending_shear/1",
+        "S03_subdivided/1",
+        "S05_fail_fast/1"
+      ]
+    }
+  },
+  "native_executions": [
+    {
+      "execution": "environment",
+      "exit_status": 0,
+      "log": "logs/environment.log"
+    },
+    {
+      "execution": "build_final_trace",
+      "exit_status": 0,
+      "log": "logs/build_final_trace.log"
+    },
+    {
+      "execution": "probe_library_resolution",
+      "exit_status": 0,
+      "log": "logs/probe_library_resolution.log"
+    },
+    {
+      "execution": "element_campaign",
+      "exit_status": 0,
+      "log": "logs/element_campaign.log"
+    },
+    {
+      "execution": "diagnostics",
+      "exit_status": 0,
+      "log": "logs/diagnostics.log"
+    },
+    {
+      "execution": "drilling_campaign",
+      "exit_status": 0,
+      "log": "logs/drilling_campaign.log"
+    },
+    {
+      "execution": "solver_controls",
+      "exit_status": 0,
+      "log": "logs/solver_controls.log"
+    },
+    {
+      "execution": "environment_final",
+      "exit_status": 0,
+      "log": "logs/environment_final.log"
+    },
+    {
+      "execution": "production_integrity",
+      "exit_status": 0,
+      "log": "logs/production_integrity.log"
+    }
+  ],
+  "regression_executions": [
+    {
+      "execution": "native_install",
+      "exit_status": 0,
+      "log": "logs/native_install.log"
+    },
+    {
+      "execution": "material_07a",
+      "exit_status": 0,
+      "log": "logs/material_07a.log"
+    },
+    {
+      "execution": "section_tangent",
+      "exit_status": 0,
+      "log": "logs/section_tangent.log"
+    },
+    {
+      "execution": "section_clone",
+      "exit_status": 0,
+      "log": "logs/section_clone.log"
+    },
+    {
+      "execution": "section_atomic",
+      "exit_status": 0,
+      "log": "logs/section_atomic.log"
+    },
+    {
+      "execution": "section_serialization",
+      "exit_status": 0,
+      "log": "logs/section_serialization.log"
+    },
+    {
+      "execution": "canonical_examples",
+      "exit_status": 0,
+      "log": "logs/canonical_examples.log"
+    },
+    {
+      "execution": "established_regression",
+      "exit_status": 0,
+      "log": "logs/established_regression.log"
+    },
+    {
+      "execution": "material_07a_qualified_env",
+      "exit_status": 0,
+      "log": "logs/material_07a_qualified_env.log"
+    }
+  ],
+  "native_regression_summary": {
+    "native_install": "PASS",
+    "stock": "PASS",
+    "structural": "PASS",
+    "contact": "PASS"
+  },
+  "element_configurations": 23,
+  "branch_pairs": {
+    "SMOOTH": 2366
+  },
+  "accepted_synchronized_history_checks": 26,
+  "accepted_strategy_history_checks": 6,
+  "worst_scaled_errors": {
+    "section_tangent_reference": 1.264147203386217e-13,
+    "uncondensed_native_blocks": 4.508175637863798e-15,
+    "uncondensed_fixed_history_fd_best_per_column": 1.4830501004166921e-08,
+    "uncondensed_fixed_history_fd_all_step_max": 1.4830618943941355e-06,
+    "mathematical_reduced_fd": 1.5618966395880848e-09,
+    "native_schur": 3.629922596197107e-13,
+    "native_reduced_fd": 1.5616337152673686e-09,
+    "default_drilling_complete_matrix": 0.05803122905702731,
+    "unexplained_drilling_derivative": 1.1850550639232351e-08
+  },
+  "uncondensed_fixed_history_fd_over_tolerance_steps": 2,
+  "production_implementation_changed": false,
+  "git_commits_created": false
+}

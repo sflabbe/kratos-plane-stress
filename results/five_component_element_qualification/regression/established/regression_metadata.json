@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "kratos_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "stock_core_sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+  "driver": "scripts/task07a/regression.py (unchanged established driver)",
+  "groups": {
+    "native_install": "PASS",
+    "stock": "PASS",
+    "structural": "PASS",
+    "contact": "PASS"
+  },
+  "libraries_before": {
+    "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so": "b60303e19d21fafaf128e6c23f2cade64dbe2332b76d99384693c2ca2ba06cef",
+    "/tmp/kratos-task07bb-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "4ffb7c9b6f1f03228fa12e76e50d01dd956c1a392c24b7b0563bbdda469197fd",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+  },
+  "libraries_after": {
+    "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so": "b60303e19d21fafaf128e6c23f2cade64dbe2332b76d99384693c2ca2ba06cef",
+    "/tmp/kratos-task07bb-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "4ffb7c9b6f1f03228fa12e76e50d01dd956c1a392c24b7b0563bbdda469197fd",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+  },
+  "libraries_unchanged": true,
+  "protected_sources": {
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.cpp": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "89061018df401308d6616da42f5b82a50fde5fb8ace1e2ec27e813d862f360df",
+      "baseline_sha256": "89061018df401308d6616da42f5b82a50fde5fb8ace1e2ec27e813d862f360df"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_5d_law.h": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "7c054430990dd8918d68089bf1b6acb37d9e4f009859cd3e0d69056151e64519",
+      "baseline_sha256": "7c054430990dd8918d68089bf1b6acb37d9e4f009859cd3e0d69056151e64519"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.cpp": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "bfeffd1145b4b5ed7e62a66f56c363cfa3cfbc5f169609f6ecd0613813db9b00",
+      "baseline_sha256": "46a61d0f8325eba17933114c4e064f8cefa560b08cb12b2074eea66c7536d1a1"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_projected_law.h": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "dcecaae7376686b43011758e8a60a98dfaab9dc70295600c78f0038127c4de23",
+      "baseline_sha256": "da6835ad3cf6565ba55eb470d55dfd9dc2878fd6c167e680f1bdef4d2c1d6d12"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.cpp": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "9f9d68dda305b06b60b396683a177d3641546e97dfcae6b046f9944dc019cd99",
+      "baseline_sha256": "9f9d68dda305b06b60b396683a177d3641546e97dfcae6b046f9944dc019cd99"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/plane_stress_j2_elastoplastic_law.h": {
+      "identical": true,
+      "raw_identical": true,
+      "sha256": "40334d45fe079dd0af01973ad79afc09224212a5687e6f9a6ba0fd24fd5db97f",
+      "baseline_sha256": "40334d45fe079dd0af01973ad79afc09224212a5687e6f9a6ba0fd24fd5db97f"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.cpp": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "769cfd574d98f1d70e3dd017f59b27687b1254cd9c1dbe0d592084360a3c4fd6",
+      "baseline_sha256": "94463380baf9ad952222b589cbc40099bb3756c80addd64707745186c1647d95"
+    },
+    "applications/ShellConstitutiveLawsApplication/custom_constitutive/thickness_integrated_plane_stress_j2_projected_5d_section_law.h": {
+      "identical": true,
+      "raw_identical": false,
+      "sha256": "9c2a1806d21e89ed6be15065c7ae26f827fefb4a5d0150942a22b9e8daa17d48",
+      "baseline_sha256": "cf130c857b0c5a816c1fb7d1ba4e94d79cb92717f2cce6728916ee9ae8ae5ddd"
+    }
+  },
+  "upstream": {
+    "revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+    "dirty_paths": [
+      "kratos/tests/test_exact_integration.py",
+      "kratos/utilities/exact_mortar_segmentation_utility.cpp",
+      "kratos/utilities/exact_mortar_segmentation_utility.h"
+    ],
+    "files": {
+      "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp": {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp",
+        "baseline_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+        "baseline_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+        "current_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+        "identical": true
+      },
+      "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp": {
+        "path": "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp",
+        "baseline_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+        "baseline_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+        "current_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+        "identical": true
+      },
+      "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp": {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.cpp",
+        "baseline_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+        "baseline_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+        "current_sha256": "35e53538586fe039fd85f5776b3a6ae80dabba26045f78cc5a9c75ac91138dde",
+        "identical": true
+      },
+      "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h": {
+        "path": "applications/ConstitutiveLawsApplication/custom_constitutive/structural_elements_constitutive_laws/thickness_integrated_isotropic_constitutive_law.h",
+        "baseline_revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+        "baseline_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "current_sha256": "f5097660bc50df8a2c54e7b6fc3e1d44b8aaded422352d7d75866b1bf3ac986d",
+        "identical": true
+      }
+    },
+    "identical": true
+  },
+  "not_repeated": [
+    "historical performance campaigns",
+    "Task 05b optimization campaign",
+    "full Task 07b-A structural campaign"
+  ],
+  "python_version": "3.13.5",
+  "compiler": "g++ 13.3.0"
+}

@@ -1,0 +1,1457 @@
+{
+  "status": "completed",
+  "case": "n01_full_quad",
+  "environment": "G",
+  "pair_geometry": [
+    {
+      "condition": 100,
+      "slave": 2,
+      "master": 1,
+      "template": "FixedPairShellContactCondition3D4N",
+      "dofs": 48,
+      "sample_count": 12,
+      "area_mm2": 99.99999999999991,
+      "raw_weight_sum_mm2": 99.99999999999991,
+      "raw_cell_area_mm2": 100.0,
+      "reference_mm2": 100.0,
+      "error_mm2": -8.526512829121202e-14,
+      "reference_face_gap_mm": 0.04999999999999982,
+      "reference_mid_gap_mm": 3.05,
+      "slave_thickness_mm": 4.0,
+      "master_thickness_mm": 2.0
+    }
+  ],
+  "pair_steps": [],
+  "responses": [
+    {
+      "step": 1,
+      "status": "prescribed_reaction",
+      "free_dofs": 0,
+      "native_solve_flag": true,
+      "nonlinear_iterations": 1,
+      "linear_solver_calls": 0,
+      "residual_solver_l2": null,
+      "active_points": 0,
+      "active_pairs": 0,
+      "stick_points": 0,
+      "slip_points": 0,
+      "condition_count": 1,
+      "sample_count": 12,
+      "area_mm2": 99.99999999999991,
+      "reference_area_mm2": 100.0,
+      "summed_pair_reference_mm2": 100.0,
+      "partition_area_error_mm2": 0.0,
+      "area_error_mm2": -8.526512829121202e-14,
+      "max_pair_area_error_mm2": 8.526512829121202e-14,
+      "reference_gap_mm": 0.04999999999999982,
+      "reference_mid_gap_mm": 3.05,
+      "gap_range_mm": [
+        0.04999999999999982,
+        0.04999999999999982
+      ],
+      "midsurface_gap_range_mm": [
+        3.05,
+        3.05
+      ],
+      "analytical_gap_range_mm": [
+        0.04999999999999982,
+        0.04999999999999982
+      ],
+      "analytical_pressure_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "pressure_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "cap_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "relative_x_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_y_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_z_range_mm": [
+        0.0,
+        0.0
+      ],
+      "predictor_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "tangent_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "reference_relative_max_mm": 0.0,
+      "input_or_displacement_error_mm_rad": 0.0,
+      "load_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_pair_nodal_force_error_N": 0.0,
+      "max_pair_nodal_moment_error_Nmm": 0.0,
+      "nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "resultant_force_error_N": 0.0,
+      "resultant_moment_error_Nmm": 0.0,
+      "contact_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_contact_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_reference_contact_net_moment_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_current_position_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "force_balance_N": 0.0,
+      "corrected_moment_balance_Nmm": 0.0,
+      "contact_wrench_model_error_Nmm": 0.0,
+      "total_assembly_reaction_error_N_Nmm": 0.0,
+      "free_direct_residual_max_N_Nmm": 0.0,
+      "evaluation_seconds": 0.0010182360128965229,
+      "uniform_pressure_from_native_force_MPa": 0.0,
+      "uniform_pressure_error_MPa": 0.0,
+      "force_error_normalized": 0.0,
+      "moment_error_normalized": 0.0,
+      "physical_pass": true
+    },
+    {
+      "step": 2,
+      "status": "prescribed_reaction",
+      "free_dofs": 0,
+      "native_solve_flag": true,
+      "nonlinear_iterations": 1,
+      "linear_solver_calls": 0,
+      "residual_solver_l2": null,
+      "active_points": 0,
+      "active_pairs": 0,
+      "stick_points": 0,
+      "slip_points": 0,
+      "condition_count": 1,
+      "sample_count": 12,
+      "area_mm2": 99.99999999999991,
+      "reference_area_mm2": 100.0,
+      "summed_pair_reference_mm2": 100.0,
+      "partition_area_error_mm2": 0.0,
+      "area_error_mm2": -8.526512829121202e-14,
+      "max_pair_area_error_mm2": 8.526512829121202e-14,
+      "reference_gap_mm": 0.04999999999999982,
+      "reference_mid_gap_mm": 3.05,
+      "gap_range_mm": [
+        0.009999999999999822,
+        0.009999999999999828
+      ],
+      "midsurface_gap_range_mm": [
+        3.01,
+        3.01
+      ],
+      "analytical_gap_range_mm": [
+        0.009999999999999815,
+        0.009999999999999828
+      ],
+      "analytical_pressure_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "pressure_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "cap_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "relative_x_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_y_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_z_range_mm": [
+        -0.04,
+        -0.039999999999999994
+      ],
+      "predictor_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "tangent_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "reference_relative_max_mm": 0.04000000000000001,
+      "input_or_displacement_error_mm_rad": 0.0,
+      "load_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_upper": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_lower": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_upper": [
+        0.0,
+        0.0,
+        0.0,
+        2.749808592053508e-29,
+        4.4907782292299e-13,
+        0.0
+      ],
+      "max_pair_nodal_force_error_N": 0.0,
+      "max_pair_nodal_moment_error_Nmm": 0.0,
+      "nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "resultant_force_error_N": 0.0,
+      "resultant_moment_error_Nmm": 0.0,
+      "contact_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_contact_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_reference_contact_net_moment_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.573064690121713e-29,
+        0.0
+      ],
+      "global_current_position_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.573064690121713e-29,
+        0.0
+      ],
+      "force_balance_N": 0.0,
+      "corrected_moment_balance_Nmm": 7.573064690121713e-29,
+      "contact_wrench_model_error_Nmm": 0.0,
+      "total_assembly_reaction_error_N_Nmm": 0.0,
+      "free_direct_residual_max_N_Nmm": 0.0,
+      "evaluation_seconds": 0.0007419530011247844,
+      "uniform_pressure_from_native_force_MPa": 0.0,
+      "uniform_pressure_error_MPa": 0.0,
+      "force_error_normalized": 0.0,
+      "moment_error_normalized": 0.0,
+      "physical_pass": true
+    },
+    {
+      "step": 3,
+      "status": "prescribed_reaction",
+      "free_dofs": 0,
+      "native_solve_flag": true,
+      "nonlinear_iterations": 1,
+      "linear_solver_calls": 0,
+      "residual_solver_l2": null,
+      "active_points": 12,
+      "active_pairs": 1,
+      "stick_points": 0,
+      "slip_points": 0,
+      "condition_count": 1,
+      "sample_count": 12,
+      "area_mm2": 99.99999999999991,
+      "reference_area_mm2": 100.0,
+      "summed_pair_reference_mm2": 100.0,
+      "partition_area_error_mm2": 0.0,
+      "area_error_mm2": -8.526512829121202e-14,
+      "max_pair_area_error_mm2": 8.526512829121202e-14,
+      "reference_gap_mm": 0.04999999999999982,
+      "reference_mid_gap_mm": 3.05,
+      "gap_range_mm": [
+        -1.8735013540549517e-16,
+        -1.8041124150158794e-16
+      ],
+      "midsurface_gap_range_mm": [
+        3.0,
+        3.0
+      ],
+      "analytical_gap_range_mm": [
+        -1.8735013540549517e-16,
+        -1.734723475976807e-16
+      ],
+      "analytical_pressure_range_MPa": [
+        3.469446951953614e-16,
+        3.7470027081099033e-16
+      ],
+      "pressure_range_MPa": [
+        3.608224830031759e-16,
+        3.7470027081099033e-16
+      ],
+      "cap_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "relative_x_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_y_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_z_range_mm": [
+        -0.05000000000000001,
+        -0.05
+      ],
+      "predictor_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "tangent_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "reference_relative_max_mm": 0.05000000000000001,
+      "input_or_displacement_error_mm_rad": 0.0,
+      "load_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_lower": [
+        0.0,
+        0.0,
+        -3.6389839112158515e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_upper": [
+        0.0,
+        0.0,
+        3.6389839112158515e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_lower": [
+        0.0,
+        0.0,
+        -3.592218449922251e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_upper": [
+        0.0,
+        0.0,
+        3.592218449922251e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_lower": [
+        0.0,
+        0.0,
+        3.6389839112158515e-14,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_upper": [
+        0.0,
+        0.0,
+        -3.638983911215852e-14,
+        -1.0999234368214037e-28,
+        -1.7963112916919603e-12,
+        0.0
+      ],
+      "max_pair_nodal_force_error_N": 1.3216370702881563e-16,
+      "max_pair_nodal_moment_error_Nmm": 0.0,
+      "nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          -9.037472438437099e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -9.110491110106178e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -9.096702256562304e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -9.145173307052931e-15
+        ],
+        [
+          0.0,
+          0.0,
+          9.037472438437099e-15
+        ],
+        [
+          0.0,
+          0.0,
+          9.110491110106179e-15
+        ],
+        [
+          0.0,
+          0.0,
+          9.096702256562304e-15
+        ],
+        [
+          0.0,
+          0.0,
+          9.145173307052931e-15
+        ]
+      ],
+      "reference_nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          -8.945694729438569e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -8.978327403077364e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -8.984769407127031e-15
+        ],
+        [
+          0.0,
+          0.0,
+          -9.01339295957955e-15
+        ],
+        [
+          0.0,
+          0.0,
+          8.945694729438569e-15
+        ],
+        [
+          0.0,
+          0.0,
+          8.978327403077364e-15
+        ],
+        [
+          0.0,
+          0.0,
+          8.984769407127031e-15
+        ],
+        [
+          0.0,
+          0.0,
+          9.01339295957955e-15
+        ]
+      ],
+      "nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "resultant_force_error_N": 4.676546129359995e-16,
+      "resultant_moment_error_Nmm": 0.0,
+      "contact_wrench": [
+        0.0,
+        0.0,
+        -3.1554436208840472e-30,
+        1.262177448353619e-29,
+        0.0,
+        0.0
+      ],
+      "reference_contact_wrench": [
+        0.0,
+        0.0,
+        3.1554436208840472e-30,
+        -1.262177448353619e-29,
+        0.0,
+        0.0
+      ],
+      "expected_reference_contact_net_moment_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        -2.0194839173657902e-28,
+        -2.0194839173657902e-28,
+        0.0
+      ],
+      "global_current_position_wrench": [
+        0.0,
+        0.0,
+        0.0,
+        -2.0194839173657902e-28,
+        -2.0194839173657902e-28,
+        0.0
+      ],
+      "force_balance_N": 0.0,
+      "corrected_moment_balance_Nmm": 2.0194839173657902e-28,
+      "contact_wrench_model_error_Nmm": 1.262177448353619e-29,
+      "total_assembly_reaction_error_N_Nmm": 0.0,
+      "free_direct_residual_max_N_Nmm": 0.0,
+      "evaluation_seconds": 0.0007496069883927703,
+      "uniform_pressure_from_native_force_MPa": 3.6389839112158513e-16,
+      "uniform_pressure_error_MPa": 3.943269856397658e-18,
+      "force_error_normalized": 4.676546129359995e-16,
+      "moment_error_normalized": 0.0,
+      "physical_pass": true
+    },
+    {
+      "step": 4,
+      "status": "prescribed_reaction",
+      "free_dofs": 0,
+      "native_solve_flag": true,
+      "nonlinear_iterations": 1,
+      "linear_solver_calls": 0,
+      "residual_solver_l2": null,
+      "active_points": 12,
+      "active_pairs": 1,
+      "stick_points": 0,
+      "slip_points": 0,
+      "condition_count": 1,
+      "sample_count": 12,
+      "area_mm2": 99.99999999999991,
+      "reference_area_mm2": 100.0,
+      "summed_pair_reference_mm2": 100.0,
+      "partition_area_error_mm2": 0.0,
+      "area_error_mm2": -8.526512829121202e-14,
+      "max_pair_area_error_mm2": 8.526512829121202e-14,
+      "reference_gap_mm": 0.04999999999999982,
+      "reference_mid_gap_mm": 3.05,
+      "gap_range_mm": [
+        -0.0500000000000002,
+        -0.05000000000000018
+      ],
+      "midsurface_gap_range_mm": [
+        2.9499999999999997,
+        2.9499999999999997
+      ],
+      "analytical_gap_range_mm": [
+        -0.0500000000000002,
+        -0.05000000000000017
+      ],
+      "analytical_pressure_range_MPa": [
+        0.10000000000000034,
+        0.1000000000000004
+      ],
+      "pressure_range_MPa": [
+        0.10000000000000037,
+        0.1000000000000004
+      ],
+      "cap_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "relative_x_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_y_range_mm": [
+        0.0,
+        0.0
+      ],
+      "relative_z_range_mm": [
+        -0.10000000000000002,
+        -0.1
+      ],
+      "predictor_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "tangent_x_range_MPa": [
+        0.0,
+        0.0
+      ],
+      "reference_relative_max_mm": 0.10000000000000002,
+      "input_or_displacement_error_mm_rad": 0.0,
+      "load_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_lower": [
+        0.0,
+        0.0,
+        -10.000000000000027,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_upper": [
+        0.0,
+        0.0,
+        10.000000000000027,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_lower": [
+        0.0,
+        0.0,
+        -10.000000000000034,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_upper": [
+        0.0,
+        0.0,
+        10.000000000000034,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_lower": [
+        0.0,
+        0.0,
+        10.000000000000027,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reaction_upper": [
+        0.0,
+        0.0,
+        -10.000000000000027,
+        -2.1998468736428074e-28,
+        -3.5926225833839206e-12,
+        0.0
+      ],
+      "max_pair_nodal_force_error_N": 3.552713678800501e-15,
+      "max_pair_nodal_moment_error_Nmm": 0.0,
+      "nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          -2.500000000000004
+        ],
+        [
+          0.0,
+          0.0,
+          -2.500000000000007
+        ],
+        [
+          0.0,
+          0.0,
+          -2.500000000000006
+        ],
+        [
+          0.0,
+          0.0,
+          -2.5000000000000093
+        ],
+        [
+          0.0,
+          0.0,
+          2.5000000000000044
+        ],
+        [
+          0.0,
+          0.0,
+          2.500000000000007
+        ],
+        [
+          0.0,
+          0.0,
+          2.500000000000006
+        ],
+        [
+          0.0,
+          0.0,
+          2.5000000000000093
+        ]
+      ],
+      "reference_nodal_forces_N": [
+        [
+          0.0,
+          0.0,
+          -2.5000000000000075
+        ],
+        [
+          0.0,
+          0.0,
+          -2.500000000000008
+        ],
+        [
+          0.0,
+          0.0,
+          -2.500000000000009
+        ],
+        [
+          0.0,
+          0.0,
+          -2.500000000000009
+        ],
+        [
+          0.0,
+          0.0,
+          2.5000000000000075
+        ],
+        [
+          0.0,
+          0.0,
+          2.500000000000008
+        ],
+        [
+          0.0,
+          0.0,
+          2.500000000000009
+        ],
+        [
+          0.0,
+          0.0,
+          2.500000000000009
+        ]
+      ],
+      "nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "reference_nodal_moments_Nmm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "resultant_force_error_N": 6.661338147750939e-15,
+      "resultant_moment_error_Nmm": 0.0,
+      "contact_wrench": [
+        0.0,
+        0.0,
+        4.440892098500626e-16,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_contact_wrench": [
+        0.0,
+        0.0,
+        -8.881784197001252e-16,
+        0.0,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "expected_reference_contact_net_moment_Nmm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "global_wrench": [
+        0.0,
+        0.0,
+        -1.3322676295501878e-15,
+        0.0,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "global_current_position_wrench": [
+        0.0,
+        0.0,
+        -1.3322676295501878e-15,
+        0.0,
+        3.552713678800501e-15,
+        0.0
+      ],
+      "force_balance_N": 1.3322676295501878e-15,
+      "corrected_moment_balance_Nmm": 3.552713678800501e-15,
+      "contact_wrench_model_error_Nmm": 0.0,
+      "total_assembly_reaction_error_N_Nmm": 0.0,
+      "free_direct_residual_max_N_Nmm": 0.0,
+      "evaluation_seconds": 0.0008529030019417405,
+      "uniform_pressure_from_native_force_MPa": 0.10000000000000027,
+      "uniform_pressure_error_MPa": 9.71445146547012e-17,
+      "force_error_normalized": 6.661338147750917e-16,
+      "moment_error_normalized": 0.0,
+      "physical_pass": true
+    }
+  ],
+  "newton": [
+    {
+      "step": 1,
+      "iteration": 1,
+      "solve_flag": true,
+      "criterion_converged": true,
+      "residual_solver_l2": 0.0,
+      "residual_translation_l2_N": 0.0,
+      "residual_rotation_l2_Nmm": 0.0,
+      "residual_first_postcheck_l2": 0.0,
+      "residual_ratio": null,
+      "increment_translation_mm": 0.0,
+      "increment_rotation_rad": 0.0,
+      "linear_solver_calls": 0
+    },
+    {
+      "step": 2,
+      "iteration": 1,
+      "solve_flag": true,
+      "criterion_converged": true,
+      "residual_solver_l2": 0.0,
+      "residual_translation_l2_N": 0.0,
+      "residual_rotation_l2_Nmm": 0.0,
+      "residual_first_postcheck_l2": 0.0,
+      "residual_ratio": null,
+      "increment_translation_mm": 0.0,
+      "increment_rotation_rad": 0.0,
+      "linear_solver_calls": 0
+    },
+    {
+      "step": 3,
+      "iteration": 1,
+      "solve_flag": true,
+      "criterion_converged": true,
+      "residual_solver_l2": 0.0,
+      "residual_translation_l2_N": 0.0,
+      "residual_rotation_l2_Nmm": 0.0,
+      "residual_first_postcheck_l2": 0.0,
+      "residual_ratio": null,
+      "increment_translation_mm": 0.0,
+      "increment_rotation_rad": 0.0,
+      "linear_solver_calls": 0
+    },
+    {
+      "step": 4,
+      "iteration": 1,
+      "solve_flag": true,
+      "criterion_converged": true,
+      "residual_solver_l2": 0.0,
+      "residual_translation_l2_N": 0.0,
+      "residual_rotation_l2_Nmm": 0.0,
+      "residual_first_postcheck_l2": 0.0,
+      "residual_ratio": null,
+      "increment_translation_mm": 0.0,
+      "increment_rotation_rad": 0.0,
+      "linear_solver_calls": 0
+    }
+  ],
+  "layers": [],
+  "pressure": [],
+  "init_seconds": 0.016879222996067256,
+  "overlap_probe_seconds": 0.005480861000251025
+}

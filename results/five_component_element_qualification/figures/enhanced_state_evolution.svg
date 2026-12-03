@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="510" viewBox="0 0 820 510">
+<rect width="820" height="510" fill="white"/>
+<g font-family="sans-serif" font-size="12" fill="#172c3c">
+<text x="410.00" y="31.00" text-anchor="middle" font-size="19" font-weight="600">P05 enhanced state during fixed-target synchronization</text>
+<text x="438.00" y="431.00" text-anchor="middle" >Native verification callback count</text>
+<text x="23.00" y="229.00" text-anchor="middle" transform="rotate(-90 23 229.0)">Enhanced variables [mm²]</text>
+<path d="M98.00 68v322M98 390.00h680" fill="none" stroke="#dce5eb"/>
+<text x="98.00" y="407.00" text-anchor="middle" >-0.16</text>
+<text x="90.00" y="394.00" text-anchor="end" >-0.0455</text>
+<path d="M234.00 68v322M98 325.60h680" fill="none" stroke="#dce5eb"/>
+<text x="234.00" y="407.00" text-anchor="middle" >0.704</text>
+<text x="90.00" y="329.60" text-anchor="end" >-0.0321</text>
+<path d="M370.00 68v322M98 261.20h680" fill="none" stroke="#dce5eb"/>
+<text x="370.00" y="407.00" text-anchor="middle" >1.57</text>
+<text x="90.00" y="265.20" text-anchor="end" >-0.0188</text>
+<path d="M506.00 68v322M98 196.80h680" fill="none" stroke="#dce5eb"/>
+<text x="506.00" y="407.00" text-anchor="middle" >2.43</text>
+<text x="90.00" y="200.80" text-anchor="end" >-0.00543</text>
+<path d="M642.00 68v322M98 132.40h680" fill="none" stroke="#dce5eb"/>
+<text x="642.00" y="407.00" text-anchor="middle" >3.3</text>
+<text x="90.00" y="136.40" text-anchor="end" >0.00793</text>
+<path d="M778.00 68v322M98 68.00h680" fill="none" stroke="#dce5eb"/>
+<text x="778.00" y="407.00" text-anchor="middle" >4.16</text>
+<text x="90.00" y="72.00" text-anchor="end" >0.0213</text>
+<rect x="98" y="68" width="680" height="322" fill="none" stroke="#60717d"/>
+<polyline points="123.19,170.64 280.59,134.97 438.00,141.65 595.41,141.64 752.81,141.64" stroke="#165a91" stroke-width="2" fill="none"/>
+<circle cx="123.19" cy="170.64" r="2.7" fill="#165a91"/>
+<circle cx="280.59" cy="134.97" r="2.7" fill="#165a91"/>
+<circle cx="438.00" cy="141.65" r="2.7" fill="#165a91"/>
+<circle cx="595.41" cy="141.64" r="2.7" fill="#165a91"/>
+<circle cx="752.81" cy="141.64" r="2.7" fill="#165a91"/>
+<path d="M98 457h20" stroke="#165a91" stroke-width="2"/>
+<text x="124.00" y="461.00" text-anchor="start" >Mode 1</text>
+<polyline points="123.19,170.64 280.59,230.49 438.00,219.73 595.41,219.73 752.81,219.73" stroke="#bb4b25" stroke-width="2" fill="none" stroke-dasharray="6 3"/>
+<circle cx="123.19" cy="170.64" r="2.7" fill="#bb4b25"/>
+<circle cx="280.59" cy="230.49" r="2.7" fill="#bb4b25"/>
+<circle cx="438.00" cy="219.73" r="2.7" fill="#bb4b25"/>
+<circle cx="595.41" cy="219.73" r="2.7" fill="#bb4b25"/>
+<circle cx="752.81" cy="219.73" r="2.7" fill="#bb4b25"/>
+<path d="M326 457h20" stroke="#bb4b25" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="352.00" y="461.00" text-anchor="start" >Mode 2</text>
+<polyline points="123.19,170.64 280.59,378.07 438.00,343.28 595.41,343.27 752.81,343.27" stroke="#227855" stroke-width="2" fill="none" stroke-dasharray="2 3"/>
+<circle cx="123.19" cy="170.64" r="2.7" fill="#227855"/>
+<circle cx="280.59" cy="378.07" r="2.7" fill="#227855"/>
+<circle cx="438.00" cy="343.28" r="2.7" fill="#227855"/>
+<circle cx="595.41" cy="343.27" r="2.7" fill="#227855"/>
+<circle cx="752.81" cy="343.27" r="2.7" fill="#227855"/>
+<path d="M554 457h20" stroke="#227855" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="580.00" y="461.00" text-anchor="start" >Mode 3</text>
+<polyline points="123.19,170.64 280.59,79.93 438.00,93.75 595.41,93.78 752.81,93.78" stroke="#7445a2" stroke-width="2" fill="none"/>
+<circle cx="123.19" cy="170.64" r="2.7" fill="#7445a2"/>
+<circle cx="280.59" cy="79.93" r="2.7" fill="#7445a2"/>
+<circle cx="438.00" cy="93.75" r="2.7" fill="#7445a2"/>
+<circle cx="595.41" cy="93.78" r="2.7" fill="#7445a2"/>
+<circle cx="752.81" cy="93.78" r="2.7" fill="#7445a2"/>
+<path d="M98 478h20" stroke="#7445a2" stroke-width="2"/>
+<text x="124.00" y="482.00" text-anchor="start" >Mode 4</text>
+<polyline points="123.19,170.64 280.59,158.54 438.00,164.75 595.41,164.79 752.81,164.79" stroke="#a27408" stroke-width="2" fill="none" stroke-dasharray="6 3"/>
+<circle cx="123.19" cy="170.64" r="2.7" fill="#a27408"/>
+<circle cx="280.59" cy="158.54" r="2.7" fill="#a27408"/>
+<circle cx="438.00" cy="164.75" r="2.7" fill="#a27408"/>
+<circle cx="595.41" cy="164.79" r="2.7" fill="#a27408"/>
+<circle cx="752.81" cy="164.79" r="2.7" fill="#a27408"/>
+<path d="M326 478h20" stroke="#a27408" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="352.00" y="482.00" text-anchor="start" >Mode 5</text>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+execution,exit_status,log
+native_install,0,logs/native_install.log
+material_07a,0,logs/material_07a.log
+section_tangent,0,logs/section_tangent.log
+section_clone,0,logs/section_clone.log
+section_atomic,0,logs/section_atomic.log
+section_serialization,0,logs/section_serialization.log
+canonical_examples,0,logs/canonical_examples.log
+established_regression,0,logs/established_regression.log

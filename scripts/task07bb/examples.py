@@ -604,13 +604,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("out", type=Path)
     parser.add_argument("--generate-only", action="store_true")
+    parser.add_argument("--deck-root", type=Path)
     args = parser.parse_args()
     repository = Path(__file__).resolve().parents[2]
-    generate(repository)
+    deck_root = args.deck_root.resolve() if args.deck_root else repository
+    generate(deck_root)
     if args.generate_only:
         return
     limits = json.loads((args.out / "acceptance_metrics.json").read_text(encoding="utf-8"))
-    results = run(repository, args.out)
+    results = run(deck_root, args.out)
     if not analyse(args.out, limits, results):
         raise SystemExit(1)
 

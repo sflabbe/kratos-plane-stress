@@ -1,0 +1,47 @@
+$ python3 -m scripts.task07bc1.campaign /mnt/c/Users/sflab/kratos-plane-stress/results/five_component_element_qualification
+square/E01: equilibrium True, reduced derivatives True/True
+square/E02: equilibrium True, reduced derivatives True/True
+square/E03: equilibrium True, reduced derivatives True/True
+square/P01: equilibrium True, reduced derivatives True/True
+square/P02: equilibrium True, reduced derivatives True/True
+square/P03: equilibrium True, reduced derivatives True/True
+square/P04: equilibrium True, reduced derivatives True/True
+square/P05: equilibrium True, reduced derivatives True/True
+square/P06: equilibrium True, reduced derivatives True/True
+square/U01: equilibrium True, reduced derivatives True/True
+square/SHEAR: equilibrium True, reduced derivatives True/True
+rectangle/E03: equilibrium True, reduced derivatives True/True
+rectangle/P05: equilibrium True, reduced derivatives True/True
+parallelogram/E03: equilibrium True, reduced derivatives True/True
+parallelogram/P05: equilibrium True, reduced derivatives True/True
+skew/E03: equilibrium True, reduced derivatives True/True
+skew/P05: equilibrium True, reduced derivatives True/True
+trapezoid/E03: equilibrium True, reduced derivatives True/True
+trapezoid/P05: equilibrium True, reduced derivatives True/True
+distorted/E03: equilibrium True, reduced derivatives True/True
+distorted/P05: equilibrium True, reduced derivatives True/True
+slender/E03: equilibrium True, reduced derivatives True/True
+slender/P05: equilibrium True, reduced derivatives True/True
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0
