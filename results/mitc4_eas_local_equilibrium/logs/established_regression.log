@@ -1,0 +1,13 @@
+$ python3 -m scripts.task07bb.regression /mnt/c/Users/sflab/kratos-plane-stress/results/mitc4_eas_local_equilibrium/regression/established --work /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/regression/established --groups stock\,structural\,contact
+native_install: exit 0
+stock: exit 0
+structural: exit 0
+contact: exit 0
+{
+"native_install": "PASS",
+"stock": "PASS",
+"structural": "PASS",
+"contact": "PASS"
+}
+
+exit_status=0

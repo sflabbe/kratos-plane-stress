@@ -1,0 +1,9 @@
+route,status,residual
+combined_repeat,PASS,1.1949859527835486e-09
+lhs_then_rhs,PASS,1.1949859527835486e-09
+rhs_then_lhs,PASS,1.1949859527835486e-09
+lhs_only,PASS,1.1949859527835486e-09
+rhs_only,PASS,1.1949859527835486e-09
+B_then_A,PASS,1.1949859527835486e-09
+A_then_B,PASS,7.730449397492662e-11
+failed_then_valid_reconstructed_probe,PASS,1.1949859527835486e-09

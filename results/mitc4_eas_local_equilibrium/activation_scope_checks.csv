@@ -1,0 +1,32 @@
+case,status,reason,activation
+nonzero_drilling,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR = 0 and exactly one homogeneous sub-property, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1324: array<double, 15> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",
+implicit_drilling,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires its reference resultant, explicit STABILIZATION_FACTOR = 0 and exactly one homogeneous sub-property, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1324: array<double, 15> MITCThickShellElement3D4N<TKinematics>::GetLocalEASConfiguration() const [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",
+nonconvex,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires a convex planar quadrilateral, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1429: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",
+warped,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires a convex planar quadrilateral, element 1Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1429: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",
+archived S01_legacy effective layer,REJECTED_AS_EXPECTED,"Error: MITC4 local EAS requires the qualified five-component or supported legacy isotropic section, element 1, section ConstitutiveLaw, layer PlaneStressJ2Projected5DLawInitialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1388: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::LINEAR]
+",
+corotational,PASS,,False
+corotational,PASS,"Error: MITC4 local EAS is supported only with linear kinematics, element 2Initialize
+
+in applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:1361: void MITCThickShellElement3D4N<TKinematics>::InitializeLocalEAS(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::NONLINEAR_COROTATIONAL]
+   applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp:581: void MITCThickShellElement3D4N<TKinematics>::Initialize(const ProcessInfo&) [with ShellKinematics TKinematics = ShellKinematics::NONLINEAR_COROTATIONAL]
+",True

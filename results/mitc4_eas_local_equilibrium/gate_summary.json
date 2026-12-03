@@ -1,0 +1,12 @@
+{
+  "B0": {"status": "PASS", "evidence": ["baseline_reproduction.csv", "implementation_design.md"]},
+  "B1": {"status": "PASS", "evidence": ["logs/experimental_build.log", "metadata.json", "enhanced_solve_checks.csv"]},
+  "B2": {"status": "PASS", "evidence": ["assembly_order_checks.csv", "cache_identity_checks.csv", "accepted_target_checks.csv", "prescribed_only_checks.csv", "multi_element_acceptance_checks.csv"]},
+  "B3": {"status": "PASS WITH DOCUMENTED LIMITATIONS", "reason": "The original legacy fixture effectively used a five-component layer. The intended compatible three-component control was verified separately.", "evidence": ["condensed_tangent_comparison.csv", "section_history_checks.csv", "b1_b2_comparison.csv"]},
+  "B4": {"status": "PASS WITH DOCUMENTED LIMITATIONS", "reason": "Both original distorted S03 cases rejected before any acceptance. The original default-drilling S05 remains the baseline and the zero-drilling S05 replay exercises the candidate.", "evidence": ["enhanced_rank_rejection_checks.csv", "local_failure_injection_checks.csv", "s03_trajectory_comparison.csv"]},
+  "B5": {"status": "PASS WITH DOCUMENTED LIMITATIONS", "reason": "Representative work characterization and regressions. Historical qualification and broader numerical calibration remain separate.", "evidence": ["computational_cost_checks.csv", "regression_executions.csv", "patch_metadata.json", "portable_manifest.json"]},
+  "C1.1-C": "AWAITING OWNER AUTHORIZATION",
+  "C1.1-D": "AWAITING OWNER AUTHORIZATION",
+  "C1.1-E": "AWAITING OWNER AUTHORIZATION",
+  "C2": "BLOCKED"
+}

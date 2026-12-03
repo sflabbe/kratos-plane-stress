@@ -1,0 +1,29 @@
++ python3 -u scripts/task06a/element_verify.py /mnt/c/Users/sflab/kratos-plane-stress/results/mitc4_eas_local_equilibrium/regression/interface
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+wrote shell_patch_comparison.csv 32 rows
+wrote shell_bending_comparison.csv 18 rows
+wrote corotational_checks.csv 16 rows
+wrote element_history_checks.csv 2 rows
+element_verify done
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

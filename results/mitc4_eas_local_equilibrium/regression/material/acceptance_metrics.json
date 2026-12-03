@@ -1,0 +1,28 @@
+{
+  "stress_absolute_MPa": 0.0001,
+  "stress_scaled": 1e-07,
+  "thickness_strain_scaled": 1e-08,
+  "normal_stress_scaled": 1e-07,
+  "plastic_tensor_scaled": 1e-08,
+  "alpha_scaled": 1e-08,
+  "dissipation_scaled": 1e-08,
+  "energy_scaled": 1e-08,
+  "plastic_trace_absolute": 1e-11,
+  "plastic_trace_scaled": 1e-09,
+  "flow_consistency_scaled": 1e-08,
+  "yield_residual_scaled": 1e-09,
+  "predictor_scaled": 1e-08,
+  "smooth_fd_relative": 1e-06,
+  "schur_relative": 1e-08,
+  "tangent_symmetry_relative": 1e-12,
+  "tangent_eigenvalue_over_E": 1e-10,
+  "covariance_scaled": 1e-09,
+  "subspace_scaled": 1e-09,
+  "elastic_matrix_over_E": 1e-13,
+  "notes": {
+    "primary": "S235 stress must meet both absolute and scaled limits. Supplementary materials use the scaled limit.",
+    "scales": "Stress fy, strain fy/E, energy fy^2/E. History errors use the maximum of the indicated scale and magnitude of the reference history. Directional flow uses strain fy/E with an additional angle metric. Matrix errors use Frobenius norms with a small E-scaled floor. Eigenvalue tolerance is absolute after division by E.",
+    "thickness": "The numerical 3D oracle becomes ill-conditioned as nu approaches 0.5. The nearest representable value to 0.5 is tested against exact pure shear, with no numerical 3D Schur comparison.",
+    "root": "The independent inferred multiplier is compared with the analytical bracket, with a 1e-12 relative guard on the dimensionless b*kappa interval. Native residual and guard criteria are specified separately in the design."
+  }
+}

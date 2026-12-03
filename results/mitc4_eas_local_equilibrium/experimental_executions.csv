@@ -1,0 +1,8 @@
+execution,exit_status,log
+campaign,0,logs/campaign.log
+campaign-rank,0,logs/campaign-rank.log
+campaign-replicas,0,logs/campaign-replicas.log
+campaign-cost,0,logs/campaign-cost.log
+solver,0,logs/solver.log
+lifecycle,0,logs/lifecycle.log
+faults,0,logs/faults.log

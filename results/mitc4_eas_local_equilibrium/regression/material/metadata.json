@@ -1,0 +1,106 @@
+{
+  "revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "upstream_source_status": " M kratos/tests/test_exact_integration.py\n M kratos/utilities/exact_mortar_segmentation_utility.cpp\n M kratos/utilities/exact_mortar_segmentation_utility.h\n",
+  "repository_head": "8280db888b13a162341ee17bef5bb42d6f31a10f",
+  "build_type": "Release",
+  "compiler": "g++-13 (Debian 13.3.0-16) 13.3.0",
+  "flags": "-O3 -DNDEBUG -std=c++20 -fPIC -fopenmp -funroll-loops (exact commands in build.log)",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.2.4",
+  "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "loaded_libraries": {
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68",
+    "/tmp/kratos-task07a-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "a7791f165c8dc236cba22ceddb45b13dfea1613ffaed4768adae33a491649881",
+    "/tmp/kratos-task07a-stage/libKratosShellConstitutiveLawsCore.so": "70f5f1196f8df99550162c560f4052c21442a2616ef2d4005c62c3abc1cd6c13"
+  },
+  "baseline_libraries": {
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": "9385164ce92a618a3a89641b5521b9d9bd1cfb2531e10d44b7c9104f82e1f020",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosShellConstitutiveLawsCore.so": "5dfd40d9db91abec98ab93c2a59d57cea84e17b1f40cb0a35410484bec25d354",
+    "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  "existing_staging_application_laws_verified": [
+    "NormalElasticNoTensionPlaneStressLaw",
+    "PlaneStressJ2ElastoPlasticLaw",
+    "PlaneStressJ2ProjectedLaw"
+  ],
+  "new_law": "PlaneStressJ2Projected5DLaw",
+  "python_constructor": "PlaneStressJ2Projected5DLaw",
+  "vector_size": 5,
+  "feature_size": 5,
+  "space_dimension": 3,
+  "stress_shape": [
+    5
+  ],
+  "tangent_shape": [
+    5,
+    5
+  ],
+  "component_order": [
+    "xx",
+    "yy",
+    "xy",
+    "yz",
+    "xz"
+  ],
+  "archive": {
+    "status": "UNAVAILABLE",
+    "name": "radial_return_J2_v1.1(1).zip",
+    "reason": "Absent from workspace, attachment directory and WSL home search."
+  },
+  "generator": {
+    "name": "numpy PCG64, three child SeedSequence streams",
+    "seed": 20260903,
+    "virgin": "Normal(0, .004) on all five entries",
+    "incremental": "Independent paths of Normal(0, .0002) increments per entry",
+    "root": "Gaussian directions plus equibiaxial and pure xz controls, normalized by trial q/fy",
+    "distribution": "New native workloads, independent of the unavailable manuscript archive."
+  },
+  "deterministic_input_and_result_hashes": {
+    "virgin_state_comparison.csv": "28159f4cd7c044793a445fbd898bca41331ceef700988f93be92f53705d5abec",
+    "incremental_state_comparison.csv": "525d82d0ecf6e2b87d8b5986cfa884af8494822b8dc311926418f3df37ee95a8",
+    "root_bracket_checks.csv": "68e47c9848cf6e1cffb8f776a1d6acb1c61aceda538a4341790e914c8904d125"
+  }
+}

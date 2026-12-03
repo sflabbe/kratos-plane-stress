@@ -44,3 +44,5 @@ vtk_output/
 !results/five_component_element_qualification/**/*.csv
 # Task 07b-C1.1-A portable investigation evidence.
 !results/mitc4_consistency_audit/**/*.csv
+# Task 07b-C1.1-B portable experiment evidence.
+!results/mitc4_eas_local_equilibrium/**/*.csv

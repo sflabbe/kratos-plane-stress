@@ -44,10 +44,12 @@ struct CallbackTrace {
     std::string after;
     std::vector<double> assembled_displacement;
     std::vector<double> updated_displacement;
+    std::vector<std::vector<double>> local_eas;
 };
 
 class ObservedScheme : public StaticScheme {
     std::vector<double> mAssembledDisplacement;
+    std::vector<std::vector<double>> mLocalEAS;
 
 public:
     using StaticScheme::StaticScheme;
@@ -61,6 +63,16 @@ public:
         Vector u;
         element.GetValuesVector(u, 0);
         mAssembledDisplacement.assign(u.begin(), u.end());
+        mLocalEAS.clear();
+        const auto& variables = KratosComponents<Variable<Vector>>::GetComponents();
+        const auto eas = variables.find("MITC4_EAS_ACCEPTANCE");
+        if (eas != variables.end()) {
+            std::vector<Vector> data;
+            element.CalculateOnIntegrationPoints(*eas->second, data, info);
+            for (const auto& row : data) {
+                mLocalEAS.emplace_back(row.begin(), row.end());
+            }
+        }
     }
 
     void FinalizeNonLinIteration(ModelPart& part, CompressedMatrix& mat, Vector& dx,
@@ -72,7 +84,7 @@ public:
         Vector u;
         part.ElementsBegin()->GetValuesVector(u, 0);
         callbacks.push_back({part.GetProcessInfo()[NL_ITERATION_NUMBER], before,
-                             EnhancedTrace(part), mAssembledDisplacement, {u.begin(), u.end()}});
+                             EnhancedTrace(part), mAssembledDisplacement, {u.begin(), u.end()}, mLocalEAS});
     }
 };
 }
@@ -85,7 +97,8 @@ PYBIND11_MODULE(task07bc1_trace, module)
         .def_readonly("before", &CallbackTrace::before)
         .def_readonly("after", &CallbackTrace::after)
         .def_readonly("assembled_displacement", &CallbackTrace::assembled_displacement)
-        .def_readonly("updated_displacement", &CallbackTrace::updated_displacement);
+        .def_readonly("updated_displacement", &CallbackTrace::updated_displacement)
+        .def_readonly("local_eas", &CallbackTrace::local_eas);
     py::class_<ObservedScheme, Scheme<Sparse, Dense>, std::shared_ptr<ObservedScheme>>(
             module, "ObservedScheme")
         .def(py::init<Parameters>())

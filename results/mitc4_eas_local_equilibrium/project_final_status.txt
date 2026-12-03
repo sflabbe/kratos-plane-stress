@@ -1,0 +1,8 @@
+## main...origin/main
+ M .gitignore
+ M docs/VERIFICATION_PLAN.md
+ M scripts/task07bc1/native_trace.cpp
+ M scripts/task07bc1/solver_controls.py
+?? docs/mitc4_local_eas_equilibrium_findings.md
+?? results/mitc4_eas_local_equilibrium/
+?? scripts/task07bc1b/

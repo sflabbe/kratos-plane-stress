@@ -1,0 +1,62 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -u -m unittest -v tests.test_projected_coverage_closure
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_elastic_nonproportional_control (tests.test_projected_coverage_closure.TestCoverageClosure.test_elastic_nonproportional_control) ... ok
+test_native_plastic_flow_and_state (tests.test_projected_coverage_closure.TestCoverageClosure.test_native_plastic_flow_and_state) ... native plastic flow: 84 plastic increments; worst dep err 3.08e-16, worst flow residual 1.23e-15, worst kappa err 6.36e-18, worst alpha err 5.11e-15
+ok
+test_near_transition_tangent_acceptance (tests.test_projected_coverage_closure.TestCoverageClosure.test_near_transition_tangent_acceptance) ... near_transition_elastic: best relFrob=5.31e-15 at h=1e-05 (branch-preserving h: [1e-05, 1e-06, 1e-07, 1e-08, 1e-09, 1e-10]; crossing h recorded separately: [])
+near_transition_plastic: best relFrob=4.3e-11 at h=1e-08 (branch-preserving h: [1e-06, 1e-07, 1e-08, 1e-09, 1e-10]; crossing h recorded separately: [1e-05])
+ok
+test_plastic_nonproportional_tangent (tests.test_projected_coverage_closure.TestCoverageClosure.test_plastic_nonproportional_tangent) ... 
+plastic_nonproportional tangent curve (q_trial=489.169, angle=48.6 deg):
+  h=1e-05 preserved=True relFrob=1.09e-05 continuum=1.21
+  h=1e-06 preserved=True relFrob=1.09e-07 continuum=1.21
+  h=1e-07 preserved=True relFrob=1.1e-09 continuum=1.21
+  h=1e-08 preserved=True relFrob=2.76e-11 continuum=1.21
+  h=1e-09 preserved=True relFrob=2.58e-10 continuum=1.21
+  h=1e-10 preserved=True relFrob=6.46e-09 continuum=1.21
+ok
+test_random_history_genuinely_elastoplastic (tests.test_projected_coverage_closure.TestCoverageClosure.test_random_history_genuinely_elastoplastic) ... 
+random_elastoplastic coverage: {
+ "total": 80,
+ "plastic": 75,
+ "elastic": 5,
+ "transitions": 6,
+ "max_strain_magnitude": 0.003999481151635466,
+ "max_q_trial": 2012.0294067332848,
+ "max_q": 235.00000000000009,
+ "max_flow_angle_change_deg": 173.51904396153316,
+ "first_plastic_increment": 1,
+ "nonproportional_plastic": true
+}
+ok
+test_supplemental_stress_qualification (tests.test_projected_coverage_closure.TestCoverageClosure.test_supplemental_stress_qualification) ... supplemental stress: 158 increments, worst projected 3.36e-11 MPa at random_elastoplastic inc 23
+ok
+test_uniaxial_stress_incremental_condition (tests.test_projected_coverage_closure.TestCoverageClosure.test_uniaxial_stress_incremental_condition) ... uniaxial_stress_incremental: 14 increments, max |sigma_yy| native 9.24e-13 MPa, reference 5.68e-14 MPa
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.111s
+
+OK
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+Exit status: 0, expected: 0

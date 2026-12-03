@@ -1,0 +1,17 @@
+element,config,case,max_abs_nodal_force_or_Fx,max_abs_plastic_strain,status
+CSDSG3cr,E,rigid_translation,3.275287872159555e-09,0.0,OK
+CSDSG3cr,E,rigid_rotation_z_0.3rad,2719301.4095367305,0.0,HARNESS_LIMITED
+CSDSG3cr,E,elastic_covariance_Fx_right_edge,plain=923.353865 rotated=224599.088,,HARNESS_LIMITED
+CSDSG3cr,E,plastic_covariance_Fx_right_edge,plain=13908.5238 rotated=237934.222,,HARNESS_LIMITED
+CSDSG3cr,P,rigid_translation,2.7523765234569224e-09,0.0,OK
+CSDSG3cr,P,rigid_rotation_z_0.3rad,10832.355043192025,0.0,HARNESS_LIMITED
+CSDSG3cr,P,elastic_covariance_Fx_right_edge,plain=923.076923 rotated=-828.096497,,HARNESS_LIMITED
+CSDSG3cr,P,plastic_covariance_Fx_right_edge,plain=5409.45689 rotated=-780.206583,,HARNESS_LIMITED
+MITC4cr,E,rigid_translation,2.5620531337503605e-10,0.0,OK
+MITC4cr,E,rigid_rotation_z_0.3rad,121153.84615384611,0.0,HARNESS_LIMITED
+MITC4cr,E,elastic_covariance_Fx_right_edge,plain=923.353865 rotated=-6279.28487,,HARNESS_LIMITED
+MITC4cr,E,plastic_covariance_Fx_right_edge,plain=13908.5238 rotated=6115.78256,,HARNESS_LIMITED
+MITC4cr,P,rigid_translation,2.0496425070002886e-10,0.0,OK
+MITC4cr,P,rigid_rotation_z_0.3rad,121153.84615384611,0.0,HARNESS_LIMITED
+MITC4cr,P,elastic_covariance_Fx_right_edge,plain=923.076923 rotated=-6278.11679,,HARNESS_LIMITED
+MITC4cr,P,plastic_covariance_Fx_right_edge,plain=5409.45689 rotated=3553.88556,,HARNESS_LIMITED

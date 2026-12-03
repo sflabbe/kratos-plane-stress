@@ -1,0 +1,26 @@
+{
+  "revision": "96bad120e292818e24589cb5edc5a1237c89c550",
+  "patch_sha256": "1f8f00eaaa5ea7d8dd9e1bbc3b0ba678fda39b505266d2bceb1431ffc880982c",
+  "files": {
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.cpp": {
+      "baseline_sha256": "e2d2311cfd21201ce7bdb00e74939ed87803b9701300c65cf42114b5798809f6",
+      "experimental_sha256": "6ce888e30374bee3b11d588752b71716cea78269a56d3645156d1ea6b668b451"
+    },
+    "applications/StructuralMechanicsApplication/custom_elements/shell_elements/mitc_thick_shell_element_3D4N.hpp": {
+      "baseline_sha256": "c7d55856ea811beea672bac4afe01f9f6550ccaeec882f428e4e0a7e46e251a8",
+      "experimental_sha256": "6b2b0551ee061924ee028bdb04208f26a83aad8404ab45404ca872d3c61cb618"
+    },
+    "applications/StructuralMechanicsApplication/structural_mechanics_application.cpp": {
+      "baseline_sha256": "b8974d4a661dabf6c13427b85115a88f9169bd7bbde003c19df6116bb7edce58",
+      "experimental_sha256": "c1bb154ffccbb64f5c0ad316598c4729d08b10f393fdc285f505507e8a1ec602"
+    }
+  },
+  "diff_stat": [
+    " .../mitc_thick_shell_element_3D4N.cpp              | 725 ++++++++++++++++++++-",
+    " .../mitc_thick_shell_element_3D4N.hpp              |  73 +++",
+    " .../structural_mechanics_application.cpp           |   2 +",
+    " 3 files changed, 794 insertions(+), 6 deletions(-)"
+  ],
+  "registry_reason": "Expose activation and the final-target acceptance query using Kratos variables.",
+  "applicability": "Read-only check and scratch application against exact pinned blobs passed"
+}

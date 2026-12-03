@@ -1,0 +1,8 @@
+Patch applies to the pinned source blobs and recreates the compiled candidate bytes
+project revision 8280db888b13a162341ee17bef5bb42d6f31a10f, index unchanged
+upstream revision 96bad120e292818e24589cb5edc5a1237c89c550, index unchanged
+## bugfix/exact-mortar-segmentation
+ M kratos/tests/test_exact_integration.py
+ M kratos/utilities/exact_mortar_segmentation_utility.cpp
+ M kratos/utilities/exact_mortar_segmentation_utility.h
+Verified the preserved Release binary fingerprints and 17 mapped-library inventories

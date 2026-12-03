@@ -1,0 +1,3 @@
+case,route,branch_match,max_strain_error,max_resultant_error,max_section_tangent_error,scaled_schur_error
+square/P05,native,True,0.0,0.0,4.886102154012834e-17,2.996531595518266e-17
+square/P05,constrained,True,1.431146867680866e-17,1.807620719773695e-11,3.320842595474848e-14,2.0652420514391154e-14

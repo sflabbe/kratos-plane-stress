@@ -1,0 +1,3 @@
+$ cmp /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/baseline/mapped_before.json /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/baseline/mapped_after.json
+
+exit_status=0

@@ -1,0 +1,48 @@
+$ python3 -m scripts.task07bc1.environment /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/baseline/environment_before
+{
+  "libKratosShellConstitutiveLawsCore.so": {
+    "path": "/tmp/kratos-task07bb-stage/libKratosShellConstitutiveLawsCore.so",
+    "sha256": "b60303e19d21fafaf128e6c23f2cade64dbe2332b76d99384693c2ca2ba06cef"
+  },
+  "KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so": {
+    "path": "/tmp/kratos-task07bb-stage/KratosShellConstitutiveLawsApplication.cpython-313-x86_64-linux-gnu.so",
+    "sha256": "4ffb7c9b6f1f03228fa12e76e50d01dd956c1a392c24b7b0563bbdda469197fd"
+  },
+  "libKratosCore.so": {
+    "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosCore.so",
+    "sha256": "fda39024b9492ced6121ff29d0351f105380c4bb6e184741e700a1b82a2e43f5"
+  },
+  "libKratosStructuralMechanicsCore.so": {
+    "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosStructuralMechanicsCore.so",
+    "sha256": "04e79a81e7e36ee796ae89a02d6db9b31f2a1776a9b87b8a746c192e543dad68"
+  },
+  "libKratosConstitutiveLawsCore.so": {
+    "path": "/home/sebastian/task03a-kratos-v10.4.3/kratos-plane-stress/.build/install/libs/libKratosConstitutiveLawsCore.so",
+    "sha256": "cb7c6026faa00966b6b9e200da0da396de531eab109a77d26b6f32c7c9f2e905"
+  }
+}
+Verified 5 loaded library paths and SHA-256 digests
+Verified 4 upstream paths against pinned Git blobs
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

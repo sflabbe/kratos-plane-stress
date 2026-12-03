@@ -1,0 +1,51 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -u -m unittest -v tests.test_scientific_qualification
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+test_increment_refinement (tests.test_scientific_qualification.TestScientificQualification.test_increment_refinement) ... 
+refinement at ex=0.02: route39-vs-BE {40: 82.77751084345533, 400: 82.79606475476795, 4000: 82.79771743004704}; modalBE-vs-fine {40: 0.020206586590660436, 400: 0.0016526752777679121, 4000: 0.0}
+ok
+test_incremental_campaign (tests.test_scientific_qualification.TestScientificQualification.test_incremental_campaign) ... 
+incremental: 15000 increments (6280 plastic), worst err 1.3e-10 MPa, worst yield res 4.98e-13, worst alpha err 4.34e-15, constrained3d full coverage (15000) worst 1.3e-10 MPa
+ok
+test_newton_campaign (tests.test_scientific_qualification.TestScientificQualification.test_newton_campaign) ... 
+Newton: zero-start max 20, lower-bound max 10; failures/violations zero for both starts
+Newton paired (49564 identical trials): mean lower-minus-zero -4.3927, max 0, min -10, lower worse in 0 cases, failures zero/lower 0/0
+ok
+test_rotational_covariance (tests.test_scientific_qualification.TestScientificQualification.test_rotational_covariance) ... 
+covariance: 28 evaluations; worst rel diffs: stress 4.27e-16, ep vector 6.51e-19, ep tensor 6.51e-19, alpha 8.67e-19, tangent 3.59e-16
+ok
+test_s235_literature_counterexample (tests.test_scientific_qualification.TestScientificQualification.test_s235_literature_counterexample) ... 
+S235: route39 delta vs BE = 26.073164 MPa, native delta = 7.73e-12 MPa
+ok
+test_second_counterexample_values (tests.test_scientific_qualification.TestScientificQualification.test_second_counterexample_values) ... 
+second counterexample at ex=0.02 (fine): modal BE = (399.976427, -0.047142), q=400.000000000; route39 = (352.090654, -82.844860)
+ok
+test_virgin_campaign (tests.test_scientific_qualification.TestScientificQualification.test_virgin_campaign) ... 
+virgin: 20000 states (19811 plastic), worst err 1.32e-10 MPa, constrained3d full coverage (20000 comparisons) worst 1.31e-10 MPa
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 32.519s
+
+OK
+Deregistering ShellConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+Exit status: 0, expected: 0

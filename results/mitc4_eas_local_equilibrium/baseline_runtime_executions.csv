@@ -1,0 +1,10 @@
+execution,exit_status,log
+S01_elastic,0,logs/pinned_S01_elastic.log
+S01_plain,0,logs/pinned_S01_plain.log
+S01_legacy,0,logs/pinned_S01_legacy.log
+S03_coupled_bending_shear,0,logs/pinned_S03_coupled_bending_shear.log
+S03_subdivided,0,logs/pinned_S03_subdivided.log
+S05_fail_fast,0,logs/pinned_S05_fail_fast.log
+D04,0,logs/pinned_D04.log
+rank,0,logs/pinned_rank.log
+P05,0,logs/pinned_P05.log

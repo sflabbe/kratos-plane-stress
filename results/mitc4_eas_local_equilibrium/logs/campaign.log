@@ -1,0 +1,58 @@
+$ python3 -m scripts.task07bc1b.runtime scripts.task07bc1b.campaign /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/data/campaign
+Verified 14 mapped libraries for scripts.task07bc1b.campaign in /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/experimental
+square/E01: rho=2.31506e-06, corrections=0, Schur error=3.64992e-16
+square/E02: rho=1.92898e-05, corrections=1, Schur error=3.64992e-16
+square/E03: rho=1.23656e-05, corrections=1, Schur error=3.64992e-16
+square/P01: rho=2.40264e-06, corrections=0, Schur error=4.01554e-16
+square/P02: rho=0.402352, corrections=2, Schur error=4.22578e-16
+square/P03: rho=6.71101e-05, corrections=4, Schur error=3.71846e-16
+square/P04: rho=0.821541, corrections=2, Schur error=1.32908e-13
+square/P05: rho=0.00187633, corrections=3, Schur error=3.64847e-16
+square/P06: rho=0.0264741, corrections=3, Schur error=4.23456e-16
+square/U01: rho=3.05627e-05, corrections=1, Schur error=3.64992e-16
+square/SHEAR: rho=3.55077e-06, corrections=3, Schur error=4.92731e-16
+rectangle/E03: rho=9.03137e-06, corrections=1, Schur error=3.62066e-16
+rectangle/P05: rho=4.43943e-05, corrections=3, Schur error=2.82478e-16
+parallelogram/E03: rho=1.31661e-05, corrections=1, Schur error=3.70505e-16
+parallelogram/P05: rho=0.000792036, corrections=3, Schur error=3.21301e-16
+skew/E03: rho=6.66116e-06, corrections=1, Schur error=2.47788e-16
+skew/P05: rho=0.0418279, corrections=3, Schur error=2.16391e-16
+trapezoid/E03: rho=4.84905e-06, corrections=1, Schur error=5.95755e-16
+trapezoid/P05: rho=0.000504808, corrections=3, Schur error=9.08549e-16
+distorted/E03: rho=3.78068e-06, corrections=1, Schur error=2.85225e-16
+distorted/P05: rho=0.492574, corrections=3, Schur error=3.72205e-16
+slender/E03: rho=8.80101e-06, corrections=1, Schur error=1.70756e-16
+slender/P05: rho=0.746024, corrections=3, Schur error=1.36548e-15
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+Importing    KratosContactStructuralMechanicsApplication 
+    KRATOS    ______            __             __  _____ __                  __                   __
+             / ____/___  ____  / /_____ ______/ /_/ ___// /________  _______/ /___  ___________ _/ /
+            / /   / __ \/ __ \/ __/ __ `/ ___/ __/\__ \/ __/ ___/ / / / ___/ __/ / / / ___/ __ `/ / 
+           / /___/ /_/ / / / / /_/ /_/ / /__/ /_ ___/ / /_/ /  / /_/ / /__/ /_/ /_/ / /  / /_/ / /  
+           \____/\____/_/ /_/\__/\__,_/\___/\__//____/\__/_/   \__,_/\___/\__/\__,_/_/   \__,_/_/  MECHANICS
+Initializing KratosContactStructuralMechanicsApplication...
+Importing    KratosShellContactApplication 
+Deregistering StructuralMechanicsApplication
+Deregistering ConstitutiveLawsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering ShellContactApplication
+Deregistering ContactStructuralMechanicsApplication
+Deregistering KratosMultiphysics
+
+exit_status=0

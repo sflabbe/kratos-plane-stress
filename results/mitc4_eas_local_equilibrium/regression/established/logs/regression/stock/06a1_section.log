@@ -1,0 +1,30 @@
+$ cd /mnt/c/Users/sflab/kratos-plane-stress && /usr/bin/python3 -u scripts/task06a1/section.py /mnt/c/Users/sflab/kratos-plane-stress/.build/task07bc1b/regression/established/stock/section
+ |  /           |                  
+ ' /   __| _` | __|  _ \   __|    
+ . \  |   (   | |   (   |\__ \  
+_|\_\_|  \__,_|\__|\___/ ____/
+           Multi-Physics 10.4."3"--96bad120-Release-x86_64
+           Compiled for GNU/Linux and Python3.13 with GCC-13.3
+Compiled with threading support. Threading support with OpenMP.
+Maximum number of threads: 1.
+Importing    KratosStructuralMechanicsApplication 
+    KRATOS   ___|  |                   |                   |
+           \___ \  __|  __| |   |  __| __| |   |  __| _` | |
+                 | |   |    |   | (    |   |   | |   (   | |
+           _____/ \__|_|   \__,_|\___|\__|\__,_|_|  \__,_|_| MECHANICS
+Initializing KratosStructuralMechanicsApplication...
+Importing    KratosConstitutiveLawsApplication 
+Initializing KratosConstitutiveLawsApplication...
+Importing    KratosShellConstitutiveLawsApplication 
+fully_elastic committed ['EEEEE'] trial EEEEE q_trial [147.7111, 113.8578, 81.765, 54.6284, 43.1261]
+uniform_plastic committed ['PPPPP'] trial PPPPP q_trial [507.9419, 507.9419, 507.9419, 507.9419, 507.9419]
+symmetric_partial_bending committed ['PEEEP'] trial PPEPP q_trial [358.8528, 246.5319, 0.0, 246.5319, 358.8528]
+asymmetric_plastic committed ['PPPEE'] trial PPPPE q_trial [401.6889, 365.9601, 330.1954, 237.046, 95.2364]
+nonproportional committed ['PPPPP'] trial PPPPP q_trial [756.6415, 662.2727, 566.8069, 469.0845, 366.6391]
+elastic_unloading committed ['PPPEE', 'PPPPE'] trial EEEEE q_trial [118.0664, 142.1275, 166.8857, 192.3318, 78.0939]
+Deregistering ConstitutiveLawsApplication
+Deregistering StructuralMechanicsApplication
+Deregistering ShellConstitutiveLawsApplication
+Deregistering KratosMultiphysics
+
+Exit status: 0, expected: 0

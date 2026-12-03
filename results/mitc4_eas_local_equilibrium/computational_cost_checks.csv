@@ -1,0 +1,11 @@
+case,corrected,calls,seconds_per_call,section_evaluations,local_corrections,globalization_evaluations,enhanced_rhs_solves,enhanced_factorizations,comparison
+square/E01,False,200,2.6252249954268335e-05,4,,,,,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/E01,True,200,3.1997715122997764e-05,4,0,0,24,1,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P02,False,200,3.077850997215137e-05,4,,,,,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P02,True,200,6.654390497715213e-05,12,2,2,26,3,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P05,False,200,3.293818997917697e-05,4,,,,,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P05,True,200,0.00011596422002185135,16,3,3,27,4,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P06,False,200,3.927009500330314e-05,4,,,,,Same target and prescribed history. Stock assembly uses accepted alpha.
+square/P06,True,200,0.000119532470125705,16,3,3,27,4,Same target and prescribed history. Stock assembly uses accepted alpha.
+distorted/P05,False,200,4.209160499158315e-05,4,,,,,Same target and prescribed history. Stock assembly uses accepted alpha.
+distorted/P05,True,200,0.00012049103010213003,16,3,3,27,4,Same target and prescribed history. Stock assembly uses accepted alpha.

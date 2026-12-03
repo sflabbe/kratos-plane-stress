@@ -1,0 +1,57 @@
+{
+  "derivative_configurations": 23,
+  "smooth_directions": 598,
+  "required_directions": 598,
+  "maximum_best_scaled_fd_error": 4.827802230103754e-10,
+  "max_reference_schur_error": 1.329083009714779e-13,
+  "max_residual_acceptance_ratio": 0.8215409804699579,
+  "max_corrections": 4,
+  "solver_outcomes": {
+    "S01_elastic": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "S02_membrane_shear": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "S03_coupled_bending_shear": {
+      "status": "REJECTED",
+      "accepted_finalizations": 0,
+      "outputs": 0
+    },
+    "S03_subdivided": {
+      "status": "REJECTED",
+      "accepted_finalizations": 0,
+      "outputs": 0
+    },
+    "S03_regular_asymmetric": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "S01_plain": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "S01_legacy_3D_layer": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "prescribed_only": {
+      "status": "ACCEPTED",
+      "accepted_finalizations": 1,
+      "outputs": 1
+    },
+    "S05_fail_fast_zero_drilling": {
+      "status": "REJECTED",
+      "accepted_finalizations": 0,
+      "outputs": 0
+    }
+  },
+  "failure_injections": 7
+}

@@ -1,0 +1,2 @@
+case,columns_with_smooth_step,required,reference_status,native_status,max_reference_best_error,max_native_best_error,native_schur_error
+square/P05,26,26,PASS,PASS,7.094324624842484e-11,7.09431314947222e-11,1.2878295028830497e-15

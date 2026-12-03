@@ -35,12 +35,14 @@ CONTROLS = (
 
 
 class Fixture(AcceptanceGuard):
-    def __init__(self, ev, case, observe=True, legacy=False):
+    def __init__(self, ev, case, observe=True, legacy=False, *,
+                 native_factory=NativeElement, observed_scheme=task07bc1_trace.ObservedScheme,
+                 linear_solver=None):
         name, geom, target, free, factor, amplitude, limit, subdivisions = case
         self.ev, self.name, self.free, self.factor = ev, name, list(free), factor
         self.observe, self.legacy = observe, legacy
         self.ops = Operators(nodes(geom))
-        self.native = NativeElement(nodes(geom), factor, initialize=False, legacy=legacy)
+        self.native = native_factory(nodes(geom), factor, initialize=False, legacy=legacy)
         self.part = self.native.part
         self.fixed = sorted(set(range(24)) - set(free))
         self.reference = Reference(self.ops)
@@ -62,13 +64,14 @@ class Fixture(AcceptanceGuard):
         self.finalized = 0
         self.design_alpha = np.zeros(5)
         self.offset = 0
-        scheme = task07bc1_trace.ObservedScheme if observe else SMA.StructuralMechanicsStaticScheme
+        scheme = observed_scheme if observe else SMA.StructuralMechanicsStaticScheme
         self.scheme = scheme(KM.Parameters('{"projection_variables_list": []}'))
         self.criteria = task06b_newton.Criteria(1e-8, 1e-8)
         self.criteria.SetEchoLevel(0)
-        builder = KM.ResidualBasedBlockBuilderAndSolver(KM.SkylineLUFactorizationSolver())
+        self.builder = KM.ResidualBasedBlockBuilderAndSolver(
+            KM.SkylineLUFactorizationSolver() if linear_solver is None else linear_solver)
         self.strategy = KM.ResidualBasedNewtonRaphsonStrategy(
-            self.part, self.scheme, self.criteria, builder, limit, True, False, False)
+            self.part, self.scheme, self.criteria, self.builder, limit, True, False, False)
         self.strategy.SetEchoLevel(0)
         self.strategy.Initialize()
         self.strategy.Check()

@@ -1,0 +1,47 @@
+[
+  {
+    "case": "explicit_status_None",
+    "status_source": "synthetic guard API control",
+    "captured_calls": [
+      "initialize",
+      "solve"
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "explicit_status_0",
+    "status_source": "synthetic guard API control",
+    "captured_calls": [
+      "initialize",
+      "solve"
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "explicit_status_1",
+    "status_source": "synthetic guard API control",
+    "captured_calls": [
+      "initialize",
+      "solve"
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "explicit_status_'converged'",
+    "status_source": "synthetic guard API control",
+    "captured_calls": [
+      "initialize",
+      "solve"
+    ],
+    "status": "PASS"
+  },
+  {
+    "case": "explicit_status_False",
+    "status_source": "synthetic guard API control",
+    "captured_calls": [
+      "initialize",
+      "solve"
+    ],
+    "status": "PASS"
+  }
+]

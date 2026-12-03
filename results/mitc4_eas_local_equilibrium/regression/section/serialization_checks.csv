@@ -1,0 +1,15 @@
+check,restored,reference,difference,tolerance,status,note
+thickness,2.0,2.0,0.0,0.0,PASS,reference thickness restored exactly
+thickness_points,17.0,17.0,0.0,0.0,PASS,composite Simpson count restored exactly
+layer_coordinates,0.0,0.0,0.0,0.0,PASS,fixed thickness coordinates restored exactly
+layer_weights,0.0,0.0,0.0,0.0,PASS,physical quadrature weights restored exactly
+layer_profile,0.0,0.0,0.0,0.0,PASS,fixed parabolic profile restored exactly
+material_parameters,0.0,0.0,0.0,0.0,PASS,homogeneous material parameters restored through the layer prototype
+committed_strain,0.0,0.0,0.0,0.0,PASS,accepted generalized strain restored
+committed_resultant,0.0,0.0,0.0,0.0,PASS,generalized resultants restored
+committed_layer_stress,0.0,0.0,0.0,0.0,PASS,committed five-component layer stresses restored
+committed_layer_plastic,0.0,0.0,0.0,0.0,PASS,complete committed plastic strain tensors restored
+committed_alpha,0.0,0.0,0.0,0.0,PASS,equivalent plastic strain per layer restored
+committed_dissipation,0.0,0.0,0.0,0.0,PASS,integrated plastic dissipation restored
+control_replay,0.0,0.0,0.0,1e-12,PASS,an independent control section reproduces the archived history
+restored_continuation,0.0,0.0,0.0,1e-12,PASS,restored section follows the uninterrupted control after a divergent reload

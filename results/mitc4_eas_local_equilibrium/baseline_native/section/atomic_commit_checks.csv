@@ -1,0 +1,7 @@
+case,accepted_increments_before,accepted_increments_after,committed_layer_count,committed_strain_preserved,committed_resultant_preserved,committed_diagnostics_preserved,partial_commit,status
+"first_layer_finalize","2","2","17","yes","yes","yes","no","PASS"
+"interior_layer_finalize","2","2","17","yes","yes","yes","no","PASS"
+"last_layer_finalize","2","2","17","yes","yes","yes","no","PASS"
+"first_layer_diagnostic","2","2","17","yes","yes","yes","no","PASS"
+"interior_layer_diagnostic","2","2","17","yes","yes","yes","no","PASS"
+"final_layer_diagnostic","2","2","17","yes","yes","yes","no","PASS"
